@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
 "POT-Creation-Date: 2026-11-27 12:41+0000\n"
-"PO-Revision-Date: 2026-11-25 15:34+0000\n"
+"PO-Revision-Date: 2026-11-28 16:26+0000\n"
 "Last-Translator: \"Xu, Zefan (BI1GHZ)\" <ceba_robot@outlook.com>\n"
 "Language-Team: Japanese <https://translate.wavelog.org/projects/wavelog/main-"
 "translation/ja/>\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.11.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #: application/config/adif_propmodes.php:7
 msgctxt "Propagation Mode"
@@ -1514,11 +1514,11 @@ msgstr "運用場所"
 #: application/controllers/Countychecker.php:73
 #: application/views/dbtools/index.php:156
 msgid "Gridsquare County checker"
-msgstr ""
+msgstr "グリッドスクエアの郡チェッカー"
 
 #: application/controllers/Countychecker.php:500
 msgid "Invalid request"
-msgstr ""
+msgstr "無効なリクエスト"
 
 #: application/controllers/Countychecker.php:577
 #: application/controllers/Wabtool.php:174
@@ -6420,6 +6420,8 @@ msgid ""
 "Search WWFF / POTA / SOTA / IOTA / WAB by name or reference — Enter searches "
 "place names (OpenStreetMap)"
 msgstr ""
+"WWFF / POTA / SOTA / IOTA / WAB を名前または参照で検索 — 検索対象の地名を入力"
+"してください (OpenStreetMap)"
 
 #: application/views/activationplanner/index.php:97
 #: application/views/simplefle/index.php:162
@@ -6428,7 +6430,7 @@ msgstr "参照"
 
 #: application/views/activationplanner/index.php:104
 msgid "WAB squares"
-msgstr ""
+msgstr "WABスクエア"
 
 #: application/views/activationplanner/index.php:111
 #: application/views/qso/index.php:758
@@ -9765,7 +9767,7 @@ msgstr "バンドカテゴリー"
 #: application/views/dbtools/index.php:88
 #: application/views/logbookadvanced/index.php:856
 msgid "Fix State"
-msgstr "状態を修正"
+msgstr "州を修正"
 
 #: application/views/awards/pl_polska/index.php:381
 msgid "Logbook Advanced"
@@ -14132,11 +14134,11 @@ msgstr "リクエストの処理中にエラーが発生しました。"
 
 #: application/views/countychecker/index.php:3
 msgid "Update counties"
-msgstr ""
+msgstr "郡を更新"
 
 #: application/views/countychecker/index.php:4
 msgid "No rows selected."
-msgstr ""
+msgstr "行が選択されていません。"
 
 #: application/views/countychecker/index.php:5
 #, php-format
@@ -14144,6 +14146,8 @@ msgid ""
 "Write the geojson county into the log for %s QSO(s)? This overwrites the "
 "current state and county of those QSOs."
 msgstr ""
+"GeoJSONの郡を%s件のQSOのログに書き込みますか？これらのQSOの現在の州と郡が上書"
+"きされます。"
 
 #: application/views/countychecker/index.php:6
 #: application/views/debug/index.php:745 application/views/debug/index.php:752
@@ -14159,24 +14163,24 @@ msgstr "アップデート"
 
 #: application/views/countychecker/index.php:7
 msgid "Update failed."
-msgstr ""
+msgstr "更新に失敗しました。"
 
 #: application/views/countychecker/index.php:8
 #, php-format
 msgid "Updated the county of %s QSO(s)."
-msgstr ""
+msgstr "%s件のQSOの郡を更新しました。"
 
 #: application/views/countychecker/index.php:9
 msgid "No county found for this gridsquare."
-msgstr ""
+msgstr "このグリッドスクエアに該当する郡が見つかりません。"
 
 #: application/views/countychecker/index.php:10
 msgid "Error loading map data."
-msgstr ""
+msgstr "地図データの読み込み中にエラーが発生しました。"
 
 #: application/views/countychecker/index.php:12
 msgid "GeoJSON"
-msgstr ""
+msgstr "GeoJSON"
 
 #: application/views/countychecker/index.php:13
 #: application/views/interface_assets/header.php:424
@@ -14185,16 +14189,16 @@ msgstr "ログ"
 
 #: application/views/countychecker/index.php:14
 msgid "Possible"
-msgstr ""
+msgstr "可能"
 
 #: application/views/countychecker/index.php:23
 #: application/views/dbtools/index.php:157
 msgid "Gridsquare County identification"
-msgstr ""
+msgstr "グリッドスクエアによる郡の識別"
 
 #: application/views/countychecker/index.php:37
 msgid "Start County Check"
-msgstr ""
+msgstr "郡の確認を開始"
 
 #: application/views/countychecker/result.php:15
 #, php-format
@@ -14202,38 +14206,40 @@ msgid ""
 "Only the first %s QSOs with a county issue are shown. Update them and run "
 "the check again for the next ones."
 msgstr ""
+"郡に問題のある最初の%s件のQSOのみ表示されます。更新して、次のQSOを確認するた"
+"めにもう一度チェックを実行してください。"
 
 #: application/views/countychecker/result.php:18
 msgid "Select QSOs missing a county"
-msgstr ""
+msgstr "郡が未入力のQSOを選択"
 
 #: application/views/countychecker/result.php:19
 msgid "Select QSOs with wrong county"
-msgstr ""
+msgstr "郡が間違っているQSOを選択"
 
 #: application/views/countychecker/result.php:20
 msgid "Select unconfirmed only"
-msgstr ""
+msgstr "未確認のみを選択"
 
 #: application/views/countychecker/result.php:21
 msgid "Update selected QSOs"
-msgstr ""
+msgstr "選択したQSOを更新"
 
 #: application/views/countychecker/result.php:22
 msgid "Writes the geojson county into the log."
-msgstr ""
+msgstr "geojsonの郡をログに書き込みます。"
 
 #: application/views/countychecker/result.php:37
 msgid "County (log)"
-msgstr ""
+msgstr "郡（ログ）"
 
 #: application/views/countychecker/result.php:38
 msgid "County (geojson)"
-msgstr ""
+msgstr "郡（geojson）"
 
 #: application/views/countychecker/result.php:59
 msgid "Last upload"
-msgstr ""
+msgstr "最後のアップロード"
 
 #: application/views/countychecker/result.php:72
 #: application/views/zonechecker/result.php:85
@@ -14281,7 +14287,7 @@ msgstr "受領"
 
 #: application/views/countychecker/result.php:106
 msgid "No county issues found. All QSOs have correct county information."
-msgstr ""
+msgstr "郡の問題は見つかりませんでした。すべてのQSOに正しい郡情報が含まれています。"
 
 #: application/views/cron/edit.php:11
 msgid "Identifier"
