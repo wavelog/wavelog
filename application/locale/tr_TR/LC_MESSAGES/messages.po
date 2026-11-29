@@ -15,8 +15,8 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
 "POT-Creation-Date: 2026-11-27 12:41+0000\n"
-"PO-Revision-Date: 2026-11-25 08:43+0000\n"
-"Last-Translator: ta4a1 <ta4a@yahoo.com>\n"
+"PO-Revision-Date: 2026-11-30 16:26+0000\n"
+"Last-Translator: metint <metin@tekkalmaz.net>\n"
 "Language-Team: Turkish <https://translate.wavelog.org/projects/wavelog/main-"
 "translation/tr/>\n"
 "Language: tr_TR\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #: application/config/adif_propmodes.php:7
 msgctxt "Propagation Mode"
@@ -1514,11 +1514,11 @@ msgstr "İstasyon Konumu"
 #: application/controllers/Countychecker.php:73
 #: application/views/dbtools/index.php:156
 msgid "Gridsquare County checker"
-msgstr ""
+msgstr "Grid Karesi İdari Bölge kontrolcüsü"
 
 #: application/controllers/Countychecker.php:500
 msgid "Invalid request"
-msgstr ""
+msgstr "Geçersiz istek"
 
 #: application/controllers/Countychecker.php:577
 #: application/controllers/Wabtool.php:174
@@ -5110,6 +5110,7 @@ msgstr "Log ve istasyon yükleme"
 #: application/models/Api_v2_model.php:113
 msgid "Upload QSOs and manage station locations and logbooks."
 msgstr ""
+"QSO'ları yükleyin ve istasyon konumlarını ve kayıt defterlerini yönetin."
 
 #: application/models/Api_v2_model.php:119
 msgid "Read-only"
@@ -5375,7 +5376,7 @@ msgstr "Geçersiz sat_mode"
 
 #: application/models/Logbook_model.php:301
 msgid "Invalid locator"
-msgstr ""
+msgstr "Geçersiz konum"
 
 #: application/models/Logbook_model.php:437
 msgid "Station not accessible"
@@ -5447,6 +5448,8 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid PROP_MODE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"%s tarihli QSO: Geçersiz bir PROP_MODE içeren QSO'yu içe aktarmaya "
+"çalıştınız. Bu QSO içe aktarılmadı. Geçersiz girdi: '%s'."
 
 #: application/models/Logbook_model.php:5423
 #, php-format
@@ -5454,6 +5457,8 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid SAT_MODE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"%s tarihli QSO: Geçersiz bir SAT_MODE içeren QSO'yu içe aktarmaya "
+"çalıştınız. Bu QSO içe aktarılmadı. Geçersiz girdi: '%s'."
 
 #: application/models/Logbook_model.php:5429
 #, php-format
@@ -5461,6 +5466,8 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_GRIDSQUARE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"%s tarihli QSO: Geçersiz bir MY_GRIDSQUARE içeren QSO'yu içe aktarmaya "
+"çalıştınız. Bu QSO içe aktarılmadı. Geçersiz girdi: '%s'."
 
 #: application/models/Logbook_model.php:5435
 #, php-format
@@ -5468,6 +5475,8 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_VUCC_GRIDS. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"%s tarihli QSO: Geçersiz bir MY_VUCC_GRIDS içeren QSO'yu içe aktarmaya "
+"çalıştınız. Bu QSO içe aktarılmadı. Geçersiz girdi: '%s'."
 
 #: application/models/Logbook_model.php:5505
 #, php-format
@@ -6191,7 +6200,7 @@ msgstr ""
 #: application/views/activationplanner/index.php:23
 #, php-format
 msgid "In log of %s (SAT)"
-msgstr ""
+msgstr "%s kaydında (SAT)"
 
 #: application/views/activationplanner/index.php:26
 #: application/views/satellite/pass.php:21
@@ -6419,6 +6428,8 @@ msgid ""
 "Search WWFF / POTA / SOTA / IOTA / WAB by name or reference — Enter searches "
 "place names (OpenStreetMap)"
 msgstr ""
+"Ad veya referansa göre WWFF / POTA / SOTA / IOTA / WAB ara — Enter, yer "
+"adlarında arama yapar (OpenStreetMap)"
 
 #: application/views/activationplanner/index.php:97
 #: application/views/simplefle/index.php:162
@@ -6427,7 +6438,7 @@ msgstr "Referanslar"
 
 #: application/views/activationplanner/index.php:104
 msgid "WAB squares"
-msgstr ""
+msgstr "WAB kareleri"
 
 #: application/views/activationplanner/index.php:111
 #: application/views/qso/index.php:758
@@ -7083,6 +7094,9 @@ msgid ""
 "ADIF format. It will only import references for existing QSOs. It will not "
 "import QSO data itself."
 msgstr ""
+"Bu işlev, POTA avcı günlüğündeki POTA referanslarını ADIF biçiminde içe "
+"aktarmak için kullanılabilir. Yalnızca mevcut QSO'lar için referansları içe "
+"aktarır. QSO verilerinin kendisini içe aktarmaz."
 
 #: application/views/adif/import.php:408
 #, php-format
@@ -7230,7 +7244,7 @@ msgstr "Aşağıda yarışma kimlikleri için bulunan QSO sayısını görebilir
 
 #: application/views/adif/import_success.php:57
 msgid "Real-time logging recommended"
-msgstr ""
+msgstr "Gerçek zamanlı kayıt önerilir"
 
 #: application/views/adif/import_success.php:58
 #, php-format
@@ -7240,6 +7254,10 @@ msgid ""
 "instead of uploading your whole log over and over again. Tools: WSJT-X "
 "Improved, Waveloggate and others. See %s."
 msgstr ""
+"%s adet QSO içe aktarıldı, çoğu dijital moddaydı ve birçoğu yineleniyordu. "
+"FT8/FT4 gibi dijital modlar için tüm günlüğünü tekrar tekrar yüklemek yerine "
+"gerçek zamanlı bir API bağlantısı kullanmayı düşün. Araçlar: WSJT-X "
+"Improved, Waveloggate ve diğerleri. Bkz. %s."
 
 #: application/views/adif/import_success.php:64
 msgid "Import details / possible problems"
@@ -14162,15 +14180,15 @@ msgstr "QSO'ları Şuna Göre Say"
 
 #: application/views/countychecker/index.php:2
 msgid "An error occurred while processing the request."
-msgstr ""
+msgstr "İstek işlenirken bir hata oluştu."
 
 #: application/views/countychecker/index.php:3
 msgid "Update counties"
-msgstr ""
+msgstr "İdari bölgeleri güncelle"
 
 #: application/views/countychecker/index.php:4
 msgid "No rows selected."
-msgstr ""
+msgstr "Hiçbir satır seçilmedi."
 
 #: application/views/countychecker/index.php:5
 #, php-format
@@ -14178,6 +14196,8 @@ msgid ""
 "Write the geojson county into the log for %s QSO(s)? This overwrites the "
 "current state and county of those QSOs."
 msgstr ""
+"GeoJSON idari bölgesi %s QSO için günlüğe yazılsın mı? Bu, söz konusu "
+"QSO'ların mevcut eyalet ve idari bölge bilgilerini geçersiz kılar."
 
 #: application/views/countychecker/index.php:6
 #: application/views/debug/index.php:745 application/views/debug/index.php:752
@@ -14193,24 +14213,24 @@ msgstr "Güncelle"
 
 #: application/views/countychecker/index.php:7
 msgid "Update failed."
-msgstr ""
+msgstr "Güncelleme başarısız oldu."
 
 #: application/views/countychecker/index.php:8
 #, php-format
 msgid "Updated the county of %s QSO(s)."
-msgstr ""
+msgstr "%s QSO'ya ait idari bölge güncellendi."
 
 #: application/views/countychecker/index.php:9
 msgid "No county found for this gridsquare."
-msgstr ""
+msgstr "Bu grid karesi için idari bölge bulunamadı."
 
 #: application/views/countychecker/index.php:10
 msgid "Error loading map data."
-msgstr ""
+msgstr "Harita verileri yüklenirken hata oluştu."
 
 #: application/views/countychecker/index.php:12
 msgid "GeoJSON"
-msgstr ""
+msgstr "GeoJSON"
 
 #: application/views/countychecker/index.php:13
 #: application/views/interface_assets/header.php:424
@@ -14219,16 +14239,16 @@ msgstr "Kayıt"
 
 #: application/views/countychecker/index.php:14
 msgid "Possible"
-msgstr ""
+msgstr "Olası"
 
 #: application/views/countychecker/index.php:23
 #: application/views/dbtools/index.php:157
 msgid "Gridsquare County identification"
-msgstr ""
+msgstr "Grid Karesi İdari Bölge tespiti"
 
 #: application/views/countychecker/index.php:37
 msgid "Start County Check"
-msgstr ""
+msgstr "İdari Bölge Kontrolünü Başlat"
 
 #: application/views/countychecker/result.php:15
 #, php-format
@@ -14236,38 +14256,40 @@ msgid ""
 "Only the first %s QSOs with a county issue are shown. Update them and run "
 "the check again for the next ones."
 msgstr ""
+"İdari bölge sorunu bulunan yalnızca ilk %s QSO gösteriliyor. Bunları "
+"güncelleyin ve sonraki kayıtlar için kontrolü tekrar çalıştırın."
 
 #: application/views/countychecker/result.php:18
 msgid "Select QSOs missing a county"
-msgstr ""
+msgstr "İdari bölge bilgisi eksik olan QSO'ları seç"
 
 #: application/views/countychecker/result.php:19
 msgid "Select QSOs with wrong county"
-msgstr ""
+msgstr "İdari bölge bilgisi yanlış olan QSO'ları seç"
 
 #: application/views/countychecker/result.php:20
 msgid "Select unconfirmed only"
-msgstr ""
+msgstr "Yalnızca onaylanmamışları seç"
 
 #: application/views/countychecker/result.php:21
 msgid "Update selected QSOs"
-msgstr ""
+msgstr "Seçili QSO'ları güncelle"
 
 #: application/views/countychecker/result.php:22
 msgid "Writes the geojson county into the log."
-msgstr ""
+msgstr "GeoJSON idari bölgesini günlüğe yazar."
 
 #: application/views/countychecker/result.php:37
 msgid "County (log)"
-msgstr ""
+msgstr "İdari bölge (günlük)"
 
 #: application/views/countychecker/result.php:38
 msgid "County (geojson)"
-msgstr ""
+msgstr "İdari bölge (GeoJSON)"
 
 #: application/views/countychecker/result.php:59
 msgid "Last upload"
-msgstr ""
+msgstr "Son yükleme"
 
 #: application/views/countychecker/result.php:72
 #: application/views/zonechecker/result.php:85
@@ -14316,6 +14338,8 @@ msgstr "Alınan"
 #: application/views/countychecker/result.php:106
 msgid "No county issues found. All QSOs have correct county information."
 msgstr ""
+"İdari bölgeyle ilgili herhangi bir sorun bulunamadı. Tüm QSO'lar doğru idari "
+"bölge bilgisine sahip."
 
 #: application/views/cron/edit.php:11
 msgid "Identifier"
@@ -16051,7 +16075,7 @@ msgstr "POTA park sınırları (GeoJSON)"
 
 #: application/views/debug/index.php:773
 msgid "WWFF reference boundaries"
-msgstr ""
+msgstr "WWFF referans sınırları"
 
 #: application/views/debug/index.php:779
 msgid "SCP file download"
@@ -16691,7 +16715,7 @@ msgstr "eQSL’den doğrudan içe aktar"
 
 #: application/views/eqsl/import.php:78
 msgid "Please chose a valid Station Location"
-msgstr ""
+msgstr "Lütfen geçerli bir istasyon konumu seçin"
 
 #: application/views/eqsl/tools.php:27
 msgid ""
@@ -16789,7 +16813,7 @@ msgstr "LoTW Kullanıcısı. Son yüklemeden bu yana geçen gün: "
 
 #: application/views/hamsat/index.php:22
 msgid "Most wanted grid score according to gridmaster.fr"
-msgstr ""
+msgstr "gridmaster.fr'ye göre en çok aranan grid skoru"
 
 #: application/views/hamsat/index.php:33
 #, php-format
@@ -17561,7 +17585,7 @@ msgstr "İstatistikler"
 
 #: application/views/interface_assets/header.php:176
 msgid "Most Wanted Grids"
-msgstr ""
+msgstr "En Çok Aranan Grid'ler"
 
 #: application/views/interface_assets/header.php:192
 msgid "Callsign Statistics"
@@ -20531,16 +20555,16 @@ msgstr "Kara içermeyen kareleri hariç tut"
 #: application/views/mostwantedgrids/details.php:7
 #, php-format
 msgid "Last %s Activations of %s"
-msgstr ""
+msgstr "%s için son %s aktivasyon"
 
 #: application/views/mostwantedgrids/details.php:9
 #, php-format
 msgid "Grid is contained in %s%% of all logs on %s"
-msgstr ""
+msgstr "Grid %s%% oranında %s üzerindeki kayıtlarda yer almaktadır"
 
 #: application/views/mostwantedgrids/index.php:61
 msgid "View a map of most wanted gridsquares on satellite"
-msgstr ""
+msgstr "Uydu üzerinde en çok aranan grid karelerinin haritasını görüntüle"
 
 #: application/views/mostwantedgrids/index.php:77
 #, php-format
@@ -20549,6 +20573,10 @@ msgid ""
 "logs there to help making this data more convenient. If you have an account "
 "already you can find your own satellite %smap%s or %slist%s here."
 msgstr ""
+"Görüntülenen veriler %s tarafından sağlanmaktadır. Bu verileri daha "
+"kullanışlı hale getirmeye yardımcı olmak için SAT günlüklerinizi oraya "
+"yüklemeyi düşünün. Zaten bir hesabınız varsa, kendi uydu %sharitanızı%s veya "
+"%slistenizi%s burada bulabilirsiniz."
 
 #: application/views/mostwantedgrids/index.php:79
 #, php-format
@@ -20556,26 +20584,28 @@ msgid ""
 "There are %s grids in the database. The most active grid is contained in "
 "%s%% of the logs."
 msgstr ""
+"Veritabanında %s grid bulunmaktadır. En aktif grid, kayıtların %s%% "
+"kadarında bulunur."
 
 #: application/views/mostwantedgrids/index.php:83
 msgid "Filter: percentage of logs containing the grid"
-msgstr ""
+msgstr "Filtre: grid'i içeren kayıtların yüzdesi"
 
 #: application/views/mostwantedgrids/index.php:85
 msgid "Min"
-msgstr ""
+msgstr "Min"
 
 #: application/views/mostwantedgrids/index.php:92
 msgid "Max"
-msgstr ""
+msgstr "Maks"
 
 #: application/views/mostwantedgrids/index.php:103
 msgid "Rare"
-msgstr ""
+msgstr "Nadir"
 
 #: application/views/mostwantedgrids/index.php:105
 msgid "Common"
-msgstr ""
+msgstr "Yaygın"
 
 #: application/views/notes/add.php:9 application/views/notes/edit.php:10
 #: application/views/notes/main.php:9 application/views/notes/view.php:10
@@ -25288,11 +25318,11 @@ msgstr "QSL Yönetimi"
 
 #: application/views/view_log/qso.php:74
 msgid "at"
-msgstr ""
+msgstr "@"
 
 #: application/views/view_log/qso.php:76
 msgid "UTC"
-msgstr ""
+msgstr "UTC"
 
 #: application/views/view_log/qso.php:87
 msgid "View note for this callsign"
