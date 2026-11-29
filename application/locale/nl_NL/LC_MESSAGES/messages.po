@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
 "POT-Creation-Date: 2026-11-27 12:41+0000\n"
-"PO-Revision-Date: 2026-11-17 07:56+0000\n"
+"PO-Revision-Date: 2026-11-30 16:26+0000\n"
 "Last-Translator: Alexander <alexander@pa8s.nl>\n"
 "Language-Team: Dutch <https://translate.wavelog.org/projects/wavelog/main-"
 "translation/nl/>\n"
@@ -20,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #: application/config/adif_propmodes.php:7
 msgctxt "Propagation Mode"
@@ -1518,11 +1518,11 @@ msgstr "Station Profiel"
 #: application/controllers/Countychecker.php:73
 #: application/views/dbtools/index.php:156
 msgid "Gridsquare County checker"
-msgstr ""
+msgstr "Countycontrole voor locatorvakken"
 
 #: application/controllers/Countychecker.php:500
 msgid "Invalid request"
-msgstr ""
+msgstr "Ongeldig verzoek"
 
 #: application/controllers/Countychecker.php:577
 #: application/controllers/Wabtool.php:174
@@ -1873,7 +1873,7 @@ msgstr "Het ophalen van eQSL-afbeeldingsgegevens is mislukt"
 
 #: application/controllers/Eqsl.php:397
 msgid "Check credentials. Login to eQSL denied"
-msgstr ""
+msgstr "Controleer de inloggegevens. Aanmelden bij eQSL geweigerd"
 
 #: application/controllers/Eqsl.php:399 application/controllers/Eqsl.php:419
 msgid "eQSL image not available"
@@ -3085,21 +3085,22 @@ msgstr "VUCC-gegevens voor locatorvakken zijn niet beschikbaar."
 #: application/controllers/Mostwantedgrids.php:12
 #: application/views/debug/index.php:821
 msgid "Most Wanted Grids (Satellite)"
-msgstr ""
+msgstr "Meest gewilde locatorvakken (satelliet)"
 
 #: application/controllers/Mostwantedgrids.php:38
 msgid "Most wanted grid table is empty. Please update the table first."
 msgstr ""
+"De tabel met meest gewilde locatorvakken is leeg. Werk de tabel eerst bij."
 
 #: application/controllers/Mostwantedgrids.php:75
 msgid "Could not fetch activations from gridmaster.fr"
-msgstr ""
+msgstr "Kan de activaties van gridmaster.fr niet ophalen"
 
 #: application/controllers/Mostwantedgrids.php:78
 #: application/controllers/Mostwantedgrids.php:79
 #: application/views/interface_assets/footer.php:53
 msgid "Last Activations"
-msgstr ""
+msgstr "Laatste activaties"
 
 #: application/controllers/Notes.php:31
 #: application/views/interface_assets/header.php:158
@@ -4205,11 +4206,11 @@ msgstr "POTA-grenzen update mislukt. Resultaat: "
 
 #: application/controllers/Update.php:633
 msgid "WWFF boundaries update complete. Result: "
-msgstr ""
+msgstr "WWFF-grenzen bijgewerkt. Resultaat: "
 
 #: application/controllers/Update.php:635
 msgid "WWFF boundaries update failed. Result: "
-msgstr ""
+msgstr "Bijwerken van WWFF-grenzen mislukt. Resultaat: "
 
 #: application/controllers/Update.php:655
 msgid "TLE Update complete. Result: "
@@ -4671,6 +4672,8 @@ msgid ""
 "No valid gridsquare given. Please set your station location or enter a valid "
 "gridsquare."
 msgstr ""
+"Geen geldig locatorvak opgegeven. Stel je stationlocatie in of voer een "
+"geldig locatorvak in."
 
 #: application/libraries/Subdivisions.php:31
 msgctxt "Division Name (States in various countries)."
@@ -5110,11 +5113,11 @@ msgstr ""
 
 #: application/models/Api_v2_model.php:112
 msgid "Log and Station Upload"
-msgstr ""
+msgstr "Upload van logboek en station"
 
 #: application/models/Api_v2_model.php:113
 msgid "Upload QSOs and manage station locations and logbooks."
-msgstr ""
+msgstr "Upload QSO's en beheer stationlocaties en logboeken."
 
 #: application/models/Api_v2_model.php:119
 msgid "Read-only"
@@ -5377,15 +5380,15 @@ msgstr "Geïmporteerd labeltype"
 
 #: application/models/Logbook_model.php:204
 msgid "Invalid prop_mode"
-msgstr ""
+msgstr "Ongeldige prop_mode"
 
 #: application/models/Logbook_model.php:208
 msgid "Invalid sat_mode"
-msgstr ""
+msgstr "Ongeldige sat_mode"
 
 #: application/models/Logbook_model.php:301
 msgid "Invalid locator"
-msgstr ""
+msgstr "Ongeldige locator"
 
 #: application/models/Logbook_model.php:437
 msgid "Station not accessible"
@@ -5457,6 +5460,8 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid PROP_MODE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"QSO op %s: Je probeerde een QSO te importeren met een ongeldig CALL. Dit QSO "
+"is niet geïmporteerd. De ongeldige invoer is '%s'."
 
 #: application/models/Logbook_model.php:5423
 #, php-format
@@ -5464,6 +5469,8 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid SAT_MODE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"QSO op %s: Je probeerde een QSO te importeren met een ongeldig SAT_MODE. Dit "
+"QSO is niet geïmporteerd. De ongeldige invoer is '%s'."
 
 #: application/models/Logbook_model.php:5429
 #, php-format
@@ -5471,6 +5478,8 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_GRIDSQUARE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"QSO op %s: Je probeerde een QSO te importeren met een ongeldig "
+"MY_GRIDSQUARE. Dit QSO is niet geïmporteerd. De ongeldige invoer is '%s'."
 
 #: application/models/Logbook_model.php:5435
 #, php-format
@@ -5478,6 +5487,8 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_VUCC_GRIDS. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"QSO op %s: Je probeerde een QSO te importeren met een ongeldig "
+"MY_VUCC_GRIDS. Dit QSO is niet geïmporteerd. De ongeldige invoer is '%s'."
 
 #: application/models/Logbook_model.php:5505
 #, php-format
@@ -6203,7 +6214,7 @@ msgstr ""
 #: application/views/activationplanner/index.php:23
 #, php-format
 msgid "In log of %s (SAT)"
-msgstr ""
+msgstr "In het logboek van %s (SAT)"
 
 #: application/views/activationplanner/index.php:26
 #: application/views/satellite/pass.php:21
@@ -6431,6 +6442,8 @@ msgid ""
 "Search WWFF / POTA / SOTA / IOTA / WAB by name or reference — Enter searches "
 "place names (OpenStreetMap)"
 msgstr ""
+"Zoek WWFF / POTA / SOTA / IOTA op naam of referentie — Druk op Enter om "
+"plaatsnamen te zoeken (OpenStreetMap)"
 
 #: application/views/activationplanner/index.php:97
 #: application/views/simplefle/index.php:162
@@ -6439,7 +6452,7 @@ msgstr "Referenties"
 
 #: application/views/activationplanner/index.php:104
 msgid "WAB squares"
-msgstr ""
+msgstr "WAB locatorvak"
 
 #: application/views/activationplanner/index.php:111
 #: application/views/qso/index.php:758
@@ -7094,6 +7107,10 @@ msgid ""
 "ADIF format. It will only import references for existing QSOs. It will not "
 "import QSO data itself."
 msgstr ""
+"Deze functie kan worden gebruikt om POTA-referenties uit een POTA-"
+"jagerslogboek in ADIF-indeling te importeren. Er worden alleen referenties "
+"voor bestaande QSO's geïmporteerd. De QSO-gegevens zelf worden niet "
+"geïmporteerd."
 
 #: application/views/adif/import.php:408
 #, php-format
@@ -7242,7 +7259,7 @@ msgstr ""
 
 #: application/views/adif/import_success.php:57
 msgid "Real-time logging recommended"
-msgstr ""
+msgstr "Realtime loggen aanbevolen"
 
 #: application/views/adif/import_success.php:58
 #, php-format
@@ -7252,6 +7269,10 @@ msgid ""
 "instead of uploading your whole log over and over again. Tools: WSJT-X "
 "Improved, Waveloggate and others. See %s."
 msgstr ""
+"Je hebt %s QSO's geïmporteerd, waarvan de meeste in digi-modes waren en veel "
+"duplicaten bevatten. Voor digi-modes zoals FT8/FT4 kun je overwegen een real-"
+"time API-verbinding te gebruiken in plaats van steeds opnieuw je volledige "
+"logboek te uploaden. Tools: WSJT-X Improved, Waveloggate en andere. Zie %s."
 
 #: application/views/adif/import_success.php:64
 msgid "Import details / possible problems"
@@ -14204,11 +14225,11 @@ msgstr "Er trad een fout op bij het verwerken van het verzoek."
 
 #: application/views/countychecker/index.php:3
 msgid "Update counties"
-msgstr ""
+msgstr "Counties bijwerken"
 
 #: application/views/countychecker/index.php:4
 msgid "No rows selected."
-msgstr ""
+msgstr "Geen rijen geselecteerd."
 
 #: application/views/countychecker/index.php:5
 #, php-format
@@ -14216,6 +14237,8 @@ msgid ""
 "Write the geojson county into the log for %s QSO(s)? This overwrites the "
 "current state and county of those QSOs."
 msgstr ""
+"Het GeoJSON-district naar het logboek schrijven voor %s QSO('s)? Hiermee "
+"worden de huidige staat en het district van die QSO's overschreven."
 
 #: application/views/countychecker/index.php:6
 #: application/views/debug/index.php:745 application/views/debug/index.php:752
@@ -14231,24 +14254,24 @@ msgstr "Bijwerken"
 
 #: application/views/countychecker/index.php:7
 msgid "Update failed."
-msgstr ""
+msgstr "Bijwerken mislukt."
 
 #: application/views/countychecker/index.php:8
 #, php-format
 msgid "Updated the county of %s QSO(s)."
-msgstr ""
+msgstr "De county van %s QSO('s) is bijgewerkt."
 
 #: application/views/countychecker/index.php:9
 msgid "No county found for this gridsquare."
-msgstr ""
+msgstr "Geen county gevonden voor dit locatorvak."
 
 #: application/views/countychecker/index.php:10
 msgid "Error loading map data."
-msgstr ""
+msgstr "Fout bij het laden van kaartgegevens."
 
 #: application/views/countychecker/index.php:12
 msgid "GeoJSON"
-msgstr ""
+msgstr "GeoJSON"
 
 #: application/views/countychecker/index.php:13
 #: application/views/interface_assets/header.php:424
@@ -14257,16 +14280,16 @@ msgstr "Logboek"
 
 #: application/views/countychecker/index.php:14
 msgid "Possible"
-msgstr ""
+msgstr "Mogelijk"
 
 #: application/views/countychecker/index.php:23
 #: application/views/dbtools/index.php:157
 msgid "Gridsquare County identification"
-msgstr ""
+msgstr "County-identificatie van locatorvak"
 
 #: application/views/countychecker/index.php:37
 msgid "Start County Check"
-msgstr ""
+msgstr "Countycontrole starten"
 
 #: application/views/countychecker/result.php:15
 #, php-format
@@ -14274,38 +14297,40 @@ msgid ""
 "Only the first %s QSOs with a county issue are shown. Update them and run "
 "the check again for the next ones."
 msgstr ""
+"Alleen de eerste %s QSO's met een probleem met de county worden weergegeven. "
+"Werk ze bij en voer de controle opnieuw uit voor de volgende."
 
 #: application/views/countychecker/result.php:18
 msgid "Select QSOs missing a county"
-msgstr ""
+msgstr "Selecteer QSO's zonder county"
 
 #: application/views/countychecker/result.php:19
 msgid "Select QSOs with wrong county"
-msgstr ""
+msgstr "Selecteer QSO's met een verkeerde county"
 
 #: application/views/countychecker/result.php:20
 msgid "Select unconfirmed only"
-msgstr ""
+msgstr "Selecteer alleen onbevestigde"
 
 #: application/views/countychecker/result.php:21
 msgid "Update selected QSOs"
-msgstr ""
+msgstr "Werk geselecteerde QSO's bij"
 
 #: application/views/countychecker/result.php:22
 msgid "Writes the geojson county into the log."
-msgstr ""
+msgstr "Schrijft de geojson-county naar het logboek."
 
 #: application/views/countychecker/result.php:37
 msgid "County (log)"
-msgstr ""
+msgstr "County (log)"
 
 #: application/views/countychecker/result.php:38
 msgid "County (geojson)"
-msgstr ""
+msgstr "County (geojson)"
 
 #: application/views/countychecker/result.php:59
 msgid "Last upload"
-msgstr ""
+msgstr "Last upload"
 
 #: application/views/countychecker/result.php:72
 #: application/views/zonechecker/result.php:85
@@ -14354,6 +14379,8 @@ msgstr "Ontvangen"
 #: application/views/countychecker/result.php:106
 msgid "No county issues found. All QSOs have correct county information."
 msgstr ""
+"Geen countyproblemen gevonden. Alle QSO's bevatten de juiste county-"
+"informatie."
 
 #: application/views/cron/edit.php:11
 msgid "Identifier"
@@ -16089,7 +16116,7 @@ msgstr "POTA parkgrenzen (GeoJSON)"
 
 #: application/views/debug/index.php:773
 msgid "WWFF reference boundaries"
-msgstr ""
+msgstr "WWFF-referentiegrenzen"
 
 #: application/views/debug/index.php:779
 msgid "SCP file download"
@@ -16731,7 +16758,7 @@ msgstr "Direct importeren van eQSL"
 
 #: application/views/eqsl/import.php:78
 msgid "Please chose a valid Station Location"
-msgstr ""
+msgstr "Selecteer een geldige stationslocatie"
 
 #: application/views/eqsl/tools.php:27
 msgid ""
@@ -16828,7 +16855,7 @@ msgstr "LoTW-gebruiker. Dagen sinds laatste upload: "
 
 #: application/views/hamsat/index.php:22
 msgid "Most wanted grid score according to gridmaster.fr"
-msgstr ""
+msgstr "Meest gewilde gridscore volgens gridmaster.fr"
 
 #: application/views/hamsat/index.php:33
 #, php-format
@@ -17602,7 +17629,7 @@ msgstr "Analyse"
 
 #: application/views/interface_assets/header.php:176
 msgid "Most Wanted Grids"
-msgstr ""
+msgstr "Meest gewilde locatorvakken"
 
 #: application/views/interface_assets/header.php:192
 msgid "Callsign Statistics"
@@ -20576,16 +20603,16 @@ msgstr "Sluit vakken zonder land uit"
 #: application/views/mostwantedgrids/details.php:7
 #, php-format
 msgid "Last %s Activations of %s"
-msgstr ""
+msgstr "Laatste %s activaties van %s"
 
 #: application/views/mostwantedgrids/details.php:9
 #, php-format
 msgid "Grid is contained in %s%% of all logs on %s"
-msgstr ""
+msgstr "Locatorvak komt voor in %s%% van alle logs op %s"
 
 #: application/views/mostwantedgrids/index.php:61
 msgid "View a map of most wanted gridsquares on satellite"
-msgstr ""
+msgstr "Bekijk een kaart van de meest gewilde locatorvakken voor satellieten"
 
 #: application/views/mostwantedgrids/index.php:77
 #, php-format
@@ -20594,6 +20621,9 @@ msgid ""
 "logs there to help making this data more convenient. If you have an account "
 "already you can find your own satellite %smap%s or %slist%s here."
 msgstr ""
+"De weergegeven gegevens worden aangeleverd door %s. Overweeg daar je SAT-"
+"logs te uploaden om deze gegevens bruikbaarder te maken. Als je al een "
+"account hebt, kun je hier je eigen satelliet%skaart%s of %slijst%s vinden."
 
 #: application/views/mostwantedgrids/index.php:79
 #, php-format
@@ -20601,26 +20631,28 @@ msgid ""
 "There are %s grids in the database. The most active grid is contained in "
 "%s%% of the logs."
 msgstr ""
+"Er staan %s grids in de database. De meest actieve grid staat in %s%% van de "
+"logs."
 
 #: application/views/mostwantedgrids/index.php:83
 msgid "Filter: percentage of logs containing the grid"
-msgstr ""
+msgstr "Filter: percentage van de logs die het locatorvak bevatten"
 
 #: application/views/mostwantedgrids/index.php:85
 msgid "Min"
-msgstr ""
+msgstr "Min"
 
 #: application/views/mostwantedgrids/index.php:92
 msgid "Max"
-msgstr ""
+msgstr "Max"
 
 #: application/views/mostwantedgrids/index.php:103
 msgid "Rare"
-msgstr ""
+msgstr "Zeldzaam"
 
 #: application/views/mostwantedgrids/index.php:105
 msgid "Common"
-msgstr ""
+msgstr "Algemeen"
 
 #: application/views/notes/add.php:9 application/views/notes/edit.php:10
 #: application/views/notes/main.php:9 application/views/notes/view.php:10
@@ -25373,11 +25405,11 @@ msgstr "QSL-beheer"
 
 #: application/views/view_log/qso.php:74
 msgid "at"
-msgstr ""
+msgstr "op"
 
 #: application/views/view_log/qso.php:76
 msgid "UTC"
-msgstr ""
+msgstr "UTC"
 
 #: application/views/view_log/qso.php:87
 msgid "View note for this callsign"
