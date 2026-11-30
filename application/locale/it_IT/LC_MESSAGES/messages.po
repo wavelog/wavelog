@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
 "POT-Creation-Date: 2026-11-27 12:41+0000\n"
-"PO-Revision-Date: 2026-11-09 06:59+0000\n"
+"PO-Revision-Date: 2026-11-30 16:26+0000\n"
 "Last-Translator: iv3cvn <ricentis@gmail.com>\n"
 "Language-Team: Italian <https://translate.wavelog.org/projects/wavelog/main-"
 "translation/it/>\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #: application/config/adif_propmodes.php:7
 msgctxt "Propagation Mode"
@@ -1525,7 +1525,7 @@ msgstr ""
 
 #: application/controllers/Countychecker.php:500
 msgid "Invalid request"
-msgstr ""
+msgstr "Richiesta non valida"
 
 #: application/controllers/Countychecker.php:577
 #: application/controllers/Wabtool.php:174
@@ -1834,7 +1834,7 @@ msgstr "Non hai inserito le tue credenziali eQSL.cc!"
 
 #: application/controllers/Eqsl.php:141
 msgid "Please chose a Station Location"
-msgstr ""
+msgstr "Scegli una posizione di stazione"
 
 #: application/controllers/Eqsl.php:145
 msgid "eQSL Import"
@@ -1875,7 +1875,7 @@ msgstr "Impossibile recuperare i dati dell'immagine eQSL"
 
 #: application/controllers/Eqsl.php:397
 msgid "Check credentials. Login to eQSL denied"
-msgstr ""
+msgstr "Controlla le credenziali. Accesso a eQSL negato"
 
 #: application/controllers/Eqsl.php:399 application/controllers/Eqsl.php:419
 msgid "eQSL image not available"
@@ -3090,21 +3090,22 @@ msgstr "Dati del locatore VUCC non disponibili."
 #: application/controllers/Mostwantedgrids.php:12
 #: application/views/debug/index.php:821
 msgid "Most Wanted Grids (Satellite)"
-msgstr ""
+msgstr "Locatori più ricercati (Satellite)"
 
 #: application/controllers/Mostwantedgrids.php:38
 msgid "Most wanted grid table is empty. Please update the table first."
 msgstr ""
+"La tabella dei locatori più ricercati è vuota. Aggiorna prima la tabella."
 
 #: application/controllers/Mostwantedgrids.php:75
 msgid "Could not fetch activations from gridmaster.fr"
-msgstr ""
+msgstr "Impossibile recuperare le attivazioni da gridmaster.fr"
 
 #: application/controllers/Mostwantedgrids.php:78
 #: application/controllers/Mostwantedgrids.php:79
 #: application/views/interface_assets/footer.php:53
 msgid "Last Activations"
-msgstr ""
+msgstr "Ultime attivazioni"
 
 #: application/controllers/Notes.php:31
 #: application/views/interface_assets/header.php:158
@@ -4211,11 +4212,11 @@ msgstr "Aggiornamento dei confini POTA fallito. Risultato: "
 
 #: application/controllers/Update.php:633
 msgid "WWFF boundaries update complete. Result: "
-msgstr ""
+msgstr "Aggiornamento aree WWFF completato. Esito: "
 
 #: application/controllers/Update.php:635
 msgid "WWFF boundaries update failed. Result: "
-msgstr ""
+msgstr "Aggiornamento aree WWFF fallito. Esito: "
 
 #: application/controllers/Update.php:655
 msgid "TLE Update complete. Result: "
@@ -5126,7 +5127,7 @@ msgstr ""
 
 #: application/models/Api_v2_model.php:112
 msgid "Log and Station Upload"
-msgstr ""
+msgstr "Caricamento log e stazione"
 
 #: application/models/Api_v2_model.php:113
 msgid "Upload QSOs and manage station locations and logbooks."
@@ -5393,15 +5394,15 @@ msgstr "Tipo di etichetta importato"
 
 #: application/models/Logbook_model.php:204
 msgid "Invalid prop_mode"
-msgstr ""
+msgstr "Campo prop_mode non valido"
 
 #: application/models/Logbook_model.php:208
 msgid "Invalid sat_mode"
-msgstr ""
+msgstr "Campo sat_mode non valido"
 
 #: application/models/Logbook_model.php:301
 msgid "Invalid locator"
-msgstr ""
+msgstr "Locatore non valido"
 
 #: application/models/Logbook_model.php:437
 msgid "Station not accessible"
@@ -5473,6 +5474,9 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid PROP_MODE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"QSO del %s: hai tentato di importare un QSO con una modalità di propagazione "
+"(PROP_MODE) non valida. Questo QSO non è stato importato. Il valore non "
+"valido è '%s'."
 
 #: application/models/Logbook_model.php:5423
 #, php-format
@@ -5480,6 +5484,9 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid SAT_MODE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"QSO del %s: hai tentato di importare un QSO con una modalità satellite "
+"(SAT_MODE) non valida. Questo QSO non è stato importato. Il valore non "
+"valido è '%s'."
 
 #: application/models/Logbook_model.php:5429
 #, php-format
@@ -5487,6 +5494,9 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_GRIDSQUARE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"QSO del %s: hai tentato di importare un QSO con un proprio locatore "
+"(MY_GRIDSQUARE) non valido. Questo QSO non è stato importato. Il valore non "
+"valido è '%s'."
 
 #: application/models/Logbook_model.php:5435
 #, php-format
@@ -5494,6 +5504,9 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_VUCC_GRIDS. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"QSO del %s: hai tentato di importare un QSO con propri locatori VUCC "
+"(MY_VUCC_GRIDS) non validi. Questo QSO non è stato importato. Il valore non "
+"valido è '%s'."
 
 #: application/models/Logbook_model.php:5505
 #, php-format
@@ -6217,7 +6230,7 @@ msgstr ""
 #: application/views/activationplanner/index.php:23
 #, php-format
 msgid "In log of %s (SAT)"
-msgstr ""
+msgstr "Nel log di %s (SAT)"
 
 #: application/views/activationplanner/index.php:26
 #: application/views/satellite/pass.php:21
@@ -6445,6 +6458,8 @@ msgid ""
 "Search WWFF / POTA / SOTA / IOTA / WAB by name or reference — Enter searches "
 "place names (OpenStreetMap)"
 msgstr ""
+"Cerca WWFF / POTA / SOTA / IOTA / WAB per nome o riferimento — Invio cerca i "
+"nomi dei luoghi (OpenStreetMap)"
 
 #: application/views/activationplanner/index.php:97
 #: application/views/simplefle/index.php:162
@@ -6453,7 +6468,7 @@ msgstr "Riferimenti"
 
 #: application/views/activationplanner/index.php:104
 msgid "WAB squares"
-msgstr ""
+msgstr "Locatori WAB"
 
 #: application/views/activationplanner/index.php:111
 #: application/views/qso/index.php:758
@@ -7109,6 +7124,9 @@ msgid ""
 "ADIF format. It will only import references for existing QSOs. It will not "
 "import QSO data itself."
 msgstr ""
+"Questa funzione consente di importare i riferimenti POTA dal log del "
+"cacciatore POTA in formato ADIF. Importerà i riferimenti solo per i QSO "
+"esistenti. Non importerà i dati dei QSO."
 
 #: application/views/adif/import.php:408
 #, php-format
@@ -7256,7 +7274,7 @@ msgstr "Abbiamo trovato i seguenti numeri di QSO per i seguenti ID di contest:"
 
 #: application/views/adif/import_success.php:57
 msgid "Real-time logging recommended"
-msgstr ""
+msgstr "Si consiglia il logging in tempo reale"
 
 #: application/views/adif/import_success.php:58
 #, php-format
@@ -7266,6 +7284,11 @@ msgid ""
 "instead of uploading your whole log over and over again. Tools: WSJT-X "
 "Improved, Waveloggate and others. See %s."
 msgstr ""
+"Hai importato %s QSO, la maggior parte dei quali in modalità digitali, e "
+"molti erano duplicati. Per le modalità digitali come FT8/FT4, valuta "
+"l'utilizzo di una connessione API in tempo reale invece di caricare "
+"ripetutamente l'intero log. Strumenti: WSJT-X Improved, Waveloggate e altri. "
+"Vedi %s."
 
 #: application/views/adif/import_success.php:64
 msgid "Import details / possible problems"
@@ -14240,11 +14263,11 @@ msgstr "Si è verificato un errore durante l'elaborazione della richiesta."
 
 #: application/views/countychecker/index.php:3
 msgid "Update counties"
-msgstr ""
+msgstr "Aggiorna le contee"
 
 #: application/views/countychecker/index.php:4
 msgid "No rows selected."
-msgstr ""
+msgstr "Nessuna riga selezionata."
 
 #: application/views/countychecker/index.php:5
 #, php-format
@@ -14252,6 +14275,8 @@ msgid ""
 "Write the geojson county into the log for %s QSO(s)? This overwrites the "
 "current state and county of those QSOs."
 msgstr ""
+"Scrivere la contea GeoJSON nel log per %s QSO? Questa operazione sovrascrive "
+"lo stato e la contea attuali di questi QSO."
 
 #: application/views/countychecker/index.php:6
 #: application/views/debug/index.php:745 application/views/debug/index.php:752
@@ -14267,16 +14292,16 @@ msgstr "Aggiorna"
 
 #: application/views/countychecker/index.php:7
 msgid "Update failed."
-msgstr ""
+msgstr "Aggiornamento non riuscito."
 
 #: application/views/countychecker/index.php:8
 #, php-format
 msgid "Updated the county of %s QSO(s)."
-msgstr ""
+msgstr "Aggiornata la contea di %s QSO."
 
 #: application/views/countychecker/index.php:9
 msgid "No county found for this gridsquare."
-msgstr ""
+msgstr "Nessuna contea trovata per questo locatore."
 
 #: application/views/countychecker/index.php:10
 msgid "Error loading map data."
