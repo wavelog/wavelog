@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
 "POT-Creation-Date: 2026-11-27 12:41+0000\n"
-"PO-Revision-Date: 2026-11-02 08:00+0000\n"
+"PO-Revision-Date: 2026-11-30 16:26+0000\n"
 "Last-Translator: Ondřej Koloničný <ondra@ok1cdj.com>\n"
 "Language-Team: Czech <https://translate.wavelog.org/projects/wavelog/main-"
 "translation/cs/>\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.10.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #: application/config/adif_propmodes.php:7
 msgctxt "Propagation Mode"
@@ -1512,11 +1512,11 @@ msgstr "Umístění stanice"
 #: application/controllers/Countychecker.php:73
 #: application/views/dbtools/index.php:156
 msgid "Gridsquare County checker"
-msgstr ""
+msgstr "Kontrola okresů podle lokátoru"
 
 #: application/controllers/Countychecker.php:500
 msgid "Invalid request"
-msgstr ""
+msgstr "Neplatný požadavek"
 
 #: application/controllers/Countychecker.php:577
 #: application/controllers/Wabtool.php:174
@@ -1825,7 +1825,7 @@ msgstr "Nedefinovali jste přihlašovací údaje eQSL.cc!"
 
 #: application/controllers/Eqsl.php:141
 msgid "Please chose a Station Location"
-msgstr ""
+msgstr "Vyberte umístění stanice"
 
 #: application/controllers/Eqsl.php:145
 msgid "eQSL Import"
@@ -1866,7 +1866,7 @@ msgstr "Nepodařilo se načíst data obrázku eQSL"
 
 #: application/controllers/Eqsl.php:397
 msgid "Check credentials. Login to eQSL denied"
-msgstr ""
+msgstr "Zkontrolujte přihlašovací údaje. Přihlášení k eQSL bylo odmítnuto"
 
 #: application/controllers/Eqsl.php:399 application/controllers/Eqsl.php:419
 msgid "eQSL image not available"
@@ -3076,21 +3076,21 @@ msgstr "Data VUCC lokátorů nejsou dostupná."
 #: application/controllers/Mostwantedgrids.php:12
 #: application/views/debug/index.php:821
 msgid "Most Wanted Grids (Satellite)"
-msgstr ""
+msgstr "Nejžádanější lokátory (satelit)"
 
 #: application/controllers/Mostwantedgrids.php:38
 msgid "Most wanted grid table is empty. Please update the table first."
-msgstr ""
+msgstr "Tabulka nejžádanějších lokátorů je prázdná. Nejprve ji aktualizujte."
 
 #: application/controllers/Mostwantedgrids.php:75
 msgid "Could not fetch activations from gridmaster.fr"
-msgstr ""
+msgstr "Nepodařilo se načíst aktivace z gridmaster.fr"
 
 #: application/controllers/Mostwantedgrids.php:78
 #: application/controllers/Mostwantedgrids.php:79
 #: application/views/interface_assets/footer.php:53
 msgid "Last Activations"
-msgstr ""
+msgstr "Poslední aktivace"
 
 #: application/controllers/Notes.php:31
 #: application/views/interface_assets/header.php:158
@@ -4192,11 +4192,11 @@ msgstr "Aktualizace hranic POTA selhala. Výsledek: "
 
 #: application/controllers/Update.php:633
 msgid "WWFF boundaries update complete. Result: "
-msgstr ""
+msgstr "Aktualizace hranic WWFF dokončena. Výsledek: "
 
 #: application/controllers/Update.php:635
 msgid "WWFF boundaries update failed. Result: "
-msgstr ""
+msgstr "Aktualizace hranic WWFF selhala. Výsledek: "
 
 #: application/controllers/Update.php:655
 msgid "TLE Update complete. Result: "
@@ -4651,6 +4651,8 @@ msgid ""
 "No valid gridsquare given. Please set your station location or enter a valid "
 "gridsquare."
 msgstr ""
+"Nebyl zadán platný lokátor. Nastavte umístění stanice nebo zadejte platný "
+"lokátor."
 
 #: application/libraries/Subdivisions.php:31
 msgctxt "Division Name (States in various countries)."
@@ -5098,11 +5100,11 @@ msgstr ""
 
 #: application/models/Api_v2_model.php:112
 msgid "Log and Station Upload"
-msgstr ""
+msgstr "Nahrávání deníku a stanic"
 
 #: application/models/Api_v2_model.php:113
 msgid "Upload QSOs and manage station locations and logbooks."
-msgstr ""
+msgstr "Nahrávat QSO a spravovat umístění stanic a deníky."
 
 #: application/models/Api_v2_model.php:119
 msgid "Read-only"
@@ -5353,15 +5355,15 @@ msgstr "Importovaný typ štítku"
 
 #: application/models/Logbook_model.php:204
 msgid "Invalid prop_mode"
-msgstr ""
+msgstr "Neplatný prop_mode"
 
 #: application/models/Logbook_model.php:208
 msgid "Invalid sat_mode"
-msgstr ""
+msgstr "Neplatný sat_mode"
 
 #: application/models/Logbook_model.php:301
 msgid "Invalid locator"
-msgstr ""
+msgstr "Neplatný lokátor"
 
 #: application/models/Logbook_model.php:437
 msgid "Station not accessible"
@@ -5430,6 +5432,8 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid PROP_MODE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"QSO z %s: Pokusili jste se importovat QSO s neplatným PROP_MODE. Toto QSO "
+"nebylo importováno. Neplatná hodnota je '%s'."
 
 #: application/models/Logbook_model.php:5423
 #, php-format
@@ -5437,6 +5441,8 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid SAT_MODE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"QSO z %s: Pokusili jste se importovat QSO s neplatným SAT_MODE. Toto QSO "
+"nebylo importováno. Neplatná hodnota je '%s'."
 
 #: application/models/Logbook_model.php:5429
 #, php-format
@@ -5444,6 +5450,8 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_GRIDSQUARE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"QSO z %s: Pokusili jste se importovat QSO s neplatným MY_GRIDSQUARE. Toto "
+"QSO nebylo importováno. Neplatná hodnota je '%s'."
 
 #: application/models/Logbook_model.php:5435
 #, php-format
@@ -5451,6 +5459,8 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_VUCC_GRIDS. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"QSO z %s: Pokusili jste se importovat QSO s neplatným MY_VUCC_GRIDS. Toto "
+"QSO nebylo importováno. Neplatná hodnota je '%s'."
 
 #: application/models/Logbook_model.php:5505
 #, php-format
@@ -6175,7 +6185,7 @@ msgstr ""
 #: application/views/activationplanner/index.php:23
 #, php-format
 msgid "In log of %s (SAT)"
-msgstr ""
+msgstr "V logu %s (SAT)"
 
 #: application/views/activationplanner/index.php:26
 #: application/views/satellite/pass.php:21
@@ -6403,6 +6413,8 @@ msgid ""
 "Search WWFF / POTA / SOTA / IOTA / WAB by name or reference — Enter searches "
 "place names (OpenStreetMap)"
 msgstr ""
+"Hledat WWFF / POTA / SOTA / IOTA / WAB podle názvu nebo reference — Enter "
+"vyhledá názvy míst (OpenStreetMap)"
 
 #: application/views/activationplanner/index.php:97
 #: application/views/simplefle/index.php:162
@@ -6411,7 +6423,7 @@ msgstr "Odkazy"
 
 #: application/views/activationplanner/index.php:104
 msgid "WAB squares"
-msgstr ""
+msgstr "Čtverce WAB"
 
 #: application/views/activationplanner/index.php:111
 #: application/views/qso/index.php:758
@@ -7059,6 +7071,9 @@ msgid ""
 "ADIF format. It will only import references for existing QSOs. It will not "
 "import QSO data itself."
 msgstr ""
+"Tato funkce slouží k importu POTA referencí z logu POTA hunter ve formátu "
+"ADIF. Importuje pouze reference pro existující QSO. Samotná data QSO "
+"neimportuje."
 
 #: application/views/adif/import.php:408
 #, php-format
@@ -7200,7 +7215,7 @@ msgstr "Nalezli jsme následující počty QSO pro následující contest ID:"
 
 #: application/views/adif/import_success.php:57
 msgid "Real-time logging recommended"
-msgstr ""
+msgstr "Doporučeno zapisování v reálném čase"
 
 #: application/views/adif/import_success.php:58
 #, php-format
@@ -7210,6 +7225,10 @@ msgid ""
 "instead of uploading your whole log over and over again. Tools: WSJT-X "
 "Improved, Waveloggate and others. See %s."
 msgstr ""
+"Importovali jste %s QSO, většinou v digitálních módech, a mnoho z nich byly "
+"duplikáty. U digitálních módů jako FT8/FT4 zvažte místo opakovaného "
+"nahrávání celého logu připojení přes API v reálném čase. Nástroje: WSJT-X "
+"Improved, Waveloggate a další. Viz %s."
 
 #: application/views/adif/import_success.php:64
 msgid "Import details / possible problems"
@@ -14097,11 +14116,11 @@ msgstr "Při zpracování požadavku došlo k chybě."
 
 #: application/views/countychecker/index.php:3
 msgid "Update counties"
-msgstr ""
+msgstr "Aktualizovat okresy"
 
 #: application/views/countychecker/index.php:4
 msgid "No rows selected."
-msgstr ""
+msgstr "Nejsou vybrány žádné řádky."
 
 #: application/views/countychecker/index.php:5
 #, php-format
@@ -14109,6 +14128,8 @@ msgid ""
 "Write the geojson county into the log for %s QSO(s)? This overwrites the "
 "current state and county of those QSOs."
 msgstr ""
+"Zapsat okres z GeoJSON do logu pro %s QSO? Tím se přepíše aktuální stát a "
+"okres těchto QSO."
 
 #: application/views/countychecker/index.php:6
 #: application/views/debug/index.php:745 application/views/debug/index.php:752
@@ -14124,24 +14145,24 @@ msgstr "Aktualizovat"
 
 #: application/views/countychecker/index.php:7
 msgid "Update failed."
-msgstr ""
+msgstr "Aktualizace selhala."
 
 #: application/views/countychecker/index.php:8
 #, php-format
 msgid "Updated the county of %s QSO(s)."
-msgstr ""
+msgstr "Okres byl aktualizován u %s QSO."
 
 #: application/views/countychecker/index.php:9
 msgid "No county found for this gridsquare."
-msgstr ""
+msgstr "Pro tento lokátor nebyl nalezen žádný okres."
 
 #: application/views/countychecker/index.php:10
 msgid "Error loading map data."
-msgstr ""
+msgstr "Chyba při načítání mapových dat."
 
 #: application/views/countychecker/index.php:12
 msgid "GeoJSON"
-msgstr ""
+msgstr "GeoJSON"
 
 #: application/views/countychecker/index.php:13
 #: application/views/interface_assets/header.php:424
@@ -14150,16 +14171,16 @@ msgstr "Deník"
 
 #: application/views/countychecker/index.php:14
 msgid "Possible"
-msgstr ""
+msgstr "Možný"
 
 #: application/views/countychecker/index.php:23
 #: application/views/dbtools/index.php:157
 msgid "Gridsquare County identification"
-msgstr ""
+msgstr "Určení okresu podle lokátoru"
 
 #: application/views/countychecker/index.php:37
 msgid "Start County Check"
-msgstr ""
+msgstr "Spustit kontrolu okresů"
 
 #: application/views/countychecker/result.php:15
 #, php-format
@@ -14167,38 +14188,40 @@ msgid ""
 "Only the first %s QSOs with a county issue are shown. Update them and run "
 "the check again for the next ones."
 msgstr ""
+"Zobrazeno je pouze prvních %s QSO s problémem v okrese. Aktualizujte je a "
+"spusťte kontrolu znovu pro další."
 
 #: application/views/countychecker/result.php:18
 msgid "Select QSOs missing a county"
-msgstr ""
+msgstr "Vybrat QSO bez okresu"
 
 #: application/views/countychecker/result.php:19
 msgid "Select QSOs with wrong county"
-msgstr ""
+msgstr "Vybrat QSO s nesprávným okresem"
 
 #: application/views/countychecker/result.php:20
 msgid "Select unconfirmed only"
-msgstr ""
+msgstr "Vybrat pouze nepotvrzená"
 
 #: application/views/countychecker/result.php:21
 msgid "Update selected QSOs"
-msgstr ""
+msgstr "Aktualizovat vybraná QSO"
 
 #: application/views/countychecker/result.php:22
 msgid "Writes the geojson county into the log."
-msgstr ""
+msgstr "Zapíše okres z GeoJSON do logu."
 
 #: application/views/countychecker/result.php:37
 msgid "County (log)"
-msgstr ""
+msgstr "Okres (log)"
 
 #: application/views/countychecker/result.php:38
 msgid "County (geojson)"
-msgstr ""
+msgstr "Okres (GeoJSON)"
 
 #: application/views/countychecker/result.php:59
 msgid "Last upload"
-msgstr ""
+msgstr "Poslední nahrání"
 
 #: application/views/countychecker/result.php:72
 #: application/views/zonechecker/result.php:85
@@ -14247,6 +14270,8 @@ msgstr "Přijato"
 #: application/views/countychecker/result.php:106
 msgid "No county issues found. All QSOs have correct county information."
 msgstr ""
+"Nebyly nalezeny žádné problémy s okresy. Všechna QSO mají správné údaje o "
+"okrese."
 
 #: application/views/cron/edit.php:11
 msgid "Identifier"
@@ -15975,7 +16000,7 @@ msgstr "Hranice POTA parků (GeoJSON)"
 
 #: application/views/debug/index.php:773
 msgid "WWFF reference boundaries"
-msgstr ""
+msgstr "Hranice referencí WWFF"
 
 #: application/views/debug/index.php:779
 msgid "SCP file download"
@@ -16610,7 +16635,7 @@ msgstr "Importovat přímo z eQSL"
 
 #: application/views/eqsl/import.php:78
 msgid "Please chose a valid Station Location"
-msgstr ""
+msgstr "Vyberte platné umístění stanice"
 
 #: application/views/eqsl/tools.php:27
 msgid ""
@@ -16707,7 +16732,7 @@ msgstr "Uživatel LoTW. Dní od posledního nahrání: "
 
 #: application/views/hamsat/index.php:22
 msgid "Most wanted grid score according to gridmaster.fr"
-msgstr ""
+msgstr "Skóre nejžádanějšího lokátoru podle gridmaster.fr"
 
 #: application/views/hamsat/index.php:33
 #, php-format
@@ -17477,7 +17502,7 @@ msgstr "Analýza"
 
 #: application/views/interface_assets/header.php:176
 msgid "Most Wanted Grids"
-msgstr ""
+msgstr "Nejžádanější lokátory"
 
 #: application/views/interface_assets/header.php:192
 msgid "Callsign Statistics"
@@ -20436,16 +20461,16 @@ msgstr "Vynechat lokátory, které neobsahují pevninu"
 #: application/views/mostwantedgrids/details.php:7
 #, php-format
 msgid "Last %s Activations of %s"
-msgstr ""
+msgstr "Posledních %s aktivací lokátoru %s"
 
 #: application/views/mostwantedgrids/details.php:9
 #, php-format
 msgid "Grid is contained in %s%% of all logs on %s"
-msgstr ""
+msgstr "Lokátor je obsažen v %s%% všech logů na %s"
 
 #: application/views/mostwantedgrids/index.php:61
 msgid "View a map of most wanted gridsquares on satellite"
-msgstr ""
+msgstr "Zobrazit mapu nejžádanějších lokátorů přes satelity"
 
 #: application/views/mostwantedgrids/index.php:77
 #, php-format
@@ -20454,6 +20479,9 @@ msgid ""
 "logs there to help making this data more convenient. If you have an account "
 "already you can find your own satellite %smap%s or %slist%s here."
 msgstr ""
+"Zobrazená data poskytuje %s. Zvažte prosím nahrání svých satelitních logů "
+"tam, aby byla tato data užitečnější. Pokud tam již máte účet, najdete zde "
+"svou vlastní satelitní %smapu%s nebo %sseznam%s."
 
 #: application/views/mostwantedgrids/index.php:79
 #, php-format
@@ -20461,26 +20489,27 @@ msgid ""
 "There are %s grids in the database. The most active grid is contained in "
 "%s%% of the logs."
 msgstr ""
+"V databázi je %s lokátorů. Nejaktivnější lokátor je obsažen v %s%% logů."
 
 #: application/views/mostwantedgrids/index.php:83
 msgid "Filter: percentage of logs containing the grid"
-msgstr ""
+msgstr "Filtr: procento logů obsahujících lokátor"
 
 #: application/views/mostwantedgrids/index.php:85
 msgid "Min"
-msgstr ""
+msgstr "Min"
 
 #: application/views/mostwantedgrids/index.php:92
 msgid "Max"
-msgstr ""
+msgstr "Max"
 
 #: application/views/mostwantedgrids/index.php:103
 msgid "Rare"
-msgstr ""
+msgstr "Vzácný"
 
 #: application/views/mostwantedgrids/index.php:105
 msgid "Common"
-msgstr ""
+msgstr "Běžný"
 
 #: application/views/notes/add.php:9 application/views/notes/edit.php:10
 #: application/views/notes/main.php:9 application/views/notes/view.php:10
@@ -25150,11 +25179,11 @@ msgstr "Správa QSL"
 
 #: application/views/view_log/qso.php:74
 msgid "at"
-msgstr ""
+msgstr "v"
 
 #: application/views/view_log/qso.php:76
 msgid "UTC"
-msgstr ""
+msgstr "UTC"
 
 #: application/views/view_log/qso.php:87
 msgid "View note for this callsign"
