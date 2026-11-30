@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
 "POT-Creation-Date: 2026-11-27 12:41+0000\n"
-"PO-Revision-Date: 2026-11-19 07:12+0000\n"
+"PO-Revision-Date: 2026-11-30 16:26+0000\n"
 "Last-Translator: Anton Tomanič <s57xz.toni@gmail.com>\n"
 "Language-Team: Slovenian <https://translate.wavelog.org/projects/wavelog/"
 "main-translation/sl/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || "
 "n%100==4 ? 2 : 3;\n"
-"X-Generator: Weblate 2026.11.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #: application/config/adif_propmodes.php:7
 msgctxt "Propagation Mode"
@@ -1516,11 +1516,11 @@ msgstr "Lokacija postaje"
 #: application/controllers/Countychecker.php:73
 #: application/views/dbtools/index.php:156
 msgid "Gridsquare County checker"
-msgstr ""
+msgstr "Preverjalnik okrožij po UL poljih"
 
 #: application/controllers/Countychecker.php:500
 msgid "Invalid request"
-msgstr ""
+msgstr "Neveljavna zahteva"
 
 #: application/controllers/Countychecker.php:577
 #: application/controllers/Wabtool.php:174
@@ -6469,6 +6469,8 @@ msgid ""
 "Search WWFF / POTA / SOTA / IOTA / WAB by name or reference — Enter searches "
 "place names (OpenStreetMap)"
 msgstr ""
+"Iskanje WWFF / POTA / SOTA / IOTA / WAB po imenu ali referenci — Vnesite "
+"iskalne pojme (zemljepisna imena iz OpenStreetMap)"
 
 #: application/views/activationplanner/index.php:97
 #: application/views/simplefle/index.php:162
@@ -6477,7 +6479,7 @@ msgstr "Reference"
 
 #: application/views/activationplanner/index.php:104
 msgid "WAB squares"
-msgstr ""
+msgstr "Kvadrati WAB"
 
 #: application/views/activationplanner/index.php:111
 #: application/views/qso/index.php:758
@@ -14208,15 +14210,15 @@ msgstr "Štej QSO po"
 
 #: application/views/countychecker/index.php:2
 msgid "An error occurred while processing the request."
-msgstr ""
+msgstr "Pri obdelavi zahteve je prišlo do napake."
 
 #: application/views/countychecker/index.php:3
 msgid "Update counties"
-msgstr ""
+msgstr "Posodobi okrožja"
 
 #: application/views/countychecker/index.php:4
 msgid "No rows selected."
-msgstr ""
+msgstr "Nobena vrstica ni izbrana."
 
 #: application/views/countychecker/index.php:5
 #, php-format
@@ -14224,6 +14226,8 @@ msgid ""
 "Write the geojson county into the log for %s QSO(s)? This overwrites the "
 "current state and county of those QSOs."
 msgstr ""
+"Ali želite v dnevnik zapisati GeoJSON-podatek o okrožju za %s QSO(jev)? S "
+"tem boste prepisali trenutne podatke o zvezni državi in okrožju za te QSO."
 
 #: application/views/countychecker/index.php:6
 #: application/views/debug/index.php:745 application/views/debug/index.php:752
