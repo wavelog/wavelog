@@ -36,12 +36,13 @@
 # BI7BLA <me@sharedow.cn>, 2026.
 # BG5BUW <ycacct4g@gmail.com>, 2026.
 # Yuanhang Liu <1258306366@qq.com>, 2026.
+# Yuanhang Liu <cokehotpinya@outlook.com>, 2026.
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
 "POT-Creation-Date: 2026-11-27 12:41+0000\n"
-"PO-Revision-Date: 2026-11-28 16:26+0000\n"
-"Last-Translator: \"Xu, Zefan (BI1GHZ)\" <ceba_robot@outlook.com>\n"
+"PO-Revision-Date: 2026-11-30 16:26+0000\n"
+"Last-Translator: Yuanhang Liu <cokehotpinya@outlook.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://"
 "translate.wavelog.org/projects/wavelog/main-translation/zh_Hans/>\n"
 "Language: zh_CN\n"
@@ -2223,7 +2224,7 @@ msgstr "没有找到日志簿。你需要在电台站日志下添加一个日志
 #: application/controllers/Logbook.php:38
 #: application/views/stationsetup/stationsetup.php:30
 msgid "Station Logbooks"
-msgstr "日志簿"
+msgstr "台站日志簿"
 
 #: application/controllers/Logbook.php:59
 #: application/views/interface_assets/header.php:120
@@ -3854,7 +3855,7 @@ msgstr "编辑容器名"
 
 #: application/controllers/Stationsetup.php:206
 msgid "Edit linked locations"
-msgstr "编辑绑定的位置"
+msgstr "编辑关联的位置"
 
 #: application/controllers/Stationsetup.php:215
 msgid "Edit visitor site"
@@ -3900,8 +3901,8 @@ msgid ""
 "Are you sure you want to delete the station logbook %s? You must re-link any "
 "locations linked here to another logbook."
 msgstr ""
-"你确定要删除电台日志簿%s吗？你必须将任何链接到此处的位置重新链接到另一个日志"
-"簿。"
+"你确定要删除电台日志簿%s吗？你必须将任何关联于此的台站位置重新关联到另一个日"
+"志簿。"
 
 #: application/controllers/Stationsetup.php:303
 #: application/views/stationsetup/stationsetup.php:8
@@ -5872,7 +5873,7 @@ msgstr "显示"
 msgid ""
 "No station locations are linked to your active logbook. Trophies need at "
 "least one linked station location."
-msgstr "关联到您活动日志簿的台站位置为空。奖杯需要至少一个关联的台站位置。"
+msgstr "没有台站位置关联到已启用的日志簿。奖杯需要至少一个关联的台站位置。"
 
 #: application/views/achievements/index.php:78
 msgid "QSO filter"
@@ -6865,7 +6866,7 @@ msgstr "%s详细日志%s 中可使用更多筛选器选项，也可导出日志�
 #: application/views/adif/import.php:275
 #: application/views/search/lotw_unconfirmed.php:24
 msgid "All is limited to station locations linked to active logbook"
-msgstr "“全部”选项仅包含与当前启用的日志簿关联的台站位置"
+msgstr "“全部”选项仅包含与已启用的日志簿关联的台站位置"
 
 #: application/views/adif/import.php:296
 #: application/views/clublog/export.php:73 application/views/csv/index.php:104
@@ -7846,8 +7847,7 @@ msgstr "社交媒体推广（+5）"
 msgid ""
 "Post must be made at least 24 hours before activation and include @amsat "
 "tag. Include link to post in your email."
-msgstr ""
-"帖文必须在激活前至少 24 小时发布，包含 @asmat 标签。请在邮件中附上贴文链接。"
+msgstr "帖文必须在激活前至少 24 小时发布，包含 @amsat 标签。请在邮件中附上帖文链接。"
 
 #: application/views/awards/amsat_rover/index.php:82
 msgid "Photo Posting (+5)"
@@ -14245,7 +14245,7 @@ msgstr "你的活动电台位置未关联到你的活动电台日志簿。点击
 #, php-format
 msgctxt "Dashboard Warning"
 msgid "You have no station linked to your logbook. Click %shere%s to do it."
-msgstr "你的日志簿没有绑定台站地址。单击 %s这里%s 进行设置。"
+msgstr "你的日志簿没有关联台站地址。单击 %s这里%s 进行设置。"
 
 #: application/views/dashboard/index.php:177
 #, php-format
@@ -19961,8 +19961,8 @@ msgid ""
 "The list contains all not worked gridsquares within %d km of the gridsquare "
 "%s of the active station location %s (%s)."
 msgstr ""
-"此列表包含当前启用的台站位置 %3$s（%4$s）所在网格 %2$s 周围 %1$d 公里范围内所"
-"有尚未通联的网格。"
+"此列表包含已启用的台站位置 %3$s（%4$s）所在网格 %2$s 周围 %1$d 公里范围内所有"
+"尚未通联的网格。"
 
 #: application/views/most_wanted_squares/index.php:34
 msgid "Exclude squares that contain no land"
@@ -21885,7 +21885,7 @@ msgstr "QSO 未在 LoTW 确认"
 
 #: application/views/search/filter.php:31 application/views/search/main.php:23
 msgid "Search is limited to station locations linked to active logbook"
-msgstr "搜索范围仅限于与有效日志簿关联的台站位置"
+msgstr "搜索范围仅限于与已启用日志簿关联的台站位置"
 
 #: application/views/search/filter.php:40
 msgid "Save query"
@@ -22788,7 +22788,7 @@ msgstr "解除链接台站位置"
 
 #: application/views/stationsetup/locationlist.php:3
 msgid "Limited to station locations linked to active logbook"
-msgstr "仅限与有效日志簿关联的台站位置"
+msgstr "仅限与已启用日志簿关联的台站位置"
 
 #: application/views/stationsetup/locationlist.php:11
 msgid "QSO Count"
@@ -22859,7 +22859,7 @@ msgstr "编辑容器名"
 #: application/views/stationsetup/stationsetup.php:7
 #: application/views/stationsetup/stationsetup.php:45
 msgid "Edit Linked Locations"
-msgstr "编辑绑定的位置"
+msgstr "编辑关联的位置"
 
 #: application/views/stationsetup/stationsetup.php:9
 msgid "Create a New Station Logbook"
@@ -22908,7 +22908,7 @@ msgstr "同一时间只允许启用一个台站位置，详见如下表格中的
 msgid ""
 "The 'Linked' column shows if the station location is linked with the Active "
 "Logbook selected above."
-msgstr "上方的已启用日志，会显示在关联的台站位置的 “已绑定” 栏中。"
+msgstr "上方的已启用日志簿，会显示在关联的台站位置的 “已关联” 栏中。"
 
 #: application/views/stationsetup/stationsetup.php:132
 msgid "Create a Station Location"
@@ -22916,7 +22916,7 @@ msgstr "创建台站位置"
 
 #: application/views/stationsetup/stationsetup.php:132
 msgid "Show only locations from the active logbook"
-msgstr "仅显示当前日志簿中的位置"
+msgstr "仅显示已启用日志簿中的位置"
 
 #: application/views/stationsetup/stationsetup.php:133
 msgid "Show all locations"
@@ -22950,7 +22950,7 @@ msgstr "重新分配 "
 
 #: application/views/stationsetup/stationsetup.php:161
 msgid "Linked"
-msgstr "已绑定"
+msgstr "已关联"
 
 #: application/views/stationsetup/stationsetup.php:168
 msgid "Favorite"
@@ -23520,7 +23520,7 @@ msgstr "台站位置选项"
 
 #: application/views/user/edit.php:426
 msgid "Only show station locations linked to active logbook"
-msgstr "仅列出与已激活日志簿绑定的台站位置"
+msgstr "仅列出与已启用日志簿关联的台站位置"
 
 #: application/views/user/edit.php:436
 msgid "QSO Logging Options"
