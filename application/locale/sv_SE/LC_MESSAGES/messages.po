@@ -338,6 +338,7 @@ msgstr "Zoner"
 #: application/controllers/Activationplanner.php:33
 #: application/controllers/Awards.php:2779
 #: application/views/awards/itu/index.php:27
+#: application/controllers/Awards.php:2780
 msgid "ITU Zones"
 msgstr "ITU-zoner"
 
@@ -536,6 +537,13 @@ msgstr "Diplom"
 #: application/controllers/Awards.php:2996
 #: application/controllers/Awards.php:3071
 #: application/controllers/Awards.php:3213
+#: application/controllers/Awards.php:2588
+#: application/controllers/Awards.php:2780
+#: application/controllers/Awards.php:2910
+#: application/controllers/Awards.php:2984
+#: application/controllers/Awards.php:2997
+#: application/controllers/Awards.php:3072
+#: application/controllers/Awards.php:3214
 #, php-format
 msgid "Awards - %s"
 msgstr "Diplom - %s"
@@ -869,60 +877,73 @@ msgid "WAIP"
 msgstr "WAIP"
 
 #: application/controllers/Awards.php:2687
+#: application/controllers/Awards.php:2688
 msgid "England"
 msgstr "England"
 
 #: application/controllers/Awards.php:2688
+#: application/controllers/Awards.php:2689
 msgid "Isle of Man"
 msgstr "Isle of Man"
 
 #: application/controllers/Awards.php:2689
+#: application/controllers/Awards.php:2690
 msgid "Northern Ireland"
 msgstr "Nordirland"
 
 #: application/controllers/Awards.php:2690
+#: application/controllers/Awards.php:2691
 msgid "Jersey"
 msgstr "Jersey"
 
 #: application/controllers/Awards.php:2691
+#: application/controllers/Awards.php:2692
 msgid "Scotland"
 msgstr "Skottland"
 
 #: application/controllers/Awards.php:2692
+#: application/controllers/Awards.php:2693
 msgid "Guernsey"
 msgstr "Guernsey"
 
 #: application/controllers/Awards.php:2693
+#: application/controllers/Awards.php:2694
 msgid "Wales"
 msgstr "Wales"
 
 #: application/controllers/Awards.php:2909
 #: application/views/awards/wac/index.php:7
 #: application/views/interface_assets/header.php:218
+#: application/controllers/Awards.php:2910
 msgid "Worked All Continents (WAC)"
 msgstr "Worked All Continents (WAC)"
 
 #: application/controllers/Awards.php:2983
+#: application/controllers/Awards.php:2984
 msgid "WAE"
 msgstr "WAE"
 
 #: application/controllers/Awards.php:2996
 #: application/views/interface_assets/header.php:228
+#: application/controllers/Awards.php:2997
 msgid "73 on 73"
 msgstr "73 on 73"
 
 #: application/controllers/Awards.php:3071
 #: application/views/awards/wpx/wpx_details.php:19
+#: application/controllers/Awards.php:3072
 msgid "WPX"
 msgstr "WPX"
 
 #: application/controllers/Awards.php:3213
 #: application/views/awards/pl_polska/index.php:41
 #: application/views/interface_assets/header.php:295
+#: application/controllers/Awards.php:3214
 msgid "\"Polska\" Award"
 msgstr "\"Polska\" Diplom"
 
 #: application/controllers/Awards.php:3257
+#: application/controllers/Awards.php:3258
 msgid "Awards - AMSAT Rover"
 msgstr "Diplom - AMSAT Rover"
 
@@ -1153,6 +1174,7 @@ msgstr "Ingen användare har konfigurerat Clublog."
 #: application/views/view_log/partial/log_ajax.php:162
 #: application/views/view_log/qso.php:520
 #: application/views/view_log/qso.php:525
+#: application/views/awards/wab/index.php:172
 msgid "Clublog"
 msgstr "Clublog"
 
@@ -1391,6 +1413,7 @@ msgstr "Räkna QSOs efter..."
 #: application/views/view_log/qso.php:630
 #: application/views/visitor/index.php:28
 #: application/views/zonechecker/result.php:54
+#: application/views/awards/wab/index.php:208
 msgid "Gridsquare"
 msgstr "Lokatorruta"
 
@@ -2264,6 +2287,7 @@ msgstr "Loggbok"
 #: application/views/qso/edit_ajax.php:39 application/views/qso/index.php:117
 #: application/views/timeline/index.php:65 application/views/user/edit.php:766
 #: application/views/user/edit.php:1055 application/views/visitor/mini.php:187
+#: application/views/awards/wab/index.php:140
 msgid "QSL"
 msgstr "QSL"
 
@@ -2321,6 +2345,7 @@ msgstr "QSL"
 #: application/views/view_log/qso.php:491
 #: application/views/visitor/index.php:275
 #: application/views/visitor/mini.php:186
+#: application/views/awards/wab/index.php:148
 msgid "LoTW"
 msgstr "LoTW"
 
@@ -2365,6 +2390,7 @@ msgstr "LoTW"
 #: application/views/station_profile/edit.php:299
 #: application/views/timeline/index.php:73 application/views/user/edit.php:768
 #: application/views/user/edit.php:1073 application/views/user/edit.php:1147
+#: application/views/awards/wab/index.php:156
 msgid "eQSL"
 msgstr "eQSL"
 
@@ -6117,6 +6143,7 @@ msgstr "Bana"
 #: application/views/countqsoby/index.php:156
 #: application/views/gridmap/index.php:165
 #: application/views/timeline/index.php:61
+#: application/views/awards/wab/index.php:132
 msgid "Confirmation"
 msgstr "Bekräftelse"
 
@@ -6145,6 +6172,7 @@ msgstr "Bekräftelse"
 #: application/views/awards/wwff/index.php:116
 #: application/views/countqsoby/index.php:188
 #: application/views/gridmap/index.php:198 application/views/user/edit.php:1081
+#: application/views/awards/wab/index.php:164
 msgid "QRZ.com"
 msgstr "QRZ.com"
 
@@ -6167,6 +6195,7 @@ msgstr "Rensa markörer"
 #: application/views/gridmap/index.php:224
 #: application/views/logbookadvanced/index.php:10
 #: application/views/map/qso_map.php:109
+#: application/views/awards/wab/index.php:206
 msgid "Latitude"
 msgstr "Latitud"
 
@@ -6179,6 +6208,7 @@ msgstr "Latitud"
 #: application/views/gridmap/index.php:225
 #: application/views/logbookadvanced/index.php:11
 #: application/views/map/qso_map.php:110
+#: application/views/awards/wab/index.php:207
 msgid "Longitude"
 msgstr "Longitud"
 
@@ -7335,6 +7365,7 @@ msgstr "POTA REF i ADIF"
 #: application/views/stationsetup/stationsetup.php:44
 #: application/views/timeline/index.php:242
 #: application/views/usermode/index.php:41
+#: application/views/awards/wab/index.php:112
 msgid "Status"
 msgstr "Status"
 
@@ -8263,6 +8294,7 @@ msgstr "Tabell"
 #: application/views/logbookadvanced/index.php:899
 #: application/views/logbookadvanced/useroptions.php:7
 #: application/views/statistics/antennaanalytics.php:86
+#: application/views/awards/wab/index.php:188
 msgid "Map"
 msgstr "Karta"
 
@@ -8337,6 +8369,7 @@ msgstr "Band & Trafiksätt"
 #: application/views/awards/was/index.php:149
 #: application/views/awards/wpx/index.php:142
 #: application/views/awards/wwff/index.php:156
+#: application/views/awards/wab/index.php:179
 msgid "Apply"
 msgstr "Tillämpa"
 
@@ -8698,6 +8731,7 @@ msgstr "Datum till"
 #: application/views/awards/wapc/index.php:72
 #: application/views/awards/was/index.php:72
 #: application/views/awards/wwff/index.php:88
+#: application/views/awards/wab/index.php:116
 msgid "Show worked"
 msgstr "Visa kontaktade"
 
@@ -8716,6 +8750,7 @@ msgstr "Visa kontaktade"
 #: application/views/awards/wapc/index.php:76
 #: application/views/awards/was/index.php:76
 #: application/views/awards/wwff/index.php:92
+#: application/views/awards/wab/index.php:120
 msgid "Show confirmed"
 msgstr "Visa bekräftade"
 
@@ -8730,6 +8765,7 @@ msgstr "Visa bekräftade"
 #: application/views/awards/wap/index.php:77
 #: application/views/awards/wapc/index.php:80
 #: application/views/awards/was/index.php:80
+#: application/views/awards/wab/index.php:124
 msgid "Show not worked"
 msgstr "Visa ej kontaktade"
 
@@ -10170,6 +10206,7 @@ msgid "WAB square"
 msgstr "WAB-ruta"
 
 #: application/views/awards/wab/index.php:171
+#: application/views/awards/wab/index.php:191
 msgid "List"
 msgstr "Lista"
 
