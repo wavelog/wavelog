@@ -355,6 +355,8 @@ $("#qso_input").off('submit').on('submit', function (e) {
 		if ($('#qso_input input[name="end_time"]').length == 1) { _submit = testTimeOffConsistency(); }
 	}
 	if (_submit) {
+		var freqBand = $('#sat_name').val() ? null : frequencyToBand($('#frequency').val());
+		if (freqBand && $('#band').val() != freqBand) $('#band').val(freqBand);
 		var $form = $(this);
 		var saveQsoButtonText = $("#saveQso").html();
 
