@@ -455,6 +455,10 @@ $(function() {
 			});
 			// Include My Submodes filter state
 			filterData.mySubmodesActive = isMySubmodesFilterActive;
+			if ($('#spotSearchInput').val().trim()) {
+				filterData.searchText = $('#spotSearchInput').val().trim();
+				filterData.searchColumn = $('#spotSearchColumn').val();
+			}
 			return filterData;
 		}
 
@@ -2185,6 +2189,14 @@ $(function() {
 			isMySubmodesFilterActive = filterData.mySubmodesActive;
 			updateMySubmodesButtonVisual();
 			updateModeButtonsForSubmodes();
+		}
+
+		if (typeof filterData.searchText === 'string' && filterData.searchText.trim()) {
+			$('#spotSearchColumn').val(filterData.searchColumn || 'all');
+			if ($('#spotSearchColumn').val() === null) $('#spotSearchColumn').val('all');
+			$('#spotSearchInput').val(filterData.searchText);
+			applySearch(filterData.searchText);
+			$('#clearSearchBtn').show();
 		}
 
 		updateAllSelectCheckboxes();
