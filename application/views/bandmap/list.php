@@ -576,7 +576,7 @@
 					<option value="12"><?= __("Spotter CQ Zone"); ?></option>
 				</optgroup>
 			</select>
-			<input type="text" class="form-control" id="spotSearchInput" placeholder="<?= __("Search spots..."); ?>" aria-label="<?= __("Search"); ?>">
+			<input type="text" class="form-control" id="spotSearchInput" placeholder="<?= __("Search spots... (| = OR)"); ?>" aria-label="<?= __("Search"); ?>">
 			<button class="btn btn-sm" id="clearSearchBtn" style="position: absolute; right: 40px; top: 50%; transform: translateY(-50%); z-index: 10; background: transparent; border: none; padding: 0 5px; display: none; cursor: pointer;">
 				<i class="fas fa-times" style="color: #6c757d;"></i>
 			</button>
