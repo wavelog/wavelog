@@ -206,6 +206,7 @@
 						<div class="cohidden coord-pair"><span><?= __("Latitude") ?>:&nbsp;</span><span class="text-success fw-bold" id="latDeg"></span></div>
 						<div class="cohidden coord-pair"><span><?= __("Longitude") ?>:&nbsp;</span><span class="text-success fw-bold" id="lngDeg"></span></div>
 						<div class="cohidden coord-pair"><span><?= __("Gridsquare") ?>:&nbsp;</span><span class="text-success fw-bold" id="locator"></span></div>
+						<div class="cohidden coord-pair"><span><?= __("WAB square") ?>:&nbsp;</span><span class="text-success fw-bold" id="wabsquare"></span></div>
 					</div>
 				</div>
 			</div>
