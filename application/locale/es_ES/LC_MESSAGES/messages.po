@@ -17,7 +17,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-02 10:25+0000\n"
+"POT-Creation-Date: 2026-12-02 11:23+0000\n"
 "PO-Revision-Date: 2026-10-19 13:17+0000\n"
 "Last-Translator: David Quental <ct1drb72@gmail.com>\n"
 "Language-Team: Spanish <https://translate.wavelog.org/projects/wavelog/main-"
@@ -167,8 +167,8 @@ msgstr "Ducting troposférico"
 #: application/controllers/Continents.php:7
 #: application/controllers/Countqsoby.php:9
 #: application/controllers/Countychecker.php:54
-#: application/controllers/Cron.php:25 application/controllers/Cron.php:170
-#: application/controllers/Cron.php:216 application/controllers/Cron.php:229
+#: application/controllers/Cron.php:25 application/controllers/Cron.php:179
+#: application/controllers/Cron.php:225 application/controllers/Cron.php:238
 #: application/controllers/Csv.php:6 application/controllers/Csv.php:28
 #: application/controllers/Dayswithqso.php:10
 #: application/controllers/Dbtools.php:13 application/controllers/Dcl.php:10
@@ -1540,35 +1540,35 @@ msgstr "Cuadrícula inválida"
 msgid "Cron Manager"
 msgstr "Gestión de Cron"
 
-#: application/controllers/Cron.php:176
+#: application/controllers/Cron.php:185
 msgid "Manual execution of cronjobs is disabled."
 msgstr "La ejecución manual de cronjobs está deshabilitada."
 
-#: application/controllers/Cron.php:186
+#: application/controllers/Cron.php:195
 msgid "Cronjob not found."
 msgstr "Cronjob no encontrado."
 
-#: application/controllers/Cron.php:192
+#: application/controllers/Cron.php:201
 msgid "Disabled cronjobs cannot be run."
 msgstr "Los trabajos cron deshabilitados no se pueden ejecutar."
 
-#: application/controllers/Cron.php:200
+#: application/controllers/Cron.php:209
 msgid "Cronjob is already running."
 msgstr "El trabajo cron ya está en ejecución."
 
-#: application/controllers/Cron.php:206
+#: application/controllers/Cron.php:215
 msgid "Cronjob executed successfully."
 msgstr "El cronjob se ejecutó con éxito."
 
-#: application/controllers/Cron.php:210
+#: application/controllers/Cron.php:219
 msgid "Cronjob execution failed."
 msgstr "La ejecución del cronjob falló."
 
-#: application/controllers/Cron.php:222 application/views/cron/edit.php:5
+#: application/controllers/Cron.php:231 application/views/cron/edit.php:5
 msgid "Edit Cronjob"
 msgstr "Editar trabajo de Cron"
 
-#: application/controllers/Cron.php:293 application/controllers/Cron.php:294
+#: application/controllers/Cron.php:302 application/controllers/Cron.php:303
 #: application/views/cron/index.php:106 application/views/cron/index.php:108
 #: application/views/cron/index.php:110 application/views/debug/index.php:744
 #: application/views/debug/index.php:751 application/views/debug/index.php:757
@@ -1581,37 +1581,37 @@ msgstr "Editar trabajo de Cron"
 msgid "never"
 msgstr "nunca"
 
-#: application/controllers/Cron.php:294
+#: application/controllers/Cron.php:303
 msgid "calculating..."
 msgstr "calculando..."
 
-#: application/controllers/Cron.php:306 application/views/cron/index.php:93
+#: application/controllers/Cron.php:315 application/views/cron/index.php:93
 msgid "healthy"
 msgstr "saludable"
 
-#: application/controllers/Cron.php:308 application/views/cron/index.php:95
+#: application/controllers/Cron.php:317 application/views/cron/index.php:95
 msgid "failed"
 msgstr "fallido"
 
-#: application/controllers/Cron.php:310 application/views/cron/index.php:97
+#: application/controllers/Cron.php:319 application/views/cron/index.php:97
 msgid "pending"
 msgstr "pendiente"
 
-#: application/controllers/Cron.php:315 application/views/cron/index.php:102
+#: application/controllers/Cron.php:324 application/views/cron/index.php:102
 msgid "disabled"
 msgstr "deshabilitado"
 
-#: application/controllers/Cron.php:332 application/views/cron/index.php:81
+#: application/controllers/Cron.php:341 application/views/cron/index.php:81
 #: application/views/cron/index.php:113
 msgid "Run Now"
 msgstr "Ejecutar ahora"
 
-#: application/controllers/Cron.php:429
+#: application/controllers/Cron.php:438
 #: application/views/interface_assets/footer.php:45
 msgid "OK"
 msgstr "OK"
 
-#: application/controllers/Cron.php:433
+#: application/controllers/Cron.php:442
 #, php-format
 msgid ""
 "Last run occurred more than %s seconds ago.%sPlease check your master cron! "
@@ -1620,7 +1620,7 @@ msgstr ""
 "La última ejecución ocurrió hace más de %s segundos.%s¡Por favor, revisa tu "
 "cron maestro! Debería ejecutarse cada minuto (* * * * *)."
 
-#: application/controllers/Cron.php:436
+#: application/controllers/Cron.php:445
 #, php-format
 msgid ""
 "Last run occurred more than %s minutes ago.%sSeems like your Mastercron "
@@ -1629,7 +1629,7 @@ msgstr ""
 "La última ejecución ocurrió hace más de %s minutos.%s¡Parece que tu "
 "Mastercron no está funcionando!%sDebería ejecutarse cada minuto (* * * * *)."
 
-#: application/controllers/Cron.php:441 application/views/cron/index.php:43
+#: application/controllers/Cron.php:450 application/views/cron/index.php:43
 msgctxt "Master Cron"
 msgid "Not running"
 msgstr "No funciona"

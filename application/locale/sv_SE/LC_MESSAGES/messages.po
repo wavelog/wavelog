@@ -11,7 +11,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-02 10:25+0000\n"
+"POT-Creation-Date: 2026-12-02 11:23+0000\n"
 "PO-Revision-Date: 2026-11-30 16:26+0000\n"
 "Last-Translator: \"Jorgen Dahl, NU1T\" <sm6srw@arrl.net>\n"
 "Language-Team: Swedish <https://translate.wavelog.org/projects/wavelog/main-"
@@ -160,8 +160,8 @@ msgstr "Troposfärisk ducting"
 #: application/controllers/Continents.php:7
 #: application/controllers/Countqsoby.php:9
 #: application/controllers/Countychecker.php:54
-#: application/controllers/Cron.php:25 application/controllers/Cron.php:170
-#: application/controllers/Cron.php:216 application/controllers/Cron.php:229
+#: application/controllers/Cron.php:25 application/controllers/Cron.php:179
+#: application/controllers/Cron.php:225 application/controllers/Cron.php:238
 #: application/controllers/Csv.php:6 application/controllers/Csv.php:28
 #: application/controllers/Dayswithqso.php:10
 #: application/controllers/Dbtools.php:13 application/controllers/Dcl.php:10
@@ -1527,35 +1527,35 @@ msgstr "Ogiltig lokator"
 msgid "Cron Manager"
 msgstr "Cronhanterare"
 
-#: application/controllers/Cron.php:176
+#: application/controllers/Cron.php:185
 msgid "Manual execution of cronjobs is disabled."
 msgstr "Manuell körning av cronjobb är inaktiverad."
 
-#: application/controllers/Cron.php:186
+#: application/controllers/Cron.php:195
 msgid "Cronjob not found."
 msgstr "Cronjobb hittades inte."
 
-#: application/controllers/Cron.php:192
+#: application/controllers/Cron.php:201
 msgid "Disabled cronjobs cannot be run."
 msgstr "Inaktiverade cronjobb kan inte köras."
 
-#: application/controllers/Cron.php:200
+#: application/controllers/Cron.php:209
 msgid "Cronjob is already running."
 msgstr "Cronjob kör redan."
 
-#: application/controllers/Cron.php:206
+#: application/controllers/Cron.php:215
 msgid "Cronjob executed successfully."
 msgstr "Cronjobb kördes framgångsrikt."
 
-#: application/controllers/Cron.php:210
+#: application/controllers/Cron.php:219
 msgid "Cronjob execution failed."
 msgstr "Cronjob körning misslyckades."
 
-#: application/controllers/Cron.php:222 application/views/cron/edit.php:5
+#: application/controllers/Cron.php:231 application/views/cron/edit.php:5
 msgid "Edit Cronjob"
 msgstr "Redigera Cronjob"
 
-#: application/controllers/Cron.php:293 application/controllers/Cron.php:294
+#: application/controllers/Cron.php:302 application/controllers/Cron.php:303
 #: application/views/cron/index.php:106 application/views/cron/index.php:108
 #: application/views/cron/index.php:110 application/views/debug/index.php:744
 #: application/views/debug/index.php:751 application/views/debug/index.php:757
@@ -1568,37 +1568,37 @@ msgstr "Redigera Cronjob"
 msgid "never"
 msgstr "aldrig"
 
-#: application/controllers/Cron.php:294
+#: application/controllers/Cron.php:303
 msgid "calculating..."
 msgstr "beräknar..."
 
-#: application/controllers/Cron.php:306 application/views/cron/index.php:93
+#: application/controllers/Cron.php:315 application/views/cron/index.php:93
 msgid "healthy"
 msgstr "hälsosam"
 
-#: application/controllers/Cron.php:308 application/views/cron/index.php:95
+#: application/controllers/Cron.php:317 application/views/cron/index.php:95
 msgid "failed"
 msgstr "misslyckades"
 
-#: application/controllers/Cron.php:310 application/views/cron/index.php:97
+#: application/controllers/Cron.php:319 application/views/cron/index.php:97
 msgid "pending"
 msgstr "väntande"
 
-#: application/controllers/Cron.php:315 application/views/cron/index.php:102
+#: application/controllers/Cron.php:324 application/views/cron/index.php:102
 msgid "disabled"
 msgstr "inaktiverad"
 
-#: application/controllers/Cron.php:332 application/views/cron/index.php:81
+#: application/controllers/Cron.php:341 application/views/cron/index.php:81
 #: application/views/cron/index.php:113
 msgid "Run Now"
 msgstr "Kör nu"
 
-#: application/controllers/Cron.php:429
+#: application/controllers/Cron.php:438
 #: application/views/interface_assets/footer.php:45
 msgid "OK"
 msgstr "OK"
 
-#: application/controllers/Cron.php:433
+#: application/controllers/Cron.php:442
 #, php-format
 msgid ""
 "Last run occurred more than %s seconds ago.%sPlease check your master cron! "
@@ -1607,7 +1607,7 @@ msgstr ""
 "Senaste körningen inträffade för mer än %s sekunder sedan.%sVänligen "
 "kontrollera din master-cron! Den bör köras varje minut (* * * * *)."
 
-#: application/controllers/Cron.php:436
+#: application/controllers/Cron.php:445
 #, php-format
 msgid ""
 "Last run occurred more than %s minutes ago.%sSeems like your Mastercron "
@@ -1616,7 +1616,7 @@ msgstr ""
 "Senaste körningen skedde för mer än %s minuter sedan.%sDet verkar som att "
 "din Mastercron inte körs!%sDen bör köras varje minut (* * * * *)."
 
-#: application/controllers/Cron.php:441 application/views/cron/index.php:43
+#: application/controllers/Cron.php:450 application/views/cron/index.php:43
 msgctxt "Master Cron"
 msgid "Not running"
 msgstr "Inte igång"

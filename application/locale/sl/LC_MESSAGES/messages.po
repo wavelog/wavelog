@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-02 10:25+0000\n"
+"POT-Creation-Date: 2026-12-02 11:23+0000\n"
 "PO-Revision-Date: 2026-11-30 16:26+0000\n"
 "Last-Translator: Anton Tomanič <s57xz.toni@gmail.com>\n"
 "Language-Team: Slovenian <https://translate.wavelog.org/projects/wavelog/"
@@ -157,8 +157,8 @@ msgstr "Tropospheric ducting"
 #: application/controllers/Continents.php:7
 #: application/controllers/Countqsoby.php:9
 #: application/controllers/Countychecker.php:54
-#: application/controllers/Cron.php:25 application/controllers/Cron.php:170
-#: application/controllers/Cron.php:216 application/controllers/Cron.php:229
+#: application/controllers/Cron.php:25 application/controllers/Cron.php:179
+#: application/controllers/Cron.php:225 application/controllers/Cron.php:238
 #: application/controllers/Csv.php:6 application/controllers/Csv.php:28
 #: application/controllers/Dayswithqso.php:10
 #: application/controllers/Dbtools.php:13 application/controllers/Dcl.php:10
@@ -1533,35 +1533,35 @@ msgstr "Neveljaven QTH lokator"
 msgid "Cron Manager"
 msgstr "Cron Manager"
 
-#: application/controllers/Cron.php:176
+#: application/controllers/Cron.php:185
 msgid "Manual execution of cronjobs is disabled."
 msgstr "Ročno izvajanje opravil cron je onemogočeno."
 
-#: application/controllers/Cron.php:186
+#: application/controllers/Cron.php:195
 msgid "Cronjob not found."
 msgstr "Opravilo cron ni najdeno."
 
-#: application/controllers/Cron.php:192
+#: application/controllers/Cron.php:201
 msgid "Disabled cronjobs cannot be run."
 msgstr "Onemogočenih opravil cron ni mogoče zagnati."
 
-#: application/controllers/Cron.php:200
+#: application/controllers/Cron.php:209
 msgid "Cronjob is already running."
 msgstr "Cron opravilo že teče."
 
-#: application/controllers/Cron.php:206
+#: application/controllers/Cron.php:215
 msgid "Cronjob executed successfully."
 msgstr "Cron opravilo je bilo uspešno izvedeno."
 
-#: application/controllers/Cron.php:210
+#: application/controllers/Cron.php:219
 msgid "Cronjob execution failed."
 msgstr "Izvedba opravila cron ni uspela."
 
-#: application/controllers/Cron.php:222 application/views/cron/edit.php:5
+#: application/controllers/Cron.php:231 application/views/cron/edit.php:5
 msgid "Edit Cronjob"
 msgstr "Uredi Cronjob"
 
-#: application/controllers/Cron.php:293 application/controllers/Cron.php:294
+#: application/controllers/Cron.php:302 application/controllers/Cron.php:303
 #: application/views/cron/index.php:106 application/views/cron/index.php:108
 #: application/views/cron/index.php:110 application/views/debug/index.php:744
 #: application/views/debug/index.php:751 application/views/debug/index.php:757
@@ -1574,37 +1574,37 @@ msgstr "Uredi Cronjob"
 msgid "never"
 msgstr "nikoli"
 
-#: application/controllers/Cron.php:294
+#: application/controllers/Cron.php:303
 msgid "calculating..."
 msgstr "preračunavam..."
 
-#: application/controllers/Cron.php:306 application/views/cron/index.php:93
+#: application/controllers/Cron.php:315 application/views/cron/index.php:93
 msgid "healthy"
 msgstr "zdravi"
 
-#: application/controllers/Cron.php:308 application/views/cron/index.php:95
+#: application/controllers/Cron.php:317 application/views/cron/index.php:95
 msgid "failed"
 msgstr "neuspelo"
 
-#: application/controllers/Cron.php:310 application/views/cron/index.php:97
+#: application/controllers/Cron.php:319 application/views/cron/index.php:97
 msgid "pending"
 msgstr "na čakanju"
 
-#: application/controllers/Cron.php:315 application/views/cron/index.php:102
+#: application/controllers/Cron.php:324 application/views/cron/index.php:102
 msgid "disabled"
 msgstr "onemogočeno"
 
-#: application/controllers/Cron.php:332 application/views/cron/index.php:81
+#: application/controllers/Cron.php:341 application/views/cron/index.php:81
 #: application/views/cron/index.php:113
 msgid "Run Now"
 msgstr "Zaženi zdaj"
 
-#: application/controllers/Cron.php:429
+#: application/controllers/Cron.php:438
 #: application/views/interface_assets/footer.php:45
 msgid "OK"
 msgstr "OK"
 
-#: application/controllers/Cron.php:433
+#: application/controllers/Cron.php:442
 #, php-format
 msgid ""
 "Last run occurred more than %s seconds ago.%sPlease check your master cron! "
@@ -1613,7 +1613,7 @@ msgstr ""
 "Zadnji zagon se je zgodil pred več kot %s sekundami.%sPreverite svoj master "
 "cron! Zagnati bi se moral vsako minuto (* * * * *)."
 
-#: application/controllers/Cron.php:436
+#: application/controllers/Cron.php:445
 #, php-format
 msgid ""
 "Last run occurred more than %s minutes ago.%sSeems like your Mastercron "
@@ -1622,7 +1622,7 @@ msgstr ""
 "Zadnji zagon se je zgodil pred več kot %s minutami.%sZdi se, da vaš "
 "Mastercron ne deluje!%sMoral bi se izvajati vsako minuto (* * * * *)."
 
-#: application/controllers/Cron.php:441 application/views/cron/index.php:43
+#: application/controllers/Cron.php:450 application/views/cron/index.php:43
 msgctxt "Master Cron"
 msgid "Not running"
 msgstr "Se ne izvaja"
