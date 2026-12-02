@@ -266,6 +266,48 @@ function wabmap(data) {
 		}
 	});
 
+	// [wab-square-readout]
+	// Ring index for the cursor readout below the map: per square a precomputed
+	// bounding box (cheap reject) plus the ring itself in [lng, lat] order.
+	var wabRings = [];
+	wab_squares.responseJSON.features.forEach(function(feature) {
+		if (feature.geometry.type != 'MultiLineString' || !feature.properties || !feature.properties.name) { return; }
+		var coords = feature.geometry.coordinates[0];   // closed ring: [ [lng, lat], ... ]
+		var minLat = Infinity, maxLat = -Infinity, minLng = Infinity, maxLng = -Infinity;
+		coords.forEach(function(c) {
+			if (c[0] < minLng) { minLng = c[0]; }
+			if (c[0] > maxLng) { maxLng = c[0]; }
+			if (c[1] < minLat) { minLat = c[1]; }
+			if (c[1] > maxLat) { maxLat = c[1]; }
+		});
+		wabRings.push({ name: feature.properties.name, coords: coords, minLat: minLat, maxLat: maxLat, minLng: minLng, maxLng: maxLng });
+	});
+
+	// Name of the WAB square containing latlng, or null. Ray-casting point in
+	// polygon test (PNPOLY); squares are disjoint, so the first hit wins.
+	function wabSquareAt(latlng) {
+		for (var i = 0; i < wabRings.length; i++) {
+			var r = wabRings[i];
+			if (latlng.lat < r.minLat || latlng.lat > r.maxLat || latlng.lng < r.minLng || latlng.lng > r.maxLng) { continue; }
+			var inside = false;
+			var c = r.coords;
+			for (var j = 0, k = c.length - 1; j < c.length; k = j++) {
+				if (((c[j][1] > latlng.lat) != (c[k][1] > latlng.lat)) &&
+					(latlng.lng < (c[k][0] - c[j][0]) * (latlng.lat - c[j][1]) / (c[k][1] - c[j][1]) + c[j][0])) {
+					inside = !inside;
+				}
+			}
+			if (inside) { return r.name; }
+		}
+		return null;
+	}
+
+	// WAB square under the cursor, shown in the readout next to lat/lng/locator
+	map.on('mousemove', function(e) {
+		$('#wabsquare').text(wabSquareAt(e.latlng) || '—');
+	});
+	// [/wab-square-readout]
+
 	var squareHighlight = null;
 	function gotoSquare() {
 		if ($('#wabmap').length == 0) return; // list shown, or map not plotted yet
