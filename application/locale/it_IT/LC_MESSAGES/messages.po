@@ -11,8 +11,8 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-01 08:11+0000\n"
-"PO-Revision-Date: 2026-11-09 06:59+0000\n"
+"POT-Creation-Date: 2026-11-27 12:41+0000\n"
+"PO-Revision-Date: 2026-11-30 16:26+0000\n"
 "Last-Translator: iv3cvn <ricentis@gmail.com>\n"
 "Language-Team: Italian <https://translate.wavelog.org/projects/wavelog/main-"
 "translation/it/>\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #: application/config/adif_propmodes.php:7
 msgctxt "Propagation Mode"
@@ -337,8 +337,9 @@ msgid "Zones"
 msgstr "Zone"
 
 #: application/controllers/Activationplanner.php:33
-#: application/controllers/Awards.php:2780
+#: application/controllers/Awards.php:2779
 #: application/views/awards/itu/index.php:27
+#: application/controllers/Awards.php:2780
 msgid "ITU Zones"
 msgstr "Zone ITU"
 
@@ -531,6 +532,13 @@ msgstr "Diplomi"
 #: application/controllers/Awards.php:1805
 #: application/controllers/Awards.php:1956
 #: application/controllers/Awards.php:2007
+#: application/controllers/Awards.php:2587
+#: application/controllers/Awards.php:2779
+#: application/controllers/Awards.php:2909
+#: application/controllers/Awards.php:2983
+#: application/controllers/Awards.php:2996
+#: application/controllers/Awards.php:3071
+#: application/controllers/Awards.php:3213
 #: application/controllers/Awards.php:2588
 #: application/controllers/Awards.php:2780
 #: application/controllers/Awards.php:2910
@@ -870,60 +878,73 @@ msgstr "WAP"
 msgid "WAIP"
 msgstr "WAIP"
 
+#: application/controllers/Awards.php:2687
 #: application/controllers/Awards.php:2688
 msgid "England"
 msgstr "Inghilterra"
 
+#: application/controllers/Awards.php:2688
 #: application/controllers/Awards.php:2689
 msgid "Isle of Man"
 msgstr "Isola di Man"
 
+#: application/controllers/Awards.php:2689
 #: application/controllers/Awards.php:2690
 msgid "Northern Ireland"
 msgstr "Irlanda del nord"
 
+#: application/controllers/Awards.php:2690
 #: application/controllers/Awards.php:2691
 msgid "Jersey"
 msgstr "Jersey"
 
+#: application/controllers/Awards.php:2691
 #: application/controllers/Awards.php:2692
 msgid "Scotland"
 msgstr "Scozia"
 
+#: application/controllers/Awards.php:2692
 #: application/controllers/Awards.php:2693
 msgid "Guernsey"
 msgstr "Guernsey"
 
+#: application/controllers/Awards.php:2693
 #: application/controllers/Awards.php:2694
 msgid "Wales"
 msgstr "Galles"
 
-#: application/controllers/Awards.php:2910
+#: application/controllers/Awards.php:2909
 #: application/views/awards/wac/index.php:7
 #: application/views/interface_assets/header.php:218
+#: application/controllers/Awards.php:2910
 msgid "Worked All Continents (WAC)"
 msgstr "Worked All Continents (WAC)"
 
+#: application/controllers/Awards.php:2983
 #: application/controllers/Awards.php:2984
 msgid "WAE"
 msgstr "WAE"
 
-#: application/controllers/Awards.php:2997
+#: application/controllers/Awards.php:2996
 #: application/views/interface_assets/header.php:228
+#: application/controllers/Awards.php:2997
 msgid "73 on 73"
 msgstr "73 on 73"
 
-#: application/controllers/Awards.php:3072
+#: application/controllers/Awards.php:3071
 #: application/views/awards/wpx/wpx_details.php:19
+#: application/controllers/Awards.php:3072
 msgid "WPX"
 msgstr "WPX"
 
-#: application/controllers/Awards.php:3214
+#: application/controllers/Awards.php:3213
 #: application/views/awards/pl_polska/index.php:41
 #: application/views/interface_assets/header.php:295
+#: application/controllers/Awards.php:3214
 msgid "\"Polska\" Award"
 msgstr "Diploma \"Polska\""
 
+#: application/controllers/Awards.php:3257
 #: application/controllers/Awards.php:3258
 msgid "Awards - AMSAT Rover"
 msgstr "Diplomi - AMSAT Rover"
@@ -1138,7 +1159,7 @@ msgstr "Nessun utente ha configurato Clublog."
 #: application/views/awards/pl_polska/index.php:114
 #: application/views/awards/pota/index.php:214
 #: application/views/awards/sota/index.php:124
-#: application/views/awards/wab/index.php:172
+#: application/views/awards/wab/index.php:152
 #: application/views/awards/wac/index.php:47
 #: application/views/awards/wae/index.php:124
 #: application/views/awards/waja/index.php:107
@@ -1157,6 +1178,7 @@ msgstr "Nessun utente ha configurato Clublog."
 #: application/views/view_log/partial/log_ajax.php:162
 #: application/views/view_log/qso.php:520
 #: application/views/view_log/qso.php:525
+#: application/views/awards/wab/index.php:172
 msgid "Clublog"
 msgstr "Clublog"
 
@@ -1349,7 +1371,7 @@ msgstr "Conta i QSO per..."
 #: application/views/awards/ffma/index.php:38
 #: application/views/awards/gridmaster/index.php:53
 #: application/views/awards/vucc/band.php:17
-#: application/views/awards/wab/index.php:208
+#: application/views/awards/wab/index.php:188
 #: application/views/awards/wab/list.php:7
 #: application/views/calltester/comparison_result.php:66
 #: application/views/calltester/comparison_result.php:115
@@ -1402,6 +1424,7 @@ msgstr "Conta i QSO per..."
 #: application/views/view_log/qso.php:630
 #: application/views/visitor/index.php:28
 #: application/views/zonechecker/result.php:54
+#: application/views/awards/wab/index.php:208
 msgid "Gridsquare"
 msgstr "Locatore"
 
@@ -1525,7 +1548,7 @@ msgstr ""
 
 #: application/controllers/Countychecker.php:500
 msgid "Invalid request"
-msgstr ""
+msgstr "Richiesta non valida"
 
 #: application/controllers/Countychecker.php:577
 #: application/controllers/Wabtool.php:174
@@ -1834,7 +1857,7 @@ msgstr "Non hai inserito le tue credenziali eQSL.cc!"
 
 #: application/controllers/Eqsl.php:141
 msgid "Please chose a Station Location"
-msgstr ""
+msgstr "Scegli una posizione di stazione"
 
 #: application/controllers/Eqsl.php:145
 msgid "eQSL Import"
@@ -1875,7 +1898,7 @@ msgstr "Impossibile recuperare i dati dell'immagine eQSL"
 
 #: application/controllers/Eqsl.php:397
 msgid "Check credentials. Login to eQSL denied"
-msgstr ""
+msgstr "Controlla le credenziali. Accesso a eQSL negato"
 
 #: application/controllers/Eqsl.php:399 application/controllers/Eqsl.php:419
 msgid "eQSL image not available"
@@ -2255,7 +2278,7 @@ msgstr "Registro"
 #: application/views/awards/rac/index.php:84
 #: application/views/awards/sota/index.php:108
 #: application/views/awards/vucc/band.php:20
-#: application/views/awards/wab/index.php:140
+#: application/views/awards/wab/index.php:120
 #: application/views/awards/wae/index.php:108
 #: application/views/awards/waja/index.php:91
 #: application/views/awards/wap/index.php:89
@@ -2278,6 +2301,7 @@ msgstr "Registro"
 #: application/views/qso/edit_ajax.php:39 application/views/qso/index.php:117
 #: application/views/timeline/index.php:65 application/views/user/edit.php:766
 #: application/views/user/edit.php:1055 application/views/visitor/mini.php:187
+#: application/views/awards/wab/index.php:140
 msgid "QSL"
 msgstr "QSL"
 
@@ -2299,7 +2323,7 @@ msgstr "QSL"
 #: application/views/awards/rac/index.php:88
 #: application/views/awards/sota/index.php:112
 #: application/views/awards/vucc/band.php:21
-#: application/views/awards/wab/index.php:148
+#: application/views/awards/wab/index.php:128
 #: application/views/awards/wac/index.php:35
 #: application/views/awards/wae/index.php:112
 #: application/views/awards/waja/index.php:95
@@ -2335,6 +2359,7 @@ msgstr "QSL"
 #: application/views/view_log/qso.php:491
 #: application/views/visitor/index.php:275
 #: application/views/visitor/mini.php:186
+#: application/views/awards/wab/index.php:148
 msgid "LoTW"
 msgstr "LoTW"
 
@@ -2353,7 +2378,7 @@ msgstr "LoTW"
 #: application/views/awards/pota/index.php:206
 #: application/views/awards/rac/index.php:92
 #: application/views/awards/sota/index.php:116
-#: application/views/awards/wab/index.php:156
+#: application/views/awards/wab/index.php:136
 #: application/views/awards/wac/index.php:39
 #: application/views/awards/wae/index.php:116
 #: application/views/awards/waja/index.php:99
@@ -2379,6 +2404,7 @@ msgstr "LoTW"
 #: application/views/station_profile/edit.php:299
 #: application/views/timeline/index.php:73 application/views/user/edit.php:768
 #: application/views/user/edit.php:1073 application/views/user/edit.php:1147
+#: application/views/awards/wab/index.php:156
 msgid "eQSL"
 msgstr "eQSL"
 
@@ -3090,21 +3116,22 @@ msgstr "Dati del locatore VUCC non disponibili."
 #: application/controllers/Mostwantedgrids.php:12
 #: application/views/debug/index.php:821
 msgid "Most Wanted Grids (Satellite)"
-msgstr ""
+msgstr "Locatori più ricercati (Satellite)"
 
 #: application/controllers/Mostwantedgrids.php:38
 msgid "Most wanted grid table is empty. Please update the table first."
 msgstr ""
+"La tabella dei locatori più ricercati è vuota. Aggiorna prima la tabella."
 
 #: application/controllers/Mostwantedgrids.php:75
 msgid "Could not fetch activations from gridmaster.fr"
-msgstr ""
+msgstr "Impossibile recuperare le attivazioni da gridmaster.fr"
 
 #: application/controllers/Mostwantedgrids.php:78
 #: application/controllers/Mostwantedgrids.php:79
 #: application/views/interface_assets/footer.php:53
 msgid "Last Activations"
-msgstr ""
+msgstr "Ultime attivazioni"
 
 #: application/controllers/Notes.php:31
 #: application/views/interface_assets/header.php:158
@@ -4211,11 +4238,11 @@ msgstr "Aggiornamento dei confini POTA fallito. Risultato: "
 
 #: application/controllers/Update.php:633
 msgid "WWFF boundaries update complete. Result: "
-msgstr ""
+msgstr "Aggiornamento aree WWFF completato. Esito: "
 
 #: application/controllers/Update.php:635
 msgid "WWFF boundaries update failed. Result: "
-msgstr ""
+msgstr "Aggiornamento aree WWFF fallito. Esito: "
 
 #: application/controllers/Update.php:655
 msgid "TLE Update complete. Result: "
@@ -5126,7 +5153,7 @@ msgstr ""
 
 #: application/models/Api_v2_model.php:112
 msgid "Log and Station Upload"
-msgstr ""
+msgstr "Caricamento log e stazione"
 
 #: application/models/Api_v2_model.php:113
 msgid "Upload QSOs and manage station locations and logbooks."
@@ -5393,15 +5420,15 @@ msgstr "Tipo di etichetta importato"
 
 #: application/models/Logbook_model.php:204
 msgid "Invalid prop_mode"
-msgstr ""
+msgstr "Campo prop_mode non valido"
 
 #: application/models/Logbook_model.php:208
 msgid "Invalid sat_mode"
-msgstr ""
+msgstr "Campo sat_mode non valido"
 
 #: application/models/Logbook_model.php:301
 msgid "Invalid locator"
-msgstr ""
+msgstr "Locatore non valido"
 
 #: application/models/Logbook_model.php:437
 msgid "Station not accessible"
@@ -5473,6 +5500,9 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid PROP_MODE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"QSO del %s: hai tentato di importare un QSO con una modalità di propagazione "
+"(PROP_MODE) non valida. Questo QSO non è stato importato. Il valore non "
+"valido è '%s'."
 
 #: application/models/Logbook_model.php:5423
 #, php-format
@@ -5480,6 +5510,9 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid SAT_MODE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"QSO del %s: hai tentato di importare un QSO con una modalità satellite "
+"(SAT_MODE) non valida. Questo QSO non è stato importato. Il valore non "
+"valido è '%s'."
 
 #: application/models/Logbook_model.php:5429
 #, php-format
@@ -5487,6 +5520,9 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_GRIDSQUARE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"QSO del %s: hai tentato di importare un QSO con un proprio locatore "
+"(MY_GRIDSQUARE) non valido. Questo QSO non è stato importato. Il valore non "
+"valido è '%s'."
 
 #: application/models/Logbook_model.php:5435
 #, php-format
@@ -5494,6 +5530,9 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_VUCC_GRIDS. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"QSO del %s: hai tentato di importare un QSO con propri locatori VUCC "
+"(MY_VUCC_GRIDS) non validi. Questo QSO non è stato importato. Il valore non "
+"valido è '%s'."
 
 #: application/models/Logbook_model.php:5505
 #, php-format
@@ -6132,7 +6171,7 @@ msgstr "Orbita"
 #: application/views/awards/pota/index.php:194
 #: application/views/awards/rac/index.php:80
 #: application/views/awards/sota/index.php:104
-#: application/views/awards/wab/index.php:132
+#: application/views/awards/wab/index.php:112
 #: application/views/awards/wae/index.php:104
 #: application/views/awards/waja/index.php:87
 #: application/views/awards/wap/index.php:85
@@ -6143,6 +6182,7 @@ msgstr "Orbita"
 #: application/views/countqsoby/index.php:156
 #: application/views/gridmap/index.php:165
 #: application/views/timeline/index.php:61
+#: application/views/awards/wab/index.php:132
 msgid "Confirmation"
 msgstr "Conferma"
 
@@ -6160,7 +6200,7 @@ msgstr "Conferma"
 #: application/views/awards/pota/index.php:210
 #: application/views/awards/rac/index.php:96
 #: application/views/awards/sota/index.php:120
-#: application/views/awards/wab/index.php:164
+#: application/views/awards/wab/index.php:144
 #: application/views/awards/wac/index.php:43
 #: application/views/awards/wae/index.php:120
 #: application/views/awards/waja/index.php:103
@@ -6171,6 +6211,7 @@ msgstr "Conferma"
 #: application/views/awards/wwff/index.php:116
 #: application/views/countqsoby/index.php:188
 #: application/views/gridmap/index.php:198 application/views/user/edit.php:1081
+#: application/views/awards/wab/index.php:164
 msgid "QRZ.com"
 msgstr "QRZ.com"
 
@@ -6188,11 +6229,12 @@ msgstr "Cancella indicatori"
 #: application/views/activationplanner/index.php:123
 #: application/views/awards/ffma/index.php:34
 #: application/views/awards/gridmaster/index.php:49
-#: application/views/awards/wab/index.php:206
+#: application/views/awards/wab/index.php:186
 #: application/views/contesting/logger/components/map.php:76
 #: application/views/gridmap/index.php:224
 #: application/views/logbookadvanced/index.php:10
 #: application/views/map/qso_map.php:109
+#: application/views/awards/wab/index.php:206
 msgid "Latitude"
 msgstr "Latitudine"
 
@@ -6200,11 +6242,12 @@ msgstr "Latitudine"
 #: application/views/activationplanner/index.php:124
 #: application/views/awards/ffma/index.php:36
 #: application/views/awards/gridmaster/index.php:51
-#: application/views/awards/wab/index.php:207
+#: application/views/awards/wab/index.php:187
 #: application/views/contesting/logger/components/map.php:78
 #: application/views/gridmap/index.php:225
 #: application/views/logbookadvanced/index.php:11
 #: application/views/map/qso_map.php:110
+#: application/views/awards/wab/index.php:207
 msgid "Longitude"
 msgstr "Longitudine"
 
@@ -6217,7 +6260,7 @@ msgstr ""
 #: application/views/activationplanner/index.php:23
 #, php-format
 msgid "In log of %s (SAT)"
-msgstr ""
+msgstr "Nel log di %s (SAT)"
 
 #: application/views/activationplanner/index.php:26
 #: application/views/satellite/pass.php:21
@@ -6445,6 +6488,8 @@ msgid ""
 "Search WWFF / POTA / SOTA / IOTA / WAB by name or reference — Enter searches "
 "place names (OpenStreetMap)"
 msgstr ""
+"Cerca WWFF / POTA / SOTA / IOTA / WAB per nome o riferimento — Invio cerca i "
+"nomi dei luoghi (OpenStreetMap)"
 
 #: application/views/activationplanner/index.php:97
 #: application/views/simplefle/index.php:162
@@ -6453,7 +6498,7 @@ msgstr "Riferimenti"
 
 #: application/views/activationplanner/index.php:104
 msgid "WAB squares"
-msgstr ""
+msgstr "Locatori WAB"
 
 #: application/views/activationplanner/index.php:111
 #: application/views/qso/index.php:758
@@ -7109,6 +7154,9 @@ msgid ""
 "ADIF format. It will only import references for existing QSOs. It will not "
 "import QSO data itself."
 msgstr ""
+"Questa funzione consente di importare i riferimenti POTA dal log del "
+"cacciatore POTA in formato ADIF. Importerà i riferimenti solo per i QSO "
+"esistenti. Non importerà i dati dei QSO."
 
 #: application/views/adif/import.php:408
 #, php-format
@@ -7256,7 +7304,7 @@ msgstr "Abbiamo trovato i seguenti numeri di QSO per i seguenti ID di contest:"
 
 #: application/views/adif/import_success.php:57
 msgid "Real-time logging recommended"
-msgstr ""
+msgstr "Si consiglia il logging in tempo reale"
 
 #: application/views/adif/import_success.php:58
 #, php-format
@@ -7266,6 +7314,11 @@ msgid ""
 "instead of uploading your whole log over and over again. Tools: WSJT-X "
 "Improved, Waveloggate and others. See %s."
 msgstr ""
+"Hai importato %s QSO, la maggior parte dei quali in modalità digitali, e "
+"molti erano duplicati. Per le modalità digitali come FT8/FT4, valuta "
+"l'utilizzo di una connessione API in tempo reale invece di caricare "
+"ripetutamente l'intero log. Strumenti: WSJT-X Improved, Waveloggate e altri. "
+"Vedi %s."
 
 #: application/views/adif/import_success.php:64
 msgid "Import details / possible problems"
@@ -7334,7 +7387,6 @@ msgstr "Referenze POTA in ADIF"
 #: application/views/awards/pota/index.php:178
 #: application/views/awards/rac/index.php:60
 #: application/views/awards/sota/index.php:88
-#: application/views/awards/wab/index.php:112
 #: application/views/awards/wae/index.php:84
 #: application/views/awards/waja/index.php:67
 #: application/views/awards/wap/index.php:65
@@ -7359,6 +7411,7 @@ msgstr "Referenze POTA in ADIF"
 #: application/views/stationsetup/stationsetup.php:44
 #: application/views/timeline/index.php:242
 #: application/views/usermode/index.php:41
+#: application/views/awards/wab/index.php:112
 msgid "Status"
 msgstr "Stato"
 
@@ -8281,7 +8334,7 @@ msgstr "Tabella"
 #: application/views/awards/pota/index.php:132
 #: application/views/awards/rac/index.php:36
 #: application/views/awards/sota/index.php:42
-#: application/views/awards/wab/index.php:188
+#: application/views/awards/wab/index.php:168
 #: application/views/awards/waja/index.php:43
 #: application/views/awards/wap/index.php:41
 #: application/views/awards/wapc/index.php:44
@@ -8296,6 +8349,7 @@ msgstr "Tabella"
 #: application/views/logbookadvanced/index.php:899
 #: application/views/logbookadvanced/useroptions.php:7
 #: application/views/statistics/antennaanalytics.php:86
+#: application/views/awards/wab/index.php:188
 msgid "Map"
 msgstr "Mappa"
 
@@ -8362,7 +8416,7 @@ msgstr "Banda e modo"
 #: application/views/awards/pota/index.php:248
 #: application/views/awards/rac/index.php:142
 #: application/views/awards/sota/index.php:158
-#: application/views/awards/wab/index.php:179
+#: application/views/awards/wab/index.php:159
 #: application/views/awards/wae/index.php:198
 #: application/views/awards/waja/index.php:152
 #: application/views/awards/wap/index.php:146
@@ -8370,6 +8424,7 @@ msgstr "Banda e modo"
 #: application/views/awards/was/index.php:149
 #: application/views/awards/wpx/index.php:142
 #: application/views/awards/wwff/index.php:156
+#: application/views/awards/wab/index.php:179
 msgid "Apply"
 msgstr "Applica"
 
@@ -8727,13 +8782,13 @@ msgstr "A"
 #: application/views/awards/pota/index.php:182
 #: application/views/awards/rac/index.php:64
 #: application/views/awards/sota/index.php:92
-#: application/views/awards/wab/index.php:116
 #: application/views/awards/wae/index.php:88
 #: application/views/awards/waja/index.php:71
 #: application/views/awards/wap/index.php:69
 #: application/views/awards/wapc/index.php:72
 #: application/views/awards/was/index.php:72
 #: application/views/awards/wwff/index.php:88
+#: application/views/awards/wab/index.php:116
 msgid "Show worked"
 msgstr "Mostra collegati"
 
@@ -8746,13 +8801,13 @@ msgstr "Mostra collegati"
 #: application/views/awards/pota/index.php:186
 #: application/views/awards/rac/index.php:68
 #: application/views/awards/sota/index.php:96
-#: application/views/awards/wab/index.php:120
 #: application/views/awards/wae/index.php:92
 #: application/views/awards/waja/index.php:75
 #: application/views/awards/wap/index.php:73
 #: application/views/awards/wapc/index.php:76
 #: application/views/awards/was/index.php:76
 #: application/views/awards/wwff/index.php:92
+#: application/views/awards/wab/index.php:120
 msgid "Show confirmed"
 msgstr "Mostra confermati"
 
@@ -8762,12 +8817,12 @@ msgstr "Mostra confermati"
 #: application/views/awards/iota/index.php:75
 #: application/views/awards/itu/index.php:108
 #: application/views/awards/rac/index.php:72
-#: application/views/awards/wab/index.php:124
 #: application/views/awards/wae/index.php:96
 #: application/views/awards/waja/index.php:79
 #: application/views/awards/wap/index.php:77
 #: application/views/awards/wapc/index.php:80
 #: application/views/awards/was/index.php:80
+#: application/views/awards/wab/index.php:124
 msgid "Show not worked"
 msgstr "Mostra non collegati"
 
@@ -10223,6 +10278,7 @@ msgstr "Visualizza una mappa dei locatori WAB lavorati / confermati"
 msgid "WAB square"
 msgstr "Locatore WAB"
 
+#: application/views/awards/wab/index.php:171
 #: application/views/awards/wab/index.php:191
 msgid "List"
 msgstr "Elenco"
@@ -14244,11 +14300,11 @@ msgstr "Si è verificato un errore durante l'elaborazione della richiesta."
 
 #: application/views/countychecker/index.php:3
 msgid "Update counties"
-msgstr ""
+msgstr "Aggiorna le contee"
 
 #: application/views/countychecker/index.php:4
 msgid "No rows selected."
-msgstr ""
+msgstr "Nessuna riga selezionata."
 
 #: application/views/countychecker/index.php:5
 #, php-format
@@ -14256,6 +14312,8 @@ msgid ""
 "Write the geojson county into the log for %s QSO(s)? This overwrites the "
 "current state and county of those QSOs."
 msgstr ""
+"Scrivere la contea GeoJSON nel log per %s QSO? Questa operazione sovrascrive "
+"lo stato e la contea attuali di questi QSO."
 
 #: application/views/countychecker/index.php:6
 #: application/views/debug/index.php:745 application/views/debug/index.php:752
@@ -14271,16 +14329,16 @@ msgstr "Aggiorna"
 
 #: application/views/countychecker/index.php:7
 msgid "Update failed."
-msgstr ""
+msgstr "Aggiornamento non riuscito."
 
 #: application/views/countychecker/index.php:8
 #, php-format
 msgid "Updated the county of %s QSO(s)."
-msgstr ""
+msgstr "Aggiornata la contea di %s QSO."
 
 #: application/views/countychecker/index.php:9
 msgid "No county found for this gridsquare."
-msgstr ""
+msgstr "Nessuna contea trovata per questo locatore."
 
 #: application/views/countychecker/index.php:10
 msgid "Error loading map data."

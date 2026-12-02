@@ -11,8 +11,8 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-01 08:11+0000\n"
-"PO-Revision-Date: 2026-11-20 07:21+0000\n"
+"POT-Creation-Date: 2026-11-27 12:41+0000\n"
+"PO-Revision-Date: 2026-11-30 16:26+0000\n"
 "Last-Translator: \"Jorgen Dahl, NU1T\" <sm6srw@arrl.net>\n"
 "Language-Team: Swedish <https://translate.wavelog.org/projects/wavelog/main-"
 "translation/sv/>\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #: application/config/adif_propmodes.php:7
 msgctxt "Propagation Mode"
@@ -336,8 +336,9 @@ msgid "Zones"
 msgstr "Zoner"
 
 #: application/controllers/Activationplanner.php:33
-#: application/controllers/Awards.php:2780
+#: application/controllers/Awards.php:2779
 #: application/views/awards/itu/index.php:27
+#: application/controllers/Awards.php:2780
 msgid "ITU Zones"
 msgstr "ITU-zoner"
 
@@ -529,6 +530,13 @@ msgstr "Diplom"
 #: application/controllers/Awards.php:1805
 #: application/controllers/Awards.php:1956
 #: application/controllers/Awards.php:2007
+#: application/controllers/Awards.php:2587
+#: application/controllers/Awards.php:2779
+#: application/controllers/Awards.php:2909
+#: application/controllers/Awards.php:2983
+#: application/controllers/Awards.php:2996
+#: application/controllers/Awards.php:3071
+#: application/controllers/Awards.php:3213
 #: application/controllers/Awards.php:2588
 #: application/controllers/Awards.php:2780
 #: application/controllers/Awards.php:2910
@@ -868,60 +876,73 @@ msgstr "WAP"
 msgid "WAIP"
 msgstr "WAIP"
 
+#: application/controllers/Awards.php:2687
 #: application/controllers/Awards.php:2688
 msgid "England"
 msgstr "England"
 
+#: application/controllers/Awards.php:2688
 #: application/controllers/Awards.php:2689
 msgid "Isle of Man"
 msgstr "Isle of Man"
 
+#: application/controllers/Awards.php:2689
 #: application/controllers/Awards.php:2690
 msgid "Northern Ireland"
 msgstr "Nordirland"
 
+#: application/controllers/Awards.php:2690
 #: application/controllers/Awards.php:2691
 msgid "Jersey"
 msgstr "Jersey"
 
+#: application/controllers/Awards.php:2691
 #: application/controllers/Awards.php:2692
 msgid "Scotland"
 msgstr "Skottland"
 
+#: application/controllers/Awards.php:2692
 #: application/controllers/Awards.php:2693
 msgid "Guernsey"
 msgstr "Guernsey"
 
+#: application/controllers/Awards.php:2693
 #: application/controllers/Awards.php:2694
 msgid "Wales"
 msgstr "Wales"
 
-#: application/controllers/Awards.php:2910
+#: application/controllers/Awards.php:2909
 #: application/views/awards/wac/index.php:7
 #: application/views/interface_assets/header.php:218
+#: application/controllers/Awards.php:2910
 msgid "Worked All Continents (WAC)"
 msgstr "Worked All Continents (WAC)"
 
+#: application/controllers/Awards.php:2983
 #: application/controllers/Awards.php:2984
 msgid "WAE"
 msgstr "WAE"
 
-#: application/controllers/Awards.php:2997
+#: application/controllers/Awards.php:2996
 #: application/views/interface_assets/header.php:228
+#: application/controllers/Awards.php:2997
 msgid "73 on 73"
 msgstr "73 on 73"
 
-#: application/controllers/Awards.php:3072
+#: application/controllers/Awards.php:3071
 #: application/views/awards/wpx/wpx_details.php:19
+#: application/controllers/Awards.php:3072
 msgid "WPX"
 msgstr "WPX"
 
-#: application/controllers/Awards.php:3214
+#: application/controllers/Awards.php:3213
 #: application/views/awards/pl_polska/index.php:41
 #: application/views/interface_assets/header.php:295
+#: application/controllers/Awards.php:3214
 msgid "\"Polska\" Award"
 msgstr "\"Polska\" Diplom"
 
+#: application/controllers/Awards.php:3257
 #: application/controllers/Awards.php:3258
 msgid "Awards - AMSAT Rover"
 msgstr "Diplom - AMSAT Rover"
@@ -1134,7 +1155,7 @@ msgstr "Ingen användare har konfigurerat Clublog."
 #: application/views/awards/pl_polska/index.php:114
 #: application/views/awards/pota/index.php:214
 #: application/views/awards/sota/index.php:124
-#: application/views/awards/wab/index.php:172
+#: application/views/awards/wab/index.php:152
 #: application/views/awards/wac/index.php:47
 #: application/views/awards/wae/index.php:124
 #: application/views/awards/waja/index.php:107
@@ -1153,6 +1174,7 @@ msgstr "Ingen användare har konfigurerat Clublog."
 #: application/views/view_log/partial/log_ajax.php:162
 #: application/views/view_log/qso.php:520
 #: application/views/view_log/qso.php:525
+#: application/views/awards/wab/index.php:172
 msgid "Clublog"
 msgstr "Clublog"
 
@@ -1338,7 +1360,7 @@ msgstr "Räkna QSOs efter..."
 #: application/views/awards/ffma/index.php:38
 #: application/views/awards/gridmaster/index.php:53
 #: application/views/awards/vucc/band.php:17
-#: application/views/awards/wab/index.php:208
+#: application/views/awards/wab/index.php:188
 #: application/views/awards/wab/list.php:7
 #: application/views/calltester/comparison_result.php:66
 #: application/views/calltester/comparison_result.php:115
@@ -1391,6 +1413,7 @@ msgstr "Räkna QSOs efter..."
 #: application/views/view_log/qso.php:630
 #: application/views/visitor/index.php:28
 #: application/views/zonechecker/result.php:54
+#: application/views/awards/wab/index.php:208
 msgid "Gridsquare"
 msgstr "Lokatorruta"
 
@@ -1510,11 +1533,11 @@ msgstr "Stationsplats"
 #: application/controllers/Countychecker.php:73
 #: application/views/dbtools/index.php:156
 msgid "Gridsquare County checker"
-msgstr ""
+msgstr "Lokator Counties kontrollerare"
 
 #: application/controllers/Countychecker.php:500
 msgid "Invalid request"
-msgstr ""
+msgstr "Ogiltig begäran"
 
 #: application/controllers/Countychecker.php:577
 #: application/controllers/Wabtool.php:174
@@ -2241,7 +2264,7 @@ msgstr "Loggbok"
 #: application/views/awards/rac/index.php:84
 #: application/views/awards/sota/index.php:108
 #: application/views/awards/vucc/band.php:20
-#: application/views/awards/wab/index.php:140
+#: application/views/awards/wab/index.php:120
 #: application/views/awards/wae/index.php:108
 #: application/views/awards/waja/index.php:91
 #: application/views/awards/wap/index.php:89
@@ -2264,6 +2287,7 @@ msgstr "Loggbok"
 #: application/views/qso/edit_ajax.php:39 application/views/qso/index.php:117
 #: application/views/timeline/index.php:65 application/views/user/edit.php:766
 #: application/views/user/edit.php:1055 application/views/visitor/mini.php:187
+#: application/views/awards/wab/index.php:140
 msgid "QSL"
 msgstr "QSL"
 
@@ -2285,7 +2309,7 @@ msgstr "QSL"
 #: application/views/awards/rac/index.php:88
 #: application/views/awards/sota/index.php:112
 #: application/views/awards/vucc/band.php:21
-#: application/views/awards/wab/index.php:148
+#: application/views/awards/wab/index.php:128
 #: application/views/awards/wac/index.php:35
 #: application/views/awards/wae/index.php:112
 #: application/views/awards/waja/index.php:95
@@ -2321,6 +2345,7 @@ msgstr "QSL"
 #: application/views/view_log/qso.php:491
 #: application/views/visitor/index.php:275
 #: application/views/visitor/mini.php:186
+#: application/views/awards/wab/index.php:148
 msgid "LoTW"
 msgstr "LoTW"
 
@@ -2339,7 +2364,7 @@ msgstr "LoTW"
 #: application/views/awards/pota/index.php:206
 #: application/views/awards/rac/index.php:92
 #: application/views/awards/sota/index.php:116
-#: application/views/awards/wab/index.php:156
+#: application/views/awards/wab/index.php:136
 #: application/views/awards/wac/index.php:39
 #: application/views/awards/wae/index.php:116
 #: application/views/awards/waja/index.php:99
@@ -2365,6 +2390,7 @@ msgstr "LoTW"
 #: application/views/station_profile/edit.php:299
 #: application/views/timeline/index.php:73 application/views/user/edit.php:768
 #: application/views/user/edit.php:1073 application/views/user/edit.php:1147
+#: application/views/awards/wab/index.php:156
 msgid "eQSL"
 msgstr "eQSL"
 
@@ -6106,7 +6132,7 @@ msgstr "Bana"
 #: application/views/awards/pota/index.php:194
 #: application/views/awards/rac/index.php:80
 #: application/views/awards/sota/index.php:104
-#: application/views/awards/wab/index.php:132
+#: application/views/awards/wab/index.php:112
 #: application/views/awards/wae/index.php:104
 #: application/views/awards/waja/index.php:87
 #: application/views/awards/wap/index.php:85
@@ -6117,6 +6143,7 @@ msgstr "Bana"
 #: application/views/countqsoby/index.php:156
 #: application/views/gridmap/index.php:165
 #: application/views/timeline/index.php:61
+#: application/views/awards/wab/index.php:132
 msgid "Confirmation"
 msgstr "Bekräftelse"
 
@@ -6134,7 +6161,7 @@ msgstr "Bekräftelse"
 #: application/views/awards/pota/index.php:210
 #: application/views/awards/rac/index.php:96
 #: application/views/awards/sota/index.php:120
-#: application/views/awards/wab/index.php:164
+#: application/views/awards/wab/index.php:144
 #: application/views/awards/wac/index.php:43
 #: application/views/awards/wae/index.php:120
 #: application/views/awards/waja/index.php:103
@@ -6145,6 +6172,7 @@ msgstr "Bekräftelse"
 #: application/views/awards/wwff/index.php:116
 #: application/views/countqsoby/index.php:188
 #: application/views/gridmap/index.php:198 application/views/user/edit.php:1081
+#: application/views/awards/wab/index.php:164
 msgid "QRZ.com"
 msgstr "QRZ.com"
 
@@ -6162,11 +6190,12 @@ msgstr "Rensa markörer"
 #: application/views/activationplanner/index.php:123
 #: application/views/awards/ffma/index.php:34
 #: application/views/awards/gridmaster/index.php:49
-#: application/views/awards/wab/index.php:206
+#: application/views/awards/wab/index.php:186
 #: application/views/contesting/logger/components/map.php:76
 #: application/views/gridmap/index.php:224
 #: application/views/logbookadvanced/index.php:10
 #: application/views/map/qso_map.php:109
+#: application/views/awards/wab/index.php:206
 msgid "Latitude"
 msgstr "Latitud"
 
@@ -6174,11 +6203,12 @@ msgstr "Latitud"
 #: application/views/activationplanner/index.php:124
 #: application/views/awards/ffma/index.php:36
 #: application/views/awards/gridmaster/index.php:51
-#: application/views/awards/wab/index.php:207
+#: application/views/awards/wab/index.php:187
 #: application/views/contesting/logger/components/map.php:78
 #: application/views/gridmap/index.php:225
 #: application/views/logbookadvanced/index.php:11
 #: application/views/map/qso_map.php:110
+#: application/views/awards/wab/index.php:207
 msgid "Longitude"
 msgstr "Longitud"
 
@@ -6419,6 +6449,8 @@ msgid ""
 "Search WWFF / POTA / SOTA / IOTA / WAB by name or reference — Enter searches "
 "place names (OpenStreetMap)"
 msgstr ""
+"Sök WWFF / POTA / SOTA / IOTA / WAB efter namn eller referens — Enter söker "
+"efter ortnamn (OpenStreetMap)"
 
 #: application/views/activationplanner/index.php:97
 #: application/views/simplefle/index.php:162
@@ -6427,7 +6459,7 @@ msgstr "Referenser"
 
 #: application/views/activationplanner/index.php:104
 msgid "WAB squares"
-msgstr ""
+msgstr "WAB-rutor"
 
 #: application/views/activationplanner/index.php:111
 #: application/views/qso/index.php:758
@@ -7309,7 +7341,6 @@ msgstr "POTA REF i ADIF"
 #: application/views/awards/pota/index.php:178
 #: application/views/awards/rac/index.php:60
 #: application/views/awards/sota/index.php:88
-#: application/views/awards/wab/index.php:112
 #: application/views/awards/wae/index.php:84
 #: application/views/awards/waja/index.php:67
 #: application/views/awards/wap/index.php:65
@@ -7334,6 +7365,7 @@ msgstr "POTA REF i ADIF"
 #: application/views/stationsetup/stationsetup.php:44
 #: application/views/timeline/index.php:242
 #: application/views/usermode/index.php:41
+#: application/views/awards/wab/index.php:112
 msgid "Status"
 msgstr "Status"
 
@@ -8247,7 +8279,7 @@ msgstr "Tabell"
 #: application/views/awards/pota/index.php:132
 #: application/views/awards/rac/index.php:36
 #: application/views/awards/sota/index.php:42
-#: application/views/awards/wab/index.php:188
+#: application/views/awards/wab/index.php:168
 #: application/views/awards/waja/index.php:43
 #: application/views/awards/wap/index.php:41
 #: application/views/awards/wapc/index.php:44
@@ -8262,6 +8294,7 @@ msgstr "Tabell"
 #: application/views/logbookadvanced/index.php:899
 #: application/views/logbookadvanced/useroptions.php:7
 #: application/views/statistics/antennaanalytics.php:86
+#: application/views/awards/wab/index.php:188
 msgid "Map"
 msgstr "Karta"
 
@@ -8328,7 +8361,7 @@ msgstr "Band & Trafiksätt"
 #: application/views/awards/pota/index.php:248
 #: application/views/awards/rac/index.php:142
 #: application/views/awards/sota/index.php:158
-#: application/views/awards/wab/index.php:179
+#: application/views/awards/wab/index.php:159
 #: application/views/awards/wae/index.php:198
 #: application/views/awards/waja/index.php:152
 #: application/views/awards/wap/index.php:146
@@ -8336,6 +8369,7 @@ msgstr "Band & Trafiksätt"
 #: application/views/awards/was/index.php:149
 #: application/views/awards/wpx/index.php:142
 #: application/views/awards/wwff/index.php:156
+#: application/views/awards/wab/index.php:179
 msgid "Apply"
 msgstr "Tillämpa"
 
@@ -8691,13 +8725,13 @@ msgstr "Datum till"
 #: application/views/awards/pota/index.php:182
 #: application/views/awards/rac/index.php:64
 #: application/views/awards/sota/index.php:92
-#: application/views/awards/wab/index.php:116
 #: application/views/awards/wae/index.php:88
 #: application/views/awards/waja/index.php:71
 #: application/views/awards/wap/index.php:69
 #: application/views/awards/wapc/index.php:72
 #: application/views/awards/was/index.php:72
 #: application/views/awards/wwff/index.php:88
+#: application/views/awards/wab/index.php:116
 msgid "Show worked"
 msgstr "Visa kontaktade"
 
@@ -8710,13 +8744,13 @@ msgstr "Visa kontaktade"
 #: application/views/awards/pota/index.php:186
 #: application/views/awards/rac/index.php:68
 #: application/views/awards/sota/index.php:96
-#: application/views/awards/wab/index.php:120
 #: application/views/awards/wae/index.php:92
 #: application/views/awards/waja/index.php:75
 #: application/views/awards/wap/index.php:73
 #: application/views/awards/wapc/index.php:76
 #: application/views/awards/was/index.php:76
 #: application/views/awards/wwff/index.php:92
+#: application/views/awards/wab/index.php:120
 msgid "Show confirmed"
 msgstr "Visa bekräftade"
 
@@ -8726,12 +8760,12 @@ msgstr "Visa bekräftade"
 #: application/views/awards/iota/index.php:75
 #: application/views/awards/itu/index.php:108
 #: application/views/awards/rac/index.php:72
-#: application/views/awards/wab/index.php:124
 #: application/views/awards/wae/index.php:96
 #: application/views/awards/waja/index.php:79
 #: application/views/awards/wap/index.php:77
 #: application/views/awards/wapc/index.php:80
 #: application/views/awards/was/index.php:80
+#: application/views/awards/wab/index.php:124
 msgid "Show not worked"
 msgstr "Visa ej kontaktade"
 
@@ -10171,6 +10205,7 @@ msgstr "Visa en karta över aktiverade / bekräftade WAB-rutor"
 msgid "WAB square"
 msgstr "WAB-ruta"
 
+#: application/views/awards/wab/index.php:171
 #: application/views/awards/wab/index.php:191
 msgid "List"
 msgstr "Lista"
@@ -14149,11 +14184,11 @@ msgstr "Ett fel inträffade vid bearbetningen av begäran."
 
 #: application/views/countychecker/index.php:3
 msgid "Update counties"
-msgstr ""
+msgstr "Uppdatera counties"
 
 #: application/views/countychecker/index.php:4
 msgid "No rows selected."
-msgstr ""
+msgstr "Inga rader har valts."
 
 #: application/views/countychecker/index.php:5
 #, php-format
@@ -14161,6 +14196,8 @@ msgid ""
 "Write the geojson county into the log for %s QSO(s)? This overwrites the "
 "current state and county of those QSOs."
 msgstr ""
+"Skriva in geojson-county i loggen för %s QSO(s)? Detta skriver över aktuell "
+"delstat och aktuell county för dessa QSOs."
 
 #: application/views/countychecker/index.php:6
 #: application/views/debug/index.php:745 application/views/debug/index.php:752
@@ -14176,24 +14213,24 @@ msgstr "Uppdatera"
 
 #: application/views/countychecker/index.php:7
 msgid "Update failed."
-msgstr ""
+msgstr "Uppdateringen misslyckades."
 
 #: application/views/countychecker/index.php:8
 #, php-format
 msgid "Updated the county of %s QSO(s)."
-msgstr ""
+msgstr "Countyt för %s QSO(s) har uppdaterats."
 
 #: application/views/countychecker/index.php:9
 msgid "No county found for this gridsquare."
-msgstr ""
+msgstr "Inget county hittades för denna lokatorruta."
 
 #: application/views/countychecker/index.php:10
 msgid "Error loading map data."
-msgstr ""
+msgstr "Fel vid inläsning av kartdata."
 
 #: application/views/countychecker/index.php:12
 msgid "GeoJSON"
-msgstr ""
+msgstr "GeoJSON"
 
 #: application/views/countychecker/index.php:13
 #: application/views/interface_assets/header.php:424
@@ -14202,16 +14239,16 @@ msgstr "Logg"
 
 #: application/views/countychecker/index.php:14
 msgid "Possible"
-msgstr ""
+msgstr "Möjlig"
 
 #: application/views/countychecker/index.php:23
 #: application/views/dbtools/index.php:157
 msgid "Gridsquare County identification"
-msgstr ""
+msgstr "Identifiering av county utifrån lokatorruta"
 
 #: application/views/countychecker/index.php:37
 msgid "Start County Check"
-msgstr ""
+msgstr "Starta county-kontroll"
 
 #: application/views/countychecker/result.php:15
 #, php-format
@@ -14219,38 +14256,40 @@ msgid ""
 "Only the first %s QSOs with a county issue are shown. Update them and run "
 "the check again for the next ones."
 msgstr ""
+"Endast de första %s QSOs med ett countyproblem visas. Uppdatera dem och kör "
+"kontrollen igen för att se ytterligare."
 
 #: application/views/countychecker/result.php:18
 msgid "Select QSOs missing a county"
-msgstr ""
+msgstr "Välj QSOs som saknar ett county"
 
 #: application/views/countychecker/result.php:19
 msgid "Select QSOs with wrong county"
-msgstr ""
+msgstr "Välj QSOs med fel county"
 
 #: application/views/countychecker/result.php:20
 msgid "Select unconfirmed only"
-msgstr ""
+msgstr "Välj endast obekräftade"
 
 #: application/views/countychecker/result.php:21
 msgid "Update selected QSOs"
-msgstr ""
+msgstr "Uppdatera valda QSOs"
 
 #: application/views/countychecker/result.php:22
 msgid "Writes the geojson county into the log."
-msgstr ""
+msgstr "Skriver in geojson-county i loggen."
 
 #: application/views/countychecker/result.php:37
 msgid "County (log)"
-msgstr ""
+msgstr "County (logg)"
 
 #: application/views/countychecker/result.php:38
 msgid "County (geojson)"
-msgstr ""
+msgstr "County (geojson)"
 
 #: application/views/countychecker/result.php:59
 msgid "Last upload"
-msgstr ""
+msgstr "Senaste uppladdning"
 
 #: application/views/countychecker/result.php:72
 #: application/views/zonechecker/result.php:85
@@ -14299,6 +14338,7 @@ msgstr "Mottagen"
 #: application/views/countychecker/result.php:106
 msgid "No county issues found. All QSOs have correct county information."
 msgstr ""
+"Inga problem med countys hittades. Alla QSOs har korrekt countyinformation."
 
 #: application/views/cron/edit.php:11
 msgid "Identifier"
@@ -15927,7 +15967,7 @@ msgstr "Round-Trip Test (skriv - läs - radera)"
 
 #: application/views/debug/index.php:567
 msgid "Working"
-msgstr "Arbetar"
+msgstr "Fungerar"
 
 #: application/views/debug/index.php:580
 msgid "Cache is working properly. Everything okay!"

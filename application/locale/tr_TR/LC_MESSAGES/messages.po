@@ -14,9 +14,9 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-01 08:11+0000\n"
-"PO-Revision-Date: 2026-11-25 08:43+0000\n"
-"Last-Translator: ta4a1 <ta4a@yahoo.com>\n"
+"POT-Creation-Date: 2026-11-27 12:41+0000\n"
+"PO-Revision-Date: 2026-11-30 16:26+0000\n"
+"Last-Translator: metint <metin@tekkalmaz.net>\n"
 "Language-Team: Turkish <https://translate.wavelog.org/projects/wavelog/main-"
 "translation/tr/>\n"
 "Language: tr_TR\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #: application/config/adif_propmodes.php:7
 msgctxt "Propagation Mode"
@@ -339,8 +339,9 @@ msgid "Zones"
 msgstr "Bölgeler"
 
 #: application/controllers/Activationplanner.php:33
-#: application/controllers/Awards.php:2780
+#: application/controllers/Awards.php:2779
 #: application/views/awards/itu/index.php:27
+#: application/controllers/Awards.php:2780
 msgid "ITU Zones"
 msgstr "ITU Bölgeleri"
 
@@ -532,6 +533,13 @@ msgstr "Ödüller"
 #: application/controllers/Awards.php:1805
 #: application/controllers/Awards.php:1956
 #: application/controllers/Awards.php:2007
+#: application/controllers/Awards.php:2587
+#: application/controllers/Awards.php:2779
+#: application/controllers/Awards.php:2909
+#: application/controllers/Awards.php:2983
+#: application/controllers/Awards.php:2996
+#: application/controllers/Awards.php:3071
+#: application/controllers/Awards.php:3213
 #: application/controllers/Awards.php:2588
 #: application/controllers/Awards.php:2780
 #: application/controllers/Awards.php:2910
@@ -871,60 +879,73 @@ msgstr "WAP"
 msgid "WAIP"
 msgstr "WAIP"
 
+#: application/controllers/Awards.php:2687
 #: application/controllers/Awards.php:2688
 msgid "England"
 msgstr "İngiltere"
 
+#: application/controllers/Awards.php:2688
 #: application/controllers/Awards.php:2689
 msgid "Isle of Man"
 msgstr "Man Adası"
 
+#: application/controllers/Awards.php:2689
 #: application/controllers/Awards.php:2690
 msgid "Northern Ireland"
 msgstr "Kuzey İrlanda"
 
+#: application/controllers/Awards.php:2690
 #: application/controllers/Awards.php:2691
 msgid "Jersey"
 msgstr "Jersey"
 
+#: application/controllers/Awards.php:2691
 #: application/controllers/Awards.php:2692
 msgid "Scotland"
 msgstr "İskoçya"
 
+#: application/controllers/Awards.php:2692
 #: application/controllers/Awards.php:2693
 msgid "Guernsey"
 msgstr "Guernsey"
 
+#: application/controllers/Awards.php:2693
 #: application/controllers/Awards.php:2694
 msgid "Wales"
 msgstr "Galler"
 
-#: application/controllers/Awards.php:2910
+#: application/controllers/Awards.php:2909
 #: application/views/awards/wac/index.php:7
 #: application/views/interface_assets/header.php:218
+#: application/controllers/Awards.php:2910
 msgid "Worked All Continents (WAC)"
 msgstr "Tüm Kıtalarda Çalışıldı (WAC)"
 
+#: application/controllers/Awards.php:2983
 #: application/controllers/Awards.php:2984
 msgid "WAE"
 msgstr "WAE"
 
-#: application/controllers/Awards.php:2997
+#: application/controllers/Awards.php:2996
 #: application/views/interface_assets/header.php:228
+#: application/controllers/Awards.php:2997
 msgid "73 on 73"
 msgstr "73 on 73"
 
-#: application/controllers/Awards.php:3072
+#: application/controllers/Awards.php:3071
 #: application/views/awards/wpx/wpx_details.php:19
+#: application/controllers/Awards.php:3072
 msgid "WPX"
 msgstr "WPX"
 
-#: application/controllers/Awards.php:3214
+#: application/controllers/Awards.php:3213
 #: application/views/awards/pl_polska/index.php:41
 #: application/views/interface_assets/header.php:295
+#: application/controllers/Awards.php:3214
 msgid "\"Polska\" Award"
 msgstr "\"Polska\" Ödülü"
 
+#: application/controllers/Awards.php:3257
 #: application/controllers/Awards.php:3258
 msgid "Awards - AMSAT Rover"
 msgstr "Ödüller - AMSAT Rover"
@@ -1139,7 +1160,7 @@ msgstr "Clublog'u hiçbir kullanıcı yapılandırmadı."
 #: application/views/awards/pl_polska/index.php:114
 #: application/views/awards/pota/index.php:214
 #: application/views/awards/sota/index.php:124
-#: application/views/awards/wab/index.php:172
+#: application/views/awards/wab/index.php:152
 #: application/views/awards/wac/index.php:47
 #: application/views/awards/wae/index.php:124
 #: application/views/awards/waja/index.php:107
@@ -1158,6 +1179,7 @@ msgstr "Clublog'u hiçbir kullanıcı yapılandırmadı."
 #: application/views/view_log/partial/log_ajax.php:162
 #: application/views/view_log/qso.php:520
 #: application/views/view_log/qso.php:525
+#: application/views/awards/wab/index.php:172
 msgid "Clublog"
 msgstr "Clublog"
 
@@ -1342,7 +1364,7 @@ msgstr "QSO'ları şuna göre say..."
 #: application/views/awards/ffma/index.php:38
 #: application/views/awards/gridmaster/index.php:53
 #: application/views/awards/vucc/band.php:17
-#: application/views/awards/wab/index.php:208
+#: application/views/awards/wab/index.php:188
 #: application/views/awards/wab/list.php:7
 #: application/views/calltester/comparison_result.php:66
 #: application/views/calltester/comparison_result.php:115
@@ -1395,6 +1417,7 @@ msgstr "QSO'ları şuna göre say..."
 #: application/views/view_log/qso.php:630
 #: application/views/visitor/index.php:28
 #: application/views/zonechecker/result.php:54
+#: application/views/awards/wab/index.php:208
 msgid "Gridsquare"
 msgstr "Grid Karesi"
 
@@ -1514,11 +1537,11 @@ msgstr "İstasyon Konumu"
 #: application/controllers/Countychecker.php:73
 #: application/views/dbtools/index.php:156
 msgid "Gridsquare County checker"
-msgstr ""
+msgstr "Grid Karesi İdari Bölge kontrolcüsü"
 
 #: application/controllers/Countychecker.php:500
 msgid "Invalid request"
-msgstr ""
+msgstr "Geçersiz istek"
 
 #: application/controllers/Countychecker.php:577
 #: application/controllers/Wabtool.php:174
@@ -2246,7 +2269,7 @@ msgstr "Kayıt defteri"
 #: application/views/awards/rac/index.php:84
 #: application/views/awards/sota/index.php:108
 #: application/views/awards/vucc/band.php:20
-#: application/views/awards/wab/index.php:140
+#: application/views/awards/wab/index.php:120
 #: application/views/awards/wae/index.php:108
 #: application/views/awards/waja/index.php:91
 #: application/views/awards/wap/index.php:89
@@ -2269,6 +2292,7 @@ msgstr "Kayıt defteri"
 #: application/views/qso/edit_ajax.php:39 application/views/qso/index.php:117
 #: application/views/timeline/index.php:65 application/views/user/edit.php:766
 #: application/views/user/edit.php:1055 application/views/visitor/mini.php:187
+#: application/views/awards/wab/index.php:140
 msgid "QSL"
 msgstr "QSL"
 
@@ -2290,7 +2314,7 @@ msgstr "QSL"
 #: application/views/awards/rac/index.php:88
 #: application/views/awards/sota/index.php:112
 #: application/views/awards/vucc/band.php:21
-#: application/views/awards/wab/index.php:148
+#: application/views/awards/wab/index.php:128
 #: application/views/awards/wac/index.php:35
 #: application/views/awards/wae/index.php:112
 #: application/views/awards/waja/index.php:95
@@ -2326,6 +2350,7 @@ msgstr "QSL"
 #: application/views/view_log/qso.php:491
 #: application/views/visitor/index.php:275
 #: application/views/visitor/mini.php:186
+#: application/views/awards/wab/index.php:148
 msgid "LoTW"
 msgstr "LoTW"
 
@@ -2344,7 +2369,7 @@ msgstr "LoTW"
 #: application/views/awards/pota/index.php:206
 #: application/views/awards/rac/index.php:92
 #: application/views/awards/sota/index.php:116
-#: application/views/awards/wab/index.php:156
+#: application/views/awards/wab/index.php:136
 #: application/views/awards/wac/index.php:39
 #: application/views/awards/wae/index.php:116
 #: application/views/awards/waja/index.php:99
@@ -2370,6 +2395,7 @@ msgstr "LoTW"
 #: application/views/station_profile/edit.php:299
 #: application/views/timeline/index.php:73 application/views/user/edit.php:768
 #: application/views/user/edit.php:1073 application/views/user/edit.php:1147
+#: application/views/awards/wab/index.php:156
 msgid "eQSL"
 msgstr "eQSL"
 
@@ -5110,6 +5136,7 @@ msgstr "Log ve istasyon yükleme"
 #: application/models/Api_v2_model.php:113
 msgid "Upload QSOs and manage station locations and logbooks."
 msgstr ""
+"QSO'ları yükleyin ve istasyon konumlarını ve kayıt defterlerini yönetin."
 
 #: application/models/Api_v2_model.php:119
 msgid "Read-only"
@@ -5375,7 +5402,7 @@ msgstr "Geçersiz sat_mode"
 
 #: application/models/Logbook_model.php:301
 msgid "Invalid locator"
-msgstr ""
+msgstr "Geçersiz konum"
 
 #: application/models/Logbook_model.php:437
 msgid "Station not accessible"
@@ -5447,6 +5474,8 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid PROP_MODE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"%s tarihli QSO: Geçersiz bir PROP_MODE içeren QSO'yu içe aktarmaya "
+"çalıştınız. Bu QSO içe aktarılmadı. Geçersiz girdi: '%s'."
 
 #: application/models/Logbook_model.php:5423
 #, php-format
@@ -5454,6 +5483,8 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid SAT_MODE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"%s tarihli QSO: Geçersiz bir SAT_MODE içeren QSO'yu içe aktarmaya "
+"çalıştınız. Bu QSO içe aktarılmadı. Geçersiz girdi: '%s'."
 
 #: application/models/Logbook_model.php:5429
 #, php-format
@@ -5461,6 +5492,8 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_GRIDSQUARE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"%s tarihli QSO: Geçersiz bir MY_GRIDSQUARE içeren QSO'yu içe aktarmaya "
+"çalıştınız. Bu QSO içe aktarılmadı. Geçersiz girdi: '%s'."
 
 #: application/models/Logbook_model.php:5435
 #, php-format
@@ -5468,6 +5501,8 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_VUCC_GRIDS. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"%s tarihli QSO: Geçersiz bir MY_VUCC_GRIDS içeren QSO'yu içe aktarmaya "
+"çalıştınız. Bu QSO içe aktarılmadı. Geçersiz girdi: '%s'."
 
 #: application/models/Logbook_model.php:5505
 #, php-format
@@ -6105,7 +6140,7 @@ msgstr "Yörünge"
 #: application/views/awards/pota/index.php:194
 #: application/views/awards/rac/index.php:80
 #: application/views/awards/sota/index.php:104
-#: application/views/awards/wab/index.php:132
+#: application/views/awards/wab/index.php:112
 #: application/views/awards/wae/index.php:104
 #: application/views/awards/waja/index.php:87
 #: application/views/awards/wap/index.php:85
@@ -6116,6 +6151,7 @@ msgstr "Yörünge"
 #: application/views/countqsoby/index.php:156
 #: application/views/gridmap/index.php:165
 #: application/views/timeline/index.php:61
+#: application/views/awards/wab/index.php:132
 msgid "Confirmation"
 msgstr "Onay"
 
@@ -6133,7 +6169,7 @@ msgstr "Onay"
 #: application/views/awards/pota/index.php:210
 #: application/views/awards/rac/index.php:96
 #: application/views/awards/sota/index.php:120
-#: application/views/awards/wab/index.php:164
+#: application/views/awards/wab/index.php:144
 #: application/views/awards/wac/index.php:43
 #: application/views/awards/wae/index.php:120
 #: application/views/awards/waja/index.php:103
@@ -6144,6 +6180,7 @@ msgstr "Onay"
 #: application/views/awards/wwff/index.php:116
 #: application/views/countqsoby/index.php:188
 #: application/views/gridmap/index.php:198 application/views/user/edit.php:1081
+#: application/views/awards/wab/index.php:164
 msgid "QRZ.com"
 msgstr "QRZ.com"
 
@@ -6161,11 +6198,12 @@ msgstr "İşaretleri Temizle"
 #: application/views/activationplanner/index.php:123
 #: application/views/awards/ffma/index.php:34
 #: application/views/awards/gridmaster/index.php:49
-#: application/views/awards/wab/index.php:206
+#: application/views/awards/wab/index.php:186
 #: application/views/contesting/logger/components/map.php:76
 #: application/views/gridmap/index.php:224
 #: application/views/logbookadvanced/index.php:10
 #: application/views/map/qso_map.php:109
+#: application/views/awards/wab/index.php:206
 msgid "Latitude"
 msgstr "Enlem"
 
@@ -6173,11 +6211,12 @@ msgstr "Enlem"
 #: application/views/activationplanner/index.php:124
 #: application/views/awards/ffma/index.php:36
 #: application/views/awards/gridmaster/index.php:51
-#: application/views/awards/wab/index.php:207
+#: application/views/awards/wab/index.php:187
 #: application/views/contesting/logger/components/map.php:78
 #: application/views/gridmap/index.php:225
 #: application/views/logbookadvanced/index.php:11
 #: application/views/map/qso_map.php:110
+#: application/views/awards/wab/index.php:207
 msgid "Longitude"
 msgstr "Boylam"
 
@@ -6191,7 +6230,7 @@ msgstr ""
 #: application/views/activationplanner/index.php:23
 #, php-format
 msgid "In log of %s (SAT)"
-msgstr ""
+msgstr "%s kaydında (SAT)"
 
 #: application/views/activationplanner/index.php:26
 #: application/views/satellite/pass.php:21
@@ -6419,6 +6458,8 @@ msgid ""
 "Search WWFF / POTA / SOTA / IOTA / WAB by name or reference — Enter searches "
 "place names (OpenStreetMap)"
 msgstr ""
+"Ad veya referansa göre WWFF / POTA / SOTA / IOTA / WAB ara — Enter, yer "
+"adlarında arama yapar (OpenStreetMap)"
 
 #: application/views/activationplanner/index.php:97
 #: application/views/simplefle/index.php:162
@@ -6427,7 +6468,7 @@ msgstr "Referanslar"
 
 #: application/views/activationplanner/index.php:104
 msgid "WAB squares"
-msgstr ""
+msgstr "WAB kareleri"
 
 #: application/views/activationplanner/index.php:111
 #: application/views/qso/index.php:758
@@ -7083,6 +7124,9 @@ msgid ""
 "ADIF format. It will only import references for existing QSOs. It will not "
 "import QSO data itself."
 msgstr ""
+"Bu işlev, POTA avcı günlüğündeki POTA referanslarını ADIF biçiminde içe "
+"aktarmak için kullanılabilir. Yalnızca mevcut QSO'lar için referansları içe "
+"aktarır. QSO verilerinin kendisini içe aktarmaz."
 
 #: application/views/adif/import.php:408
 #, php-format
@@ -7230,7 +7274,7 @@ msgstr "Aşağıda yarışma kimlikleri için bulunan QSO sayısını görebilir
 
 #: application/views/adif/import_success.php:57
 msgid "Real-time logging recommended"
-msgstr ""
+msgstr "Gerçek zamanlı kayıt önerilir"
 
 #: application/views/adif/import_success.php:58
 #, php-format
@@ -7240,6 +7284,10 @@ msgid ""
 "instead of uploading your whole log over and over again. Tools: WSJT-X "
 "Improved, Waveloggate and others. See %s."
 msgstr ""
+"%s adet QSO içe aktarıldı, çoğu dijital moddaydı ve birçoğu yineleniyordu. "
+"FT8/FT4 gibi dijital modlar için tüm günlüğünü tekrar tekrar yüklemek yerine "
+"gerçek zamanlı bir API bağlantısı kullanmayı düşün. Araçlar: WSJT-X "
+"Improved, Waveloggate ve diğerleri. Bkz. %s."
 
 #: application/views/adif/import_success.php:64
 msgid "Import details / possible problems"
@@ -7308,7 +7356,6 @@ msgstr "ADIF dosyanızdaki POTA Referansı"
 #: application/views/awards/pota/index.php:178
 #: application/views/awards/rac/index.php:60
 #: application/views/awards/sota/index.php:88
-#: application/views/awards/wab/index.php:112
 #: application/views/awards/wae/index.php:84
 #: application/views/awards/waja/index.php:67
 #: application/views/awards/wap/index.php:65
@@ -7333,6 +7380,7 @@ msgstr "ADIF dosyanızdaki POTA Referansı"
 #: application/views/stationsetup/stationsetup.php:44
 #: application/views/timeline/index.php:242
 #: application/views/usermode/index.php:41
+#: application/views/awards/wab/index.php:112
 msgid "Status"
 msgstr "Durum"
 
@@ -8254,7 +8302,7 @@ msgstr "Tablo"
 #: application/views/awards/pota/index.php:132
 #: application/views/awards/rac/index.php:36
 #: application/views/awards/sota/index.php:42
-#: application/views/awards/wab/index.php:188
+#: application/views/awards/wab/index.php:168
 #: application/views/awards/waja/index.php:43
 #: application/views/awards/wap/index.php:41
 #: application/views/awards/wapc/index.php:44
@@ -8269,6 +8317,7 @@ msgstr "Tablo"
 #: application/views/logbookadvanced/index.php:899
 #: application/views/logbookadvanced/useroptions.php:7
 #: application/views/statistics/antennaanalytics.php:86
+#: application/views/awards/wab/index.php:188
 msgid "Map"
 msgstr "Harita"
 
@@ -8335,7 +8384,7 @@ msgstr "Bant & Mod"
 #: application/views/awards/pota/index.php:248
 #: application/views/awards/rac/index.php:142
 #: application/views/awards/sota/index.php:158
-#: application/views/awards/wab/index.php:179
+#: application/views/awards/wab/index.php:159
 #: application/views/awards/wae/index.php:198
 #: application/views/awards/waja/index.php:152
 #: application/views/awards/wap/index.php:146
@@ -8343,6 +8392,7 @@ msgstr "Bant & Mod"
 #: application/views/awards/was/index.php:149
 #: application/views/awards/wpx/index.php:142
 #: application/views/awards/wwff/index.php:156
+#: application/views/awards/wab/index.php:179
 msgid "Apply"
 msgstr "Uygula"
 
@@ -8699,13 +8749,13 @@ msgstr "Bitiş Tarihi"
 #: application/views/awards/pota/index.php:182
 #: application/views/awards/rac/index.php:64
 #: application/views/awards/sota/index.php:92
-#: application/views/awards/wab/index.php:116
 #: application/views/awards/wae/index.php:88
 #: application/views/awards/waja/index.php:71
 #: application/views/awards/wap/index.php:69
 #: application/views/awards/wapc/index.php:72
 #: application/views/awards/was/index.php:72
 #: application/views/awards/wwff/index.php:88
+#: application/views/awards/wab/index.php:116
 msgid "Show worked"
 msgstr "Çalışılanları göster"
 
@@ -8718,13 +8768,13 @@ msgstr "Çalışılanları göster"
 #: application/views/awards/pota/index.php:186
 #: application/views/awards/rac/index.php:68
 #: application/views/awards/sota/index.php:96
-#: application/views/awards/wab/index.php:120
 #: application/views/awards/wae/index.php:92
 #: application/views/awards/waja/index.php:75
 #: application/views/awards/wap/index.php:73
 #: application/views/awards/wapc/index.php:76
 #: application/views/awards/was/index.php:76
 #: application/views/awards/wwff/index.php:92
+#: application/views/awards/wab/index.php:120
 msgid "Show confirmed"
 msgstr "Onaylananları göster"
 
@@ -8734,12 +8784,12 @@ msgstr "Onaylananları göster"
 #: application/views/awards/iota/index.php:75
 #: application/views/awards/itu/index.php:108
 #: application/views/awards/rac/index.php:72
-#: application/views/awards/wab/index.php:124
 #: application/views/awards/wae/index.php:96
 #: application/views/awards/waja/index.php:79
 #: application/views/awards/wap/index.php:77
 #: application/views/awards/wapc/index.php:80
 #: application/views/awards/was/index.php:80
+#: application/views/awards/wab/index.php:124
 msgid "Show not worked"
 msgstr "Çalışılmamışları Göster"
 
@@ -10185,6 +10235,7 @@ msgstr "Çalışılan / onaylanan WAB karelerinin haritasını görüntüle"
 msgid "WAB square"
 msgstr "WAB Karesi"
 
+#: application/views/awards/wab/index.php:171
 #: application/views/awards/wab/index.php:191
 msgid "List"
 msgstr "Liste"
@@ -14166,15 +14217,15 @@ msgstr "QSO'ları Şuna Göre Say"
 
 #: application/views/countychecker/index.php:2
 msgid "An error occurred while processing the request."
-msgstr ""
+msgstr "İstek işlenirken bir hata oluştu."
 
 #: application/views/countychecker/index.php:3
 msgid "Update counties"
-msgstr ""
+msgstr "İdari bölgeleri güncelle"
 
 #: application/views/countychecker/index.php:4
 msgid "No rows selected."
-msgstr ""
+msgstr "Hiçbir satır seçilmedi."
 
 #: application/views/countychecker/index.php:5
 #, php-format
@@ -14182,6 +14233,8 @@ msgid ""
 "Write the geojson county into the log for %s QSO(s)? This overwrites the "
 "current state and county of those QSOs."
 msgstr ""
+"GeoJSON idari bölgesi %s QSO için günlüğe yazılsın mı? Bu, söz konusu "
+"QSO'ların mevcut eyalet ve idari bölge bilgilerini geçersiz kılar."
 
 #: application/views/countychecker/index.php:6
 #: application/views/debug/index.php:745 application/views/debug/index.php:752
@@ -14197,24 +14250,24 @@ msgstr "Güncelle"
 
 #: application/views/countychecker/index.php:7
 msgid "Update failed."
-msgstr ""
+msgstr "Güncelleme başarısız oldu."
 
 #: application/views/countychecker/index.php:8
 #, php-format
 msgid "Updated the county of %s QSO(s)."
-msgstr ""
+msgstr "%s QSO'ya ait idari bölge güncellendi."
 
 #: application/views/countychecker/index.php:9
 msgid "No county found for this gridsquare."
-msgstr ""
+msgstr "Bu grid karesi için idari bölge bulunamadı."
 
 #: application/views/countychecker/index.php:10
 msgid "Error loading map data."
-msgstr ""
+msgstr "Harita verileri yüklenirken hata oluştu."
 
 #: application/views/countychecker/index.php:12
 msgid "GeoJSON"
-msgstr ""
+msgstr "GeoJSON"
 
 #: application/views/countychecker/index.php:13
 #: application/views/interface_assets/header.php:424
@@ -14223,16 +14276,16 @@ msgstr "Kayıt"
 
 #: application/views/countychecker/index.php:14
 msgid "Possible"
-msgstr ""
+msgstr "Olası"
 
 #: application/views/countychecker/index.php:23
 #: application/views/dbtools/index.php:157
 msgid "Gridsquare County identification"
-msgstr ""
+msgstr "Grid Karesi İdari Bölge tespiti"
 
 #: application/views/countychecker/index.php:37
 msgid "Start County Check"
-msgstr ""
+msgstr "İdari Bölge Kontrolünü Başlat"
 
 #: application/views/countychecker/result.php:15
 #, php-format
@@ -14240,38 +14293,40 @@ msgid ""
 "Only the first %s QSOs with a county issue are shown. Update them and run "
 "the check again for the next ones."
 msgstr ""
+"İdari bölge sorunu bulunan yalnızca ilk %s QSO gösteriliyor. Bunları "
+"güncelleyin ve sonraki kayıtlar için kontrolü tekrar çalıştırın."
 
 #: application/views/countychecker/result.php:18
 msgid "Select QSOs missing a county"
-msgstr ""
+msgstr "İdari bölge bilgisi eksik olan QSO'ları seç"
 
 #: application/views/countychecker/result.php:19
 msgid "Select QSOs with wrong county"
-msgstr ""
+msgstr "İdari bölge bilgisi yanlış olan QSO'ları seç"
 
 #: application/views/countychecker/result.php:20
 msgid "Select unconfirmed only"
-msgstr ""
+msgstr "Yalnızca onaylanmamışları seç"
 
 #: application/views/countychecker/result.php:21
 msgid "Update selected QSOs"
-msgstr ""
+msgstr "Seçili QSO'ları güncelle"
 
 #: application/views/countychecker/result.php:22
 msgid "Writes the geojson county into the log."
-msgstr ""
+msgstr "GeoJSON idari bölgesini günlüğe yazar."
 
 #: application/views/countychecker/result.php:37
 msgid "County (log)"
-msgstr ""
+msgstr "İdari bölge (günlük)"
 
 #: application/views/countychecker/result.php:38
 msgid "County (geojson)"
-msgstr ""
+msgstr "İdari bölge (GeoJSON)"
 
 #: application/views/countychecker/result.php:59
 msgid "Last upload"
-msgstr ""
+msgstr "Son yükleme"
 
 #: application/views/countychecker/result.php:72
 #: application/views/zonechecker/result.php:85
@@ -14320,6 +14375,8 @@ msgstr "Alınan"
 #: application/views/countychecker/result.php:106
 msgid "No county issues found. All QSOs have correct county information."
 msgstr ""
+"İdari bölgeyle ilgili herhangi bir sorun bulunamadı. Tüm QSO'lar doğru idari "
+"bölge bilgisine sahip."
 
 #: application/views/cron/edit.php:11
 msgid "Identifier"
@@ -16055,7 +16112,7 @@ msgstr "POTA park sınırları (GeoJSON)"
 
 #: application/views/debug/index.php:773
 msgid "WWFF reference boundaries"
-msgstr ""
+msgstr "WWFF referans sınırları"
 
 #: application/views/debug/index.php:779
 msgid "SCP file download"
@@ -16695,7 +16752,7 @@ msgstr "eQSL’den doğrudan içe aktar"
 
 #: application/views/eqsl/import.php:78
 msgid "Please chose a valid Station Location"
-msgstr ""
+msgstr "Lütfen geçerli bir istasyon konumu seçin"
 
 #: application/views/eqsl/tools.php:27
 msgid ""
@@ -16793,7 +16850,7 @@ msgstr "LoTW Kullanıcısı. Son yüklemeden bu yana geçen gün: "
 
 #: application/views/hamsat/index.php:22
 msgid "Most wanted grid score according to gridmaster.fr"
-msgstr ""
+msgstr "gridmaster.fr'ye göre en çok aranan grid skoru"
 
 #: application/views/hamsat/index.php:33
 #, php-format
@@ -17565,7 +17622,7 @@ msgstr "İstatistikler"
 
 #: application/views/interface_assets/header.php:176
 msgid "Most Wanted Grids"
-msgstr ""
+msgstr "En Çok Aranan Grid'ler"
 
 #: application/views/interface_assets/header.php:192
 msgid "Callsign Statistics"
@@ -20535,16 +20592,16 @@ msgstr "Kara içermeyen kareleri hariç tut"
 #: application/views/mostwantedgrids/details.php:7
 #, php-format
 msgid "Last %s Activations of %s"
-msgstr ""
+msgstr "%s için son %s aktivasyon"
 
 #: application/views/mostwantedgrids/details.php:9
 #, php-format
 msgid "Grid is contained in %s%% of all logs on %s"
-msgstr ""
+msgstr "Grid %s%% oranında %s üzerindeki kayıtlarda yer almaktadır"
 
 #: application/views/mostwantedgrids/index.php:61
 msgid "View a map of most wanted gridsquares on satellite"
-msgstr ""
+msgstr "Uydu üzerinde en çok aranan grid karelerinin haritasını görüntüle"
 
 #: application/views/mostwantedgrids/index.php:77
 #, php-format
@@ -20553,6 +20610,10 @@ msgid ""
 "logs there to help making this data more convenient. If you have an account "
 "already you can find your own satellite %smap%s or %slist%s here."
 msgstr ""
+"Görüntülenen veriler %s tarafından sağlanmaktadır. Bu verileri daha "
+"kullanışlı hale getirmeye yardımcı olmak için SAT günlüklerinizi oraya "
+"yüklemeyi düşünün. Zaten bir hesabınız varsa, kendi uydu %sharitanızı%s veya "
+"%slistenizi%s burada bulabilirsiniz."
 
 #: application/views/mostwantedgrids/index.php:79
 #, php-format
@@ -20560,26 +20621,28 @@ msgid ""
 "There are %s grids in the database. The most active grid is contained in "
 "%s%% of the logs."
 msgstr ""
+"Veritabanında %s grid bulunmaktadır. En aktif grid, kayıtların %s%% "
+"kadarında bulunur."
 
 #: application/views/mostwantedgrids/index.php:83
 msgid "Filter: percentage of logs containing the grid"
-msgstr ""
+msgstr "Filtre: grid'i içeren kayıtların yüzdesi"
 
 #: application/views/mostwantedgrids/index.php:85
 msgid "Min"
-msgstr ""
+msgstr "Min"
 
 #: application/views/mostwantedgrids/index.php:92
 msgid "Max"
-msgstr ""
+msgstr "Maks"
 
 #: application/views/mostwantedgrids/index.php:103
 msgid "Rare"
-msgstr ""
+msgstr "Nadir"
 
 #: application/views/mostwantedgrids/index.php:105
 msgid "Common"
-msgstr ""
+msgstr "Yaygın"
 
 #: application/views/notes/add.php:9 application/views/notes/edit.php:10
 #: application/views/notes/main.php:9 application/views/notes/view.php:10
@@ -25292,11 +25355,11 @@ msgstr "QSL Yönetimi"
 
 #: application/views/view_log/qso.php:74
 msgid "at"
-msgstr ""
+msgstr "@"
 
 #: application/views/view_log/qso.php:76
 msgid "UTC"
-msgstr ""
+msgstr "UTC"
 
 #: application/views/view_log/qso.php:87
 msgid "View note for this callsign"
