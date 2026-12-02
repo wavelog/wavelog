@@ -49,6 +49,15 @@ class cron extends CI_Controller {
 		$this->load->view('interface_assets/footer', $footerData);
 	}
 
+	/**
+	 * Main cron runner, triggered every minute by the system cron.
+	 *
+	 * Checks every cronjob against a single reference time taken at the start of the run,
+	 * triggers the due ones one after another and stores each job's next run and status.
+	 * Using one reference time makes sure that slow jobs don't cause later jobs to miss their minute.
+	 *
+	 * @return void Prints a plain text log of the run
+	 */
 	public function run() {
 
 		// This is the main function, which handles all crons, runs them if enabled and writes the 'next run' timestamp to the database
