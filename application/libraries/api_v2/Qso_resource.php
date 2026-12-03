@@ -348,7 +348,9 @@ class Qso_resource extends Api_v2_resource {
 			false,  // skipexport
 			false,  // operatorName
 			true,   // apicall
-			true    // skipStationCheck
+			true,   // skipStationCheck
+			false,  // skipGridCheck
+			!empty($body['realtime'])  // realtime upload (opt-in, single QSO only)
 		);
 
 		if (($result['qsocount'] ?? 0) < 1) {
@@ -934,10 +936,11 @@ class Qso_resource extends Api_v2_resource {
 	protected function body_to_record($body) {
 		$record = [];
 		foreach ($body as $key => $value) {
-			if ($key === 'station_profile_id') {
+			$key = strtolower($key);
+			// Request options, not QSO fields
+			if ($key === 'station_profile_id' || $key === 'realtime') {
 				continue;
 			}
-			$key = strtolower($key);
 			if ($key === 'freq' || $key === 'freq_rx') {
 				// JSON input is Hz (same as GET and PATCH). The import pipeline
 				// is ADIF-based and therefore expects MHz, so convert here -

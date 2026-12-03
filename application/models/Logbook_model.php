@@ -1054,106 +1054,7 @@ class Logbook_model extends CI_Model {
 
 			// No point in fetching hrdlog code or qrz api key and qrzrealtime setting if we're skipping the export
 			if (!$skipexport) {
-				$export_errors = [];
-
-				// Fetch all credentials in a single query (optimization: reduces 4 queries to 1)
-				$creds = $this->get_all_export_credentials($data['station_id']);
-
-				// Cache QSO data once if any real-time export is enabled (avoids 4 identical queries with 8 joins each)
-				$qso = null;
-				$needs_qso_lookup = (
-					$creds && (
-					(isset($creds->ucp) && isset($creds->ucn) && $creds->clublogignore != 1 && $creds->clublogrealtime == 1) ||
-					(isset($creds->hrdlog_code) && isset($creds->hrdlog_username) && $creds->hrdlogrealtime == 1) ||
-					(isset($creds->qrzapikey) && $creds->qrzrealtime == 1) ||
-					(isset($creds->webadifapikey) && $creds->webadifrealtime == 1)
-					)
-				);
-
-				if ($needs_qso_lookup) {
-					$qso = $this->get_qso($last_id, true)->result();
-				}
-
-			// ClubLog export
-			if ($creds && isset($creds->ucp) && isset($creds->ucn) && (($creds->ucp ?? '') != '') && (($creds->ucn ?? '') != '') && ($creds->clublogignore != 1) && ($creds->clublogrealtime == 1)) {
-					if (!$this->load->is_loaded('AdifHelper')) {
-						$this->load->library('AdifHelper');
-					}
-
-					if (!$this->load->is_loaded('clublog_model')) {
-						$this->load->model('clublog_model');
-					}
-
-					$adif = $this->adifhelper->getAdifLine($qso[0]);
-					$result = $this->clublog_model->push_qso_to_clublog($creds->ucn, $creds->ucp, $data['COL_STATION_CALLSIGN'], $adif, $data['station_id']);
-					if ($result['status'] == 'OK') {
-						$this->mark_clublog_qsos_sent($last_id);
-					} else {
-						$msg = $this->sanitize_export_error($result['status']);
-						if (str_contains($msg, 'Login rejected')) {
-							$msg .= ' — ' . __('Realtime upload disabled');
-						}
-						$export_errors[] = ['provider' => 'ClubLog', 'message' => $msg];
-					}
-				}
-
-				// HRDLog export
-				if ($creds && isset($creds->hrdlog_code) && isset($creds->hrdlog_username) && $creds->hrdlogrealtime == 1) {
-					if (!$this->load->is_loaded('AdifHelper')) {
-						$this->load->library('AdifHelper');
-					}
-
-					$adif = $this->adifhelper->getAdifLine($qso[0]);
-					$result = $this->push_qso_to_hrdlog($creds->hrdlog_username, $creds->hrdlog_code, $adif);
-					if (($result['status'] == 'OK') || (($result['status'] == 'error') || ($result['status'] == 'duplicate') || ($result['status'] == 'auth_error'))) {
-						$this->mark_hrdlog_qsos_sent($last_id);
-					}
-					if (in_array(($result['status'] ?? ''), ['error', 'auth_error'], true)) {
-						$export_errors[] = ['provider' => 'HRDLog.net', 'message' => $this->sanitize_export_error($result['message'] ?? $result['status'])];
-					}
-				}
-
-				// QRZ export
-				if ($creds && isset($creds->qrzapikey) && $creds->qrzrealtime == 1) {
-					if (!$this->load->is_loaded('AdifHelper')) {
-						$this->load->library('AdifHelper');
-					}
-
-					$adif = $this->adifhelper->getAdifLine($qso[0]);
-					$result = $this->push_qso_to_qrz($creds->qrzapikey, $adif);
-					if (($result['status'] == 'OK') || (($result['status'] == 'error') && ($result['message'] == 'STATUS=FAIL&REASON=Unable to add QSO to database: duplicate&EXTENDED='))) {
-						$this->mark_qrz_qsos_sent($last_id);
-					} else {
-						$export_errors[] = ['provider' => 'QRZ.com', 'message' => $this->sanitize_export_error($result['message'] ?? $result['status'])];
-					}
-				}
-
-			// WebADIF export
-			if ($creds && isset($creds->webadifapikey) && $creds->webadifrealtime == 1
-				&& ($data['COL_PROP_MODE'] ?? '') == 'SAT'
-				&& ($data['COL_SAT_NAME'] ?? '') == 'QO-100') {
-				if (!$this->load->is_loaded('AdifHelper')) {
-					$this->load->library('AdifHelper');
-				}
-
-				$adif = $this->adifhelper->getAdifLine($qso[0]);
-				$result = $this->push_qso_to_webadif(
-					$creds->webadifapiurl,
-					$creds->webadifapikey,
-					$adif
-				);
-
-				if (($result['status'] ?? '') == 'OK') {
-					$this->mark_webadif_qsos_sent([$last_id]);
-				} else {
-					if (($result['status'] ?? '') == 'error') {
-						$this->mark_webadif_qsos_failed([$last_id], $result['message'] ?? 'unknown error');
-					}
-					$export_errors[] = ['provider' => 'QO-100 Dx Club', 'message' => $this->sanitize_export_error($result['message'] ?? $result['status'])];
-				}
-			}
-
-				$this->last_export_errors = $export_errors;
+				$this->last_export_errors = $this->realtime_export($last_id, $data);
 			}
 
 			// Invalidate DXCluster cache for this callsign
@@ -1162,6 +1063,116 @@ class Logbook_model extends CI_Model {
 			// Return QSO ID for ADIF generation
 			return $last_id;
 		}
+	}
+
+	/*
+	 * Uploads a newly inserted QSO to the services with realtime upload enabled at its station.
+	 *
+	 * @param int   $last_id Primary key of the QSO.
+	 * @param array $data    The inserted QSO row.
+	 * @return array Export errors (provider, message), empty on success.
+	 */
+	function realtime_export($last_id, $data) {
+		$export_errors = [];
+
+		// Fetch all credentials in a single query (optimization: reduces 4 queries to 1)
+		$creds = $this->get_all_export_credentials($data['station_id']);
+
+		// Cache QSO data once if any real-time export is enabled (avoids 4 identical queries with 8 joins each)
+		$qso = null;
+		$needs_qso_lookup = (
+			$creds && (
+			(isset($creds->ucp) && isset($creds->ucn) && $creds->clublogignore != 1 && $creds->clublogrealtime == 1) ||
+			(isset($creds->hrdlog_code) && isset($creds->hrdlog_username) && $creds->hrdlogrealtime == 1) ||
+			(isset($creds->qrzapikey) && $creds->qrzrealtime == 1) ||
+			(isset($creds->webadifapikey) && $creds->webadifrealtime == 1)
+			)
+		);
+
+		if ($needs_qso_lookup) {
+			$qso = $this->get_qso($last_id, true)->result();
+		}
+
+		// ClubLog export
+		if ($creds && isset($creds->ucp) && isset($creds->ucn) && (($creds->ucp ?? '') != '') && (($creds->ucn ?? '') != '') && ($creds->clublogignore != 1) && ($creds->clublogrealtime == 1)) {
+			if (!$this->load->is_loaded('AdifHelper')) {
+				$this->load->library('AdifHelper');
+			}
+
+			if (!$this->load->is_loaded('clublog_model')) {
+				$this->load->model('clublog_model');
+			}
+
+			$adif = $this->adifhelper->getAdifLine($qso[0]);
+			$result = $this->clublog_model->push_qso_to_clublog($creds->ucn, $creds->ucp, $data['COL_STATION_CALLSIGN'], $adif, $data['station_id']);
+			if ($result['status'] == 'OK') {
+				$this->mark_clublog_qsos_sent($last_id);
+			} else {
+				$msg = $this->sanitize_export_error($result['status']);
+				if (str_contains($msg, 'Login rejected')) {
+					$msg .= ' — ' . __('Realtime upload disabled');
+				}
+				$export_errors[] = ['provider' => 'ClubLog', 'message' => $msg];
+			}
+		}
+
+		// HRDLog export
+		if ($creds && isset($creds->hrdlog_code) && isset($creds->hrdlog_username) && $creds->hrdlogrealtime == 1) {
+			if (!$this->load->is_loaded('AdifHelper')) {
+				$this->load->library('AdifHelper');
+			}
+
+			$adif = $this->adifhelper->getAdifLine($qso[0]);
+			$result = $this->push_qso_to_hrdlog($creds->hrdlog_username, $creds->hrdlog_code, $adif);
+			if (($result['status'] == 'OK') || (($result['status'] == 'error') || ($result['status'] == 'duplicate') || ($result['status'] == 'auth_error'))) {
+				$this->mark_hrdlog_qsos_sent($last_id);
+			}
+			if (in_array(($result['status'] ?? ''), ['error', 'auth_error'], true)) {
+				$export_errors[] = ['provider' => 'HRDLog.net', 'message' => $this->sanitize_export_error($result['message'] ?? $result['status'])];
+			}
+		}
+
+		// QRZ export
+		if ($creds && isset($creds->qrzapikey) && $creds->qrzrealtime == 1) {
+			if (!$this->load->is_loaded('AdifHelper')) {
+				$this->load->library('AdifHelper');
+			}
+
+			$adif = $this->adifhelper->getAdifLine($qso[0]);
+			$result = $this->push_qso_to_qrz($creds->qrzapikey, $adif);
+			if (($result['status'] == 'OK') || (($result['status'] == 'error') && ($result['message'] == 'STATUS=FAIL&REASON=Unable to add QSO to database: duplicate&EXTENDED='))) {
+				$this->mark_qrz_qsos_sent($last_id);
+			} else {
+				$export_errors[] = ['provider' => 'QRZ.com', 'message' => $this->sanitize_export_error($result['message'] ?? $result['status'])];
+			}
+		}
+
+		// WebADIF export
+		if ($creds && isset($creds->webadifapikey) && $creds->webadifrealtime == 1
+			&& ($data['COL_PROP_MODE'] ?? '') == 'SAT'
+			&& ($data['COL_SAT_NAME'] ?? '') == 'QO-100') {
+			if (!$this->load->is_loaded('AdifHelper')) {
+				$this->load->library('AdifHelper');
+			}
+
+			$adif = $this->adifhelper->getAdifLine($qso[0]);
+			$result = $this->push_qso_to_webadif(
+				$creds->webadifapiurl,
+				$creds->webadifapikey,
+				$adif
+			);
+
+			if (($result['status'] ?? '') == 'OK') {
+				$this->mark_webadif_qsos_sent([$last_id]);
+			} else {
+				if (($result['status'] ?? '') == 'error') {
+					$this->mark_webadif_qsos_failed([$last_id], $result['message'] ?? 'unknown error');
+				}
+				$export_errors[] = ['provider' => 'QO-100 Dx Club', 'message' => $this->sanitize_export_error($result['message'] ?? $result['status'])];
+			}
+		}
+
+		return $export_errors;
 	}
 
 	private function sanitize_export_error($msg) {
@@ -5255,7 +5266,12 @@ class Logbook_model extends CI_Model {
 		return false;
 	}
 
-	function import_bulk($records, $station_id = "0", $skipDuplicate = true, $markClublog = false, $markLotw = false, $dxccAdif = false, $markQrz = false, $markEqsl = false, $markHrd = false, $markDcl = false, $skipexport = false, $operatorName = false, $apicall = false, $skipStationCheck = false, $skipGridCheck = false) {
+	/*
+	 * Imports ADIF-style records in one batch insert.
+	 *
+	 * @param bool $realtime Realtime upload when exactly one QSO is inserted.
+	 */
+	function import_bulk($records, $station_id = "0", $skipDuplicate = true, $markClublog = false, $markLotw = false, $dxccAdif = false, $markQrz = false, $markEqsl = false, $markHrd = false, $markDcl = false, $skipexport = false, $operatorName = false, $apicall = false, $skipStationCheck = false, $skipGridCheck = false, $realtime = false) {
 		$custom_errors['errormessage'] = '';
 		$critical_errors = [];
 		$validation_errors = [];
@@ -5331,6 +5347,15 @@ class Logbook_model extends CI_Model {
 			// it here before any later inserts (AMSAT) can overwrite it.
 			$custom_errors['inserted_id'] = $this->db->insert_id();
 			$this->notify_qso_change($station_profile->user_id);
+
+			// Realtime upload on request, single QSO only (bulk imports stay with cron)
+			if ($realtime && !$skipexport && $custom_errors['qsocount'] == 1) {
+				try {
+					$this->last_export_errors = $this->realtime_export($custom_errors['inserted_id'], $a_qsos[0]);
+				} catch (\Throwable $e) {
+					log_message('error', 'Realtime upload after API import failed: ' . $e->getMessage());
+				}
+			}
 		}
 		foreach ($amsat_qsos as $amsat_qso) {
 			$this->upload_amsat_status($data);
