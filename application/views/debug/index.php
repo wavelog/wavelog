@@ -567,7 +567,7 @@
                                             <span class="badge text-bg-success"><?= __("Working"); ?></span>
                                         <?php } else { ?>
                                             <span class="badge text-bg-danger"><?= __("Failed"); ?></span>
-                                            <div class="small text-danger"><?php echo htmlspecialchars($rt['error'], ENT_QUOTES, 'UTF-8'); ?></div>
+                                            <div class="small text-danger"><?php echo htmlspecialchars($rt['error'], ENT_QUOTES, 'UTF-8', false); ?></div>
                                         <?php } ?>
                                     </td>
                                 </tr>
