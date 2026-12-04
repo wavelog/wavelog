@@ -54,9 +54,22 @@ class Clublog extends CI_Controller
 		echo $r;
 	}
 
-	// Download ADIF from Clublog
+	/**
+	 * Download confirmations and OQRS requests from Clublog for all users with credentials.
+	 *
+	 * Cron endpoint, cron id clublog_download.
+	 *
+	 * @return void Prints the result of the last user's download
+	 */
 	public function download()
 	{
+		$this->load->helper('cronauth');
+		if (!cronauth_allowed(3)) {
+			// return a 403
+			$this->output->set_status_header(403);
+			exit();
+		}
+
 		$this->load->model('clublog_model');
 
 		// set the last run in cron table for the correct cron id
@@ -112,8 +125,15 @@ class Clublog extends CI_Controller
 		$this->load->view('interface_assets/footer', $footerData);
 	}
 
+	/**
+	 * Upload the QSOs of one station to Clublog. AJAX call from the Clublog export page.
+	 *
+	 * @return void outputs JSON {status, infomessage, errormessages, info}
+	 */
 	public function uploadlog() {
 		if (!($this->config->item('disable_manual_clublog'))) {
+			if(!$this->user_model->authorize(2)) { $this->session->set_flashdata('error', __("You're not allowed to do that!")); redirect('dashboard'); }
+
 			$this->load->model('clublog_model');
 
 			$clean_station_id = $this->security->xss_clean($this->input->post('station_id'));
