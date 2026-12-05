@@ -30,6 +30,12 @@ class Upload_resource extends Api_v2_resource {
 	/** Default of the api_upload_cooldown config item, in minutes. */
 	const DEFAULT_COOLDOWN = 15;
 
+	/** Cache key held while a Club Log upload through the API runs (see clublog_busy()). */
+	const CLUBLOG_LOCK = 'api_v2_upload_clublog';
+
+	/** retry_after while Club Log is busy, in seconds. */
+	const CLUBLOG_RETRY = 60;
+
 	/** Registry label for this resource's scope (see scope_definitions()). */
 	protected static function scope_labels() {
 		return ['write' => __('Upload QSOs to online logbooks')];
@@ -75,11 +81,16 @@ class Upload_resource extends Api_v2_resource {
 				continue;
 			}
 
-			$before = $this->pending($service, $station, $user);
+			$queue = $this->queue($service, $station, $user);
+			$before = count($queue);
 			$key = 'api_v2_upload_' . $service . '_' . $user->user_id;
 			$last = $this->CI->cache->get($key);
 			if ($before > 0 && $cooldown > 0 && $last !== false && time() - $last < $cooldown) {
 				$results[] = $result + ['status' => 'cooldown', 'pending' => $before, 'retry_after' => $cooldown - (time() - $last)];
+				continue;
+			}
+			if ($service === 'clublog' && $before > 0 && $this->clublog_busy()) {
+				$results[] = $result + ['status' => 'busy', 'pending' => $before, 'retry_after' => self::CLUBLOG_RETRY];
 				continue;
 			}
 			// The cooldown starts only when something is sent, and before the
@@ -87,28 +98,37 @@ class Upload_resource extends Api_v2_resource {
 			if ($before > 0 && $cooldown > 0) {
 				$this->CI->cache->save($key, time(), $cooldown);
 			}
-			$results[] = $result + $this->run($service, $station, $user, $before);
+			// The lock expires by itself if the request dies during the upload.
+			$lock = ($service === 'clublog' && $before > 0);
+			if ($lock) {
+				$this->CI->cache->save(self::CLUBLOG_LOCK, time(), 120);
+			}
+			$results[] = $result + $this->run($service, $station, $user, $queue);
+			if ($lock) {
+				$this->CI->cache->delete(self::CLUBLOG_LOCK);
+			}
 		}
 
 		$this->CI->api_v2_response->respond(['results' => $results]);
 	}
 
 	/**
-	 * Uploads one service for the station and reports the queue before and after.
+	 * Uploads one service for the station and reports how many of the QSOs
+	 * waiting before the upload still wait (QSOs logged meanwhile do not count).
 	 *
-	 * @param int $before QSOs in the queue before the upload.
+	 * @param int[] $queue QSOs (primary keys) waiting before the upload.
 	 * @return array Result fields for the response.
 	 */
-	protected function run($service, $station, $user, $before) {
+	protected function run($service, $station, $user, $queue) {
 		$errors = [];
-		if ($before > 0) {
+		if ($queue) {
 			// The Club Log upload turns display_errors on, so a PHP warning
 			// would end up in the JSON. Drop any output, restore the settings.
 			$display_errors = ini_get('display_errors');
 			$error_reporting = error_reporting();
 			ob_start();
 			try {
-				$errors = $this->upload($service, $station, $user);
+				$errors = $this->upload($service, $station, $user, $queue);
 			} catch (\Throwable $e) {
 				log_message('error', 'API v2 upload to ' . $service . ' failed: ' . $e->getMessage());
 				$errors = ['Upload failed, see the Wavelog log'];
@@ -123,7 +143,7 @@ class Upload_resource extends Api_v2_resource {
 				array_unshift($errors, 'Wavelog turned off this service for the station location or account, because the service rejected the upload');
 			}
 		}
-		$after = ($before > 0) ? $this->pending($service, $station, $user) : 0;
+		$after = $queue ? count($this->left($service, $station, $user, $queue)) : 0;
 
 		$errors = array_values(array_filter(array_map(function ($m) {
 			return trim(preg_replace('/\s+/', ' ', strip_tags((string) $m)));
@@ -131,7 +151,7 @@ class Upload_resource extends Api_v2_resource {
 
 		return [
 			'status'         => empty($errors) ? 'ok' : 'error',
-			'pending_before' => $before,
+			'pending_before' => count($queue),
 			'pending_after'  => $after,
 			'errors'         => array_slice($errors, 0, self::MAX_ERRORS),
 		];
@@ -142,14 +162,14 @@ class Upload_resource extends Api_v2_resource {
 	 *
 	 * @return string[] Error messages reported by the upload, if any.
 	 */
-	protected function upload($service, $station, $user) {
+	protected function upload($service, $station, $user, $queue) {
 		switch ($service) {
 			case 'clublog':
 				$this->CI->load->model('clublog_model');
 				$message = $this->CI->clublog_model->uploadUser($user->user_id, $user->user_clublog_name, $user->user_clublog_password, $station->station_id);
 				// Club Log only reports a text; it is an error if QSOs are left
 				// or if the upload turned Club Log off at the station.
-				$failed = $this->pending($service, $station, $user) > 0 || !$this->still_configured($service, $station);
+				$failed = $this->left($service, $station, $user, $queue) || !$this->still_configured($service, $station);
 				return $failed ? [$message] : [];
 			case 'hrdlog':
 				$this->CI->load->model('hrdlog_model');
@@ -163,28 +183,40 @@ class Upload_resource extends Api_v2_resource {
 					'user_eqsl_password' => $user->user_eqsl_password,
 				], $user->user_id);
 				// eQSL only logs its errors; it is an error if QSOs are left.
-				return ($this->pending($service, $station, $user) > 0) ? ['QSOs left in the eQSL queue, see the Wavelog log'] : [];
+				return $this->left($service, $station, $user, $queue) ? ['QSOs left in the eQSL queue, see the Wavelog log'] : [];
 		}
 		return [];
 	}
 
 	/**
-	 * Number of QSOs in the upload queue of a service, read with the same
-	 * query the upload itself uses.
+	 * The QSOs (primary keys) in the upload queue of a service, read with the
+	 * same query the upload itself uses.
+	 *
+	 * @return int[]
 	 */
-	protected function pending($service, $station, $user) {
+	protected function queue($service, $station, $user) {
 		switch ($service) {
 			case 'clublog':
 				$this->CI->load->model('clublog_model');
-				return (int) $this->CI->clublog_model->get_clublog_qsos($station->station_id)->num_rows();
+				$rows = $this->CI->clublog_model->get_clublog_qsos($station->station_id)->result_array();
+				break;
 			case 'hrdlog':
 				$this->CI->load->model('logbook_model');
 				$query = $this->CI->logbook_model->get_hrdlog_qsos($station->station_id);
-				return $query ? (int) $query->num_rows() : 0;
+				$rows = $query ? $query->result_array() : [];
+				break;
 			case 'eqsl':
-				return count($this->eqsl_queue($station, $user));
+				$rows = $this->eqsl_queue($station, $user);
+				break;
+			default:
+				return [];
 		}
-		return 0;
+		return array_map('intval', array_column($rows, 'COL_PRIMARY_KEY'));
+	}
+
+	/** The QSOs out of $queue that still wait for the service. */
+	protected function left($service, $station, $user, $queue) {
+		return array_values(array_intersect($queue, $this->queue($service, $station, $user)));
 	}
 
 	/** The QSOs of the station waiting for eQSL, as the eQSL upload reads them. */
@@ -208,6 +240,20 @@ class Upload_resource extends Api_v2_resource {
 				return ($station->hrdlog_username ?? '') != '' && ($station->hrdlog_code ?? '') != '' && $station->hrdlogrealtime >= 0;
 			case 'eqsl':
 				return ($user->user_eqsl_name ?? '') != '' && ($user->user_eqsl_password ?? '') != '' && ($station->eqslqthnickname ?? '') != '';
+		}
+		return false;
+	}
+
+	/**
+	 * Club Log firewalls the IP address of the whole instance after too many
+	 * requests, so only one Club Log upload runs at a time: none while another
+	 * API call uploads, or while a Club Log cron job runs (Cron Manager lock).
+	 */
+	protected function clublog_busy() {
+		foreach ([self::CLUBLOG_LOCK, 'cron_lock_' . md5('clublog_upload'), 'cron_lock_' . md5('clublog_download')] as $key) {
+			if ($this->CI->cache->get($key)) {
+				return true;
+			}
 		}
 		return false;
 	}
