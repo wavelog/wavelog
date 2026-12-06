@@ -1895,23 +1895,18 @@ class Logbook_model extends CI_Model {
 			$lotwrdate = $qso->COL_LOTW_QSLRDATE;
 		}
 
-		$qrz_modified=false;
 		if ($qrz_sent == 'N' && $qso->COL_QRZCOM_QSO_UPLOAD_STATUS != $qrz_sent) {
 			$qrzsdate = null;
-			$qrz_modified=true;
 		} elseif (!$qso->COL_QRZCOM_QSO_UPLOAD_DATE || $qso->COL_QRZCOM_QSO_UPLOAD_STATUS != $qrz_sent) {
 			$qrzsdate = date('Y-m-d H:i:s');
-			$qrz_modified=true;
 		} else {
 			$qrzsdate = $qso->COL_QRZCOM_QSO_UPLOAD_DATE;
 		}
 
 		if ($qrz_rcvd == 'N' && $qso->COL_QRZCOM_QSO_DOWNLOAD_STATUS != $qrz_rcvd) {
 			$qrzrdate = null;
-			$qrz_modified=true;
 		} elseif (!$qso->COL_QRZCOM_QSO_DOWNLOAD_DATE || $qso->COL_QRZCOM_QSO_DOWNLOAD_STATUS != $qrz_rcvd) {
 			$qrzrdate = date('Y-m-d H:i:s');
-			$qrz_modified=true;
 		} else {
 			$qrzrdate = $qso->COL_QRZCOM_QSO_DOWNLOAD_DATE;
 		}
@@ -1930,20 +1925,6 @@ class Logbook_model extends CI_Model {
 			$clublogrdate = date('Y-m-d H:i:s');
 		} else {
 			$clublogrdate = $qso->COL_CLUBLOG_QSO_DOWNLOAD_DATE;
-		}
-
-		$clublog_modified = false;
-		if ($qso->COL_CLUBLOG_QSO_UPLOAD_STATUS != $clublog_sent) {
-			$clublog_modified = true;
-		}
-		if ($qso->COL_CLUBLOG_QSO_DOWNLOAD_STATUS != $clublog_rcvd) {
-			$clublog_modified = true;
-		}
-		if ($qso->COL_CLUBLOG_QSO_UPLOAD_DATE != $clublogsdate) {
-			$clublog_modified = true;
-		}
-		if ($qso->COL_CLUBLOG_QSO_DOWNLOAD_DATE != $clublogrdate) {
-			$clublog_modified = true;
 		}
 
 		if ($dcl_sent == 'N' && $qso->COL_DCL_QSL_SENT != $dcl_sent) {
@@ -2080,26 +2061,20 @@ class Logbook_model extends CI_Model {
 			$data = array_merge($data, $this->station_move_fields($this->station_row($stationId), $their, $data['COL_ANT_PATH']));
 		}
 
-		if ($this->exists_hrdlog_credentials($data['station_id']) && !$qrz_modified) {
+		if ($this->exists_hrdlog_credentials($data['station_id'])) {
 			$data['COL_HRDLOG_QSO_UPLOAD_STATUS'] = 'M';
 		}
 
-		$old_qrz=($qso->COL_QRZCOM_QSO_UPLOAD_STATUS ?? '');
-		if ( ($old_qrz == 'I' || $old_qrz == 'Y') && ($this->exists_qrz_api_key($data['station_id']) && !$qrz_modified) ) {	// Update only to "M" if uploaded before or Invalid (may be correct after update)
-			$data['COL_QRZCOM_QSO_UPLOAD_STATUS'] = 'M';
-		}
-
 		$clublog_relevant_update = $this->has_non_routing_changes($qso, $data);
-
-		$old_clublog = ($qso->COL_CLUBLOG_QSO_UPLOAD_STATUS ?? '');
-		if (($old_clublog == 'I' || $old_clublog == 'Y') && $clublog_relevant_update && !$clublog_modified) {
-			$data['COL_CLUBLOG_QSO_UPLOAD_STATUS'] = 'M';
-		}
 
 		$this->db->where('COL_PRIMARY_KEY', $this->input->post('id'));
 		$data = $this->sanitize_utf8($data);
 		try {
 			$this->db->update($this->config->item('table_name'), $data);
+			$this->set_qrzcom_modified($this->input->post('id'));
+			if ($clublog_relevant_update) {
+				$this->set_clublog_modified($this->input->post('id'));
+			}
 			$retvals['success']=true;
 			$this->notify_qso_change($station_profile->user_id);
 			$this->notify_contest_change($this->contest_session_for_notify($this->input->post('id', true)));
