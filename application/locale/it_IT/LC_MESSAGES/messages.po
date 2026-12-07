@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
 "POT-Creation-Date: 2026-12-06 14:06+0000\n"
-"PO-Revision-Date: 2026-11-30 16:26+0000\n"
+"PO-Revision-Date: 2026-12-08 20:26+0000\n"
 "Last-Translator: iv3cvn <ricentis@gmail.com>\n"
 "Language-Team: Italian <https://translate.wavelog.org/projects/wavelog/main-"
 "translation/it/>\n"
@@ -5132,7 +5132,7 @@ msgstr "Caricamento log e stazione"
 
 #: application/models/Api_v2_model.php:113
 msgid "Upload QSOs and manage station locations and logbooks."
-msgstr ""
+msgstr "Carica QSO e gestisci le ubicazioni delle stazioni e i logbook."
 
 #: application/models/Api_v2_model.php:119
 msgid "Read-only"
@@ -11720,7 +11720,7 @@ msgstr "Zona CQ del segnalatore"
 
 #: application/views/bandmap/list.php:579
 msgid "Search spots... (| = OR)"
-msgstr ""
+msgstr "Cerca spot... (| = OR)"
 
 #: application/views/bandmap/list.php:592
 msgid "Note: Map shows DXCC entity locations, not actual spot locations"
@@ -14311,11 +14311,11 @@ msgstr "Nessuna contea trovata per questo locatore."
 
 #: application/views/countychecker/index.php:10
 msgid "Error loading map data."
-msgstr ""
+msgstr "Errore durante il caricamento dei dati della mappa."
 
 #: application/views/countychecker/index.php:12
 msgid "GeoJSON"
-msgstr ""
+msgstr "GeoJSON"
 
 #: application/views/countychecker/index.php:13
 #: application/views/interface_assets/header.php:424
@@ -14324,16 +14324,16 @@ msgstr "Registro"
 
 #: application/views/countychecker/index.php:14
 msgid "Possible"
-msgstr ""
+msgstr "Possibile"
 
 #: application/views/countychecker/index.php:23
 #: application/views/dbtools/index.php:157
 msgid "Gridsquare County identification"
-msgstr ""
+msgstr "Identificazione della contea tramite il locatore"
 
 #: application/views/countychecker/index.php:37
 msgid "Start County Check"
-msgstr ""
+msgstr "Avvia controllo della contea"
 
 #: application/views/countychecker/result.php:15
 #, php-format
@@ -14341,38 +14341,40 @@ msgid ""
 "Only the first %s QSOs with a county issue are shown. Update them and run "
 "the check again for the next ones."
 msgstr ""
+"Vengono mostrati solo i primi %s QSO con un problema relativo alla contea. "
+"Aggiornali ed esegui nuovamente il controllo per visualizzare i successivi."
 
 #: application/views/countychecker/result.php:18
 msgid "Select QSOs missing a county"
-msgstr ""
+msgstr "Seleziona i QSO a cui manca una contea"
 
 #: application/views/countychecker/result.php:19
 msgid "Select QSOs with wrong county"
-msgstr ""
+msgstr "Seleziona i QSO con la contea errata"
 
 #: application/views/countychecker/result.php:20
 msgid "Select unconfirmed only"
-msgstr ""
+msgstr "Seleziona solo i non confermati"
 
 #: application/views/countychecker/result.php:21
 msgid "Update selected QSOs"
-msgstr ""
+msgstr "Aggiorna i QSO selezionati"
 
 #: application/views/countychecker/result.php:22
 msgid "Writes the geojson county into the log."
-msgstr ""
+msgstr "Scrive la contea geojson nel log."
 
 #: application/views/countychecker/result.php:37
 msgid "County (log)"
-msgstr ""
+msgstr "Contea (log)"
 
 #: application/views/countychecker/result.php:38
 msgid "County (geojson)"
-msgstr ""
+msgstr "Contea (geojson)"
 
 #: application/views/countychecker/result.php:59
 msgid "Last upload"
-msgstr ""
+msgstr "Ultimo caricamento"
 
 #: application/views/countychecker/result.php:72
 #: application/views/zonechecker/result.php:85
@@ -14421,6 +14423,8 @@ msgstr "Ricevuta"
 #: application/views/countychecker/result.php:106
 msgid "No county issues found. All QSOs have correct county information."
 msgstr ""
+"Non sono stati rilevati problemi relativi alle contee. Tutti i QSO "
+"contengono informazioni corrette sulla contea."
 
 #: application/views/cron/edit.php:11
 msgid "Identifier"
@@ -16155,7 +16159,7 @@ msgstr "Confini del parco POTA (GeoJSON)"
 
 #: application/views/debug/index.php:773
 msgid "WWFF reference boundaries"
-msgstr ""
+msgstr "Confini della referenza WWFF"
 
 #: application/views/debug/index.php:779
 msgid "SCP file download"
@@ -16801,7 +16805,7 @@ msgstr "Importa direttamente da eQSL"
 
 #: application/views/eqsl/import.php:78
 msgid "Please chose a valid Station Location"
-msgstr ""
+msgstr "Scegli una posizione della stazione valida"
 
 #: application/views/eqsl/tools.php:27
 msgid ""
@@ -16899,7 +16903,7 @@ msgstr "Utente LoTW. Giorni dall'ultimo caricamento: "
 
 #: application/views/hamsat/index.php:22
 msgid "Most wanted grid score according to gridmaster.fr"
-msgstr ""
+msgstr "Punteggio della griglia più ricercata secondo gridmaster.fr"
 
 #: application/views/hamsat/index.php:33
 #, php-format
@@ -17685,7 +17689,7 @@ msgstr "Statistiche"
 
 #: application/views/interface_assets/header.php:176
 msgid "Most Wanted Grids"
-msgstr ""
+msgstr "Griglie più ricercate"
 
 #: application/views/interface_assets/header.php:192
 msgid "Callsign Statistics"
@@ -20666,16 +20670,17 @@ msgstr "Escludi i quadrati che non contengono terra"
 #: application/views/mostwantedgrids/details.php:7
 #, php-format
 msgid "Last %s Activations of %s"
-msgstr ""
+msgstr "Ultime %s attivazioni di %s"
 
 #: application/views/mostwantedgrids/details.php:9
 #, php-format
 msgid "Grid is contained in %s%% of all logs on %s"
-msgstr ""
+msgstr "La griglia è contenuta nel %s%% di tutti i log su %s"
 
 #: application/views/mostwantedgrids/index.php:61
 msgid "View a map of most wanted gridsquares on satellite"
 msgstr ""
+"Visualizza una mappa dei quadrati della griglia più ricercati da satellite"
 
 #: application/views/mostwantedgrids/index.php:77
 #, php-format
@@ -20684,6 +20689,10 @@ msgid ""
 "logs there to help making this data more convenient. If you have an account "
 "already you can find your own satellite %smap%s or %slist%s here."
 msgstr ""
+"I dati visualizzati sono forniti da %s. Valuta la possibilità di caricare lì "
+"i tuoi log SAT per contribuire a rendere questi dati più fruibili. Se hai "
+"già un account, puoi trovare qui la tua mappa %ssatellitare%s o %slista%s "
+"dei satelliti qui."
 
 #: application/views/mostwantedgrids/index.php:79
 #, php-format
@@ -20691,26 +20700,28 @@ msgid ""
 "There are %s grids in the database. The most active grid is contained in "
 "%s%% of the logs."
 msgstr ""
+"Nel database sono presenti %s griglie. La griglia più attiva è contenuta nel "
+"%s%% dei log."
 
 #: application/views/mostwantedgrids/index.php:83
 msgid "Filter: percentage of logs containing the grid"
-msgstr ""
+msgstr "Filtro: percentuale di log contenenti la griglia"
 
 #: application/views/mostwantedgrids/index.php:85
 msgid "Min"
-msgstr ""
+msgstr "Min"
 
 #: application/views/mostwantedgrids/index.php:92
 msgid "Max"
-msgstr ""
+msgstr "Max"
 
 #: application/views/mostwantedgrids/index.php:103
 msgid "Rare"
-msgstr ""
+msgstr "Raro"
 
 #: application/views/mostwantedgrids/index.php:105
 msgid "Common"
-msgstr ""
+msgstr "Comune"
 
 #: application/views/notes/add.php:9 application/views/notes/edit.php:10
 #: application/views/notes/main.php:9 application/views/notes/view.php:10
@@ -25476,11 +25487,11 @@ msgstr "Gestione QSL"
 
 #: application/views/view_log/qso.php:74
 msgid "at"
-msgstr ""
+msgstr "alle"
 
 #: application/views/view_log/qso.php:76
 msgid "UTC"
-msgstr ""
+msgstr "UTC"
 
 #: application/views/view_log/qso.php:87
 msgid "View note for this callsign"
