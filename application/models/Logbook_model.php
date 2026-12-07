@@ -200,6 +200,14 @@ class Logbook_model extends CI_Model {
 		// In case of a satellite name we force the $prop_mode to SAT
 		$prop_mode = ($qso_data['sat_name'] ?? NULL) != NULL ? "SAT" : $prop_mode;
 
+		if ($prop_mode !== NULL && $prop_mode !== '' && !valid_prop_mode($prop_mode, array_keys($this->config->item('adif_propmodes')))) {
+			return __("Invalid prop_mode") . ': ' . $prop_mode;
+		}
+
+		if (!empty($qso_data['sat_mode']) && !valid_sat_mode($qso_data['sat_mode'])) {
+			return __("Invalid sat_mode") . ': ' . $qso_data['sat_mode'];
+		}
+
 		// Contest exchange, need to separate between serial and other type of exchange
 		$srx_string = $stx_string = $srx = $stx = NULL;
 		if ($qso_data['exchangetype'] ?? NULL) {
@@ -289,6 +297,9 @@ class Logbook_model extends CI_Model {
 
 		$darc_dok = trim($qso_data['darc_dok'] ?? '');
 		$qso_locator = strtoupper(trim($qso_data['locator'] ?? ''));
+		if ($qso_locator !== '' && !valid_grid_list($qso_locator) && !valid_grid($qso_locator)) {
+			return __("Invalid locator") . ': ' . $qso_locator;
+		}
 		$qso_qth = trim($qso_data['qth'] ?? '');
 		$qso_name = trim($qso_data['name'] ?? '');
 		$qso_age = NULL;
@@ -302,7 +313,7 @@ class Logbook_model extends CI_Model {
 					break;
 				case 'locator':
 					// Matching 4-10 character-locator
-					if (preg_match('/^[A-R]{2}[0-9]{2}([A-X]{2}([0-9]{2}([A-X]{2})?)?)?$/', $srx_string)) {
+					if (valid_grid($srx_string, 4)) {
 						$qso_locator = strtoupper($srx_string);
 					}
 					break;
@@ -1521,6 +1532,11 @@ class Logbook_model extends CI_Model {
 	}
 
 	function upload_amsat_status($data) {
+		$this->load->is_loaded('cache') ?: $this->load->driver('cache', [
+			'adapter' => $this->config->item('cache_adapter') ?? 'file',
+			'backup' => $this->config->item('cache_backup') ?? 'file',
+			'key_prefix' => $this->config->item('cache_key_prefix') ?? ''
+		]);
 		$sat_name = '';
 		switch ($data['COL_SAT_NAME']) {
 			case 'AO-7':
@@ -1592,6 +1608,10 @@ class Logbook_model extends CI_Model {
 			case (substr($data['COL_SAT_NAME'], 0, 5) == 'TEV2-'):
 				$sat_name = 'TEVEL2-'.substr($data['COL_SAT_NAME'], 5, 1).'_[FM]';
 				break;
+			case 'SO-131':
+			case 'UNNE-1B':
+				$sat_name = 'SO-131_[V/u_FM]';
+				break;
 			default:
 				return;
 		}
@@ -1602,15 +1622,21 @@ class Logbook_model extends CI_Model {
 			$amsat_source_grid = strtok($data['COL_MY_VUCC_GRIDS'], ',');
 		}
 		if ($amsat_source_grid != '') {
+			// Cache time to prevent uploading spots as corrections within configured time interval
+			$amsat_status_cache_time = 15;
 			$observed_at = (string)($data['COL_TIME_ON'] ?? '');
 			if ($observed_at === '') {
+				return;
+			}
+			if (abs(strtotime($observed_at) - strtotime((string)$this->cache->get('amsat_status_'.$data['COL_STATION_CALLSIGN'].'_'.$amsat_source_grid.'_'.$sat_name))) < (60 * $amsat_status_cache_time)) {
+				log_message('debug', 'AMSAT status upload skipped because last spot was within '.$amsat_status_cache_time.' min of the last reported one');
 				return;
 			}
 			try {
 				$observed_dt = new DateTime($observed_at, new DateTimeZone('UTC'));
 				$reported_at = $observed_dt->format('Y-m-d\\TH:i:s\\Z');
 			} catch (Exception $e) {
-				log_message('error', 'AMSAT status upload skipped: invalid time for ' . $sat_name . ' - ' . $e->getMessage());
+				log_message('debug', 'AMSAT status upload skipped: invalid time for ' . $sat_name . ' - ' . $e->getMessage());
 				return;
 			}
 			$url = 'https://status.amsat.org/api/v1/reports.php';
@@ -1635,6 +1661,7 @@ class Logbook_model extends CI_Model {
 				'Content-Type: application/json',
 			));
 			curl_exec($ch);
+			$this->cache->save('amsat_status_'.$data['COL_STATION_CALLSIGN'].'_'.$amsat_source_grid.'_'.$sat_name, $observed_at, 60*60*24*7);
 		}
 	}
 
@@ -1868,23 +1895,18 @@ class Logbook_model extends CI_Model {
 			$lotwrdate = $qso->COL_LOTW_QSLRDATE;
 		}
 
-		$qrz_modified=false;
 		if ($qrz_sent == 'N' && $qso->COL_QRZCOM_QSO_UPLOAD_STATUS != $qrz_sent) {
 			$qrzsdate = null;
-			$qrz_modified=true;
 		} elseif (!$qso->COL_QRZCOM_QSO_UPLOAD_DATE || $qso->COL_QRZCOM_QSO_UPLOAD_STATUS != $qrz_sent) {
 			$qrzsdate = date('Y-m-d H:i:s');
-			$qrz_modified=true;
 		} else {
 			$qrzsdate = $qso->COL_QRZCOM_QSO_UPLOAD_DATE;
 		}
 
 		if ($qrz_rcvd == 'N' && $qso->COL_QRZCOM_QSO_DOWNLOAD_STATUS != $qrz_rcvd) {
 			$qrzrdate = null;
-			$qrz_modified=true;
 		} elseif (!$qso->COL_QRZCOM_QSO_DOWNLOAD_DATE || $qso->COL_QRZCOM_QSO_DOWNLOAD_STATUS != $qrz_rcvd) {
 			$qrzrdate = date('Y-m-d H:i:s');
-			$qrz_modified=true;
 		} else {
 			$qrzrdate = $qso->COL_QRZCOM_QSO_DOWNLOAD_DATE;
 		}
@@ -1903,20 +1925,6 @@ class Logbook_model extends CI_Model {
 			$clublogrdate = date('Y-m-d H:i:s');
 		} else {
 			$clublogrdate = $qso->COL_CLUBLOG_QSO_DOWNLOAD_DATE;
-		}
-
-		$clublog_modified = false;
-		if ($qso->COL_CLUBLOG_QSO_UPLOAD_STATUS != $clublog_sent) {
-			$clublog_modified = true;
-		}
-		if ($qso->COL_CLUBLOG_QSO_DOWNLOAD_STATUS != $clublog_rcvd) {
-			$clublog_modified = true;
-		}
-		if ($qso->COL_CLUBLOG_QSO_UPLOAD_DATE != $clublogsdate) {
-			$clublog_modified = true;
-		}
-		if ($qso->COL_CLUBLOG_QSO_DOWNLOAD_DATE != $clublogrdate) {
-			$clublog_modified = true;
 		}
 
 		if ($dcl_sent == 'N' && $qso->COL_DCL_QSL_SENT != $dcl_sent) {
@@ -2047,26 +2055,26 @@ class Logbook_model extends CI_Model {
 			'COL_REGION' => $region ?? '',
 		);
 
-		if ($this->exists_hrdlog_credentials($data['station_id']) && !$qrz_modified) {
+		// Moved to another station location: take its details, as an import onto it would.
+		if ((string) $stationId !== (string) $qso->station_id) {
+			$their = $data['COL_GRIDSQUARE'] !== '' ? $data['COL_GRIDSQUARE'] : $data['COL_VUCC_GRIDS'];
+			$data = array_merge($data, $this->station_move_fields($this->station_row($stationId), $their, $data['COL_ANT_PATH']));
+		}
+
+		if ($this->exists_hrdlog_credentials($data['station_id'])) {
 			$data['COL_HRDLOG_QSO_UPLOAD_STATUS'] = 'M';
 		}
 
-		$old_qrz=($qso->COL_QRZCOM_QSO_UPLOAD_STATUS ?? '');
-		if ( ($old_qrz == 'I' || $old_qrz == 'Y') && ($this->exists_qrz_api_key($data['station_id']) && !$qrz_modified) ) {	// Update only to "M" if uploaded before or Invalid (may be correct after update)
-			$data['COL_QRZCOM_QSO_UPLOAD_STATUS'] = 'M';
-		}
-
 		$clublog_relevant_update = $this->has_non_routing_changes($qso, $data);
-
-		$old_clublog = ($qso->COL_CLUBLOG_QSO_UPLOAD_STATUS ?? '');
-		if (($old_clublog == 'I' || $old_clublog == 'Y') && $clublog_relevant_update && !$clublog_modified) {
-			$data['COL_CLUBLOG_QSO_UPLOAD_STATUS'] = 'M';
-		}
 
 		$this->db->where('COL_PRIMARY_KEY', $this->input->post('id'));
 		$data = $this->sanitize_utf8($data);
 		try {
 			$this->db->update($this->config->item('table_name'), $data);
+			$this->set_qrzcom_modified($this->input->post('id'));
+			if ($clublog_relevant_update) {
+				$this->set_clublog_modified($this->input->post('id'));
+			}
 			$retvals['success']=true;
 			$this->notify_qso_change($station_profile->user_id);
 			$this->notify_contest_change($this->contest_session_for_notify($this->input->post('id', true)));
@@ -2076,9 +2084,9 @@ class Logbook_model extends CI_Model {
 		} catch (Exception $e) {
 			$retvals['success']=false;
 			$retvals['detail']=$e;
-		} finally {
-			return($retvals);
 		}
+
+		return($retvals);
 	}
 
 	/*
@@ -2143,7 +2151,7 @@ class Logbook_model extends CI_Model {
 		$logbooks_locations_array = $this->logbooks_model->list_logbook_relationships($this->session->userdata('active_station_logbook'));
 
 		if (!empty($logbooks_locations_array)) {
-			$this->db->select('COL_CALL, COL_BAND, COL_FREQ, COL_TIME_ON, COL_RST_RCVD, COL_RST_SENT, COL_MODE, COL_SUBMODE, COL_NAME, COL_COUNTRY, COL_DXCC, COL_PRIMARY_KEY, COL_SAT_NAME, COL_SRX, COL_SRX_STRING, COL_STX, COL_STX_STRING, COL_VUCC_GRIDS, COL_GRIDSQUARE, COL_MY_GRIDSQUARE, COL_OPERATOR, COL_IOTA, COL_WWFF_REF, COL_POTA_REF, COL_STATE, COL_CNTY, COL_DISTANCE, COL_SOTA_REF, COL_CONTEST_ID, dxcc_entities.end AS end');
+			$this->db->select('COL_CALL, COL_BAND, COL_FREQ, COL_TIME_ON, COL_RST_RCVD, COL_RST_SENT, COL_MODE, COL_SUBMODE, COL_NAME, COL_COUNTRY, COL_DXCC, COL_PRIMARY_KEY, COL_SAT_NAME, COL_SRX, COL_SRX_STRING, COL_STX, COL_STX_STRING, COL_VUCC_GRIDS, COL_GRIDSQUARE, COL_MY_GRIDSQUARE, COL_OPERATOR, COL_IOTA, COL_WWFF_REF, COL_POTA_REF, COL_STATE, COL_CNTY, COL_DISTANCE, COL_SOTA_REF, COL_CONTEST_ID, COL_DARC_DOK, dxcc_entities.end AS end');
 			$this->db->join('dxcc_entities', $this->config->item('table_name') . '.col_dxcc = dxcc_entities.adif', 'left outer');
 			$this->db->where_in('station_id', $logbooks_locations_array);
 			$this->db->order_by("COL_TIME_ON", "desc");
@@ -2562,6 +2570,8 @@ class Logbook_model extends CI_Model {
 			$results = array_filter($results, function($row) {
 				return !empty($row->COL_GRIDSQUARE) || !empty($row->COL_VUCC_GRIDS);
 			});
+			// Reverse array so that most recent QSOs get plotted on top of the map
+			$results = array_reverse($results);
 			// Re-index array after filtering
 			$results = array_values($results);
 		}
@@ -2598,6 +2608,7 @@ class Logbook_model extends CI_Model {
 	// means "do not filter on this":
 	//   station_ids  int[]   station-location ids (already ownership-checked)
 	//   callsign     string  exact match on COL_CALL
+	//   dxcc_id      string  exact match on COL_DXCC
 	//   band         string  'SAT' or a COL_BAND value
 	//   mode         string  a COL_MODE or COL_SUBMODE value
 	//   qsl_filter   array   any of lotw|qsl|eqsl|clublog (OR-combined)
@@ -2622,6 +2633,11 @@ class Logbook_model extends CI_Model {
 		if (($filters['callsign'] ?? '') !== '') {
 			$where .= " AND qsos.`COL_CALL` = ?";
 			$bindings[] = strtoupper($filters['callsign']);
+		}
+
+		if (($filters['dxcc_id'] ?? null) !== null) {
+			$where .= " AND qsos.`COL_DXCC` = ?";
+			$bindings[] = $filters['dxcc_id'];
 		}
 
 		if ((int) ($filters['since_id'] ?? 0) > 0) {
@@ -3001,6 +3017,83 @@ class Logbook_model extends CI_Model {
 
 	function set_qrzcom_modified($qso_id) {
 		$this->set_modified_status($qso_id, 'COL_QRZCOM_QSO_UPLOAD_STATUS');
+	}
+
+	/**
+	 * A station location with its DXCC entity name as station_country, cached
+	 * per request (the ADIF import asks for the same station once per QSO).
+	 *
+	 * @param int $station_id station_profile id
+	 * @return array|null The station_profile row, or null if there is none.
+	 */
+	public function station_row($station_id) {
+		if (!(array_key_exists($station_id, $this->station_result))) {
+			$this->db->select('station_profile.*, dxcc_entities.name as station_country');
+			$this->db->where('station_id', $station_id);
+			$this->db->join('dxcc_entities', 'station_profile.station_dxcc = dxcc_entities.adif', 'left outer');
+			$this->station_result[$station_id] = $this->db->get('station_profile');
+		}
+		if ($this->station_result[$station_id]->num_rows() == 0) {
+			return null;
+		}
+		return $this->station_result[$station_id]->row_array();
+	}
+
+	/**
+	 * The QSO columns a station location sets (my grid or VUCC grids, city,
+	 * references, DXCC, country, county, zones, station callsign), the same for
+	 * an imported QSO and one moved to the station.
+	 *
+	 * @param array $row A station_row() result.
+	 * @return array COL_* => value
+	 */
+	public function station_qso_fields($row) {
+		$data = [];
+		if (strpos(trim($row['station_gridsquare']), ',') !== false) {
+			$data['COL_MY_VUCC_GRIDS'] = strtoupper(trim($row['station_gridsquare']));
+		} else {
+			$data['COL_MY_GRIDSQUARE'] = strtoupper(trim($row['station_gridsquare']));
+		}
+
+		$data['COL_MY_CITY'] = trim($row['station_city']);
+		$data['COL_MY_IOTA'] = strtoupper(trim($row['station_iota'] ?? ''));
+		$data['COL_MY_SOTA_REF'] = strtoupper(trim($row['station_sota'] ?? ''));
+		$data['COL_MY_WWFF_REF'] = strtoupper(trim($row['station_wwff'] ?? ''));
+		$data['COL_MY_POTA_REF'] = strtoupper(trim($row['station_pota'] ?? ''));
+		$data['COL_MY_SIG'] = strtoupper(trim($row['station_sig'] ?? ''));
+		$data['COL_MY_SIG_INFO'] = strtoupper(trim($row['station_sig_info'] ?? ''));
+
+		$data['COL_STATION_CALLSIGN'] = strtoupper(trim($row['station_callsign'] ?? ''));
+		$data['COL_MY_DXCC'] = strtoupper(trim($row['station_dxcc'] ?? ''));
+		$data['COL_MY_COUNTRY'] = strtoupper(trim($row['station_country'] ?? ''));
+		$data['COL_MY_CNTY'] = strtoupper(trim($row['station_cnty'] ?? ''));
+		$data['COL_MY_CQ_ZONE'] = strtoupper(trim($row['station_cq'] ?? ''));
+		$data['COL_MY_ITU_ZONE'] = strtoupper(trim($row['station_itu'] ?? ''));
+		return $data;
+	}
+
+	/**
+	 * The columns a QSO moved to another station location gets: the location's
+	 * station_qso_fields(), the other of my grid / my VUCC grids cleared, and the
+	 * distance measured from the new grid when the other station's grid is known.
+	 *
+	 * @param array       $station  station_row() of the new location.
+	 * @param string|null $their    The other station's gridsquare or VUCC grids.
+	 * @param string|null $ant_path ADIF ANT_PATH of the QSO.
+	 * @return array COL_* => value
+	 */
+	public function station_move_fields($station, $their, $ant_path = null) {
+		$fields = $this->station_qso_fields($station);
+		if (array_key_exists('COL_MY_VUCC_GRIDS', $fields)) {
+			$fields['COL_MY_GRIDSQUARE'] = '';
+		} else {
+			$fields['COL_MY_VUCC_GRIDS'] = '';
+		}
+		if (trim((string) $their) !== '') {
+			$this->load->is_loaded('Qra') ?: $this->load->library('Qra');
+			$fields['COL_DISTANCE'] = $this->qra->distance(strtoupper(trim($station['station_gridsquare'])), $their, 'K', $ant_path);
+		}
+		return $fields;
 	}
 
 	/**
@@ -5272,7 +5365,7 @@ class Logbook_model extends CI_Model {
 			$call = $record['call'] ?? '';
 			$mode = $record['mode'] ?? '';
 			$band = $record['band'] ?? '';
-			log_message("Error", "Trying to import QSO with invalid date: " . $qso_date. " for station_id " . $station_id . ". Call: " . $call . " Mode: " . $mode . " Band: " . $band);
+			log_message("debug", "Trying to import QSO with invalid date: " . $qso_date. " for station_id " . $station_id . ". Call: " . $call . " Mode: " . $mode . " Band: " . $band);
 			$returner['error']=__("You tried to import a QSO without valid date. This QSO wasn't imported. It's invalid") . ". Call: " . $call . ", Mode: " . $mode . ", Band: " . $band . "<br>";
 			$returner['error_category'] = 'validation';
 			return($returner);
@@ -5282,15 +5375,39 @@ class Logbook_model extends CI_Model {
 		$time_on = date('Y-m-d', strtotime($record['qso_date'] ?? '1970-01-01')) . " " . date('H:i:s', strtotime($record['time_on'] ?? '00:00:00'));
 
 		if (($record['call'] ?? '') == '') {
-			log_message("Error", "Trying to import QSO without Call for station_id " . $station_id . ". QSO Date/Time: " . $time_on . " Mode: " . ($record['mode'] ?? '') . " Band: " . ($record['band'] ?? ''));
+			log_message("debug", "Trying to import QSO without Call for station_id " . $station_id . ". QSO Date/Time: " . $time_on . " Mode: " . ($record['mode'] ?? '') . " Band: " . ($record['band'] ?? ''));
 			$returner['error'] = sprintf(__("QSO on %s: You tried to import a QSO without any given CALL. This QSO wasn't imported. It's invalid.")."<br>", $time_on);
 			$returner['error_category'] = 'validation';
 			return($returner);
 		}
 
 		if (!$this->is_valid_callsign($record['call'])) {
-			log_message("error", "Trying to import QSO with invalid Call \"" . $record['call'] . "\" for station_id " . $station_id . ". QSO Date/Time: " . $time_on);
+			log_message("debug", "Trying to import QSO with invalid Call \"" . $record['call'] . "\" for station_id " . $station_id . ". QSO Date/Time: " . $time_on);
 			$returner['error'] = sprintf(__("QSO on %s: You tried to import a QSO with an invalid CALL. This QSO wasn't imported. The invalid input is '%s'.")."<br>", $time_on, htmlentities($record['call']));
+			$returner['error_category'] = 'validation';
+			return($returner);
+		}
+
+		if (!empty($record['prop_mode']) && !valid_prop_mode($record['prop_mode'], array_keys($this->config->item('adif_propmodes')))) {
+			$returner['error'] = sprintf(__("QSO on %s: You tried to import a QSO with an invalid PROP_MODE. This QSO wasn't imported. The invalid input is '%s'.")."<br>", $time_on, htmlentities((string) $record['prop_mode']));
+			$returner['error_category'] = 'validation';
+			return($returner);
+		}
+
+		if (!empty($record['sat_mode']) && !valid_sat_mode($record['sat_mode'])) {
+			$returner['error'] = sprintf(__("QSO on %s: You tried to import a QSO with an invalid SAT_MODE. This QSO wasn't imported. The invalid input is '%s'.")."<br>", $time_on, htmlentities((string) $record['sat_mode']));
+			$returner['error_category'] = 'validation';
+			return($returner);
+		}
+
+		if (!empty($record['my_gridsquare']) && !valid_grid_list($record['my_gridsquare'])) {
+			$returner['error'] = sprintf(__("QSO on %s: You tried to import a QSO with an invalid MY_GRIDSQUARE. This QSO wasn't imported. The invalid input is '%s'.")."<br>", $time_on, htmlentities((string) $record['my_gridsquare']));
+			$returner['error_category'] = 'validation';
+			return($returner);
+		}
+
+		if (!empty($record['my_vucc_grids']) && !valid_grid_list($record['my_vucc_grids'])) {
+			$returner['error'] = sprintf(__("QSO on %s: You tried to import a QSO with an invalid MY_VUCC_GRIDS. This QSO wasn't imported. The invalid input is '%s'.")."<br>", $time_on, htmlentities((string) $record['my_vucc_grids']));
 			$returner['error_category'] = 'validation';
 			return($returner);
 		}
@@ -5359,14 +5476,14 @@ class Logbook_model extends CI_Model {
 
 		// Reject QSO with unknown (unconfigured) TX band
 		if ($band_conversion_failed) {
-			log_message("Error", "Unknown band '" . ($record['band'] ?? '') . "' on import for station_id " . $station_id . ". QSO Date/Time: " . $time_on . " Mode: " . ($record['mode'] ?? '') . " Call: " . ($record['call'] ?? ''));
+			log_message("debug", "Unknown band '" . ($record['band'] ?? '') . "' on import for station_id " . $station_id . ". QSO Date/Time: " . $time_on . " Mode: " . ($record['mode'] ?? '') . " Call: " . ($record['call'] ?? ''));
 			$returner['error']=sprintf(__("QSO on %s: Band '%s' is not in the band configuration. This QSO wasn't imported."), $time_on, ($record['band'] ?? '')) . '<br>';
 			$returner['error_category'] = 'validation';
 			return($returner);
 		}
 
 		if (($band ?? '') == '') {
-			log_message("Error", "Trying to import QSO without Band for station_id " . $station_id . ". QSO Date/Time: " . $time_on . " at ".($record['freq'] ?? 'N/A')." Mode: " . ($record['mode'] ?? '') . " Call: " . ($record['call'] ?? ''));
+			log_message("debug", "Trying to import QSO without Band for station_id " . $station_id . ". QSO Date/Time: " . $time_on . " at ".($record['freq'] ?? 'N/A')." Mode: " . ($record['mode'] ?? '') . " Call: " . ($record['call'] ?? ''));
 			$returner['error']=sprintf(__("QSO on %s: You tried to import a QSO without any given Band. This QSO wasn't imported. It's invalid"), $time_on) . '<br>';
 
 			$returner['error_category'] = 'validation';
@@ -5389,7 +5506,7 @@ class Logbook_model extends CI_Model {
 			if (strlen($record['mode']) <= 12) { // COL_MODE is VARCHAR(12)
 				$input_mode = $record['mode'];
 			} else {
-				log_message('error', 'ADIF Import: Mode too long: ' . $record['mode'] . ' for QSO with call: ' . $record['call'] . ' at date ' . $record['qso_date']);
+				log_message('debug', 'ADIF Import: Mode too long: ' . $record['mode'] . ' for QSO with call: ' . $record['call'] . ' at date ' . $record['qso_date']);
 				$input_mode = '';
 			}
 		} else {
@@ -5501,43 +5618,23 @@ class Logbook_model extends CI_Model {
 				$cq_zone = NULL;
 			}
 
-			// Sanitise gridsquare input to make sure its a gridsquare
-			if (isset($record['gridsquare'])) {
-				$a_grids = explode(',', $record['gridsquare']);	// Split at , if there are junctions
-				foreach ($a_grids as $singlegrid) {
-					$singlegrid = strtoupper($singlegrid);
-					if (strlen($singlegrid) == 4)  $singlegrid .= "LL";     // Only 4 Chars? Fill with center "LL" as only A-R allowed
-					if (strlen($singlegrid) == 6)  $singlegrid .= "55";     // Only 6 Chars? Fill with center "55"
-					if (strlen($singlegrid) == 8)  $singlegrid .= "LL";     // Only 8 Chars? Fill with center "LL" as only A-R allowed
-					if (strlen($singlegrid) % 2 != 0) {	// Check if grid is structually valid
-						$record['gridsquare'] = '';	// If not: Set to ''
-					} else {
-						if (!preg_match('/^[A-R]{2}[0-9]{2}[A-X]{2}[0-9]{2}[A-X]{2}$/', $singlegrid)) $record['gridsquare'] = '';
-					}
-				}
-				$input_gridsquare = $record['gridsquare'];
-			} else {
-				$input_gridsquare = NULL;
-			}
+		// Sanitise gridsquare input to make sure it is a grid (list)
+		$input_gridsquare = (isset($record['gridsquare'])) ? $record['gridsquare'] : NULL;
+		if ($input_gridsquare !== NULL && $input_gridsquare !== '' && !valid_grid_list($input_gridsquare)) {
+			$record['gridsquare'] = '';
+			$input_gridsquare = '';
+		}
 
-			// Sanitise vucc-gridsquare input to make sure its a gridsquare
-			if (isset($record['vucc_grids'])) {
-				$a_grids = explode(',', $record['vucc_grids']);	// Split at , if there are junctions
-				foreach ($a_grids as $singlegrid) {
-					$singlegrid = strtoupper(trim($singlegrid));
-					if (strlen($singlegrid) == 4)  $singlegrid .= "LL";     // Only 4 Chars? Fill with center "LL" as only A-R allowed
-					if (strlen($singlegrid) == 6)  $singlegrid .= "55";     // Only 6 Chars? Fill with center "55"
-					if (strlen($singlegrid) == 8)  $singlegrid .= "LL";     // Only 8 Chars? Fill with center "LL" as only A-R allowed
-					if (strlen($singlegrid) % 2 != 0) {	// Check if grid is structually valid
-						$record['vucc_grids'] = '';	// If not: Set to ''
-					} else {
-						if (!preg_match('/^[A-R]{2}[0-9]{2}[A-X]{2}[0-9]{2}[A-X]{2}$/', $singlegrid)) $record['vucc_grids'] = '';
-					}
-				}
-				$input_vucc_grids = preg_replace('/\s+/', '', $record['vucc_grids']);
+		// Sanitise vucc-gridsquare input to make sure it is a grid (list)
+		$input_vucc_grids = (isset($record['vucc_grids'])) ? $record['vucc_grids'] : NULL;
+		if ($input_vucc_grids !== NULL && $input_vucc_grids !== '') {
+			if (valid_grid_list($input_vucc_grids)) {
+				$input_vucc_grids = preg_replace('/\s+/', '', $input_vucc_grids);
 			} else {
-				$input_vucc_grids = NULL;
+				$record['vucc_grids'] = '';
+				$input_vucc_grids = '';
 			}
+		}
 
 			// Sanitise lat input to make sure its 11 chars
 			if (isset($record['lat'])) {
@@ -5933,7 +6030,6 @@ class Logbook_model extends CI_Model {
 				'COL_MY_CNTY_ALT' => (!empty($record['my_cnty_alt'])) ? $record['my_cnty_alt'] : '',
 				'COL_MY_COUNTRY' => (!empty($record['my_country'])) ? $record['my_country'] : '',
 				'COL_MY_COUNTRY_INTL' => (!empty($record['my_country_intl'])) ? $record['my_country_intl'] : null,
-				'COL_MY_CQ_ZONE' => (!empty($record['my_dxcc'])) ? $record['my_dxcc'] : null,
 				'COL_MY_DARC_DOK' => (!empty($record['my_darc_dok'])) ? strtoupper($record['my_darc_dok']) : '',
 				'COL_MY_DXCC' => $this->normalize_dxcc($record['my_dxcc'] ?? NULL),
 				'COL_MY_FISTS' => (!empty($record['my_fists'])) ? $record['my_fists'] : null,
@@ -5946,7 +6042,6 @@ class Logbook_model extends CI_Model {
 				'COL_MY_NAME' => (!empty($record['my_name'])) ? $record['my_name'] : '',
 				'COL_MY_NAME_INTL' => (!empty($record['my_name_intl'])) ? $record['my_name_intl'] : '',
 				'COL_MY_POSTAL_CODE' => (!empty($record['my_postal_code'])) ? $record['my_postal_code'] : '',
-				'COL_MY_POSTCODE_INTL' => (!empty($record['my_postcode_intl'])) ? $record['my_postcode_intl'] : '',
 				'COL_MY_RIG' => (!empty($record['my_rig'])) ? $record['my_rig'] : '',
 				'COL_MY_RIG_INTL' => (!empty($record['my_rig_intl'])) ? $record['my_rig_intl'] : '',
 				'COL_MY_SIG' => (!empty($record['my_sig'])) ? $record['my_sig'] : '',
@@ -6039,38 +6134,10 @@ class Logbook_model extends CI_Model {
 
 			// Collect field information from the station profile table thats required for the QSO.
 			if ($station_id != "0") {
-				if (!(array_key_exists($station_id, $this->station_result))) {
-					$this->db->select('station_profile.*, dxcc_entities.name as station_country');
-					$this->db->where('station_id', $station_id);
-					$this->db->join('dxcc_entities', 'station_profile.station_dxcc = dxcc_entities.adif', 'left outer');
-					$this->station_result[$station_id] = $this->db->get('station_profile');
-				}
-
-				if ($this->station_result[$station_id]->num_rows() > 0) {
+				$row = $this->station_row($station_id);
+				if ($row !== null) {
 					$data['station_id'] = $station_id;
-
-					$row = $this->station_result[$station_id]->row_array();
-
-					if (strpos(trim($row['station_gridsquare']), ',') !== false) {
-						$data['COL_MY_VUCC_GRIDS'] = strtoupper(trim($row['station_gridsquare']));
-					} else {
-						$data['COL_MY_GRIDSQUARE'] = strtoupper(trim($row['station_gridsquare']));
-					}
-
-					$data['COL_MY_CITY'] = trim($row['station_city']);
-					$data['COL_MY_IOTA'] = strtoupper(trim($row['station_iota'] ?? ''));
-					$data['COL_MY_SOTA_REF'] = strtoupper(trim($row['station_sota'] ?? ''));
-					$data['COL_MY_WWFF_REF'] = strtoupper(trim($row['station_wwff'] ?? ''));
-					$data['COL_MY_POTA_REF'] = strtoupper(trim($row['station_pota'] ?? ''));
-					$data['COL_MY_SIG'] = strtoupper(trim($row['station_sig'] ?? ''));
-					$data['COL_MY_SIG_INFO'] = strtoupper(trim($row['station_sig_info'] ?? ''));
-
-					$data['COL_STATION_CALLSIGN'] = strtoupper(trim($row['station_callsign'] ?? ''));
-					$data['COL_MY_DXCC'] = strtoupper(trim($row['station_dxcc'] ?? ''));
-					$data['COL_MY_COUNTRY'] = strtoupper(trim($row['station_country'] ?? ''));
-					$data['COL_MY_CNTY'] = strtoupper(trim($row['station_cnty'] ?? ''));
-					$data['COL_MY_CQ_ZONE'] = strtoupper(trim($row['station_cq'] ?? ''));
-					$data['COL_MY_ITU_ZONE'] = strtoupper(trim($row['station_itu'] ?? ''));
+					$data = array_merge($data, $this->station_qso_fields($row));
 				}
 			}
 
@@ -6375,9 +6442,10 @@ class Logbook_model extends CI_Model {
 
 			$callbook = $this->callbook->getCallbookData($callsign);
 
-		} finally {
-			return $callbook;
+		} catch (Throwable $e) {
+			log_message("error", "Callbook loading failed: " . $e->getMessage());
 		}
+		return $callbook;
 	}
 
 	public function update_station_ids($station_id, $station_callsign, $qsoids) {
@@ -6631,7 +6699,11 @@ class Logbook_model extends CI_Model {
 		foreach ($qsos_result as $row) {
 			$plot = array('lat' => 0, 'lng' => 0, 'html' => '', 'label' => '', 'confirmed' => 'N');
 
-			$plot['label'] = $row->COL_CALL;
+			if ($isVisitor == true) {
+				$plot['label'] = $row->COL_CALL;
+			} else {
+				$plot['label'] = '<button type="button" class="btn btn-link text-decoration-none p-0 callsign" id="edit_qso" onclick="displayQso('.$row->COL_PRIMARY_KEY.')"><h3>'.$row->COL_CALL.'</h3></button>';
+			}
 
 			$plot['html'] = "";
 			if ($row->COL_NAME != null) {

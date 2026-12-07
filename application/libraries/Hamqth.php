@@ -49,33 +49,6 @@ class Hamqth {
 		return (string) $root->session->session_id;
 	}
 
-	// Set Session Key session.
-	public function set_session($username, $password) {
-
-		$ci = & get_instance();
-
-		// URL to the XML Source
-		$xml_feed_url = 'https://www.hamqth.com/xml.php?u='.$username.'&p='.urlencode($password);
-
-		// CURL Functions
-		$ch = curl_init();
-		curl_setopt($ch, CURLOPT_URL, $xml_feed_url);
-		curl_setopt($ch, CURLOPT_HEADER, false);
-		curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
-		curl_setopt($ch, CURLOPT_CONNECTTIMEOUT, 10);
-		curl_setopt($ch, CURLOPT_TIMEOUT, 10);
-		$xml = curl_exec($ch);
-
-		// Create XML object
-		$xml = simplexml_load_string($xml);
-
-		$key = (string) $xml->session->session_id;
-
-		$ci->session->set_userdata('hamqth_session_key', $key);
-
-		return true;
-	}
-
 
 	/**
 	 * Search a callsign at HamQTH
@@ -111,7 +84,11 @@ class Hamqth {
             if ($root->count() == 0) {
                 $root = $xml;
             }
-            if (!empty($root->session->error)) return $data['error'] = (string) $root->session->error;
+            if (!empty($root->session->error)) {
+                $data['error'] = (string) $root->session->error;
+                $data['source'] = $this->sourcename();
+                return $data;
+            }
 
 			// we always want to return name and callsign
 			$data['callsign'] 	= (string)$root->search->callsign;
@@ -158,10 +135,13 @@ class Hamqth {
 				$data['us_county'] 	= '';
 
 			}
+		} catch (Throwable $e) {
+			log_message('error', 'HamQTH search for callsign: ' . $callsign . ' failed: ' . $e->getMessage());
 		} finally {
 			$data['source'] = $this->sourcename();
-			return $data;
 		}
+
+		return $data;
 	}
 
 	public function sourcename() {

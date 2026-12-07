@@ -10,6 +10,7 @@ function echo_table_header_col($ctx, $name) {
 		case 'SOTA': echo '<th scope="col">'.__("SOTA").'</th>'; break;
 		case 'WWFF': echo '<th scope="col">'.__("WWFF").'</th>'; break;
 		case 'POTA': echo '<th scope="col">'.__("POTA").'</th>'; break;
+		case 'DOK': echo '<th scope="col">'.__("DOK").'</th>'; break;
 		case 'State': echo '<th scope="col">'.__("State").'</th>'; break;
 		case 'Grid': echo '<th scope="col">'.__("Gridsquare").'</th>'; break;
 		case 'Distance': echo '<th scope="col">'.__("Distance").'</th>'; break;
@@ -34,6 +35,7 @@ function echo_table_col($row, $name, $adif_propmodes) {
 		case 'SOTA':    echo '<td>' . html_escape($row->COL_SOTA_REF ?? '') . '</td>'; break;
 		case 'WWFF':    echo '<td>' . html_escape($row->COL_WWFF_REF ?? '') . '</td>'; break;
 		case 'POTA':    echo '<td>' . html_escape($row->COL_POTA_REF ?? '') . '</td>'; break;
+		case 'DOK':    $dok = $row->COL_DARC_DOK ?? ''; echo '<td>' . (preg_match('/^[A-Y]\d{2}$/', $dok) ? '<a href="https://www.darc.de/' . $dok . '" target="_blank">' . $dok . '</a>' : (preg_match('/^Z\d{2}$/', $dok) ? '<a href="https://' . $dok . '.vfdb.org" target="_blank">' . $dok . '</a>' : html_escape($dok))) . '</td>'; break;
 		case 'Grid':
 			if(!$ci->load->is_loaded('Qra')) {
 				$ci->load->library('Qra');
@@ -42,9 +44,9 @@ function echo_table_col($row, $name, $adif_propmodes) {
 		case 'Distance':echo '<td>'. ($row->COL_DISTANCE != null ? '<span data-bs-toggle="tooltip" title="'.html_escape($row->COL_GRIDSQUARE).'">' . getDistance($row->COL_DISTANCE) . '</span>' : '') .'</td>'; break;
 		case 'Bearing':echo '<td><span data-bs-toggle="tooltip" title="'.html_escape($row->COL_VUCC_GRIDS!="" ? $row->COL_VUCC_GRIDS : $row->COL_GRIDSQUARE).'">' . getBearing(($row->COL_VUCC_GRIDS!="" ? $row->COL_VUCC_GRIDS : $row->COL_GRIDSQUARE)) . '</span></td>'; break;
 		case 'Band':
-			echo '<td>'; if($row->COL_SAT_NAME ?? '' != '') { echo '<a href="https://db.satnogs.org/search/?q='.html_escape($row->COL_SAT_NAME).'" target="_blank"><span data-bs-toggle="tooltip" title="'.html_escape($row->COL_BAND ?? '').'">'.html_escape(($row->sat_name ?? '') != '' ? ($row->sat_name ?? '')." (".($row->sat_displayname ?? '').")" : ($row->sat_displayname ?? '')).'</span></a></td>'; } else { if ($row->COL_FREQ ?? ''!= '') { echo ' <span data-bs-toggle="tooltip" title="'.$ci->frequency->qrg_conversion($row->COL_FREQ ?? 0).'">'. html_escape(strtolower($row->COL_BAND ?? '')).'</span>'; } else { echo html_escape(strtolower($row->COL_BAND ?? '')); } } echo '</td>'; break;
+			echo '<td>'; if($row->COL_SAT_NAME ?? '' != '') { echo '<a href="https://db.satnogs.org/search/?q='.html_escape($row->COL_SAT_NAME).'" target="_blank"><span data-bs-toggle="tooltip" title="'.html_escape($row->COL_BAND ?? '').'">'.html_escape(($row->sat_name ?? '') != '' ? ($row->sat_name ?? '').((($row->sat_displayname ?? '') != '') ? " (".$row->sat_displayname.")" : "") : ($row->sat_displayname ?? '')).'</span></a></td>'; } else { if ($row->COL_FREQ ?? ''!= '') { echo ' <span data-bs-toggle="tooltip" title="'.$ci->frequency->qrg_conversion($row->COL_FREQ ?? 0).'">'. html_escape(strtolower($row->COL_BAND ?? '')).'</span>'; } else { echo html_escape(strtolower($row->COL_BAND ?? '')); } } echo '</td>'; break;
 		case 'Frequency':
-			echo '<td>'; if($row->COL_SAT_NAME ?? '' != '') { echo '<a href="https://db.satnogs.org/search/?q='.html_escape($row->COL_SAT_NAME).'" target="_blank">'; if ($row->COL_FREQ != null) { echo ' <span data-bs-toggle="tooltip" title="'.$ci->frequency->qrg_conversion($row->COL_FREQ).'">'.html_escape(($row->sat_name ?? '') != '' ? ($row->sat_name ?? '')." (".($row->sat_displayname ?? '').")" : ($row->sat_displayname ?? '')).'</span>'; } else { echo html_escape($row->COL_SAT_NAME); } echo '</a></td>'; } else { if ($row->COL_FREQ != null && $row->COL_FREQ != 0) { echo ' <span data-bs-toggle="tooltip" title="'.html_escape($row->COL_BAND).'">'.$ci->frequency->qrg_conversion($row->COL_FREQ).'</span>'; } else { echo html_escape(strtolower($row->COL_BAND)); } } echo '</td>'; break;
+			echo '<td>'; if($row->COL_SAT_NAME ?? '' != '') { echo '<a href="https://db.satnogs.org/search/?q='.html_escape($row->COL_SAT_NAME).'" target="_blank">'; if ($row->COL_FREQ != null) { echo ' <span data-bs-toggle="tooltip" title="'.$ci->frequency->qrg_conversion($row->COL_FREQ).'">'.html_escape(($row->sat_name ?? '') != '' ? ($row->sat_name ?? '').((($row->sat_displayname ?? '') != '') ? " (".$row->sat_displayname.")" : "") : ($row->sat_displayname ?? '')).'</span>'; } else { echo html_escape($row->COL_SAT_NAME); } echo '</a></td>'; } else { if ($row->COL_FREQ != null && $row->COL_FREQ != 0) { echo ' <span data-bs-toggle="tooltip" title="'.html_escape($row->COL_BAND).'">'.$ci->frequency->qrg_conversion($row->COL_FREQ).'</span>'; } else { echo html_escape(strtolower($row->COL_BAND)); } } echo '</td>'; break;
 		case 'State':   echo '<td>' . html_escape($row->COL_STATE ?? '') . '</td>'; break;
 		case 'Operator':echo '<td>' . html_escape($row->COL_OPERATOR ?? '') . '</td>'; break;
 		case 'Location':echo '<td>' . html_escape($row->station_profile_name ?? '') . '</td>'; break;

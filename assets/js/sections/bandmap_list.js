@@ -455,6 +455,10 @@ $(function() {
 			});
 			// Include My Submodes filter state
 			filterData.mySubmodesActive = isMySubmodesFilterActive;
+			if ($('#spotSearchInput').val().trim()) {
+				filterData.searchText = $('#spotSearchInput').val().trim();
+				filterData.searchColumn = $('#spotSearchColumn').val();
+			}
 			return filterData;
 		}
 
@@ -785,7 +789,7 @@ $(function() {
 		}
 
 		var table = get_dtable();
-		var searchValue = table.search();
+		var searchValue = $('#spotSearchInput').val();
 		if (searchValue) {
 			allFilters.push(`search: "${searchValue}"`);
 		}
@@ -2187,6 +2191,14 @@ $(function() {
 			updateModeButtonsForSubmodes();
 		}
 
+		if (typeof filterData.searchText === 'string' && filterData.searchText.trim()) {
+			$('#spotSearchColumn').val(filterData.searchColumn || 'all');
+			if ($('#spotSearchColumn').val() === null) $('#spotSearchColumn').val('all');
+			$('#spotSearchInput').val(filterData.searchText);
+			applySearch(filterData.searchText);
+			$('#clearSearchBtn').show();
+		}
+
 		updateAllSelectCheckboxes();
 		syncQuickFilterButtons();
 		updateFilterIcon();
@@ -2325,17 +2337,18 @@ $(function() {
 	// Helper function to apply search based on selected column
 	function applySearch(searchValue) {
 		const selectedColumn = $('#spotSearchColumn').val();
+		const esc = t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+		const regex = (searchValue.match(/[^ ]+/g) || [])
+			.map(tok => '(?=.*?(?:' + tok.split('|').filter(Boolean).map(esc).join('|') + '))')
+			.join('');
 
-		// Clear all column-specific searches first
+		table.search('');
 		table.columns().search('');
 
 		if (selectedColumn === 'all') {
-			// Search all columns
-			table.search(searchValue).draw();
+			table.search(regex, true, false).draw();
 		} else {
-			// Search specific column (convert to integer)
-			const colIndex = parseInt(selectedColumn);
-			table.column(colIndex).search(searchValue).draw();
+			table.column(parseInt(selectedColumn)).search(regex, true, false).draw();
 		}
 	}
 

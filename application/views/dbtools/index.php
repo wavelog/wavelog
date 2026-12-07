@@ -5,8 +5,8 @@
 	let lang_gen_advanced_logbook_select_at_least_one_row = '<?= __("You need to select a least 1 row!"); ?>';
 	let lang_gen_advanced_logbook_show_more = '<?= __("Show more"); ?>';
 	let lang_gen_advanced_logbook_show_less = '<?= __("Show less"); ?>';
-	let lang_gen_advanced_logbook_confirmedLabel = '<?= __("Gridsquares for"); ?>';
-	let lang_gen_advanced_logbook_workedLabel = '<?= __("Non DXCC matching gridsquare"); ?>';
+	let lang_gen_advanced_logbook_confirmedLabel = <?= js_escape(html_entity_decode(__("Gridsquares for"), ENT_QUOTES, 'UTF-8')); ?>;
+	let lang_gen_advanced_logbook_workedLabel = <?= js_escape(html_entity_decode(__("Non DXCC matching gridsquare"), ENT_QUOTES, 'UTF-8')); ?>;
 </script>
 
 <div class="container px-3 px-lg-4 mt-3 mb-3">
@@ -146,6 +146,17 @@
 							<p class="mb-0 small text-muted"><?= __("Batch assign WAB squares from logged gridsquares") ?></p>
 						</div>
 						<a href="<?php echo site_url('wabtool'); ?>" class="btn btn-sm btn-success flex-shrink-0">
+							<i class="fas fa-wrench"></i> <?= __("Open") ?>
+						</a>
+					</div>
+				</div>
+				<div class="col-md-6 col-xl-4 d-flex">
+					<div class="border rounded p-2 w-100 d-flex justify-content-between align-items-center gap-2">
+						<div>
+							<h6 class="mb-1"><?= __("Gridsquare County checker") ?></h6>
+							<p class="mb-0 small text-muted"><?= __("Gridsquare County identification") ?></p>
+						</div>
+						<a href="<?php echo site_url('countychecker'); ?>" class="btn btn-sm btn-success flex-shrink-0">
 							<i class="fas fa-wrench"></i> <?= __("Open") ?>
 						</a>
 					</div>

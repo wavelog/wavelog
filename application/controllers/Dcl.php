@@ -73,7 +73,19 @@ class Dcl extends CI_Controller {
 		$this->dcl_upload();
 	}
 
+	/**
+	 * Upload QSOs to DCL. Manual sync (dcl/dcl_upload) and the cron entry (dcl/dcl_sync) both end here.
+	 *
+	 * @return void Prints upload status per station
+	 */
 	public function dcl_upload() {
+		$this->load->helper('cronauth');
+		if (!cronauth_allowed(2)) {
+			// return a 403
+			$this->output->set_status_header(403);
+			exit();
+		}
+
 		// Called as User: Upload for User (if manual sync isn't disabled
 		// Called from cron / without Session: iterate through stations, check for DCL-Key and upload
 		ini_set('memory_limit', '-1');

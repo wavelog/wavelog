@@ -21,9 +21,9 @@ require_once __DIR__ . '/Api_v2_resource.php';
  * an API client should never be able to blank fields it simply did not know
  * about - a client wanting a full overwrite can send every field explicitly.
  * PATCH touches only the field whitelist in editable_fields(). Of the QSL
- * bookkeeping only the QSL sent status (qsl_sent, qsl_sent_via, qslsdate) is
- * writable, so a client that sends cards can mark them as sent; LoTW/eQSL
- * status, QSL received, DXCC/country recalculation and the MY_* station refs
+ * bookkeeping only the paper QSL status (qsl_sent/qsl_rcvd, *_via, qslsdate/
+ * qslrdate) is writable, so a client can mark cards as sent or received; LoTW/eQSL
+ * status, DXCC/country recalculation and the MY_* station refs
  * are deliberately out of scope here.
  *
  * Unit note: the JSON API speaks Hz throughout - POST (single and bulk), PATCH
@@ -62,12 +62,16 @@ class Qso_resource extends Api_v2_resource {
 	 * Filters (all optional):
 	 *   ?station_id= comma-separated, ownership-checked; default: all owned
 	 *   ?callsign=   exact match on the worked callsign (e.g. HB9HIL)
+	 *   ?dxcc_id=    exact match on the DXCC entity id (COL_DXCC)
 	 *   ?band=       single band filter (e.g. 20m or SAT)
 	 *   ?mode=       single mode/submode filter (e.g. SSB or FT8)
 	 *   ?qsl_filter= comma list of lotw|qsl|eqsl|clublog (OR-combined)
 	 *   ?since_id=   only QSOs with a primary key greater than this (default 0)
 	 *   ?qso_since=  YYYY-MM-DD, oldest QSO date to include (whole day)
 	 *   ?qso_until=  YYYY-MM-DD, newest QSO date to include (whole day)
+	 *   ?operator=   exact match on the operator callsign (COL_OPERATOR); ignored
+	 *                for club members below officer level, who only ever see
+	 *                their own QSOs anyway
 	 * Pagination: ?page= / ?per_page= (max 5000; default 50 for JSON, 1000 for
 	 *             ADIF), or ?limit= as a shortcut for the newest N QSOs (overrides
 	 *             page/per_page).
@@ -97,6 +101,7 @@ class Qso_resource extends Api_v2_resource {
 		$band        = $this->normalize_band($this->param('band'));
 		$mode        = $this->normalize_mode($this->param('mode'));
 		$callsign    = $this->normalize_callsign($this->param('callsign'));
+		$dxcc_id     = $this->parse_dxcc_id();
 		$qsl_filter  = $this->parse_qsl_filter();
 		$since_id    = $this->parse_since_id();
 		$qso_since   = $this->parse_date('qso_since');
@@ -127,11 +132,16 @@ class Qso_resource extends Api_v2_resource {
 
 		// A club member below officer level only ever sees its own QSOs - in the
 		// JSON list and the ADIF export alike, since both run the same query.
-		$operator = $this->is_restricted_club_member() ? (string) $this->operator_callsign() : '';
+		// Everyone else may narrow the list to one operator, e.g. an officer
+		// fetching only his own QSOs from the club log.
+		$operator = $this->is_restricted_club_member()
+			? (string) $this->operator_callsign()
+			: $this->normalize_callsign($this->param('operator'));
 
 		$filters = [
 			'station_ids' => $station_ids,
 			'callsign'    => $callsign,
+			'dxcc_id'     => $dxcc_id,
 			'band'        => $band,
 			'mode'        => $mode,
 			'qsl_filter'  => $qsl_filter,
@@ -207,6 +217,23 @@ class Qso_resource extends Api_v2_resource {
 	 */
 	protected function parse_qsl_filter() {
 		return $this->parse_type_list('qsl_filter', ['lotw', 'qsl', 'eqsl', 'qrz', 'clublog']);
+	}
+
+	/**
+	 * Parse and validate the optional ?dxcc_id= filter.
+	 */
+	protected function parse_dxcc_id() {
+		$raw = $this->param('dxcc_id');
+		if ($raw === null) {
+			return null;
+		}
+
+		$raw = trim((string) $raw);
+		if ($raw === '' || !ctype_digit($raw)) {
+			throw new Api_v2_exception('validation_error', 'dxcc_id must be a non-negative integer', 400);
+		}
+
+		return $raw;
 	}
 
 	/**
@@ -655,9 +682,9 @@ class Qso_resource extends Api_v2_resource {
 			if (!$this->CI->stations->check_station_against_user($station_profile_id, $this->user_id())) {
 				throw new Api_v2_exception('forbidden', 'station_profile_id does not belong to the API token owner', 403);
 			}
-			$profile = $this->CI->stations->profile_clean($station_profile_id);
+			$station = $this->CI->logbook_model->station_row($station_profile_id);
 			$data['station_id'] = $station_profile_id;
-			$data['COL_STATION_CALLSIGN'] = trim($profile->station_callsign);
+			$data = array_merge($data, $this->station_move_fields($id, $station, $data));
 		}
 
 		if (empty($data)) {
@@ -669,6 +696,25 @@ class Qso_resource extends Api_v2_resource {
 		// Respond with the fresh state of the QSO.
 		$query = $this->CI->logbook_model->get_qso($id, true);
 		$this->CI->api_v2_response->respond($this->format_qso($query->row()));
+	}
+
+	/**
+	 * Columns a move to another station location changes, see
+	 * Logbook_model::station_move_fields(). The distance goes to a gridsquare
+	 * sent in the same PATCH, else the stored gridsquare or VUCC grids.
+	 *
+	 * @param int   $id      QSO primary key.
+	 * @param array $station Logbook_model::station_row() of the new station.
+	 * @param array $data    The update built so far.
+	 * @return array COL_* => value
+	 */
+	protected function station_move_fields($id, $station, $data) {
+		$row = $this->CI->logbook_model->get_qso($id, true)->row();
+		$their = $data['COL_GRIDSQUARE'] ?? $row->COL_GRIDSQUARE ?? '';
+		if (trim((string) $their) === '') {
+			$their = $row->COL_VUCC_GRIDS ?? '';
+		}
+		return $this->CI->logbook_model->station_move_fields($station, $their, $row->COL_ANT_PATH ?? null);
 	}
 
 	/**
@@ -732,27 +778,37 @@ class Qso_resource extends Api_v2_resource {
 			}
 		}
 
-		// QSL sent: ADIF enumerations. Marking it 'Y' without a date stamps
-		// today, like the web UI's "mark as sent" (paperqsl_update_sent()).
-		$enums = ['qsl_sent' => ['Y', 'N', 'R', 'Q', 'I'], 'qsl_sent_via' => ['B', 'D', 'E', 'M']];
+		// Paper QSL sent/received: ADIF enumerations. Marking one 'Y' without a
+		// date stamps today, like the web UI's "mark as sent/received".
+		$enums = [
+			'qsl_sent' => ['Y', 'N', 'R', 'Q', 'I'], 'qsl_sent_via' => ['B', 'D', 'E', 'M'],
+			'qsl_rcvd' => ['Y', 'N', 'R', 'I', 'V'], 'qsl_rcvd_via' => ['B', 'D', 'E', 'M'],
+		];
 		foreach ($enums as $key => $allowed) {
 			if (array_key_exists($key, $body) && $body[$key] !== null && $body[$key] !== ''
 				&& !in_array(strtoupper(trim((string) $body[$key])), $allowed, true)) {
 				throw new Api_v2_exception('validation_error', 'Invalid ' . $key . ' value', 400, ['field' => $key, 'allowed' => $allowed]);
 			}
 		}
-		if (array_key_exists('qslsdate', $body)) {
-			if ($body['qslsdate'] === null || $body['qslsdate'] === '') {
-				$data['COL_QSLSDATE'] = null;
-			} else {
-				$date = DateTime::createFromFormat('Y-m-d', (string) $body['qslsdate']);
-				if ($date === false || $date->format('Y-m-d') !== $body['qslsdate']) {
-					throw new Api_v2_exception('validation_error', 'qslsdate must be a valid date', 400, ['field' => 'qslsdate', 'format' => 'YYYY-MM-DD']);
+		foreach (['qslsdate' => ['qsl_sent', 'COL_QSLSDATE'], 'qslrdate' => ['qsl_rcvd', 'COL_QSLRDATE']] as $key => list($status, $col)) {
+			if (array_key_exists($key, $body)) {
+				if ($body[$key] === null || $body[$key] === '') {
+					$data[$col] = null;
+				} else {
+					$date = DateTime::createFromFormat('Y-m-d', (string) $body[$key]);
+					if ($date === false || $date->format('Y-m-d') !== $body[$key]) {
+						throw new Api_v2_exception('validation_error', $key . ' must be a valid date', 400, ['field' => $key, 'format' => 'YYYY-MM-DD']);
+					}
+					$data[$col] = $body[$key] . ' 00:00:00';
 				}
-				$data['COL_QSLSDATE'] = $body['qslsdate'] . ' 00:00:00';
+			} elseif (array_key_exists($status, $body)) {
+				$value = strtoupper(trim((string) $body[$status]));
+				if ($value === 'Y') {
+					$data[$col] = date('Y-m-d H:i:s');
+				} elseif ($value === 'N') {
+					$data[$col] = null;
+				}
 			}
-		} elseif (array_key_exists('qsl_sent', $body) && strtoupper(trim((string) $body['qsl_sent'])) === 'Y') {
-			$data['COL_QSLSDATE'] = date('Y-m-d H:i:s');
 		}
 
 		if (array_key_exists('email', $body) && $body['email'] !== null && $body['email'] !== ''
@@ -773,6 +829,24 @@ class Qso_resource extends Api_v2_resource {
 					$value = strtoupper(trim($value));
 				}
 				$data[$col] = $value;
+			}
+		}
+
+		// Gridsquare, satellite mode and propagation mode: strict format checks
+		// (empty values are allowed and clear the field).
+		if (isset($data['COL_GRIDSQUARE']) && $data['COL_GRIDSQUARE'] !== null && $data['COL_GRIDSQUARE'] !== ''
+			&& !valid_grid((string) $data['COL_GRIDSQUARE'])) {
+			throw new Api_v2_exception('validation_error', 'Invalid gridsquare', 400, ['field' => 'gridsquare']);
+		}
+		if (isset($data['COL_SAT_MODE']) && $data['COL_SAT_MODE'] !== null && $data['COL_SAT_MODE'] !== ''
+			&& !valid_sat_mode((string) $data['COL_SAT_MODE'])) {
+			throw new Api_v2_exception('validation_error', 'Invalid sat_mode', 400, ['field' => 'sat_mode']);
+		}
+		if (isset($data['COL_PROP_MODE']) && $data['COL_PROP_MODE'] !== null && $data['COL_PROP_MODE'] !== '') {
+			$data['COL_PROP_MODE'] = strtoupper(trim((string) $data['COL_PROP_MODE']));
+			$prop_modes = array_keys($this->CI->config->item('adif_propmodes'));
+			if (!valid_prop_mode($data['COL_PROP_MODE'], $prop_modes)) {
+				throw new Api_v2_exception('validation_error', 'Invalid prop_mode', 400, ['field' => 'prop_mode', 'allowed' => $prop_modes]);
 			}
 		}
 
@@ -812,7 +886,9 @@ class Qso_resource extends Api_v2_resource {
 			'qsl_via'    => ['COL_QSL_VIA', false],
 			'qsl_sent'   => ['COL_QSL_SENT', true],
 			'qsl_sent_via' => ['COL_QSL_SENT_VIA', true],
-			'email'      => ['COL_EMAIL', false],
+			'qsl_rcvd'   => ['COL_QSL_RCVD', true],
+			'qsl_rcvd_via' => ['COL_QSL_RCVD_VIA', true],
+			'email'     => ['COL_EMAIL', false],
 			'srx'        => ['COL_SRX', false],
 			'stx'        => ['COL_STX', false],
 			'srx_string' => ['COL_SRX_STRING', true],
@@ -899,8 +975,21 @@ class Qso_resource extends Api_v2_resource {
 
 		foreach (self::read_only_fields() as $key => $spec) {
 			$value = $row->{$spec[0]} ?? null;
-			$qso[$key] = ($spec[1] === 'integer' && $value !== null) ? (int) $value : $value;
+			if ($value !== null && $spec[1] === 'integer') {
+				$value = (int) $value;
+			} elseif ($value !== null && $value !== '' && $spec[1] === 'float') {
+				$value = (float) $value;
+			}
+			$qso[$key] = $value;
 		}
+
+		foreach (self::station_fields() as $key => $column) {
+			$qso[$key] = $row->{$column} ?? null;
+		}
+		$grid = (string) ($row->station_gridsquare ?? '');
+		$vucc = strpos($grid, ',') !== false;
+		$qso['my_gridsquare'] = $vucc ? '' : $grid;
+		$qso['my_vucc_grids'] = $vucc ? $grid : '';
 
 		// Driven by editable_fields() on purpose: a client must be able to read
 		// back every field it may write, or a read-modify-write cycle would
@@ -931,6 +1020,30 @@ class Qso_resource extends Api_v2_resource {
 			'freq'       => ['COL_FREQ', 'string'],
 			'freq_rx'    => ['COL_FREQ_RX', 'string'],
 			'qslsdate'   => ['COL_QSLSDATE', 'string'],
+			'qslrdate'   => ['COL_QSLRDATE', 'string'],
+			// Set at creation (POST) and not changeable via PATCH.
+			'qso_date_off'     => ['COL_TIME_OFF', 'string'],
+			'operator'         => ['COL_OPERATOR', 'string'],
+			'owner_callsign'   => ['COL_OWNER_CALLSIGN', 'string'],
+			'tx_pwr'           => ['COL_TX_PWR', 'float'],
+			'contest_id'       => ['COL_CONTEST_ID', 'string'],
+		];
+	}
+
+	/**
+	 * Station side of the QSO: json key => station_profile column. Read from
+	 * the joined station location like the ADIF export (AdifHelper), so GET
+	 * and the export always agree. my_gridsquare / my_vucc_grids are added in
+	 * format_qso(), split on a comma the same way.
+	 */
+	protected static function station_fields() {
+		return [
+			'station_callsign' => 'station_callsign',
+			'my_sota_ref'      => 'station_sota',
+			'my_pota_ref'      => 'station_pota',
+			'my_wwff_ref'      => 'station_wwff',
+			'my_sig'           => 'station_sig',
+			'my_sig_info'      => 'station_sig_info',
 		];
 	}
 

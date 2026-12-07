@@ -695,16 +695,15 @@ class Lotw extends CI_Controller {
 		}
 	}
 
-	/*
-	|--------------------------------------------------------------------------
-	| Function: lotw_download
-	|--------------------------------------------------------------------------
-	|
-	|	Collects users with LoTW usernames and passwords and runs through them
-	|	downloading matching QSOs.
-	|
-	*/
-	function lotw_download($sync_user_id = null) {
+	/**
+	 * Download LoTW confirmations and import matching QSOs.
+	 *
+	 * Not routable: called in-class by lotw_upload() only.
+	 *
+	 * @param int|null $sync_user_id User to sync, or null for all users with LoTW credentials
+	 * @return string|null Status text, or null
+	 */
+	private function lotw_download($sync_user_id = null) {
 		$this->load->model('logbook_model');
 		$this->load->model('Stations');
 
