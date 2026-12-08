@@ -49,6 +49,15 @@ class cron extends CI_Controller {
 		$this->load->view('interface_assets/footer', $footerData);
 	}
 
+	/**
+	 * Main cron runner, triggered every minute by the system cron.
+	 *
+	 * Checks every cronjob against a single reference time taken at the start of the run,
+	 * triggers the due ones one after another and stores each job's next run and status.
+	 * Using one reference time makes sure that slow jobs don't cause later jobs to miss their minute.
+	 *
+	 * @return void Prints a plain text log of the run
+	 */
 	public function run() {
 
 		// This is the main function, which handles all crons, runs them if enabled and writes the 'next run' timestamp to the database
@@ -80,6 +89,7 @@ class cron extends CI_Controller {
 			$crons = $this->cron_model->get_crons();
 
 			$status = 'pending';
+			$run_started = time();
 
 			foreach ($crons as $cron) {
 				// Set the status to false by default
@@ -96,12 +106,11 @@ class cron extends CI_Controller {
 						$this->load->library('CronExpression', $data);
 
 						$cronjob = $this->cronexpression;
-						$dt = new DateTime();
-						$isdue = $cronjob->isMatching($dt);
+						$isdue = $cronjob->isMatching($run_started);
 						// Set the status to true, if the cron is enabled by default
 						$set_status = true;
 
-						$next_run = $cronjob->getNext();
+						$next_run = $cronjob->getNext($run_started);
 						$next_run_date = gmdate('Y-m-d H:i:s', $next_run);
 						$this->cron_model->set_next_run($cron->id, $next_run_date);
 

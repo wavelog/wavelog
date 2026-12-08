@@ -122,7 +122,6 @@
                                             <select id="edit_mode" class="form-select" name="mode">
                                                 <?php
                                                 foreach ($modes->result() as $mode) {
-                                                    var_dump($mode);
                                                     if ($mode->submode == null) {
                                                         printf("<option value=\"%s\" %s>%s</option>", $mode->mode, $qso->COL_MODE == $mode->mode ? "selected=\"selected\"" : "", $mode->mode);
                                                     } else {

@@ -1532,6 +1532,11 @@ class Logbook_model extends CI_Model {
 	}
 
 	function upload_amsat_status($data) {
+		$this->load->is_loaded('cache') ?: $this->load->driver('cache', [
+			'adapter' => $this->config->item('cache_adapter') ?? 'file',
+			'backup' => $this->config->item('cache_backup') ?? 'file',
+			'key_prefix' => $this->config->item('cache_key_prefix') ?? ''
+		]);
 		$sat_name = '';
 		switch ($data['COL_SAT_NAME']) {
 			case 'AO-7':
@@ -1617,8 +1622,14 @@ class Logbook_model extends CI_Model {
 			$amsat_source_grid = strtok($data['COL_MY_VUCC_GRIDS'], ',');
 		}
 		if ($amsat_source_grid != '') {
+			// Cache time to prevent uploading spots as corrections within configured time interval
+			$amsat_status_cache_time = 15;
 			$observed_at = (string)($data['COL_TIME_ON'] ?? '');
 			if ($observed_at === '') {
+				return;
+			}
+			if (abs(strtotime($observed_at) - strtotime((string)$this->cache->get('amsat_status_'.$data['COL_STATION_CALLSIGN'].'_'.$amsat_source_grid.'_'.$sat_name))) < (60 * $amsat_status_cache_time)) {
+				log_message('debug', 'AMSAT status upload skipped because last spot was within '.$amsat_status_cache_time.' min of the last reported one');
 				return;
 			}
 			try {
@@ -1650,6 +1661,7 @@ class Logbook_model extends CI_Model {
 				'Content-Type: application/json',
 			));
 			curl_exec($ch);
+			$this->cache->save('amsat_status_'.$data['COL_STATION_CALLSIGN'].'_'.$amsat_source_grid.'_'.$sat_name, $observed_at, 60*60*24*7);
 		}
 	}
 
@@ -1883,23 +1895,18 @@ class Logbook_model extends CI_Model {
 			$lotwrdate = $qso->COL_LOTW_QSLRDATE;
 		}
 
-		$qrz_modified=false;
 		if ($qrz_sent == 'N' && $qso->COL_QRZCOM_QSO_UPLOAD_STATUS != $qrz_sent) {
 			$qrzsdate = null;
-			$qrz_modified=true;
 		} elseif (!$qso->COL_QRZCOM_QSO_UPLOAD_DATE || $qso->COL_QRZCOM_QSO_UPLOAD_STATUS != $qrz_sent) {
 			$qrzsdate = date('Y-m-d H:i:s');
-			$qrz_modified=true;
 		} else {
 			$qrzsdate = $qso->COL_QRZCOM_QSO_UPLOAD_DATE;
 		}
 
 		if ($qrz_rcvd == 'N' && $qso->COL_QRZCOM_QSO_DOWNLOAD_STATUS != $qrz_rcvd) {
 			$qrzrdate = null;
-			$qrz_modified=true;
 		} elseif (!$qso->COL_QRZCOM_QSO_DOWNLOAD_DATE || $qso->COL_QRZCOM_QSO_DOWNLOAD_STATUS != $qrz_rcvd) {
 			$qrzrdate = date('Y-m-d H:i:s');
-			$qrz_modified=true;
 		} else {
 			$qrzrdate = $qso->COL_QRZCOM_QSO_DOWNLOAD_DATE;
 		}
@@ -1918,20 +1925,6 @@ class Logbook_model extends CI_Model {
 			$clublogrdate = date('Y-m-d H:i:s');
 		} else {
 			$clublogrdate = $qso->COL_CLUBLOG_QSO_DOWNLOAD_DATE;
-		}
-
-		$clublog_modified = false;
-		if ($qso->COL_CLUBLOG_QSO_UPLOAD_STATUS != $clublog_sent) {
-			$clublog_modified = true;
-		}
-		if ($qso->COL_CLUBLOG_QSO_DOWNLOAD_STATUS != $clublog_rcvd) {
-			$clublog_modified = true;
-		}
-		if ($qso->COL_CLUBLOG_QSO_UPLOAD_DATE != $clublogsdate) {
-			$clublog_modified = true;
-		}
-		if ($qso->COL_CLUBLOG_QSO_DOWNLOAD_DATE != $clublogrdate) {
-			$clublog_modified = true;
 		}
 
 		if ($dcl_sent == 'N' && $qso->COL_DCL_QSL_SENT != $dcl_sent) {
@@ -2062,26 +2055,26 @@ class Logbook_model extends CI_Model {
 			'COL_REGION' => $region ?? '',
 		);
 
-		if ($this->exists_hrdlog_credentials($data['station_id']) && !$qrz_modified) {
+		// Moved to another station location: take its details, as an import onto it would.
+		if ((string) $stationId !== (string) $qso->station_id) {
+			$their = $data['COL_GRIDSQUARE'] !== '' ? $data['COL_GRIDSQUARE'] : $data['COL_VUCC_GRIDS'];
+			$data = array_merge($data, $this->station_move_fields($this->station_row($stationId), $their, $data['COL_ANT_PATH']));
+		}
+
+		if ($this->exists_hrdlog_credentials($data['station_id'])) {
 			$data['COL_HRDLOG_QSO_UPLOAD_STATUS'] = 'M';
 		}
 
-		$old_qrz=($qso->COL_QRZCOM_QSO_UPLOAD_STATUS ?? '');
-		if ( ($old_qrz == 'I' || $old_qrz == 'Y') && ($this->exists_qrz_api_key($data['station_id']) && !$qrz_modified) ) {	// Update only to "M" if uploaded before or Invalid (may be correct after update)
-			$data['COL_QRZCOM_QSO_UPLOAD_STATUS'] = 'M';
-		}
-
 		$clublog_relevant_update = $this->has_non_routing_changes($qso, $data);
-
-		$old_clublog = ($qso->COL_CLUBLOG_QSO_UPLOAD_STATUS ?? '');
-		if (($old_clublog == 'I' || $old_clublog == 'Y') && $clublog_relevant_update && !$clublog_modified) {
-			$data['COL_CLUBLOG_QSO_UPLOAD_STATUS'] = 'M';
-		}
 
 		$this->db->where('COL_PRIMARY_KEY', $this->input->post('id'));
 		$data = $this->sanitize_utf8($data);
 		try {
 			$this->db->update($this->config->item('table_name'), $data);
+			$this->set_qrzcom_modified($this->input->post('id'));
+			if ($clublog_relevant_update) {
+				$this->set_clublog_modified($this->input->post('id'));
+			}
 			$retvals['success']=true;
 			$this->notify_qso_change($station_profile->user_id);
 			$this->notify_contest_change($this->contest_session_for_notify($this->input->post('id', true)));
@@ -2091,9 +2084,9 @@ class Logbook_model extends CI_Model {
 		} catch (Exception $e) {
 			$retvals['success']=false;
 			$retvals['detail']=$e;
-		} finally {
-			return($retvals);
 		}
+
+		return($retvals);
 	}
 
 	/*
@@ -2158,7 +2151,7 @@ class Logbook_model extends CI_Model {
 		$logbooks_locations_array = $this->logbooks_model->list_logbook_relationships($this->session->userdata('active_station_logbook'));
 
 		if (!empty($logbooks_locations_array)) {
-			$this->db->select('COL_CALL, COL_BAND, COL_FREQ, COL_TIME_ON, COL_RST_RCVD, COL_RST_SENT, COL_MODE, COL_SUBMODE, COL_NAME, COL_COUNTRY, COL_DXCC, COL_PRIMARY_KEY, COL_SAT_NAME, COL_SRX, COL_SRX_STRING, COL_STX, COL_STX_STRING, COL_VUCC_GRIDS, COL_GRIDSQUARE, COL_MY_GRIDSQUARE, COL_OPERATOR, COL_IOTA, COL_WWFF_REF, COL_POTA_REF, COL_STATE, COL_CNTY, COL_DISTANCE, COL_SOTA_REF, COL_CONTEST_ID, dxcc_entities.end AS end');
+			$this->db->select('COL_CALL, COL_BAND, COL_FREQ, COL_TIME_ON, COL_RST_RCVD, COL_RST_SENT, COL_MODE, COL_SUBMODE, COL_NAME, COL_COUNTRY, COL_DXCC, COL_PRIMARY_KEY, COL_SAT_NAME, COL_SRX, COL_SRX_STRING, COL_STX, COL_STX_STRING, COL_VUCC_GRIDS, COL_GRIDSQUARE, COL_MY_GRIDSQUARE, COL_OPERATOR, COL_IOTA, COL_WWFF_REF, COL_POTA_REF, COL_STATE, COL_CNTY, COL_DISTANCE, COL_SOTA_REF, COL_CONTEST_ID, COL_DARC_DOK, dxcc_entities.end AS end');
 			$this->db->join('dxcc_entities', $this->config->item('table_name') . '.col_dxcc = dxcc_entities.adif', 'left outer');
 			$this->db->where_in('station_id', $logbooks_locations_array);
 			$this->db->order_by("COL_TIME_ON", "desc");
@@ -3024,6 +3017,83 @@ class Logbook_model extends CI_Model {
 
 	function set_qrzcom_modified($qso_id) {
 		$this->set_modified_status($qso_id, 'COL_QRZCOM_QSO_UPLOAD_STATUS');
+	}
+
+	/**
+	 * A station location with its DXCC entity name as station_country, cached
+	 * per request (the ADIF import asks for the same station once per QSO).
+	 *
+	 * @param int $station_id station_profile id
+	 * @return array|null The station_profile row, or null if there is none.
+	 */
+	public function station_row($station_id) {
+		if (!(array_key_exists($station_id, $this->station_result))) {
+			$this->db->select('station_profile.*, dxcc_entities.name as station_country');
+			$this->db->where('station_id', $station_id);
+			$this->db->join('dxcc_entities', 'station_profile.station_dxcc = dxcc_entities.adif', 'left outer');
+			$this->station_result[$station_id] = $this->db->get('station_profile');
+		}
+		if ($this->station_result[$station_id]->num_rows() == 0) {
+			return null;
+		}
+		return $this->station_result[$station_id]->row_array();
+	}
+
+	/**
+	 * The QSO columns a station location sets (my grid or VUCC grids, city,
+	 * references, DXCC, country, county, zones, station callsign), the same for
+	 * an imported QSO and one moved to the station.
+	 *
+	 * @param array $row A station_row() result.
+	 * @return array COL_* => value
+	 */
+	public function station_qso_fields($row) {
+		$data = [];
+		if (strpos(trim($row['station_gridsquare']), ',') !== false) {
+			$data['COL_MY_VUCC_GRIDS'] = strtoupper(trim($row['station_gridsquare']));
+		} else {
+			$data['COL_MY_GRIDSQUARE'] = strtoupper(trim($row['station_gridsquare']));
+		}
+
+		$data['COL_MY_CITY'] = trim($row['station_city']);
+		$data['COL_MY_IOTA'] = strtoupper(trim($row['station_iota'] ?? ''));
+		$data['COL_MY_SOTA_REF'] = strtoupper(trim($row['station_sota'] ?? ''));
+		$data['COL_MY_WWFF_REF'] = strtoupper(trim($row['station_wwff'] ?? ''));
+		$data['COL_MY_POTA_REF'] = strtoupper(trim($row['station_pota'] ?? ''));
+		$data['COL_MY_SIG'] = strtoupper(trim($row['station_sig'] ?? ''));
+		$data['COL_MY_SIG_INFO'] = strtoupper(trim($row['station_sig_info'] ?? ''));
+
+		$data['COL_STATION_CALLSIGN'] = strtoupper(trim($row['station_callsign'] ?? ''));
+		$data['COL_MY_DXCC'] = strtoupper(trim($row['station_dxcc'] ?? ''));
+		$data['COL_MY_COUNTRY'] = strtoupper(trim($row['station_country'] ?? ''));
+		$data['COL_MY_CNTY'] = strtoupper(trim($row['station_cnty'] ?? ''));
+		$data['COL_MY_CQ_ZONE'] = strtoupper(trim($row['station_cq'] ?? ''));
+		$data['COL_MY_ITU_ZONE'] = strtoupper(trim($row['station_itu'] ?? ''));
+		return $data;
+	}
+
+	/**
+	 * The columns a QSO moved to another station location gets: the location's
+	 * station_qso_fields(), the other of my grid / my VUCC grids cleared, and the
+	 * distance measured from the new grid when the other station's grid is known.
+	 *
+	 * @param array       $station  station_row() of the new location.
+	 * @param string|null $their    The other station's gridsquare or VUCC grids.
+	 * @param string|null $ant_path ADIF ANT_PATH of the QSO.
+	 * @return array COL_* => value
+	 */
+	public function station_move_fields($station, $their, $ant_path = null) {
+		$fields = $this->station_qso_fields($station);
+		if (array_key_exists('COL_MY_VUCC_GRIDS', $fields)) {
+			$fields['COL_MY_GRIDSQUARE'] = '';
+		} else {
+			$fields['COL_MY_VUCC_GRIDS'] = '';
+		}
+		if (trim((string) $their) !== '') {
+			$this->load->is_loaded('Qra') ?: $this->load->library('Qra');
+			$fields['COL_DISTANCE'] = $this->qra->distance(strtoupper(trim($station['station_gridsquare'])), $their, 'K', $ant_path);
+		}
+		return $fields;
 	}
 
 	/**
@@ -6122,38 +6192,10 @@ class Logbook_model extends CI_Model {
 
 			// Collect field information from the station profile table thats required for the QSO.
 			if ($station_id != "0") {
-				if (!(array_key_exists($station_id, $this->station_result))) {
-					$this->db->select('station_profile.*, dxcc_entities.name as station_country');
-					$this->db->where('station_id', $station_id);
-					$this->db->join('dxcc_entities', 'station_profile.station_dxcc = dxcc_entities.adif', 'left outer');
-					$this->station_result[$station_id] = $this->db->get('station_profile');
-				}
-
-				if ($this->station_result[$station_id]->num_rows() > 0) {
+				$row = $this->station_row($station_id);
+				if ($row !== null) {
 					$data['station_id'] = $station_id;
-
-					$row = $this->station_result[$station_id]->row_array();
-
-					if (strpos(trim($row['station_gridsquare']), ',') !== false) {
-						$data['COL_MY_VUCC_GRIDS'] = strtoupper(trim($row['station_gridsquare']));
-					} else {
-						$data['COL_MY_GRIDSQUARE'] = strtoupper(trim($row['station_gridsquare']));
-					}
-
-					$data['COL_MY_CITY'] = trim($row['station_city']);
-					$data['COL_MY_IOTA'] = strtoupper(trim($row['station_iota'] ?? ''));
-					$data['COL_MY_SOTA_REF'] = strtoupper(trim($row['station_sota'] ?? ''));
-					$data['COL_MY_WWFF_REF'] = strtoupper(trim($row['station_wwff'] ?? ''));
-					$data['COL_MY_POTA_REF'] = strtoupper(trim($row['station_pota'] ?? ''));
-					$data['COL_MY_SIG'] = strtoupper(trim($row['station_sig'] ?? ''));
-					$data['COL_MY_SIG_INFO'] = strtoupper(trim($row['station_sig_info'] ?? ''));
-
-					$data['COL_STATION_CALLSIGN'] = strtoupper(trim($row['station_callsign'] ?? ''));
-					$data['COL_MY_DXCC'] = strtoupper(trim($row['station_dxcc'] ?? ''));
-					$data['COL_MY_COUNTRY'] = strtoupper(trim($row['station_country'] ?? ''));
-					$data['COL_MY_CNTY'] = strtoupper(trim($row['station_cnty'] ?? ''));
-					$data['COL_MY_CQ_ZONE'] = strtoupper(trim($row['station_cq'] ?? ''));
-					$data['COL_MY_ITU_ZONE'] = strtoupper(trim($row['station_itu'] ?? ''));
+					$data = array_merge($data, $this->station_qso_fields($row));
 				}
 			}
 
@@ -6458,9 +6500,10 @@ class Logbook_model extends CI_Model {
 
 			$callbook = $this->callbook->getCallbookData($callsign);
 
-		} finally {
-			return $callbook;
+		} catch (Throwable $e) {
+			log_message("error", "Callbook loading failed: " . $e->getMessage());
 		}
+		return $callbook;
 	}
 
 	public function update_station_ids($station_id, $station_callsign, $qsoids) {
