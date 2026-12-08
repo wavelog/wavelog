@@ -725,6 +725,8 @@ class User extends CI_Controller {
 
 			$data['user_callbook_prefill'] = $this->input->post('user_callbook_prefill', true)
 				?? $this->user_options_model->get_options('qso', array('option_name' => 'callbook_prefill', 'option_key' => 'setting'), $this->uri->segment(3))->row()->option_value ?? 'default';
+			$data['user_prefill_lookback'] = $this->input->post('user_prefill_lookback', true)
+				?? $this->user_options_model->get_options('qso', array('option_name' => 'prefill_lookback', 'option_key' => 'count'), $this->uri->segment(3))->row()->option_value ?? 10;
 
 			if($this->input->post('user_amsat_status_upload')) {
 				$data['user_amsat_status_upload'] = $this->input->post('user_amsat_status_upload', false);
@@ -1145,6 +1147,7 @@ class User extends CI_Controller {
 					$this->user_options_model->set_option('oqrs', 'oqrs_direct_auto_matching', array('boolean'=>$this->input->post('oqrs_direct_auto_matching', true)), $user_id);
 					$this->user_options_model->set_option('oqrs', 'oqrs_delivery_method', array('setting'=>$this->input->post('oqrs_delivery_method', true) ?? 'both'), $user_id);
 					$this->user_options_model->set_option('qso', 'callbook_prefill', array('setting' => in_array($p = $this->input->post('user_callbook_prefill', true), array('default', 'logbook', 'none'), true) ? $p : 'default'), $user_id);
+					$this->user_options_model->set_option('qso', 'prefill_lookback', array('count' => max(0, min(10, (int) $this->input->post('user_prefill_lookback', true)))), $user_id);
 					$this->user_options_model->set_option('dashboard', 'show_dxpeditions', array('boolean'=>($this->input->post('user_dashboard_show_dxpeditions') == '1' ? '1' : '0')), $user_id);
 					$this->user_options_model->set_option('dashboard', 'show_contests', array('boolean'=>($this->input->post('user_dashboard_show_contests') == '1' ? '1' : '0')), $user_id);
 					$this->user_options_model->set_option('dashboard', 'show_kpi_stats', array('boolean'=>($this->input->post('user_dashboard_show_kpi_stats') == '1' ? '1' : '0')), $user_id);
@@ -1217,6 +1220,7 @@ class User extends CI_Controller {
 			$data['oqrs_delivery_method'] = $this->input->post('oqrs_delivery_method', true);
 			$data['user_qso_db_search_priority'] = $this->input->post('user_qso_db_search_priority', true);
 			$data['user_callbook_prefill'] = $this->input->post('user_callbook_prefill', true) ?? 'default';
+			$data['user_prefill_lookback'] = $this->input->post('user_prefill_lookback', true) ?? 10;
 			$data['last_lotw_upload_widget_enabled'] = $this->input->post('last_lotw_upload_widget_enabled', true);
 
 			$this->load->view('user/edit', $data);

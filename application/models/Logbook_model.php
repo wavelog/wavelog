@@ -2239,9 +2239,38 @@ class Logbook_model extends CI_Model {
 	}
 
 
+	/**
+	 * Collect callbook-like fields (name, QTH, grid, ...) from previous QSOs with this call.
+	 * Scans the newest N QSOs across all station profiles of the logged-in user; N is the
+	 * user setting qso/prefill_lookback (0-10, default 10). 0 skips the logbook scan
+	 * entirely, so only the callbook is used for prefill.
+	 *
+	 * @param string $callsign Callsign to look up (exact match on COL_CALL)
+	 * @return array Keys name, qra, qth, iota, email, qslvia, state, us_county, ituz, cqz; '' when unknown
+	 */
 	public function get_callsign_all_info($callsign) {
 		$table_name = $this->config->item('table_name');
 		$user_id = $this->session->userdata('user_id');
+
+		$result = array(
+			'name' => '',
+			'qra' => '',
+			'qth' => '',
+			'iota' => '',
+			'email' => '',
+			'qslvia' => '',
+			'state' => '',
+			'us_county' => '',
+			'ituz' => '',
+			'cqz' => ''
+		);
+
+		$this->load->model('user_options_model');
+		$lookback = (int) ($this->user_options_model->get_options('qso', array('option_name' => 'prefill_lookback', 'option_key' => 'count'))->row()->option_value ?? 10);
+		$lookback = max(0, min(10, $lookback));
+		if ($lookback === 0) {
+			return $result;
+		}
 
 		$sql = "
 			SELECT
@@ -2260,23 +2289,10 @@ class Logbook_model extends CI_Model {
 			WHERE COL_CALL = ?
 			AND station_profile.user_id = ?
 			ORDER BY COL_TIME_ON DESC
-			LIMIT 10
+			LIMIT ?
 		";
 
-		$query = $this->db->query($sql, array($callsign, $user_id));
-
-		$result = array(
-			'name' => '',
-			'qra' => '',
-			'qth' => '',
-			'iota' => '',
-			'email' => '',
-			'qslvia' => '',
-			'state' => '',
-			'us_county' => '',
-			'ituz' => '',
-			'cqz' => ''
-		);
+		$query = $this->db->query($sql, array($callsign, $user_id, $lookback));
 
 		if ($query->num_rows() > 0) {
 			// Iterate through results to find first non-empty value for each field
