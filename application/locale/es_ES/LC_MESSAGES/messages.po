@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
 "POT-Creation-Date: 2026-12-06 14:06+0000\n"
-"PO-Revision-Date: 2026-10-19 13:17+0000\n"
+"PO-Revision-Date: 2026-12-08 20:26+0000\n"
 "Last-Translator: David Quental <ct1drb72@gmail.com>\n"
 "Language-Team: Spanish <https://translate.wavelog.org/projects/wavelog/main-"
 "translation/es/>\n"
@@ -27,7 +27,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #: application/config/adif_propmodes.php:7
 msgctxt "Propagation Mode"
@@ -1173,7 +1173,7 @@ msgstr "Importación de QSL de Clublog"
 
 #: application/controllers/Clublog.php:249
 msgid "No Club Log credentials provided."
-msgstr ""
+msgstr "No se proporcionaron credenciales de Club Log."
 
 #: application/controllers/Contest_admin.php:42
 msgid "Contests Administration"
@@ -1524,11 +1524,11 @@ msgstr "Perfil de estación"
 #: application/controllers/Countychecker.php:73
 #: application/views/dbtools/index.php:156
 msgid "Gridsquare County checker"
-msgstr ""
+msgstr "Comprobador de condados por cuadrícula"
 
 #: application/controllers/Countychecker.php:500
 msgid "Invalid request"
-msgstr ""
+msgstr "Solicitud no válida"
 
 #: application/controllers/Countychecker.php:577
 #: application/controllers/Wabtool.php:174
@@ -1838,7 +1838,7 @@ msgstr "¡No has definido tus credenciales de eQSL.cc!"
 
 #: application/controllers/Eqsl.php:141
 msgid "Please chose a Station Location"
-msgstr ""
+msgstr "Elige una ubicación de estación"
 
 #: application/controllers/Eqsl.php:145
 msgid "eQSL Import"
@@ -1879,7 +1879,7 @@ msgstr "Fallo al obtener los datos de la imagen de eQSL"
 
 #: application/controllers/Eqsl.php:397
 msgid "Check credentials. Login to eQSL denied"
-msgstr ""
+msgstr "Comprueba las credenciales. Inicio de sesión en eQSL denegado"
 
 #: application/controllers/Eqsl.php:399 application/controllers/Eqsl.php:419
 msgid "eQSL image not available"
@@ -2977,7 +2977,7 @@ msgstr "Información ADIF de LoTW"
 
 #: application/controllers/Lotw.php:682
 msgid "Downloaded LoTW report contains no matches."
-msgstr ""
+msgstr "El informe de LoTW descargado no contiene coincidencias."
 
 #: application/controllers/Lotw.php:729 application/controllers/Lotw.php:1032
 msgid "You have not defined your ARRL LoTW credentials!"
@@ -2985,36 +2985,43 @@ msgstr "¡No has definido tus credenciales de ARRL LoTW!"
 
 #: application/controllers/Lotw.php:737
 msgid "No QSOs in log. LoTW download skipped."
-msgstr ""
+msgstr "No hay QSOs en el registro. Se omitió la descarga de LoTW."
 
 #: application/controllers/Lotw.php:756
 #, php-format
 msgid "LoTW download failed for user %s: %s (%s)."
-msgstr ""
+msgstr "La descarga de LoTW falló para el usuario %s: %s (%s)."
 
 #: application/controllers/Lotw.php:759
 #, php-format
 msgid "LoTW download failed for user %s: unexpected HTTP status %s."
 msgstr ""
+"La descarga de LoTW falló para el usuario %s: código de estado HTTP "
+"inesperado %s."
 
 #: application/controllers/Lotw.php:763
 #, php-format
 msgid "LoTW download failed for user %s: Username/password incorrect"
 msgstr ""
+"La descarga de LoTW falló para el usuario %s: Nombre de usuario/contraseña "
+"incorrectos"
 
 #: application/controllers/Lotw.php:772
 #, php-format
 msgid "LoTW download hit a rate limit for user %s"
-msgstr ""
+msgstr "La descarga de LoTW alcanzó el límite de solicitudes para el usuario %s"
 
 #: application/controllers/Lotw.php:777
 #, php-format
 msgid "Downloaded LoTW report for user %s is invalid. Check your credentials."
 msgstr ""
+"El informe de LoTW descargado para el usuario %s no es válido. Comprueba tus "
+"credenciales."
 
 #: application/controllers/Lotw.php:908
 msgid "No LoTW User details found to carry out matches."
 msgstr ""
+"No se encontraron datos del usuario de LoTW para realizar las coincidencias."
 
 #: application/controllers/Lotw.php:972
 msgid "Connection to LoTW failed."
@@ -3071,43 +3078,45 @@ msgstr "Modo %s actualizado"
 #: application/controllers/Most_wanted_squares.php:22
 #: application/views/interface_assets/header.php:562
 msgid "Most Wanted Squares"
-msgstr ""
+msgstr "Cuadrículas más buscadas"
 
 #: application/controllers/Most_wanted_squares.php:43
 msgid "Invalid band."
-msgstr ""
+msgstr "Banda no válida."
 
 #: application/controllers/Most_wanted_squares.php:48
 #: application/views/most_wanted_squares/index.php:8
 msgid "The active station location has no gridsquare set."
 msgstr ""
+"La ubicación activa de la estación no tiene ninguna cuadrícula establecida."
 
 #: application/controllers/Most_wanted_squares.php:53
 msgid "The gridsquare of the active station location is invalid."
-msgstr ""
+msgstr "La cuadrícula de la ubicación activa de la estación no es válida."
 
 #: application/controllers/Most_wanted_squares.php:90
 msgid "VUCC gridsquare data unavailable."
-msgstr ""
+msgstr "Datos de cuadrículas VUCC no disponibles."
 
 #: application/controllers/Mostwantedgrids.php:12
 #: application/views/debug/index.php:821
 msgid "Most Wanted Grids (Satellite)"
-msgstr ""
+msgstr "Cuadrículas más buscadas (satélite)"
 
 #: application/controllers/Mostwantedgrids.php:38
 msgid "Most wanted grid table is empty. Please update the table first."
 msgstr ""
+"La tabla de cuadrículas más buscadas está vacía. Actualiza la tabla primero."
 
 #: application/controllers/Mostwantedgrids.php:75
 msgid "Could not fetch activations from gridmaster.fr"
-msgstr ""
+msgstr "No se pudieron obtener las activaciones de gridmaster.fr"
 
 #: application/controllers/Mostwantedgrids.php:78
 #: application/controllers/Mostwantedgrids.php:79
 #: application/views/interface_assets/footer.php:53
 msgid "Last Activations"
-msgstr ""
+msgstr "Últimas activaciones"
 
 #: application/controllers/Notes.php:31
 #: application/views/interface_assets/header.php:158
@@ -4216,11 +4225,11 @@ msgstr "La actualización de los límites de POTA falló. Resultado: "
 
 #: application/controllers/Update.php:633
 msgid "WWFF boundaries update complete. Result: "
-msgstr ""
+msgstr "Actualización de límites de WWFF completada. Resultado: "
 
 #: application/controllers/Update.php:635
 msgid "WWFF boundaries update failed. Result: "
-msgstr ""
+msgstr "La actualización de los límites de WWFF ha fallado. Resultado: "
 
 #: application/controllers/Update.php:655
 msgid "TLE Update complete. Result: "
@@ -4689,6 +4698,8 @@ msgid ""
 "No valid gridsquare given. Please set your station location or enter a valid "
 "gridsquare."
 msgstr ""
+"No se ha indicado un gridsquare válido. Establece la ubicación de tu "
+"estación o introduce un gridsquare válido."
 
 #: application/libraries/Subdivisions.php:31
 msgctxt "Division Name (States in various countries)."
@@ -5128,11 +5139,13 @@ msgstr ""
 
 #: application/models/Api_v2_model.php:112
 msgid "Log and Station Upload"
-msgstr ""
+msgstr "Carga del log y de la estación"
 
 #: application/models/Api_v2_model.php:113
 msgid "Upload QSOs and manage station locations and logbooks."
 msgstr ""
+"Sube QSOs y gestiona las ubicaciones de las estaciones y los libros de "
+"guardia."
 
 #: application/models/Api_v2_model.php:119
 msgid "Read-only"
@@ -5181,7 +5194,7 @@ msgstr "Desconocido"
 
 #: application/models/Clublog_model.php:626
 msgid "Connection to Club Log failed."
-msgstr ""
+msgstr "La conexión con Club Log ha fallado."
 
 #: application/models/Clublog_model.php:630
 #, php-format
@@ -5189,14 +5202,17 @@ msgid ""
 "Club Log login failed for user %s. Please check username, password and that "
 "the callsign %s belongs to this Club Log account."
 msgstr ""
+"El inicio de sesión en Club Log ha fallado para el usuario %s. Comprueba el "
+"nombre de usuario, la contraseña y que el indicativo %s pertenezca a esta "
+"cuenta de Club Log."
 
 #: application/models/Clublog_model.php:633
 msgid "Club Log currently not available. Try again later."
-msgstr ""
+msgstr "Club Log no está disponible actualmente. Inténtalo de nuevo más tarde."
 
 #: application/models/Clublog_model.php:637
 msgid "Club Log login OK!"
-msgstr ""
+msgstr "¡Inicio de sesión en Club Log correcto!"
 
 #: application/models/Contesting_import_model.php:219
 #, php-format
@@ -5399,15 +5415,15 @@ msgstr "Tipo de etiqueta importada"
 
 #: application/models/Logbook_model.php:204
 msgid "Invalid prop_mode"
-msgstr ""
+msgstr "prop_mode no válido"
 
 #: application/models/Logbook_model.php:208
 msgid "Invalid sat_mode"
-msgstr ""
+msgstr "sat_mode no válido"
 
 #: application/models/Logbook_model.php:301
 msgid "Invalid locator"
-msgstr ""
+msgstr "Localizador no válido"
 
 #: application/models/Logbook_model.php:437
 msgid "Station not accessible"
@@ -5478,6 +5494,8 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid PROP_MODE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"QSO en %s: Intentaste importar un QSO con un CALL no válido. Este QSO no fue "
+"importado. La entrada no válida es '%s'."
 
 #: application/models/Logbook_model.php:5398
 #, php-format
@@ -5485,6 +5503,8 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid SAT_MODE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"QSO en %s: Intentaste importar un QSO con un CALL no válido. Este QSO no fue "
+"importado. La entrada no válida es '%s'."
 
 #: application/models/Logbook_model.php:5404
 #, php-format
@@ -5492,6 +5512,8 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_GRIDSQUARE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"QSO en %s: Intentaste importar un QSO con un CALL no válido. Este QSO no fue "
+"importado. La entrada no válida es '%s'."
 
 #: application/models/Logbook_model.php:5410
 #, php-format
@@ -5499,6 +5521,8 @@ msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_VUCC_GRIDS. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
+"QSO en %s: Intentaste importar un QSO con un CALL no válido. Este QSO no fue "
+"importado. La entrada no válida es '%s'."
 
 #: application/models/Logbook_model.php:5480
 #, php-format
@@ -6224,7 +6248,7 @@ msgstr ""
 #: application/views/activationplanner/index.php:23
 #, php-format
 msgid "In log of %s (SAT)"
-msgstr ""
+msgstr "En el registro de %s (SAT)"
 
 #: application/views/activationplanner/index.php:26
 #: application/views/satellite/pass.php:21
@@ -6452,6 +6476,8 @@ msgid ""
 "Search WWFF / POTA / SOTA / IOTA / WAB by name or reference — Enter searches "
 "place names (OpenStreetMap)"
 msgstr ""
+"Buscar WWFF / POTA / SOTA / IOTA por nombre o referencia — Enter busca "
+"nombres de lugares (OpenStreetMap)"
 
 #: application/views/activationplanner/index.php:97
 #: application/views/simplefle/index.php:162
@@ -6460,7 +6486,7 @@ msgstr "Referencias"
 
 #: application/views/activationplanner/index.php:104
 msgid "WAB squares"
-msgstr ""
+msgstr "cuadrícula WAB"
 
 #: application/views/activationplanner/index.php:111
 #: application/views/qso/index.php:758
@@ -7120,6 +7146,9 @@ msgid ""
 "ADIF format. It will only import references for existing QSOs. It will not "
 "import QSO data itself."
 msgstr ""
+"Esta función puede utilizarse para importar referencias POTA desde el "
+"registro de cazador de POTA en formato ADIF. Solo importará referencias para "
+"QSO existentes. No importará los datos del QSO."
 
 #: application/views/adif/import.php:408
 #, php-format
@@ -7269,7 +7298,7 @@ msgstr ""
 
 #: application/views/adif/import_success.php:57
 msgid "Real-time logging recommended"
-msgstr ""
+msgstr "Se recomienda registrar en tiempo real"
 
 #: application/views/adif/import_success.php:58
 #, php-format
@@ -7279,6 +7308,10 @@ msgid ""
 "instead of uploading your whole log over and over again. Tools: WSJT-X "
 "Improved, Waveloggate and others. See %s."
 msgstr ""
+"Has importado %s QSO, la mayoría en modos digitales, y muchos eran "
+"duplicados. Para modos digitales como FT8/FT4, considera utilizar una "
+"conexión API en tiempo real en lugar de subir todo tu registro una y otra "
+"vez. Herramientas: WSJT-X Improved, Waveloggate y otras. Consulta %s."
 
 #: application/views/adif/import_success.php:64
 msgid "Import details / possible problems"
@@ -11719,7 +11752,7 @@ msgstr "Zona CQ de Spotter"
 
 #: application/views/bandmap/list.php:579
 msgid "Search spots... (| = OR)"
-msgstr ""
+msgstr "Buscar spots... (| = O)"
 
 #: application/views/bandmap/list.php:592
 msgid "Note: Map shows DXCC entity locations, not actual spot locations"
@@ -14275,11 +14308,11 @@ msgstr "Ocurrió un error al procesar la petición."
 
 #: application/views/countychecker/index.php:3
 msgid "Update counties"
-msgstr ""
+msgstr "Actualizar condados"
 
 #: application/views/countychecker/index.php:4
 msgid "No rows selected."
-msgstr ""
+msgstr "No se han seleccionado filas."
 
 #: application/views/countychecker/index.php:5
 #, php-format
@@ -14287,6 +14320,8 @@ msgid ""
 "Write the geojson county into the log for %s QSO(s)? This overwrites the "
 "current state and county of those QSOs."
 msgstr ""
+"¿Escribir el condado de GeoJSON en el log para %s QSO(s)? Esto sobrescribirá "
+"el estado y el condado actuales de esos QSO."
 
 #: application/views/countychecker/index.php:6
 #: application/views/debug/index.php:745 application/views/debug/index.php:752
@@ -14302,24 +14337,24 @@ msgstr "Actualizar"
 
 #: application/views/countychecker/index.php:7
 msgid "Update failed."
-msgstr ""
+msgstr "La actualización ha fallado."
 
 #: application/views/countychecker/index.php:8
 #, php-format
 msgid "Updated the county of %s QSO(s)."
-msgstr ""
+msgstr "Se actualizó el condado de %s QSO(s)."
 
 #: application/views/countychecker/index.php:9
 msgid "No county found for this gridsquare."
-msgstr ""
+msgstr "No se ha encontrado ningún condado para este cuadrado de cuadrícula."
 
 #: application/views/countychecker/index.php:10
 msgid "Error loading map data."
-msgstr ""
+msgstr "Error al cargar los datos del mapa."
 
 #: application/views/countychecker/index.php:12
 msgid "GeoJSON"
-msgstr ""
+msgstr "GeoJSON"
 
 #: application/views/countychecker/index.php:13
 #: application/views/interface_assets/header.php:424
@@ -14328,16 +14363,16 @@ msgstr "Registro"
 
 #: application/views/countychecker/index.php:14
 msgid "Possible"
-msgstr ""
+msgstr "Posible"
 
 #: application/views/countychecker/index.php:23
 #: application/views/dbtools/index.php:157
 msgid "Gridsquare County identification"
-msgstr ""
+msgstr "Identificación del condado del cuadrado de cuadrícula"
 
 #: application/views/countychecker/index.php:37
 msgid "Start County Check"
-msgstr ""
+msgstr "Iniciar comprobación del condado"
 
 #: application/views/countychecker/result.php:15
 #, php-format
@@ -14345,38 +14380,40 @@ msgid ""
 "Only the first %s QSOs with a county issue are shown. Update them and run "
 "the check again for the next ones."
 msgstr ""
+"Solo se muestran los primeros %s QSOs con un problema de condado. "
+"Actualízalos y vuelve a ejecutar la comprobación para ver los siguientes."
 
 #: application/views/countychecker/result.php:18
 msgid "Select QSOs missing a county"
-msgstr ""
+msgstr "Selecciona los QSOs a los que les falta el condado"
 
 #: application/views/countychecker/result.php:19
 msgid "Select QSOs with wrong county"
-msgstr ""
+msgstr "Selecciona los QSOs con el condado incorrecto"
 
 #: application/views/countychecker/result.php:20
 msgid "Select unconfirmed only"
-msgstr ""
+msgstr "Seleccionar solo los no confirmados"
 
 #: application/views/countychecker/result.php:21
 msgid "Update selected QSOs"
-msgstr ""
+msgstr "Actualizar los QSOs seleccionados"
 
 #: application/views/countychecker/result.php:22
 msgid "Writes the geojson county into the log."
-msgstr ""
+msgstr "Escribe el condado de geojson en el registro."
 
 #: application/views/countychecker/result.php:37
 msgid "County (log)"
-msgstr ""
+msgstr "Condado (registro)"
 
 #: application/views/countychecker/result.php:38
 msgid "County (geojson)"
-msgstr ""
+msgstr "Condado (geojson)"
 
 #: application/views/countychecker/result.php:59
 msgid "Last upload"
-msgstr ""
+msgstr "Última carga"
 
 #: application/views/countychecker/result.php:72
 #: application/views/zonechecker/result.php:85
@@ -14425,6 +14462,8 @@ msgstr "Recibido"
 #: application/views/countychecker/result.php:106
 msgid "No county issues found. All QSOs have correct county information."
 msgstr ""
+"No se encontraron problemas con los condados. Todos los QSO tienen "
+"información correcta del condado."
 
 #: application/views/cron/edit.php:11
 msgid "Identifier"
@@ -16175,7 +16214,7 @@ msgstr "Límites del parque POTA (GeoJSON)"
 
 #: application/views/debug/index.php:773
 msgid "WWFF reference boundaries"
-msgstr ""
+msgstr "Límites de referencia de WWFF"
 
 #: application/views/debug/index.php:779
 msgid "SCP file download"
@@ -16822,7 +16861,7 @@ msgstr "Importar directamente desde eQSL"
 
 #: application/views/eqsl/import.php:78
 msgid "Please chose a valid Station Location"
-msgstr ""
+msgstr "Elige una ubicación de estación"
 
 #: application/views/eqsl/tools.php:27
 msgid ""
@@ -16920,7 +16959,7 @@ msgstr "Usuario de LoTW. Días desde la última carga: "
 
 #: application/views/hamsat/index.php:22
 msgid "Most wanted grid score according to gridmaster.fr"
-msgstr ""
+msgstr "Puntuación de cuadrícula más buscada según gridmaster.fr"
 
 #: application/views/hamsat/index.php:33
 #, php-format
@@ -17063,7 +17102,7 @@ msgstr "Colores"
 #: application/views/user/edit.php:736
 #: application/views/visitor/layout/footer.php:13
 msgid "Night Shadow"
-msgstr ""
+msgstr "Sombra Nocturna"
 
 #: application/views/interface_assets/footer.php:59
 msgid "Post"
@@ -17100,7 +17139,7 @@ msgstr ""
 
 #: application/views/interface_assets/footer.php:67
 msgid "Reverse bearing"
-msgstr ""
+msgstr "Rumbo inverso"
 
 #: application/views/interface_assets/footer.php:68
 #: application/views/user/index.php:20 application/views/user/index.php:144
@@ -17708,7 +17747,7 @@ msgstr "Analíticas"
 
 #: application/views/interface_assets/header.php:176
 msgid "Most Wanted Grids"
-msgstr ""
+msgstr "Cuadrículas más buscadas"
 
 #: application/views/interface_assets/header.php:192
 msgid "Callsign Statistics"
@@ -17859,7 +17898,7 @@ msgstr "Límites de banda"
 
 #: application/views/interface_assets/header.php:519
 msgid "Switch to Clubstation"
-msgstr ""
+msgstr "Cambiar a estación del club"
 
 #: application/views/interface_assets/header.php:522
 msgid "Switch to Clubstation:"
@@ -19612,7 +19651,7 @@ msgstr ""
 
 #: application/views/logbookadvanced/index.php:75
 msgid "Mark dupes (keep oldest)"
-msgstr ""
+msgstr "Marcar duplicados (conservar el más antiguo)"
 
 #: application/views/logbookadvanced/index.php:85
 msgid "You need to select exactly 2 QSOs to merge!"
@@ -20285,12 +20324,12 @@ msgstr "Última subida"
 #: application/views/lookup/lotwuser.php:14
 #: application/views/search/result.php:84
 msgid "LoTW Status Unknown"
-msgstr ""
+msgstr "Estado de LoTW desconocido"
 
 #: application/views/lookup/lotwuser.php:14
 #: application/views/search/result.php:84
 msgid "Table with last LoTW uploads is empty. Please check"
-msgstr ""
+msgstr "La tabla con las últimas cargas a LoTW está vacía. Compruébalo"
 
 #: application/views/lookup/lotwuser.php:16
 msgid "No LoTW User"
@@ -20673,6 +20712,8 @@ msgstr "Crear un modo"
 msgid ""
 "Export a list of 4-digit gridsquares that have not been worked yet on VHF."
 msgstr ""
+"Exporta una lista de cuadrículas de 4 dígitos que aún no se han trabajado en "
+"VHF."
 
 #: application/views/most_wanted_squares/index.php:21
 #, php-format
@@ -20680,24 +20721,26 @@ msgid ""
 "The list contains all not worked gridsquares within %d km of the gridsquare "
 "%s of the active station location %s (%s)."
 msgstr ""
+"La lista contiene todas las cuadrículas no trabajadas a menos de %d km de la "
+"cuadrícula %s de la ubicación de la estación activa %s (%s)."
 
 #: application/views/most_wanted_squares/index.php:34
 msgid "Exclude squares that contain no land"
-msgstr ""
+msgstr "Excluir cuadrículas que no contienen tierra"
 
 #: application/views/mostwantedgrids/details.php:7
 #, php-format
 msgid "Last %s Activations of %s"
-msgstr ""
+msgstr "Últimas %s activaciones de %s"
 
 #: application/views/mostwantedgrids/details.php:9
 #, php-format
 msgid "Grid is contained in %s%% of all logs on %s"
-msgstr ""
+msgstr "La cuadrícula está presente en %s%% de todos los registros de %s"
 
 #: application/views/mostwantedgrids/index.php:61
 msgid "View a map of most wanted gridsquares on satellite"
-msgstr ""
+msgstr "Ver un mapa satelital de las cuadrículas más buscadas"
 
 #: application/views/mostwantedgrids/index.php:77
 #, php-format
@@ -20706,6 +20749,10 @@ msgid ""
 "logs there to help making this data more convenient. If you have an account "
 "already you can find your own satellite %smap%s or %slist%s here."
 msgstr ""
+"Los datos mostrados son proporcionados por %s. Considera subir allí tus "
+"registros SAT para ayudar a que estos datos sean más útiles. Si ya tienes "
+"una cuenta, puedes encontrar aquí tu propio %smapa de satélites%s o %slista "
+"de satélites%s aquí."
 
 #: application/views/mostwantedgrids/index.php:79
 #, php-format
@@ -20713,26 +20760,28 @@ msgid ""
 "There are %s grids in the database. The most active grid is contained in "
 "%s%% of the logs."
 msgstr ""
+"Hay %s cuadrículas en la base de datos. La cuadrícula más activa está "
+"presente en %s%% de los registros."
 
 #: application/views/mostwantedgrids/index.php:83
 msgid "Filter: percentage of logs containing the grid"
-msgstr ""
+msgstr "Filtro: porcentaje de registros que contienen la cuadrícula"
 
 #: application/views/mostwantedgrids/index.php:85
 msgid "Min"
-msgstr ""
+msgstr "Mín"
 
 #: application/views/mostwantedgrids/index.php:92
 msgid "Max"
-msgstr ""
+msgstr "Máx"
 
 #: application/views/mostwantedgrids/index.php:103
 msgid "Rare"
-msgstr ""
+msgstr "Raro"
 
 #: application/views/mostwantedgrids/index.php:105
 msgid "Common"
-msgstr ""
+msgstr "Común"
 
 #: application/views/notes/add.php:9 application/views/notes/edit.php:10
 #: application/views/notes/main.php:9 application/views/notes/view.php:10
@@ -23563,7 +23612,7 @@ msgstr "Subida en Tiempo Real del Libro de Guardia a QO-100 Dx Club"
 #: application/views/station_profile/create.php:406
 #: application/views/station_profile/edit.php:434
 msgid "PSKReporter Live Reporting"
-msgstr ""
+msgstr "Informes en directo de PSKReporter"
 
 #: application/views/station_profile/create.php:411
 #: application/views/station_profile/edit.php:439
@@ -23571,6 +23620,9 @@ msgid ""
 "If enabled, QSOs logged live in the QSO form are reported to "
 "pskreporter.info in real time. QSOs older than one hour are not reported."
 msgstr ""
+"Si está activado, los QSOs registrados en directo en el formulario de QSO se "
+"notifican a pskreporter.info en tiempo real. No se notifican los QSOs de más "
+"de una hora."
 
 #: application/views/station_profile/create.php:426
 #: application/views/station_profile/edit.php:454
@@ -24897,13 +24949,16 @@ msgstr ""
 
 #: application/views/user/edit.php:1198
 msgid "Fetch Club Log OQRS requests"
-msgstr ""
+msgstr "Obtener solicitudes OQRS de Club Log"
 
 #: application/views/user/edit.php:1199
 msgid ""
 "If enabled, OQRS requests made via Club Log are fetched during the Club Log "
 "sync and matching QSOs are marked as requested."
 msgstr ""
+"Si está activado, las solicitudes OQRS realizadas mediante Club Log se "
+"obtienen durante la sincronización con Club Log y los QSOs correspondientes "
+"se marcan como solicitados."
 
 #: application/views/user/edit.php:1212
 msgid "Widgets"
@@ -25507,11 +25562,11 @@ msgstr "Gestión de QSL"
 
 #: application/views/view_log/qso.php:74
 msgid "at"
-msgstr ""
+msgstr "en"
 
 #: application/views/view_log/qso.php:76
 msgid "UTC"
-msgstr ""
+msgstr "UTC"
 
 #: application/views/view_log/qso.php:87
 msgid "View note for this callsign"
