@@ -476,6 +476,19 @@
 										<label class="form-check-label" for="callbook_prefill_none"><?= __("No prefill"); ?></label>
 									</div>
 								</div>
+								<?php
+								$prefill_lookback_locked = ($this->uri->segment(2) == 'add');
+								if ($prefill_lookback_locked || !isset($user_prefill_lookback)) { $user_prefill_lookback = 10; } ?>
+								<div class="mb-3">
+									<label class="d-block mb-1" for="prefill_lookback"><?= __("Previous QSOs scanned for prefill"); ?></label>
+									<small class="form-text text-muted d-block mb-2"><?= __('How many past QSOs with a callsign are checked for name, QTH, locator etc. 0 = callbook only (if configured).'); ?></small>
+									<select class="form-select" id="prefill_lookback" name="user_prefill_lookback"<?php if ($prefill_lookback_locked) { echo ' disabled'; } ?>>
+										<?php for ($i = 0; $i <= 10; $i++) {
+											$selected_attribute_value = $user_prefill_lookback == $i ? " selected =\"selected\"" : "";
+											printf("<option value=\"{$i}\"{$selected_attribute_value}>{$i}</option>");
+										} ?>
+									</select>
+								</div>
 
 								<hr />
 								<?php if(!isset($user_show_profile_image)) { $user_show_profile_image='0'; }?>
