@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
 "POT-Creation-Date: 2026-12-06 14:06+0000\n"
-"PO-Revision-Date: 2026-12-03 13:26+0000\n"
+"PO-Revision-Date: 2026-12-09 12:45+0000\n"
 "Last-Translator: \"Xu, Zefan (BI1GHZ)\" <ceba_robot@outlook.com>\n"
 "Language-Team: Japanese <https://translate.wavelog.org/projects/wavelog/main-"
 "translation/ja/>\n"
@@ -7256,7 +7256,7 @@ msgstr ""
 
 #: application/views/adif/import_success.php:69
 msgid "Critical Errors - Wrong Call/Location"
-msgstr "重大なエラー - 誤ったコール/所在地"
+msgstr "重大なエラー - 誤ったコール/運用場所"
 
 #: application/views/adif/import_success.php:78
 msgid "Validation Errors - Invalid Data"
@@ -16073,8 +16073,7 @@ msgstr "再割り当て"
 
 #: application/views/debug/index.php:902
 msgid "Every QSO in your Database is assigned to a station-profile (location)"
-msgstr ""
-"データベース内のすべてのQSOは無線局プロファイル（所在地）に割り当てられます"
+msgstr "データベース内のすべてのQSOは運用場所に割り当てられます"
 
 #: application/views/debug/index.php:902
 msgid "Everything ok"
@@ -16642,7 +16641,7 @@ msgstr ""
 
 #: application/views/eqsl/import.php:35
 msgid "Choose Station(location) eQSL File belongs to:"
-msgstr "無線局(所在地)を選択してください eQSL ファイルが属する場所:"
+msgstr "eQSLファイルが属する運用場所を選択してください："
 
 #: application/views/eqsl/import.php:46 application/views/lotw/import.php:25
 msgid "Log files must have the file type .adi"
@@ -17775,7 +17774,7 @@ msgstr "運用場所とログブック"
 
 #: application/views/interface_assets/header.php:653
 msgid "Select a Location"
-msgstr "所在地を選択"
+msgstr "運用場所を選択"
 
 #: application/views/interface_assets/header.php:701
 msgid "You miss station-locations here? Go to stationsetup and fav them"
@@ -19384,7 +19383,7 @@ msgstr "リクエスト中にエラーが発生しました"
 
 #: application/views/logbookadvanced/index.php:67
 msgid "You need to select at least 1 location to do a search!"
-msgstr "検索を行うには、少なくとも1つの所在地を選択する必要があります！"
+msgstr "検索を行うには、少なくとも1つの運用場所を選択する必要があります！"
 
 #: application/views/logbookadvanced/index.php:69
 msgid "QSO records updated."
@@ -22713,7 +22712,7 @@ msgstr "入力したQSOをコンテストに追加できます。"
 
 #: application/views/simplefle/index.php:99
 msgid "Station Call/Location"
-msgstr "無線局名/所在地"
+msgstr "コールサイン／運用場所"
 
 #: application/views/simplefle/index.php:111
 #, php-format
@@ -22945,7 +22944,7 @@ msgstr ""
 #: application/views/station_profile/create.php:55
 #: application/views/station_profile/edit.php:72
 msgid "Location Name"
-msgstr "所在地名"
+msgstr "運用場所名"
 
 #: application/views/station_profile/create.php:56
 #: application/views/station_profile/create.php:57
@@ -23212,9 +23211,9 @@ msgid ""
 "Clublog. If this is deactivated on it's own please check if the Call is "
 "properly configured at Clublog"
 msgstr ""
-"有効にすると、この所在地から行われたQSOはClublogにアップロードされません。無"
-"効になっている場合は、Clublogでコールが正しく設定されているかどうかを確認して"
-"ください"
+"有効にすると、この運用場所から行われたQSOはClublogにアップロードされません。"
+"この設定が自動的に無効になった場合は、Clublogでコールサインが正しく設定されて"
+"いるか確認してください"
 
 #: application/views/station_profile/create.php:336
 #: application/views/station_profile/edit.php:359
@@ -23514,15 +23513,15 @@ msgstr "運用場所を作成"
 
 #: application/views/stationsetup/stationsetup.php:132
 msgid "Show only locations from the active logbook"
-msgstr "アクティブなログブックの所在地のみを表示する"
+msgstr "現在のログブックに関連付けられた運用場所のみを表示"
 
 #: application/views/stationsetup/stationsetup.php:133
 msgid "Show all locations"
-msgstr "すべての所在地を表示"
+msgstr "すべての運用場所を表示"
 
 #: application/views/stationsetup/stationsetup.php:134
 msgid "Show a location list"
-msgstr "所在地の一覧を表示する"
+msgstr "運用場所の一覧を表示"
 
 #: application/views/stationsetup/stationsetup.php:138
 msgid ""
@@ -24817,7 +24816,7 @@ msgstr "ログイン試行回数が多すぎるため、アカウントがロッ
 
 #: application/views/user/index.php:76 application/views/user/index.php:188
 msgid "Locations"
-msgstr "所在地"
+msgstr "運用場所"
 
 #: application/views/user/index.php:78 application/views/user/index.php:190
 msgid "Logbooks"
