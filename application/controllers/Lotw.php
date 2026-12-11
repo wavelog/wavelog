@@ -18,6 +18,9 @@ class Lotw extends CI_Controller {
 	|
 	*/
 
+	// Max. duration of a LoTW upload or report download, so a stalled response can't block the cron job forever
+	const LOTW_REQUEST_TIMEOUT = 300;
+
 	/* Controls who can access the controller and its functions */
 	function __construct() {
 		parent::__construct();
@@ -164,14 +167,12 @@ class Lotw extends CI_Controller {
 		redirect('lotw');
 	}
 
-    /*
-	|--------------------------------------------------------------------------
-	| Function: lotw_upload
-	|--------------------------------------------------------------------------
-	|
-	| This function Uploads to LoTW
-	|
-	*/
+	/**
+	 * Upload pending QSOs of all (cron) or the user's (manual) station locations to LoTW,
+	 * then download LoTW confirmations.
+	 *
+	 * @return void Prints a plain text/HTML log of the run
+	 */
 	public function lotw_upload() {
 
 		$this->load->helper('cronauth');
@@ -321,6 +322,7 @@ class Lotw extends CI_Controller {
 
 				curl_setopt($ch, CURLOPT_POSTFIELDS, $postFields);
 				curl_setopt($ch, CURLOPT_CONNECTTIMEOUT, 30);
+				curl_setopt($ch, CURLOPT_TIMEOUT, self::LOTW_REQUEST_TIMEOUT);
 
 				//Execute the request
 				$result = curl_exec($ch);
@@ -750,6 +752,7 @@ class Lotw extends CI_Controller {
 						curl_setopt($ch, CURLOPT_USERAGENT, 'Wavelog/'.$this->optionslib->get_option('version'));
 						curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
 						curl_setopt($ch, CURLOPT_CONNECTTIMEOUT, 30);
+						curl_setopt($ch, CURLOPT_TIMEOUT, self::LOTW_REQUEST_TIMEOUT);
 						$content = curl_exec($ch);
 						$http_code = curl_getinfo($ch, CURLINFO_HTTP_CODE);
 						if(curl_errno($ch)) {
@@ -831,6 +834,7 @@ class Lotw extends CI_Controller {
 					curl_setopt($ch, CURLOPT_USERAGENT, 'Wavelog/'.$this->optionslib->get_option('version'));
 					curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
 					curl_setopt($ch, CURLOPT_CONNECTTIMEOUT, 30);
+					curl_setopt($ch, CURLOPT_TIMEOUT, self::LOTW_REQUEST_TIMEOUT);
 					curl_multi_add_handle($mh, $ch);
 					$active_handles[(int)$ch] = array_merge($entry, array('ch' => $ch));
 					log_message('debug', 'LoTW parallel download started for UID '.$entry['user']->user_id.' ('.$entry['user']->user_lotw_name.')');
@@ -889,6 +893,7 @@ class Lotw extends CI_Controller {
 							curl_setopt($new_ch, CURLOPT_USERAGENT, 'Wavelog/'.$this->optionslib->get_option('version'));
 							curl_setopt($new_ch, CURLOPT_RETURNTRANSFER, true);
 							curl_setopt($new_ch, CURLOPT_CONNECTTIMEOUT, 30);
+							curl_setopt($new_ch, CURLOPT_TIMEOUT, self::LOTW_REQUEST_TIMEOUT);
 							curl_multi_add_handle($mh, $new_ch);
 							$active_handles[(int)$new_ch] = array_merge($entry, array('ch' => $new_ch));
 							log_message('debug', 'LoTW parallel download started for UID '.$entry['user']->user_id.' ('.$entry['user']->user_lotw_name.')');
@@ -995,6 +1000,12 @@ class Lotw extends CI_Controller {
 		return $ret;
 	}
 
+	/**
+	 * Manual LoTW import from the frontend: fetches the LoTW report or imports an uploaded
+	 * LoTW ADIF file. Cron uses lotw_upload().
+	 *
+	 * @return void
+	 */
 	public function import() {	// Is only called via frontend. Cron uses "upload". within download the download is called
 		$this->load->model('Stations');
 		if(!$this->user_model->authorize(2)) {
@@ -1059,6 +1070,7 @@ class Lotw extends CI_Controller {
 			curl_setopt($ch, CURLOPT_USERAGENT, 'Wavelog/'.$this->optionslib->get_option('version'));
 			curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
 			curl_setopt($ch, CURLOPT_CONNECTTIMEOUT, 30);
+			curl_setopt($ch, CURLOPT_TIMEOUT, self::LOTW_REQUEST_TIMEOUT);
 			$content = curl_exec($ch);
 			$http_code = curl_getinfo($ch, CURLINFO_HTTP_CODE);
 			if(curl_errno($ch)) {
