@@ -40,9 +40,9 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-10 10:06+0000\n"
-"PO-Revision-Date: 2026-12-09 12:45+0000\n"
-"Last-Translator: \"Xu, Zefan (BI1GHZ)\" <ceba_robot@outlook.com>\n"
+"POT-Creation-Date: 2026-12-09 12:45+0000\n"
+"PO-Revision-Date: 2026-12-10 10:06+0000\n"
+"Last-Translator: Yuanhang Liu <cokehotpinya@outlook.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://"
 "translate.wavelog.org/projects/wavelog/main-translation/zh_Hans/>\n"
 "Language: zh_CN\n"
@@ -6702,8 +6702,8 @@ msgstr "最大上传文件大小是 "
 #: application/views/hrdlog/export.php:74
 #: application/views/interface_assets/footer.php:38
 #: application/views/notes/add.php:23 application/views/notes/edit.php:29
-#: application/views/qrz/export.php:30 application/views/qrz/export.php:75
-#: application/views/qrz/export.php:96 application/views/qslprint/index.php:10
+#: application/views/qrz/export.php:75 application/views/qrz/export.php:96
+#: application/views/qslprint/index.php:10
 #: application/views/satellite/flightpath.php:42
 #: application/views/satellite/pass.php:28
 #: application/views/station_profile/create.php:177
@@ -6711,7 +6711,7 @@ msgstr "最大上传文件大小是 "
 #: application/views/stationsetup/stationsetup.php:144
 #: application/views/view_log/qso.php:745
 #: application/views/webadif/export.php:34
-#: application/views/webadif/export.php:104
+#: application/views/webadif/export.php:104 application/views/qrz/export.php:30
 msgid "Warning"
 msgstr "注意"
 
@@ -16383,8 +16383,8 @@ msgstr ""
 msgid "The Code can be requested at %s"
 msgstr "Code 可以在这里 %s 申请"
 
-#: application/views/hrdlog/export.php:25 application/views/qrz/export.php:30
-#: application/views/webadif/export.php:34
+#: application/views/hrdlog/export.php:25
+#: application/views/webadif/export.php:34 application/views/qrz/export.php:30
 msgid "This might take a while as QSO uploads are processed sequentially."
 msgstr "这可能需要一段时间，因为 QSO 的上传信息是按顺序进行处理的。"
 
@@ -23585,13 +23585,15 @@ msgstr "不预填"
 
 #: application/views/user/edit.php:483
 msgid "Previous QSOs scanned for prefill"
-msgstr ""
+msgstr "已扫描先前的 QSO，用于预填充"
 
 #: application/views/user/edit.php:484
 msgid ""
 "How many past QSOs with a callsign are checked for name, QTH, locator etc. 0 "
 "= callbook only (if configured)."
 msgstr ""
+"与某个呼号的历史 QSO 中，有多少条会被检查姓名，QTH，定位器等信息。0 = 仅使用"
+"呼号数据库（如果已配置）。"
 
 #: application/views/user/edit.php:501
 msgid ""
