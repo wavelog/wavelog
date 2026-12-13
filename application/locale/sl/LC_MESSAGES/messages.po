@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
 "POT-Creation-Date: 2026-12-10 10:06+0000\n"
-"PO-Revision-Date: 2026-12-11 14:26+0000\n"
+"PO-Revision-Date: 2026-12-14 07:47+0000\n"
 "Last-Translator: Anton Tomanič <s57xz.toni@gmail.com>\n"
 "Language-Team: Slovenian <https://translate.wavelog.org/projects/wavelog/"
 "main-translation/sl/>\n"
@@ -14249,24 +14249,24 @@ msgstr "Posodobitev"
 
 #: application/views/countychecker/index.php:7
 msgid "Update failed."
-msgstr ""
+msgstr "Posodobitev ni uspela."
 
 #: application/views/countychecker/index.php:8
 #, php-format
 msgid "Updated the county of %s QSO(s)."
-msgstr ""
+msgstr "Posodobljeno za okrožje (county) %s (QSO-ji)."
 
 #: application/views/countychecker/index.php:9
 msgid "No county found for this gridsquare."
-msgstr ""
+msgstr "Za ta UL lokator ni bilo najdeno nobeno okrožje."
 
 #: application/views/countychecker/index.php:10
 msgid "Error loading map data."
-msgstr ""
+msgstr "Napaka pri nalaganju podatkov zemljevida."
 
 #: application/views/countychecker/index.php:12
 msgid "GeoJSON"
-msgstr ""
+msgstr "GeoJSON"
 
 #: application/views/countychecker/index.php:13
 #: application/views/interface_assets/header.php:424
@@ -14275,16 +14275,16 @@ msgstr "Dnevnik"
 
 #: application/views/countychecker/index.php:14
 msgid "Possible"
-msgstr ""
+msgstr "Možno"
 
 #: application/views/countychecker/index.php:23
 #: application/views/dbtools/index.php:157
 msgid "Gridsquare County identification"
-msgstr ""
+msgstr "Določanje okrožja na podlagi UL polja"
 
 #: application/views/countychecker/index.php:37
 msgid "Start County Check"
-msgstr ""
+msgstr "Začni preverjanje okrožja"
 
 #: application/views/countychecker/result.php:15
 #, php-format
@@ -14292,38 +14292,40 @@ msgid ""
 "Only the first %s QSOs with a county issue are shown. Update them and run "
 "the check again for the next ones."
 msgstr ""
+"Prikazanih je le prvih %s QSO, pri katerih je težava z okrožjem. Popravite "
+"jih in ponovno zaženite preverjanje za naslednje."
 
 #: application/views/countychecker/result.php:18
 msgid "Select QSOs missing a county"
-msgstr ""
+msgstr "Izberi QSOje, pri katerih manjka okrožje"
 
 #: application/views/countychecker/result.php:19
 msgid "Select QSOs with wrong county"
-msgstr ""
+msgstr "Izberi QSOje z napačnim okrožjem"
 
 #: application/views/countychecker/result.php:20
 msgid "Select unconfirmed only"
-msgstr ""
+msgstr "Izberi samo nepotrjene"
 
 #: application/views/countychecker/result.php:21
 msgid "Update selected QSOs"
-msgstr ""
+msgstr "Posodobi izbrane QSOje"
 
 #: application/views/countychecker/result.php:22
 msgid "Writes the geojson county into the log."
-msgstr ""
+msgstr "Zapiše GeoJSON okrožja v dnevnik."
 
 #: application/views/countychecker/result.php:37
 msgid "County (log)"
-msgstr ""
+msgstr "Okrožje (dnevnik)"
 
 #: application/views/countychecker/result.php:38
 msgid "County (geojson)"
-msgstr ""
+msgstr "Okrožje (GeoJSON)"
 
 #: application/views/countychecker/result.php:59
 msgid "Last upload"
-msgstr ""
+msgstr "Zadnji prenos"
 
 #: application/views/countychecker/result.php:72
 #: application/views/zonechecker/result.php:85
@@ -14372,6 +14374,7 @@ msgstr "Prejeto"
 #: application/views/countychecker/result.php:106
 msgid "No county issues found. All QSOs have correct county information."
 msgstr ""
+"Ni najdenih težav z okrožji. Vsi QSO-ji imajo pravilne podatke o okrožjih."
 
 #: application/views/cron/edit.php:11
 msgid "Identifier"
@@ -24318,13 +24321,15 @@ msgstr "Brez vnaprejšnjega izpolnjevanja"
 
 #: application/views/user/edit.php:483
 msgid "Previous QSOs scanned for prefill"
-msgstr ""
+msgstr "Prejšnje zveze pregledane za predizpolnitev"
 
 #: application/views/user/edit.php:484
 msgid ""
 "How many past QSOs with a callsign are checked for name, QTH, locator etc. 0 "
 "= callbook only (if configured)."
 msgstr ""
+"Koliko preteklih QSO s klicnim znakom se preveri za ime, QTH, lokator itd. 0 "
+"= samo callbook (če je konfiguriran)."
 
 #: application/views/user/edit.php:501
 msgid ""
