@@ -9,7 +9,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-14 07:46+0000\n"
+"POT-Creation-Date: 2026-12-14 08:34+0000\n"
 "PO-Revision-Date: 2026-03-21 17:42+0000\n"
 "Last-Translator: Dariusz Koryto <dariusz@koryto.eu>\n"
 "Language-Team: Serbian <https://translate.wavelog.org/projects/wavelog/main-"
@@ -233,13 +233,13 @@ msgstr "Tropospheric ducting"
 #: application/controllers/Themes.php:16 application/controllers/Timeline.php:9
 #: application/controllers/Timeplotter.php:10
 #: application/controllers/Update.php:28 application/controllers/User.php:15
-#: application/controllers/User.php:61 application/controllers/User.php:108
-#: application/controllers/User.php:125 application/controllers/User.php:148
-#: application/controllers/User.php:419 application/controllers/User.php:420
-#: application/controllers/User.php:1232 application/controllers/User.php:1250
-#: application/controllers/User.php:1296 application/controllers/User.php:1548
-#: application/controllers/User.php:1686 application/controllers/User.php:1906
-#: application/controllers/User.php:1922 application/controllers/User.php:1946
+#: application/controllers/User.php:66 application/controllers/User.php:114
+#: application/controllers/User.php:131 application/controllers/User.php:159
+#: application/controllers/User.php:430 application/controllers/User.php:431
+#: application/controllers/User.php:1243 application/controllers/User.php:1261
+#: application/controllers/User.php:1307 application/controllers/User.php:1559
+#: application/controllers/User.php:1697 application/controllers/User.php:1935
+#: application/controllers/User.php:1951 application/controllers/User.php:1975
 #: application/controllers/User_options.php:8
 #: application/controllers/Usermode.php:14
 #: application/controllers/Version_Dialog.php:15
@@ -1282,7 +1282,7 @@ msgid "Access denied"
 msgstr ""
 
 #: application/controllers/Contesting.php:1058
-#: application/controllers/User.php:1504
+#: application/controllers/User.php:1515
 msgid "Incorrect username or password!"
 msgstr "Неисправно корисничко име или лозинка!"
 
@@ -1958,7 +1958,7 @@ msgid "User not found."
 msgstr ""
 
 #: application/controllers/Header_auth.php:114
-#: application/controllers/User.php:1494
+#: application/controllers/User.php:1505
 msgid ""
 "You can't login to a clubstation directly. Use your personal account instead."
 msgstr ""
@@ -3767,8 +3767,8 @@ msgid "Create Station Location"
 msgstr "Креирај локацију станице"
 
 #: application/controllers/Station.php:72
-#: application/controllers/Station.php:96 application/controllers/User.php:270
-#: application/controllers/User.php:1050 application/controllers/User.php:1268
+#: application/controllers/Station.php:96 application/controllers/User.php:281
+#: application/controllers/User.php:1061 application/controllers/User.php:1279
 msgid "Invalid security token"
 msgstr "Неисправан безбедносни токен"
 
@@ -3786,7 +3786,7 @@ msgid "Duplicate Station Location:"
 msgstr "Направи дупликат локације станице:"
 
 #: application/controllers/Station.php:266
-#: application/controllers/User.php:1569 application/controllers/User.php:1822
+#: application/controllers/User.php:1580 application/controllers/User.php:1851
 #, php-format
 msgid "Please check value for grid locator (%s)"
 msgstr "Молимо проверите вредност за локатор мреже (%s)"
@@ -4194,92 +4194,92 @@ msgstr "Ажурирање VUCC фајла мреже није успело. Р�
 msgid "User Accounts"
 msgstr "Кориснички налози"
 
-#: application/controllers/User.php:102
+#: application/controllers/User.php:108
 msgid "Invalid User ID or missing modal!"
 msgstr "Неисправан ID корисника или недостаје модал!"
 
-#: application/controllers/User.php:112
+#: application/controllers/User.php:118
 msgid "User unlocked!"
 msgstr "Корисник је откључан!"
 
-#: application/controllers/User.php:115
+#: application/controllers/User.php:121
 msgid "Failed to unlock user!"
 msgstr "Није успело откључавање корисника!"
 
-#: application/controllers/User.php:119
+#: application/controllers/User.php:125
 msgid "User not found!"
 msgstr "Корисник није пронађен!"
 
-#: application/controllers/User.php:131
+#: application/controllers/User.php:137
 msgid "Invalid Parameter!"
 msgstr "Неисправан параметар!"
 
-#: application/controllers/User.php:204
+#: application/controllers/User.php:215
 #: application/views/club/permissions.php:207
 msgid "Add User"
 msgstr "Додај корисника"
 
-#: application/controllers/User.php:346
+#: application/controllers/User.php:357
 #, php-format
 msgid "Username %s already in use!"
 msgstr "Корисничко име %s је већ у употреби!"
 
-#: application/controllers/User.php:349
+#: application/controllers/User.php:360
 #, php-format
 msgid "E-mail %s already in use!"
 msgstr "Имејл %s је већ у употреби!"
 
-#: application/controllers/User.php:352
+#: application/controllers/User.php:363
 msgid "Invalid Password!"
 msgstr "Неисправна лозинка!"
 
-#: application/controllers/User.php:356
+#: application/controllers/User.php:367
 #, php-format
 msgid "User %s added!"
 msgstr "Корисник %s је додат!"
 
-#: application/controllers/User.php:360
+#: application/controllers/User.php:371
 msgid "Users"
 msgstr "Корисници"
 
-#: application/controllers/User.php:477
+#: application/controllers/User.php:488
 msgid "Can't be changed. Manage this through your Identity Provider."
 msgstr ""
 "Не може се променити. Управљајте овим преко вашег добављача идентитета.Не "
 "може се променити. Управљајте овим преко вашег добављачаидентитета."
 
-#: application/controllers/User.php:480
+#: application/controllers/User.php:491
 #: application/views/club/permissions.php:318
 msgid "Edit User"
 msgstr "Уреди корисника"
 
-#: application/controllers/User.php:1160 application/controllers/User.php:1163
+#: application/controllers/User.php:1171 application/controllers/User.php:1174
 #, php-format
 msgid "User %s edited"
 msgstr "Корисник %s уређен"
 
-#: application/controllers/User.php:1235
+#: application/controllers/User.php:1246
 msgid "Profile"
 msgstr "Профил"
 
-#: application/controllers/User.php:1258
+#: application/controllers/User.php:1269
 #: application/views/club/permissions.php:375
 msgid "Delete User"
 msgstr "Обриши корисника"
 
-#: application/controllers/User.php:1274
+#: application/controllers/User.php:1285
 msgid "User deleted"
 msgstr "Корисник је обрисан"
 
-#: application/controllers/User.php:1277
+#: application/controllers/User.php:1288
 msgid "Could not delete user!"
 msgstr "Није могуће обрисати корисника!"
 
-#: application/controllers/User.php:1277
+#: application/controllers/User.php:1288
 msgid "Database error:"
 msgstr "Грешка базе података:"
 
-#: application/controllers/User.php:1351
+#: application/controllers/User.php:1362
 msgid ""
 "Congrats! Wavelog was successfully installed. You can now login for the "
 "first time."
@@ -4287,28 +4287,28 @@ msgstr ""
 "Čestitamo! Wavelog je uspešno instaliran. Sada se možete prijaviti po prvi "
 "put."
 
-#: application/controllers/User.php:1389
+#: application/controllers/User.php:1400
 msgid "This is not allowed!"
 msgstr "Ово није дозвољено!"
 
-#: application/controllers/User.php:1426 application/controllers/User.php:1439
+#: application/controllers/User.php:1437 application/controllers/User.php:1450
 msgid "Login failed. Try again."
 msgstr "Пријава није успела. Покушајте поново."
 
-#: application/controllers/User.php:1447
+#: application/controllers/User.php:1458
 #: application/views/interface_assets/header.php:445
 #: application/views/user/login.php:84
 #: application/views/visitor/layout/header.php:87
 msgid "Login"
 msgstr "Пријава"
 
-#: application/controllers/User.php:1497
+#: application/controllers/User.php:1508
 msgid ""
 "Your account is locked, due to too many failed login-attempts. Please reset "
 "your password."
 msgstr ""
 
-#: application/controllers/User.php:1501
+#: application/controllers/User.php:1512
 msgid ""
 "Sorry. This instance is currently in maintenance mode. If this message "
 "appears unexpectedly or keeps showing up, please contact an administrator. "
@@ -4319,18 +4319,18 @@ msgstr ""
 "kontaktirate administratora. Trenutno je prijava dozvoljena samo "
 "administratorima."
 
-#: application/controllers/User.php:1528
+#: application/controllers/User.php:1539
 #, php-format
 msgid "User %s logged out."
 msgstr "Корисник %s се одјавио."
 
-#: application/controllers/User.php:1551
+#: application/controllers/User.php:1562
 #: application/views/oqrs/request_grouped.php:19
 #: application/views/user/modals/first_login_wizard.php:26
 msgid "Station Name"
 msgstr "Назив станице"
 
-#: application/controllers/User.php:1552 application/views/debug/index.php:848
+#: application/controllers/User.php:1563 application/views/debug/index.php:848
 #: application/views/public_search/result.php:17
 #: application/views/station_profile/create.php:60
 #: application/views/station_profile/edit.php:77
@@ -4340,81 +4340,81 @@ msgstr "Назив станице"
 msgid "Station Callsign"
 msgstr "Позивни знак станице"
 
-#: application/controllers/User.php:1553
+#: application/controllers/User.php:1564
 #: application/views/station_profile/create.php:82
 #: application/views/station_profile/edit.php:99
 #: application/views/user/modals/first_login_wizard.php:42
 msgid "Station DXCC"
 msgstr "DXCC станице"
 
-#: application/controllers/User.php:1554
+#: application/controllers/User.php:1565
 msgid "Station CQ Zone"
 msgstr "CQ зона станице"
 
-#: application/controllers/User.php:1555
+#: application/controllers/User.php:1566
 msgid "Station ITU Zone"
 msgstr "ITU зона станице"
 
-#: application/controllers/User.php:1556
+#: application/controllers/User.php:1567
 #: application/views/user/modals/first_login_wizard.php:93
 msgid "Station Locator"
 msgstr "Локатор станице"
 
-#: application/controllers/User.php:1577
+#: application/controllers/User.php:1588
 #, php-format
 msgid ""
 "Station created successfully! Welcome to Wavelog! To complete your station "
 "setup, click %shere%s."
 msgstr ""
 
-#: application/controllers/User.php:1580
+#: application/controllers/User.php:1591
 msgid "Station setup failed! Please set up your station manually."
 msgstr "Подешавање станице није успело! Молимо подесите вашу станицу ручно."
 
-#: application/controllers/User.php:1597
+#: application/controllers/User.php:1608
 msgid "Password Reset is disabled on the Demo!"
 msgstr "Ресет лозинке је онемогућен у Demo верзији!"
 
-#: application/controllers/User.php:1611
+#: application/controllers/User.php:1622
 msgid "Forgot Password"
 msgstr "Заборављена лозинка"
 
-#: application/controllers/User.php:1661
+#: application/controllers/User.php:1672
 #: application/views/user/modals/more_actions_modal.php:88
 msgid "Email settings are incorrect."
 msgstr "Имејл подешавања нису исправна."
 
-#: application/controllers/User.php:1665 application/controllers/User.php:1670
+#: application/controllers/User.php:1676 application/controllers/User.php:1681
 msgid "Password Reset Processed."
 msgstr "Ресет лозинке је обрађен."
 
-#: application/controllers/User.php:1776
+#: application/controllers/User.php:1787
 #: application/views/user/forgot_password.php:51
 #: application/views/user/reset_password.php:8
 #: application/views/user/reset_password.php:35
 msgid "Reset Password"
 msgstr "Ресет лозинке"
 
-#: application/controllers/User.php:1796
+#: application/controllers/User.php:1813
 #, php-format
 msgid ""
 "Couldn't set account to this username. Please try another one than \"%s\"."
 msgstr ""
 
-#: application/controllers/User.php:1805
+#: application/controllers/User.php:1828
 #, php-format
 msgid ""
 "Couldn't set account to this email. Please try another address than \"%s\"."
 msgstr ""
 
-#: application/controllers/User.php:1844
+#: application/controllers/User.php:1873
 #, php-format
 msgid ""
 "You currently can't impersonate another user. You need to set %s to %s in "
 "your config.php!"
 msgstr ""
 
-#: application/controllers/User.php:1855
+#: application/controllers/User.php:1884
 #: application/views/user/modals/admin_impersonate_modal.php:36
 msgid ""
 "You currently can't impersonate another user. Please change the "
@@ -4423,15 +4423,15 @@ msgstr ""
 "Trenutno ne možete predstavljati drugog korisnika. Molimo prvo promenite "
 "encryption_key u vašoj config.php datoteci!"
 
-#: application/controllers/User.php:1862
+#: application/controllers/User.php:1891
 msgid "Invalid Hash"
 msgstr "Неисправни хеш"
 
-#: application/controllers/User.php:1875
+#: application/controllers/User.php:1904
 msgid "The impersonation hash is too old. Please try again."
 msgstr "Хеш за представљање је превише стар. Молимо покушајте поново."
 
-#: application/controllers/User.php:1882
+#: application/controllers/User.php:1911
 msgid ""
 "You can't impersonate another user while you're not logged in as the source "
 "user"
@@ -4439,33 +4439,33 @@ msgstr ""
 "Ne možete predstavljati drugog korisnika dok niste priavljeni kao izvorni "
 "korisnik"
 
-#: application/controllers/User.php:1888
+#: application/controllers/User.php:1917
 msgid "There was a problem with your session. Please try again."
 msgstr "Постојао је проблем са вашом сесијом. Молимо покушајте поново."
 
-#: application/controllers/User.php:1895
+#: application/controllers/User.php:1924
 msgid "The requested user to impersonate does not exist"
 msgstr "Корисник чије сте представљање покушали не постоји"
 
-#: application/controllers/User.php:1916
+#: application/controllers/User.php:1945
 msgid ""
 "Could not determine the correct permission level for the clubstation. Try "
 "again after re-login."
 msgstr ""
 
-#: application/controllers/User.php:1957 application/controllers/User.php:1969
-#: application/controllers/User.php:1975 application/controllers/User.php:1984
-#: application/controllers/User.php:1992
+#: application/controllers/User.php:1986 application/controllers/User.php:1998
+#: application/controllers/User.php:2004 application/controllers/User.php:2013
+#: application/controllers/User.php:2021
 msgid "Ups.. Something went wrong. Try to log back in."
 msgstr "Упс... Нешто је пошло по злу. Покушајте се поново пријавити."
 
-#: application/controllers/User.php:1998
+#: application/controllers/User.php:2027
 msgid ""
 "The ability to return quickly has been disabled after the security hash "
 "expired. Please log in again."
 msgstr ""
 
-#: application/controllers/User.php:2014
+#: application/controllers/User.php:2043
 #, php-format
 msgid ""
 "You have been logged out of the account %s. Welcome back, %s, to your "
