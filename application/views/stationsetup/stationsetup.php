@@ -9,6 +9,7 @@
 	let lang_stationsetup_create_new_station_logbook = "<?= __("Create a New Station Logbook") ?>";
 	let lang_stationsetup_create_new_station_location = "<?= __("Create a New Station Location") ?>";
 	let lang_stationsetup_reload_error = "<?= __("An error occurred while making the request") ?>";
+	let station_csrf_token = <?= json_encode($csrf_token, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>;
 </script>
 <div class="container">
 

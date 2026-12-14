@@ -75,10 +75,11 @@ class Stationsetup extends CI_Controller {
 	 * @return void
 	 */
 	public function DeleteStation_json() {
-		if ($this->input->method() !== 'post' || !$this->input->is_ajax_request()) {
+		if ($this->input->method() !== 'post' || !$this->input->is_ajax_request() || !$this->paths->csrf_verify('station_delete')) {
 			$this->output->set_status_header(403)->set_content_type('application/json')->set_output(json_encode(['error' => 'Forbidden']));
 			return;
 		}
+		$data['csrf_token'] = $this->session->userdata('station_delete');
 		$id2del=$this->input->post('id2del',true);
 		if ($id2del ?? '' != '') {
 			$this->load->model('stations');
@@ -102,10 +103,11 @@ class Stationsetup extends CI_Controller {
 	 * @return void
 	 */
 	public function EmptyStation_json() {
-		if ($this->input->method() !== 'post' || !$this->input->is_ajax_request()) {
+		if ($this->input->method() !== 'post' || !$this->input->is_ajax_request() || !$this->paths->csrf_verify('station_delete')) {
 			$this->output->set_status_header(403)->set_content_type('application/json')->set_output(json_encode(['error' => 'Forbidden']));
 			return;
 		}
+		$data['csrf_token'] = $this->session->userdata('station_delete');
 		$id2empty=$this->input->post('id2Empty',true);
 		if ($id2empty ?? '' != '') {
 			$this->load->model('stations');
