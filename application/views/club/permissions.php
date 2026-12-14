@@ -292,11 +292,11 @@
                             <?php foreach ($club_members as $member) { ?>
                                 <tr>
                                     <td style="text-align: center; vertical-align: middle;"><input type="checkbox" class="row-check" value="<?php echo $member->user_id; ?>"></td>
-                                    <td style="text-align: center; vertical-align: middle;"><?php echo $member->user_firstname; ?></td>
-                                    <td style="text-align: center; vertical-align: middle;"><?php echo $member->user_lastname; ?></td>
-                                    <td class="callsign" style="text-align: center; vertical-align: middle;"><?php echo $member->user_callsign; ?></td>
-                                    <td style="text-align: center; vertical-align: middle;"><?php echo $member->user_name; ?></td>
-                                    <td style="text-align: center; vertical-align: middle;"><?php echo '<a href="mailto:' . $member->user_email . '">' . $member->user_email . '</a>'; ?></td>
+                                    <td style="text-align: center; vertical-align: middle;"><?php echo html_escape($member->user_firstname); ?></td>
+                                    <td style="text-align: center; vertical-align: middle;"><?php echo html_escape($member->user_lastname); ?></td>
+                                    <td class="callsign" style="text-align: center; vertical-align: middle;"><?php echo html_escape($member->user_callsign); ?></td>
+                                    <td style="text-align: center; vertical-align: middle;"><?php echo html_escape($member->user_name); ?></td>
+                                    <td style="text-align: center; vertical-align: middle;"><?php $member_email = html_escape($member->user_email); echo '<a href="mailto:' . $member_email . '">' . $member_email . '</a>'; ?></td>
                                     <td style="text-align: center; vertical-align: middle;">
                                         <?php if ($member->p_level == 3) { ?>
                                             <span class="badge bg-info"><?php echo $permissions[3]; ?></span>
@@ -337,7 +337,7 @@
                                                                     <tbody>
                                                                         <tr>
                                                                             <td class="text-center pt-3">
-                                                                                <p><b><span class="callsign"><?php echo $member->user_callsign; ?></span> - <?php echo $member->user_firstname . ' ' . $member->user_lastname; ?></b></p>
+                                                                                <p><b><span class="callsign"><?php echo html_escape($member->user_callsign); ?></span> - <?php echo html_escape($member->user_firstname) . ' ' . html_escape($member->user_lastname); ?></b></p>
                                                                             </td>
                                                                             <td>
                                                                                 <select class="form-select" id="permission" name="permission" required>
