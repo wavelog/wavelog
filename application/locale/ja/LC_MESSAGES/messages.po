@@ -12,7 +12,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-10 10:06+0000\n"
+"POT-Creation-Date: 2026-12-14 07:46+0000\n"
 "PO-Revision-Date: 2026-12-11 14:26+0000\n"
 "Last-Translator: \"S.NAKAO(JG3HLX)\" <hlx.nakao@gmail.com>\n"
 "Language-Team: Japanese <https://translate.wavelog.org/projects/wavelog/main-"
@@ -5394,7 +5394,7 @@ msgstr "コールなし"
 msgid "DXCC has to be Numeric"
 msgstr "DXCCは数値でなければなりません"
 
-#: application/models/Logbook_model.php:5361
+#: application/models/Logbook_model.php:5369
 #, php-format
 msgid ""
 "Differing station callsign %s while importing QSO with %s for %s: SKIPPED"
@@ -5402,7 +5402,7 @@ msgstr ""
 "%s との QSO をインポート中に、%s のコールサインが %s と異なるため：スキップさ"
 "れました"
 
-#: application/models/Logbook_model.php:5369
+#: application/models/Logbook_model.php:5377
 #, php-format
 msgid ""
 "Differing locator %s while importing QSO with %s for station locator %s: "
@@ -5411,7 +5411,7 @@ msgstr ""
 "無線局位置 %s を持つ %s の QSO をインポート中に、異なる無線局位置 %s が検出さ"
 "れました：スキップしました"
 
-#: application/models/Logbook_model.php:5385
+#: application/models/Logbook_model.php:5393
 msgid ""
 "You tried to import a QSO without valid date. This QSO wasn't imported. It's "
 "invalid"
@@ -5419,7 +5419,7 @@ msgstr ""
 "有効な日付のないQSOをインポートしようとしました。このQSOはインポートされませ"
 "んでした。無効です"
 
-#: application/models/Logbook_model.php:5395
+#: application/models/Logbook_model.php:5403
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO without any given CALL. This QSO wasn't "
@@ -5428,7 +5428,7 @@ msgstr ""
 "交信は %s : コールサインを指定せずにQSOをインポートしようとしました。このQSO"
 "はインポートされませんでした。無効です。"
 
-#: application/models/Logbook_model.php:5402
+#: application/models/Logbook_model.php:5410
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid CALL. This QSO wasn't "
@@ -5437,7 +5437,7 @@ msgstr ""
 "交信は %s : 無効なコールサインで QSO をインポートしようとしました。この QSO "
 "はインポートされませんでした。無効な入力は '%s '。"
 
-#: application/models/Logbook_model.php:5408
+#: application/models/Logbook_model.php:5416
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid PROP_MODE. This QSO "
@@ -5446,7 +5446,7 @@ msgstr ""
 "%sのQSO：PROP_MODEが無効です。このQSOはインポートされませんでした。無効な入力"
 "は「%s」です。"
 
-#: application/models/Logbook_model.php:5414
+#: application/models/Logbook_model.php:5422
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid SAT_MODE. This QSO "
@@ -5455,7 +5455,7 @@ msgstr ""
 "%sのQSO：SAT_MODEが無効です。このQSOはインポートされませんでした。無効な入力"
 "は「%s」です。"
 
-#: application/models/Logbook_model.php:5420
+#: application/models/Logbook_model.php:5428
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_GRIDSQUARE. This QSO "
@@ -5464,7 +5464,7 @@ msgstr ""
 "%sのQSO：MY_GRIDSQUAREが無効です。このQSOはインポートされませんでした。無効な"
 "入力は「%s」です。"
 
-#: application/models/Logbook_model.php:5426
+#: application/models/Logbook_model.php:5434
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_VUCC_GRIDS. This QSO "
@@ -5473,7 +5473,7 @@ msgstr ""
 "%sのQSO：MY_VUCC_GRIDSが無効です。このQSOはインポートされませんでした。無効な"
 "入力は「%s」です。"
 
-#: application/models/Logbook_model.php:5496
+#: application/models/Logbook_model.php:5504
 #, php-format
 msgid ""
 "QSO on %s: Band '%s' is not in the band configuration. This QSO wasn't "
@@ -5482,7 +5482,7 @@ msgstr ""
 "交信は %s : バンド '%s ' はバンド構成に含まれていません。この交信はインポート"
 "されませんでした。"
 
-#: application/models/Logbook_model.php:5503
+#: application/models/Logbook_model.php:5511
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO without any given Band. This QSO wasn't "
@@ -5491,63 +5491,63 @@ msgstr ""
 "%s でのQSO: バンドが指定されていないQSOをインポートしようとしました。このQSO"
 "はインポートされませんでした。無効です"
 
-#: application/models/Logbook_model.php:5761
+#: application/models/Logbook_model.php:5769
 msgid "the qslrdate is invalid (YYYYMMDD)"
 msgstr "qslrdate が無効です (YYYYMMDD)"
 
-#: application/models/Logbook_model.php:5772
+#: application/models/Logbook_model.php:5780
 msgid "the qslsdate is invalid (YYYYMMDD)"
 msgstr "qslsdate が無効です (YYYYMMDD)"
 
-#: application/models/Logbook_model.php:5835
+#: application/models/Logbook_model.php:5843
 msgid "the clublog_qso_upload_date is invalid (YYYYMMDD)"
 msgstr "clublog_qso_upload_date が無効です (YYYYMMDD)"
 
-#: application/models/Logbook_model.php:6181
+#: application/models/Logbook_model.php:6189
 #: application/views/simplefle/index.php:41
 msgid "Duplicate for"
 msgstr "複製用"
 
-#: application/models/Logbook_model.php:6248
-#: application/models/Logbook_model.php:6348
+#: application/models/Logbook_model.php:6256
+#: application/models/Logbook_model.php:6356
 msgid "QSO could not be matched"
 msgstr "QSOが一致しませんでした"
 
-#: application/models/Logbook_model.php:6256
+#: application/models/Logbook_model.php:6264
 msgid "confirmed by LoTW/Clublog/eQSL/Contest"
 msgstr "LoTW/Clublog/eQSL/コンテストで確認済み"
 
-#: application/models/Logbook_model.php:6262
+#: application/models/Logbook_model.php:6270
 msgid "confirmed by award manager"
 msgstr "アワードの管理者によって確認された"
 
-#: application/models/Logbook_model.php:6266
+#: application/models/Logbook_model.php:6274
 msgid "confirmed by cross-check of DCL data"
 msgstr "DCLデータのクロスチェックによって確認された"
 
-#: application/models/Logbook_model.php:6270
+#: application/models/Logbook_model.php:6278
 msgid "confirmation pending"
 msgstr "確認中"
 
-#: application/models/Logbook_model.php:6273
+#: application/models/Logbook_model.php:6281
 msgid "unconfirmed"
 msgstr "未確認"
 
-#: application/models/Logbook_model.php:6276
+#: application/models/Logbook_model.php:6284
 #: application/views/satellite/index.php:82
 #: application/views/satellite/satinfo.php:41
 msgid "unknown"
 msgstr "不明"
 
-#: application/models/Logbook_model.php:6351
+#: application/models/Logbook_model.php:6359
 msgid "POTA reference already in log"
 msgstr "POTA 参照。既にログに存在します"
 
-#: application/models/Logbook_model.php:6354
+#: application/models/Logbook_model.php:6362
 msgid "QSO updated"
 msgstr "QSOが更新されました"
 
-#: application/models/Logbook_model.php:6780
+#: application/models/Logbook_model.php:6788
 #: application/views/activated_gridmap/index.php:109
 #: application/views/activationplanner/index.php:9
 #: application/views/awards/ffma/index.php:42
@@ -8182,9 +8182,9 @@ msgid ""
 "contacts with specified numbers of U.S. counties under rules and conditions "
 "you can find %s."
 msgstr ""
-"MARAC（Mobile Amateur Radio Awards Club）が後援するAmerica Counties Award（"
-"USA-CA）は、以下の規則と条件の下で、指定された数の米国の郡との双方向の無線通"
-"信が確認された場合に授与されます。 %s 。"
+"MARAC（Mobile Amateur Radio Awards Club）が後援するAmerica Counties Award"
+"（USA-CA）は、以下の規則と条件の下で、指定された数の米国の郡との双方向の無線"
+"通信が確認された場合に授与されます。 %s 。"
 
 #: application/views/awards/counties/index.php:43
 #: application/views/awards/dok/index.php:16
@@ -9218,10 +9218,10 @@ msgid ""
 "operators worldwide who manage to work all 488 grid squares in the USA via "
 "satellite and can provide QSL confirmations for each contact."
 msgstr ""
-"GridMaster Awardは、AMSATで最も権威のあるアワードで、2014年に"
-"スターコムグループによって初めて導入されました。このアワードは、衛星通信を介"
-"して米国の488グリッドスクエアすべてと交信し、各交信のQSL確認を提供できる世界"
-"中のすべてのアマチュア無線家が対象となります。"
+"GridMaster Awardは、AMSATで最も権威のあるアワードで、2014年にスターコムグルー"
+"プによって初めて導入されました。このアワードは、衛星通信を介して米国の488グ"
+"リッドスクエアすべてと交信し、各交信のQSL確認を提供できる世界中のすべてのアマ"
+"チュア無線家が対象となります。"
 
 #: application/views/awards/gridmaster/index.php:13
 #, php-format
@@ -9396,13 +9396,12 @@ msgid ""
 msgstr ""
 "このプログラムは、Islands On The Air (IOTA) Ltd（以下、IOTAマネジメント）が英"
 "国無線協会（RSGB）と提携して運営しています。IOTAマネジメントは、世界中の島々"
-"を約1,200の「IOTAグループ」にグループ化しており、各グループには資格を有する「"
-"カウンター」の数が異なります。これらのリストはIOTAディレクトリとIOTA"
-"ウェブサイトに掲載されています。IOTAアイランドチェイサーの目的は、これらの"
-"グループのうち、できるだけ多くのカウンターと無線交信することです。この"
-"プログラムには明確なルールがあり、参加者の成績を名誉ロールと年間リストに掲載"
-"し、証明書や名誉あるアワードを授与することで、チェイサー間の友好的な競争を促"
-"しています。"
+"を約1,200の「IOTAグループ」にグループ化しており、各グループには資格を有する"
+"「カウンター」の数が異なります。これらのリストはIOTAディレクトリとIOTAウェブ"
+"サイトに掲載されています。IOTAアイランドチェイサーの目的は、これらのグループ"
+"のうち、できるだけ多くのカウンターと無線交信することです。このプログラムには"
+"明確なルールがあり、参加者の成績を名誉ロールと年間リストに掲載し、証明書や名"
+"誉あるアワードを授与することで、チェイサー間の友好的な競争を促しています。"
 
 #: application/views/awards/iota/index.php:24
 #, php-format
@@ -9937,9 +9936,9 @@ msgid ""
 "any kind of 'Special Interest Group Award' for awards that are not "
 "implemented in Wavelog."
 msgstr ""
-"SIG または Special Interest Group カテゴリでは、Wavelog に実装されていない"
-"アワードに対して、あらゆる種類の「Special Interest Group Award」を使用できる"
-"可能性があります。"
+"SIG または Special Interest Group カテゴリでは、Wavelog に実装されていないア"
+"ワードに対して、あらゆる種類の「Special Interest Group Award」を使用できる可"
+"能性があります。"
 
 #: application/views/awards/sig/index.php:8
 msgid ""
@@ -10059,11 +10058,11 @@ msgid ""
 "online database."
 msgstr ""
 "SOTAは世界約100カ国で完全に運用されています。各国には独自の協会があり、その協"
-"会内で認定されたSOTA山頂を定めています。登頂ごとに、アクティベーターと"
-"チェイサーは山頂の高度に応じたスコアを獲得します。様々なスコアに応じて認定証"
-"が発行され、栄誉ある「Mountain Goat」アワードと「Shack Sloth」アワードを獲得"
-"できます。アクティベーターとチェイサーの功績者名簿は、SOTA"
-"オンラインデータベースで管理されています。"
+"会内で認定されたSOTA山頂を定めています。登頂ごとに、アクティベーターとチェイ"
+"サーは山頂の高度に応じたスコアを獲得します。様々なスコアに応じて認定証が発行"
+"され、栄誉ある「Mountain Goat」アワードと「Shack Sloth」アワードを獲得できま"
+"す。アクティベーターとチェイサーの功績者名簿は、SOTAオンラインデータベースで"
+"管理されています。"
 
 #: application/views/awards/sota/index.php:28
 msgid "Fields taken for this Award: SOTA Reference (ADIF: SOTA_REF)"
@@ -10567,10 +10566,9 @@ msgid ""
 "101st year, they have redesigned the certificates and the program in hopes "
 "of streamlining and improving the award program."
 msgstr ""
-"ARRLで最も人気のあるアワードは、Worked All States Awardです。世界中の"
-"アマチュア無線家に何千ものアワードが授与されてきました。ARRLは設立101周年を迎"
-"え、アワードのプログラムの合理化と改善を目指し、賞状とプログラムを刷新しまし"
-"た。"
+"ARRLで最も人気のあるアワードは、Worked All States Awardです。世界中のアマチュ"
+"ア無線家に何千ものアワードが授与されてきました。ARRLは設立101周年を迎え、ア"
+"ワードのプログラムの合理化と改善を目指し、賞状とプログラムを刷新しました。"
 
 #: application/views/awards/was/index.php:29
 msgid ""
@@ -10581,10 +10579,10 @@ msgid ""
 "outside the U.S. are exempt from this requirement."
 msgstr ""
 "WAS（Worked All States）アワードは、アメリカ合衆国50州すべてとの交信を書面で"
-"確認する証明書を提出する世界中のすべてのアマチュア無線家に授与されます。"
-"アメリカ合衆国およびその領土に居住するアマチュア無線家は、WASに応募するために"
-"ARRLの会員である必要があります。アメリカ合衆国外からの応募者はこの要件が免除"
-"されます。"
+"確認する証明書を提出する世界中のすべてのアマチュア無線家に授与されます。アメ"
+"リカ合衆国およびその領土に居住するアマチュア無線家は、WASに応募するためにARRL"
+"の会員である必要があります。アメリカ合衆国外からの応募者はこの要件が免除され"
+"ます。"
 
 #: application/views/awards/was/index.php:30
 #, php-format
@@ -10660,9 +10658,9 @@ msgid ""
 "registered in the WWFF Directory. Hunters and Activators can apply for "
 "colorful awards, both globally and nationally."
 msgstr ""
-"世界中で26,000以上の保護動植物地域（PFF）がWWFFディレクトリに登録されています"
-"。ハンターとアクティベーターは、世界および国内で多彩なアワードに応募できます"
-"。"
+"世界中で26,000以上の保護動植物地域（PFF）がWWFFディレクトリに登録されていま"
+"す。ハンターとアクティベーターは、世界および国内で多彩なアワードに応募できま"
+"す。"
 
 #: application/views/awards/wwff/index.php:24
 msgid "Fields taken for this Award: WWFF (ADIF: WWFF_REF)"
@@ -14297,7 +14295,8 @@ msgstr "受領"
 
 #: application/views/countychecker/result.php:106
 msgid "No county issues found. All QSOs have correct county information."
-msgstr "郡の問題は見つかりませんでした。すべてのQSOに正しい郡情報が含まれています。"
+msgstr ""
+"郡の問題は見つかりませんでした。すべてのQSOに正しい郡情報が含まれています。"
 
 #: application/views/cron/edit.php:11
 msgid "Identifier"
