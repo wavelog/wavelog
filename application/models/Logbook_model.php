@@ -5161,11 +5161,19 @@ class Logbook_model extends CI_Model {
 		}
 	}
 
+	/**
+	 * Get the date to start LoTW QSL downloads from for a user.
+	 * Returns the skip date when no QSOs exist, the latest COL_LOTW_QSLRDATE when confirmed QSOs exist,
+	 * or one day before the earliest COL_TIME_ON (clamped to NOW()) when only unconfirmed QSOs exist.
+	 *
+	 * @param int|string $user_id User ID
+	 * @return string MySQL datetime string
+	 */
 	function lotw_last_qsl_date($user_id) {
-		$sql = "SELECT MAX(COALESCE(COL_LOTW_QSLRDATE, '1900-01-01 00:00:00')) MAXDATE, COUNT(1) as QSOS
+		$sql = "SELECT COALESCE(MAX(COL_LOTW_QSLRDATE), LEAST(DATE_SUB(MIN(COL_TIME_ON), INTERVAL 1 DAY), NOW())) AS MAXDATE, COUNT(1) AS QSOS
 		    FROM " . $this->config->item('table_name') . " INNER JOIN station_profile ON (" . $this->config->item('table_name') . ".station_id = station_profile.station_id)
-		    WHERE station_profile.user_id=" . $user_id;
-		$query = $this->db->query($sql);
+		    WHERE station_profile.user_id = ?";
+		$query = $this->db->query($sql, array($user_id));
 		$row = $query->row();
 
 		if ($row->QSOS == 0) {
