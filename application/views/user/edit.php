@@ -9,7 +9,7 @@
 				echo __("Create User Account");
 			}
 		  } else {
-			echo __("Edit Account")." <small class=\"text-muted\">".$user_name."</small>";
+			echo __("Edit Account")." <small class=\"text-muted\">".html_escape($user_name)."</small>";
 		  }
 		  ?>
 
@@ -73,7 +73,7 @@
 										<?php if ($idp_locked('user_name')) { ?>
 											<input class="form-control-plaintext fw-bold" name="user_name" value="<?= htmlspecialchars($user_name ?? '') ?>" readonly/>
 										<?php } else { ?>
-											<input class="form-control" type="text" name="user_name" value="<?php if(isset($user_name)) { echo $user_name; } ?>" <?php if (isset($user_name) && $user_name == 'demo' && file_exists('.demo') && $this->session->userdata('user_type') !== '99') { echo 'disabled'; } ?> />
+											<input class="form-control" type="text" name="user_name" value="<?php if(isset($user_name)) { echo html_escape($user_name); } ?>" <?php if (isset($user_name) && $user_name == 'demo' && file_exists('.demo') && $this->session->userdata('user_type') !== '99') { echo 'disabled'; } ?> />
 											<?php if(isset($username_error)) { echo "<small class=\"badge bg-danger\">".$username_error."</small>"; } ?>
 										<?php } ?>
 									</div>
@@ -86,7 +86,7 @@
 										<?php if ($idp_locked('user_email')) { ?>
 											<input class="form-control-plaintext fw-bold" name="user_email" value="<?= htmlspecialchars($user_email ?? '') ?>" readonly/>
 										<?php } else { ?>
-											<input class="form-control" type="text" name="user_email" value="<?php if(isset($user_email)) { echo $user_email; } ?>" />
+											<input class="form-control" type="text" name="user_email" value="<?php if(isset($user_email)) { echo html_escape($user_email); } ?>" />
 											<?php if(isset($email_error)) { echo "<small class=\"badge bg-danger\">".$email_error."</small>"; } ?>
 										<?php } ?>
 									</div>
@@ -95,7 +95,7 @@
 									<div class="mb-3">
 										<label><?= __("Password"); ?></label>
 										<div class="input-group">
-											<input class="form-control" type="password" name="user_password" value="<?php if(isset($user_password)) { echo $user_password; } ?>" />
+											<input class="form-control" type="password" name="user_password" value="<?php if(isset($user_password)) { echo html_escape($user_password); } ?>" />
 											<span class="input-group-btn"><button class="btn btn-default btn-pwd-showhide" type="button"><i class="fa fa-eye-slash"></i></button></span>
 										</div>
 										<?php if($clubstation) { ?>
@@ -149,7 +149,7 @@
 										<?php if ($idp_locked('user_firstname')) { ?>
 											<input class="form-control-plaintext fw-bold" name="user_firstname" value="<?= htmlspecialchars($user_firstname ?? '') ?>" readonly/>
 										<?php } else { ?>
-											<input class="form-control" type="text" name="user_firstname" value="<?php if(isset($user_firstname)) { echo $user_firstname; } ?>" />
+											<input class="form-control" type="text" name="user_firstname" value="<?php if(isset($user_firstname)) { echo html_escape($user_firstname); } ?>" />
 											<?php if(isset($firstname_error)) { echo "<small class=\"badge bg-danger\">".$firstname_error."</small>"; } ?>
 										<?php } ?>
 									</div>
@@ -162,7 +162,7 @@
 										<?php if ($idp_locked('user_lastname')) { ?>
 											<input class="form-control-plaintext fw-bold" name="user_lastname" value="<?= htmlspecialchars($user_lastname ?? '') ?>" readonly/>
 										<?php } else { ?>
-											<input class="form-control" type="text" name="user_lastname" value="<?php if(isset($user_lastname)) { echo $user_lastname; } ?>" />
+											<input class="form-control" type="text" name="user_lastname" value="<?php if(isset($user_lastname)) { echo html_escape($user_lastname); } ?>" />
 											<?php if(isset($lastname_error)) { echo "<small class=\"badge bg-danger\">".$lastname_error."</small>"; } ?>
 										<?php } ?>
 									</div>
@@ -182,7 +182,7 @@
 										<?php if ($idp_locked('user_callsign')) { ?>
 											<input class="form-control-plaintext fw-bold uppercase" name="user_callsign" value="<?= htmlspecialchars($user_callsign ?? '') ?>" readonly/>
 										<?php } else { ?>
-											<input class="form-control uppercase" type="text" name="user_callsign" pattern="^\S+$" value="<?php if(isset($user_callsign)) { echo $user_callsign; } ?>" />
+											<input class="form-control uppercase" type="text" name="user_callsign" pattern="^\S+$" value="<?php if(isset($user_callsign)) { echo html_escape($user_callsign); } ?>" />
 											<?php if(isset($callsign_error)) { echo "<small class=\"badge bg-danger\">".$callsign_error."</small>"; } ?>
 										<?php } ?>
 									</div>
@@ -195,7 +195,7 @@
 										<?php if ($idp_locked('user_locator')) { ?>
 											<input class="form-control-plaintext fw-bold uppercase" name="user_locator" value="<?= htmlspecialchars($user_locator ?? '') ?>" readonly/>
 										<?php } else { ?>
-											<input class="form-control uppercase" type="text" name="user_locator" value="<?php if(isset($user_locator)) { echo $user_locator; } ?>" />
+											<input class="form-control uppercase" type="text" name="user_locator" value="<?php if(isset($user_locator)) { echo html_escape($user_locator); } ?>" />
 											<?php if(isset($locator_error)) { echo "<small class=\"badge bg-danger\">".$locator_error."</small>"; } ?>
 										<?php } ?>
 									</div>
@@ -961,7 +961,7 @@
 										<div class="row">
 											<div class="mb-3">
 												<label for="global_oqrs_text"><?= __("Global text"); ?></label>
-												<input type="text" name="global_oqrs_text" class="form-control" id="global_oqrs_text" aria-describedby="global_oqrs_text" value="<?php echo ($global_oqrs_text ?? ''); ?>">
+												<input type="text" name="global_oqrs_text" class="form-control" id="global_oqrs_text" aria-describedby="global_oqrs_text" value="<?php echo html_escape($global_oqrs_text ?? ''); ?>">
 												<small id="global_oqrs_text_help" class="form-text text-muted"><?= __("This text is an optional text that can be displayed on top of the OQRS page."); ?></small>
 											</div>
 											<?php if(!isset($oqrs_grouped_search)) { $oqrs_grouped_search='off'; }?>
@@ -1133,14 +1133,14 @@
 								<div class="card-body">
 									<div class="mb-3">
 										<label><?= __("Logbook of The World (LoTW) Username"); ?></label>
-										<input class="form-control" type="text" name="user_lotw_name" id="user_lotw_name" value="<?php if(isset($user_lotw_name)) { echo $user_lotw_name; } ?>" />
+										<input class="form-control" type="text" name="user_lotw_name" id="user_lotw_name" value="<?php if(isset($user_lotw_name)) { echo html_escape($user_lotw_name); } ?>" />
 										<?php if(isset($userlotwname_error)) { echo "<small class=\"badge bg-danger\">".$userlotwname_error."</small>"; } ?>
 									</div>
 
 									<div class="mb-3">
 										<label><?= __("Logbook of The World (LoTW) Password"); ?></label>
 										<div class="input-group">
-											<input class="form-control" type="password" id="user_lotw_password" name="user_lotw_password" value="<?php if(isset($user_lotw_password)) { echo $user_lotw_password; } ?>" />
+											<input class="form-control" type="password" id="user_lotw_password" name="user_lotw_password" value="<?php if(isset($user_lotw_password)) { echo html_escape($user_lotw_password); } ?>" />
 											<span class="input-group-btn"><button class="btn btn-default btn-pwd-showhide" type="button"><i class="fa fa-eye-slash"></i></button></span>
 											<button class="btn btn-secondary ld-ext-right" type="button" id="lotw_test_btn"><?= __("Test Login"); ?><div class="ld ld-ring ld-spin"></div></button>
 										</div>
@@ -1161,14 +1161,14 @@
 								<div class="card-body">
 									<div class="mb-3">
 										<label><?= __("eQSL.cc Username"); ?></label>
-										<input class="form-control" type="text" name="user_eqsl_name" value="<?php if(isset($user_eqsl_name)) { echo $user_eqsl_name; } ?>" />
+										<input class="form-control" type="text" name="user_eqsl_name" value="<?php if(isset($user_eqsl_name)) { echo html_escape($user_eqsl_name); } ?>" />
 											<?php if(isset($eqslusername_error)) { echo "<small class=\"badge bg-danger\">".$eqslusername_error."</small>"; } ?>
 									</div>
 
 									<div class="mb-3">
 										<label><?= __("eQSL.cc Password"); ?></label>
 										<div class="input-group">
-											<input class="form-control" type="password" name="user_eqsl_password" value="<?php if(isset($user_eqsl_password)) { echo $user_eqsl_password; } ?>" />
+											<input class="form-control" type="password" name="user_eqsl_password" value="<?php if(isset($user_eqsl_password)) { echo html_escape($user_eqsl_password); } ?>" />
 											<span class="input-group-btn"><button class="btn btn-default btn-pwd-showhide" type="button"><i class="fa fa-eye-slash"></i></button></span>
 										</div>
 										<?php if(isset($eqslpassword_error)) {
@@ -1187,14 +1187,14 @@
 								<div class="card-body">
 									<div class="mb-3">
 										<label><?= __("Club Log Email"); ?></label>
-										<input class="form-control" type="email" name="user_clublog_name" id="user_clublog_name" value="<?php if(isset($user_clublog_name)) { echo $user_clublog_name; } ?>" />
+										<input class="form-control" type="email" name="user_clublog_name" id="user_clublog_name" value="<?php if(isset($user_clublog_name)) { echo html_escape($user_clublog_name); } ?>" />
 										<?php if(isset($userclublogname_error)) { echo "<small class=\"badge bg-danger\">".$userclublogname_error."</small>"; } ?>
 									</div>
 
 									<div class="mb-3">
 										<label><?= __("Club Log Password"); ?></label>
 										<div class="input-group">
-											<input class="form-control" type="password" name="user_clublog_password" id="user_clublog_password" value="<?php if(isset($user_clublog_password)) { echo $user_clublog_password; } ?>" />
+											<input class="form-control" type="password" name="user_clublog_password" id="user_clublog_password" value="<?php if(isset($user_clublog_password)) { echo html_escape($user_clublog_password); } ?>" />
 											<span class="input-group-btn"><button class="btn btn-default btn-pwd-showhide" type="button"><i class="fa fa-eye-slash"></i></button></span>
 											<button class="btn btn-secondary ld-ext-right" type="button" id="clublog_test_btn"><?= __("Test Login"); ?><div class="ld ld-ring ld-spin"></div></button>
 										</div>
@@ -1370,7 +1370,7 @@
 								<div class="card-body">
 									<div class="mb-3">
 									<label><?= __("URL of Mastodonserver"); ?></label>
-										<input class="form-control" type="text" name="user_mastodon_url" value="<?php if(isset($user_mastodon_url)) { echo $user_mastodon_url; } ?>" />
+										<input class="form-control" type="text" name="user_mastodon_url" value="<?php if(isset($user_mastodon_url)) { echo html_escape($user_mastodon_url); } ?>" />
 										<small class="form-text text-muted"><?= sprintf(__("Main URL of your Mastodon server, e.g. %s"), "<a href='https://radiosocial.de/' target='_blank'>https://radiosocial.de</a>"); ?></small>
 									</div>
 								</div>
@@ -1406,7 +1406,7 @@
 								<div class="card-body">
 									<div class="mb-3">
 									<label><?= __("Private Feed Key"); ?></label>
-										<input class="form-control" type="text" name="user_hamsat_key" value="<?php if(isset($user_hamsat_key)) { echo $user_hamsat_key; } ?>" pattern="^\s*([a-f0-9]{8}-)([a-f0-9]{4}-){3}()[a-f0-9]{12}\s*$" />
+										<input class="form-control" type="text" name="user_hamsat_key" value="<?php if(isset($user_hamsat_key)) { echo html_escape($user_hamsat_key); } ?>" pattern="^\s*([a-f0-9]{8}-)([a-f0-9]{4}-){3}()[a-f0-9]{12}\s*$" />
 										<small class="form-text text-muted"><?= sprintf(_pgettext("Hint for Hamsat API Key; uses Link", "See your profile at %s."), "<a href='https://hams.at/users/settings' target='_blank'>https://hams.at/users/settings</a>"); ?></small>
 									</div>
 									<?php if(!isset($user_hamsat_workable_only)) { $user_hamsat_workable_only='0'; }?>
@@ -1429,7 +1429,7 @@
 			</div>
 		</div>
 	</div>
-	<input type="hidden" name="id" value="<?php echo $this->uri->segment(3); ?>" />
+	<input type="hidden" name="id" value="<?php echo html_escape($this->uri->segment(3)); ?>" />
 	<button type="submit" class="btn btn-primary mb-5 mt-3"><i class="fas fa-save"></i> <?= __("Save Account"); ?></button>
 </form>
 </div>
