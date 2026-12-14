@@ -637,6 +637,18 @@ class Logbook_model extends CI_Model {
 				$binding[] = $searchphrase;
 				$binding[] = $searchphrase;
 				break;
+			case 'DXMarathon':
+				// DX Marathon country: 'D<dxcc>' for a DXCC entity, or the
+				// WAE region code for the special DX Marathon countries.
+				// The matching (REGION tag, callsigns, prefix, IOTA) is
+				// shared with the Dxmarathon award model.
+				$this->load->model('dxmarathon');
+				$sql .= ' WHERE (' . $this->dxmarathon->entity_key_sql() . ') = ?';
+				$binding[] = $searchphrase;
+				// Only marathon-eligible contacts (160m - 6m, w/o SAT) score
+				$sql .= $this->dxmarathon->marathon_bands_sql($binding, '');
+				$sql .= ' AND (`COL_PROP_MODE` != "SAT" OR `COL_PROP_MODE` IS NULL)';
+				break;
 			case 'DXCC':
 				$sql .= ' WHERE `COL_COUNTRY` = ?';
 				$binding[] = $searchphrase;
