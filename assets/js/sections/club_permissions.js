@@ -90,6 +90,10 @@ $(document).ready(function(){
         bootstrap.Modal.getOrCreateInstance(document.getElementById('batchDeleteModal')).show();
     });
 
+    function renderClubUser(item, style) {
+        return '<div style="text-align: left; ' + style + '"><span class="text-muted small">[' + escapeHtml(item.user_name) + ']</span> <span class="callsign">' + escapeHtml((item.user_callsign || '').toUpperCase()) + '</span> - ' + escapeHtml(item.user_firstname) + ' ' + escapeHtml(item.user_lastname) + '</div>';
+    }
+
     $('#user_id').selectize({
         delimiter: ';',
         maxItems: 1,
@@ -119,14 +123,8 @@ $(document).ready(function(){
             });
         },
         render: {
-            option: function(item) {
-                let string = '<div style="text-align: left; margin-left: 10px; padding: 3px;"><span class="text-muted small">[' + item.user_name + ']</span> <span class="callsign">' + item.user_callsign.toUpperCase() + '</span> - ' + item.user_firstname + ' ' + item.user_lastname + '</div>';
-                return string;
-            },
-            item: function(item) {
-                let string = '<div style="text-align: left; margin-left: 2px;"><span class="text-muted small">[' + item.user_name + ']</span> <span class="callsign">' + item.user_callsign.toUpperCase() + '</span> - ' + item.user_firstname + ' ' + item.user_lastname + '</div>';
-                return string;
-            }
+            option: (item) => renderClubUser(item, 'margin-left: 10px; padding: 3px;'),
+            item: (item) => renderClubUser(item, 'margin-left: 2px;')
         },
         onInitialize: function() {
             this.$control.addClass('selectize-dark');
