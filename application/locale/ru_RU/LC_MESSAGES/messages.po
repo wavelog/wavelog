@@ -13,8 +13,8 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-14 08:34+0000\n"
-"PO-Revision-Date: 2026-12-07 14:25+0000\n"
+"POT-Creation-Date: 2026-12-10 10:06+0000\n"
+"PO-Revision-Date: 2026-12-14 07:47+0000\n"
 "Last-Translator: Michael Skolsky <r1blh@yandex.ru>\n"
 "Language-Team: Russian <https://translate.wavelog.org/projects/wavelog/main-"
 "translation/ru/>\n"
@@ -238,13 +238,13 @@ msgstr "Тропосферное прохождение"
 #: application/controllers/Themes.php:16 application/controllers/Timeline.php:9
 #: application/controllers/Timeplotter.php:10
 #: application/controllers/Update.php:28 application/controllers/User.php:15
-#: application/controllers/User.php:66 application/controllers/User.php:114
-#: application/controllers/User.php:131 application/controllers/User.php:159
-#: application/controllers/User.php:430 application/controllers/User.php:431
-#: application/controllers/User.php:1243 application/controllers/User.php:1261
-#: application/controllers/User.php:1307 application/controllers/User.php:1559
-#: application/controllers/User.php:1697 application/controllers/User.php:1935
-#: application/controllers/User.php:1951 application/controllers/User.php:1975
+#: application/controllers/User.php:61 application/controllers/User.php:108
+#: application/controllers/User.php:125 application/controllers/User.php:148
+#: application/controllers/User.php:419 application/controllers/User.php:420
+#: application/controllers/User.php:1232 application/controllers/User.php:1250
+#: application/controllers/User.php:1296 application/controllers/User.php:1548
+#: application/controllers/User.php:1686 application/controllers/User.php:1906
+#: application/controllers/User.php:1922 application/controllers/User.php:1946
 #: application/controllers/User_options.php:8
 #: application/controllers/Usermode.php:14
 #: application/controllers/Version_Dialog.php:15
@@ -252,7 +252,14 @@ msgstr "Тропосферное прохождение"
 #: application/controllers/Webadif.php:10
 #: application/controllers/Webadif.php:103
 #: application/controllers/Zonechecker.php:16
-#: application/models/Club_model.php:84
+#: application/models/Club_model.php:84 application/controllers/User.php:66
+#: application/controllers/User.php:114 application/controllers/User.php:131
+#: application/controllers/User.php:159 application/controllers/User.php:430
+#: application/controllers/User.php:431 application/controllers/User.php:1243
+#: application/controllers/User.php:1261 application/controllers/User.php:1307
+#: application/controllers/User.php:1559 application/controllers/User.php:1697
+#: application/controllers/User.php:1935 application/controllers/User.php:1951
+#: application/controllers/User.php:1975
 msgid "You're not allowed to do that!"
 msgstr "Вы не можете это делать!"
 
@@ -1296,7 +1303,7 @@ msgid "Access denied"
 msgstr "Доступ запрещён"
 
 #: application/controllers/Contesting.php:1058
-#: application/controllers/User.php:1515
+#: application/controllers/User.php:1504 application/controllers/User.php:1515
 msgid "Incorrect username or password!"
 msgstr "Неверные логин или пароль!"
 
@@ -1978,7 +1985,7 @@ msgid "User not found."
 msgstr "Пользователь не найден."
 
 #: application/controllers/Header_auth.php:114
-#: application/controllers/User.php:1505
+#: application/controllers/User.php:1494 application/controllers/User.php:1505
 msgid ""
 "You can't login to a clubstation directly. Use your personal account instead."
 msgstr ""
@@ -3831,8 +3838,10 @@ msgid "Create Station Location"
 msgstr "Создать профиль QTH"
 
 #: application/controllers/Station.php:72
-#: application/controllers/Station.php:96 application/controllers/User.php:281
-#: application/controllers/User.php:1061 application/controllers/User.php:1279
+#: application/controllers/Station.php:96 application/controllers/User.php:270
+#: application/controllers/User.php:1050 application/controllers/User.php:1268
+#: application/controllers/User.php:281 application/controllers/User.php:1061
+#: application/controllers/User.php:1279
 msgid "Invalid security token"
 msgstr "Недействительный токен безопасности"
 
@@ -3850,6 +3859,7 @@ msgid "Duplicate Station Location:"
 msgstr "Дубликат профиля QTH:"
 
 #: application/controllers/Station.php:266
+#: application/controllers/User.php:1569 application/controllers/User.php:1822
 #: application/controllers/User.php:1580 application/controllers/User.php:1851
 #, php-format
 msgid "Please check value for grid locator (%s)"
@@ -4257,92 +4267,96 @@ msgstr "Обновление файла квадратов QTH-локатора 
 msgid "User Accounts"
 msgstr "Аккаунты пользователей"
 
-#: application/controllers/User.php:108
+#: application/controllers/User.php:102 application/controllers/User.php:108
 msgid "Invalid User ID or missing modal!"
 msgstr ""
 "Недействительный идентификатор пользователя или отсутствует модальное окно!"
 
-#: application/controllers/User.php:118
+#: application/controllers/User.php:112 application/controllers/User.php:118
 msgid "User unlocked!"
 msgstr "Пользователь разблокирован!"
 
-#: application/controllers/User.php:121
+#: application/controllers/User.php:115 application/controllers/User.php:121
 msgid "Failed to unlock user!"
 msgstr "Не удалось разблокировать пользователя!"
 
-#: application/controllers/User.php:125
+#: application/controllers/User.php:119 application/controllers/User.php:125
 msgid "User not found!"
 msgstr "Пользователь не найден!"
 
-#: application/controllers/User.php:137
+#: application/controllers/User.php:131 application/controllers/User.php:137
 msgid "Invalid Parameter!"
 msgstr "Недопустимый параметр!"
 
-#: application/controllers/User.php:215
+#: application/controllers/User.php:204
 #: application/views/club/permissions.php:207
+#: application/controllers/User.php:215
 msgid "Add User"
 msgstr "Добавить пользователя"
 
-#: application/controllers/User.php:357
+#: application/controllers/User.php:346 application/controllers/User.php:357
 #, php-format
 msgid "Username %s already in use!"
 msgstr "Имя пользователя %s уже используется!"
 
-#: application/controllers/User.php:360
+#: application/controllers/User.php:349 application/controllers/User.php:360
 #, php-format
 msgid "E-mail %s already in use!"
 msgstr "Электронная почта %s уже используется!"
 
-#: application/controllers/User.php:363
+#: application/controllers/User.php:352 application/controllers/User.php:363
 msgid "Invalid Password!"
 msgstr "Неверный пароль!"
 
-#: application/controllers/User.php:367
+#: application/controllers/User.php:356 application/controllers/User.php:367
 #, php-format
 msgid "User %s added!"
 msgstr "Пользователь %s добавлен!"
 
-#: application/controllers/User.php:371
+#: application/controllers/User.php:360 application/controllers/User.php:371
 msgid "Users"
 msgstr "Пользователи"
 
-#: application/controllers/User.php:488
+#: application/controllers/User.php:477 application/controllers/User.php:488
 msgid "Can't be changed. Manage this through your Identity Provider."
 msgstr ""
 "Изменить нельзя. Управление только через вашего провайдера идентификации."
 
-#: application/controllers/User.php:491
+#: application/controllers/User.php:480
 #: application/views/club/permissions.php:318
+#: application/controllers/User.php:491
 msgid "Edit User"
 msgstr "Редактировать пользователя"
 
+#: application/controllers/User.php:1160 application/controllers/User.php:1163
 #: application/controllers/User.php:1171 application/controllers/User.php:1174
 #, php-format
 msgid "User %s edited"
 msgstr "Аккаунт пользователя %s отредактирован"
 
-#: application/controllers/User.php:1246
+#: application/controllers/User.php:1235 application/controllers/User.php:1246
 msgid "Profile"
 msgstr "Профиль"
 
-#: application/controllers/User.php:1269
+#: application/controllers/User.php:1258
 #: application/views/club/permissions.php:375
+#: application/controllers/User.php:1269
 msgid "Delete User"
 msgstr "Удалить оператора"
 
-#: application/controllers/User.php:1285
+#: application/controllers/User.php:1274 application/controllers/User.php:1285
 msgid "User deleted"
 msgstr "Пользователь удалён"
 
-#: application/controllers/User.php:1288
+#: application/controllers/User.php:1277 application/controllers/User.php:1288
 msgid "Could not delete user!"
 msgstr "Не удалось удалить пользователя!"
 
-#: application/controllers/User.php:1288
+#: application/controllers/User.php:1277 application/controllers/User.php:1288
 msgid "Database error:"
 msgstr "Ошибка базы данных:"
 
-#: application/controllers/User.php:1362
+#: application/controllers/User.php:1351 application/controllers/User.php:1362
 msgid ""
 "Congrats! Wavelog was successfully installed. You can now login for the "
 "first time."
@@ -4350,22 +4364,24 @@ msgstr ""
 "Поздравляем! Wavelog был успешно установлен. Теперь вы можете войти в "
 "систему в первый раз."
 
-#: application/controllers/User.php:1400
+#: application/controllers/User.php:1389 application/controllers/User.php:1400
 msgid "This is not allowed!"
 msgstr "Это не разрешено!"
 
+#: application/controllers/User.php:1426 application/controllers/User.php:1439
 #: application/controllers/User.php:1437 application/controllers/User.php:1450
 msgid "Login failed. Try again."
 msgstr "Вход не выполнен. Попробуйте снова."
 
-#: application/controllers/User.php:1458
+#: application/controllers/User.php:1447
 #: application/views/interface_assets/header.php:445
 #: application/views/user/login.php:84
 #: application/views/visitor/layout/header.php:87
+#: application/controllers/User.php:1458
 msgid "Login"
 msgstr "Вход"
 
-#: application/controllers/User.php:1508
+#: application/controllers/User.php:1497 application/controllers/User.php:1508
 msgid ""
 "Your account is locked, due to too many failed login-attempts. Please reset "
 "your password."
@@ -4373,7 +4389,7 @@ msgstr ""
 "Ваш аккаунт заблокирован из-за слишком большого количества неудачных попыток "
 "входа. Пожалуйста, сбросьте пароль."
 
-#: application/controllers/User.php:1512
+#: application/controllers/User.php:1501 application/controllers/User.php:1512
 msgid ""
 "Sorry. This instance is currently in maintenance mode. If this message "
 "appears unexpectedly or keeps showing up, please contact an administrator. "
@@ -4384,48 +4400,52 @@ msgstr ""
 "администратором. В настоящий момент только администраторы могут войти на "
 "сервер."
 
-#: application/controllers/User.php:1539
+#: application/controllers/User.php:1528 application/controllers/User.php:1539
 #, php-format
 msgid "User %s logged out."
 msgstr "Пользователь %s вышел."
 
-#: application/controllers/User.php:1562
+#: application/controllers/User.php:1551
 #: application/views/oqrs/request_grouped.php:19
 #: application/views/user/modals/first_login_wizard.php:26
+#: application/controllers/User.php:1562
 msgid "Station Name"
 msgstr "Профиль QTH"
 
-#: application/controllers/User.php:1563 application/views/debug/index.php:848
+#: application/controllers/User.php:1552 application/views/debug/index.php:848
 #: application/views/public_search/result.php:17
 #: application/views/station_profile/create.php:60
 #: application/views/station_profile/edit.php:77
 #: application/views/stationsetup/linkedlocations.php:32
 #: application/views/stationsetup/stationsetup.php:156
 #: application/views/user/modals/first_login_wizard.php:34
+#: application/controllers/User.php:1563
 msgid "Station Callsign"
 msgstr "Позывной"
 
-#: application/controllers/User.php:1564
+#: application/controllers/User.php:1553
 #: application/views/station_profile/create.php:82
 #: application/views/station_profile/edit.php:99
 #: application/views/user/modals/first_login_wizard.php:42
+#: application/controllers/User.php:1564
 msgid "Station DXCC"
 msgstr "DXCC станции"
 
-#: application/controllers/User.php:1565
+#: application/controllers/User.php:1554 application/controllers/User.php:1565
 msgid "Station CQ Zone"
 msgstr "Зона CQ"
 
-#: application/controllers/User.php:1566
+#: application/controllers/User.php:1555 application/controllers/User.php:1566
 msgid "Station ITU Zone"
 msgstr "Зона ITU"
 
-#: application/controllers/User.php:1567
+#: application/controllers/User.php:1556
 #: application/views/user/modals/first_login_wizard.php:93
+#: application/controllers/User.php:1567
 msgid "Station Locator"
 msgstr "Локатор"
 
-#: application/controllers/User.php:1588
+#: application/controllers/User.php:1577 application/controllers/User.php:1588
 #, php-format
 msgid ""
 "Station created successfully! Welcome to Wavelog! To complete your station "
@@ -4434,35 +4454,38 @@ msgstr ""
 "Профиль QTH успешно создан! Добро пожаловать в Wavelog! Чтобы завершить "
 "настройку вашей станции, кликните %sздесь%s."
 
-#: application/controllers/User.php:1591
+#: application/controllers/User.php:1580 application/controllers/User.php:1591
 msgid "Station setup failed! Please set up your station manually."
 msgstr "|Создать профиль QTH не удалось! Пожалуйста, настройте его вручную."
 
-#: application/controllers/User.php:1608
+#: application/controllers/User.php:1597 application/controllers/User.php:1608
 msgid "Password Reset is disabled on the Demo!"
 msgstr "Сброс пароля отключен в демо-версии!"
 
-#: application/controllers/User.php:1622
+#: application/controllers/User.php:1611 application/controllers/User.php:1622
 msgid "Forgot Password"
 msgstr "Восстановить пароль"
 
-#: application/controllers/User.php:1672
+#: application/controllers/User.php:1661
 #: application/views/user/modals/more_actions_modal.php:88
+#: application/controllers/User.php:1672
 msgid "Email settings are incorrect."
 msgstr "Настройки электронной почты некорректны."
 
+#: application/controllers/User.php:1665 application/controllers/User.php:1670
 #: application/controllers/User.php:1676 application/controllers/User.php:1681
 msgid "Password Reset Processed."
 msgstr "Осуществлён сброс пароля."
 
-#: application/controllers/User.php:1787
+#: application/controllers/User.php:1776
 #: application/views/user/forgot_password.php:51
 #: application/views/user/reset_password.php:8
 #: application/views/user/reset_password.php:35
+#: application/controllers/User.php:1787
 msgid "Reset Password"
 msgstr "Сбросить пароль"
 
-#: application/controllers/User.php:1813
+#: application/controllers/User.php:1796 application/controllers/User.php:1813
 #, php-format
 msgid ""
 "Couldn't set account to this username. Please try another one than \"%s\"."
@@ -4470,7 +4493,7 @@ msgstr ""
 "Не удалось создать учетную запись с этим именем пользователя. Пожалуйста, "
 "попробуйте другое, не \"%s\"."
 
-#: application/controllers/User.php:1828
+#: application/controllers/User.php:1805 application/controllers/User.php:1828
 #, php-format
 msgid ""
 "Couldn't set account to this email. Please try another address than \"%s\"."
@@ -4478,7 +4501,7 @@ msgstr ""
 "Не удалось создать учетную запись с этим адресом электронной почты. "
 "Пожалуйста, попробуйте другой адрес, не \"%s\"."
 
-#: application/controllers/User.php:1873
+#: application/controllers/User.php:1844 application/controllers/User.php:1873
 #, php-format
 msgid ""
 "You currently can't impersonate another user. You need to set %s to %s in "
@@ -4487,8 +4510,9 @@ msgstr ""
 "В настоящее время вы не можете выдавать себя за другого пользователя. Вам "
 "нужно установить %s на %s в вашем config.php!"
 
-#: application/controllers/User.php:1884
+#: application/controllers/User.php:1855
 #: application/views/user/modals/admin_impersonate_modal.php:36
+#: application/controllers/User.php:1884
 msgid ""
 "You currently can't impersonate another user. Please change the "
 "encryption_key in your config.php file first!"
@@ -4496,15 +4520,15 @@ msgstr ""
 "В настоящее время вы не можете выдавать себя за другого пользователя. "
 "Пожалуйста, сначала измените encryption_key в вашем файле config.php!"
 
-#: application/controllers/User.php:1891
+#: application/controllers/User.php:1862 application/controllers/User.php:1891
 msgid "Invalid Hash"
 msgstr "Неверный хеш"
 
-#: application/controllers/User.php:1904
+#: application/controllers/User.php:1875 application/controllers/User.php:1904
 msgid "The impersonation hash is too old. Please try again."
 msgstr "Хэш имперсонации слишком старый. Пожалуйста, попробуйте снова."
 
-#: application/controllers/User.php:1911
+#: application/controllers/User.php:1882 application/controllers/User.php:1911
 msgid ""
 "You can't impersonate another user while you're not logged in as the source "
 "user"
@@ -4512,15 +4536,15 @@ msgstr ""
 "Вы не можете выдавать себя за другого пользователя, если вы не вошли в "
 "систему как исходный пользователь"
 
-#: application/controllers/User.php:1917
+#: application/controllers/User.php:1888 application/controllers/User.php:1917
 msgid "There was a problem with your session. Please try again."
 msgstr "Произошла проблема с вашей сессией. Пожалуйста, попробуйте снова."
 
-#: application/controllers/User.php:1924
+#: application/controllers/User.php:1895 application/controllers/User.php:1924
 msgid "The requested user to impersonate does not exist"
 msgstr "Запрашиваемый для имперсонации пользователь не существует"
 
-#: application/controllers/User.php:1945
+#: application/controllers/User.php:1916 application/controllers/User.php:1945
 msgid ""
 "Could not determine the correct permission level for the clubstation. Try "
 "again after re-login."
@@ -4528,13 +4552,15 @@ msgstr ""
 "Не удалось определить правильные права доступа для оператора коллективной "
 "станции. Попробуйте снова после повторного входа."
 
-#: application/controllers/User.php:1986 application/controllers/User.php:1998
-#: application/controllers/User.php:2004 application/controllers/User.php:2013
-#: application/controllers/User.php:2021
+#: application/controllers/User.php:1957 application/controllers/User.php:1969
+#: application/controllers/User.php:1975 application/controllers/User.php:1984
+#: application/controllers/User.php:1992 application/controllers/User.php:1986
+#: application/controllers/User.php:1998 application/controllers/User.php:2004
+#: application/controllers/User.php:2013 application/controllers/User.php:2021
 msgid "Ups.. Something went wrong. Try to log back in."
 msgstr "Упс.. Что-то пошло не так. Попробуй войти снова."
 
-#: application/controllers/User.php:2027
+#: application/controllers/User.php:1998 application/controllers/User.php:2027
 msgid ""
 "The ability to return quickly has been disabled after the security hash "
 "expired. Please log in again."
@@ -4542,7 +4568,7 @@ msgstr ""
 "Возможность быстрого возврата была отключена после истечения срока действия "
 "хэша безопасности. Пожалуйста, войдите снова."
 
-#: application/controllers/User.php:2043
+#: application/controllers/User.php:2014 application/controllers/User.php:2043
 #, php-format
 msgid ""
 "You have been logged out of the account %s. Welcome back, %s, to your "
@@ -5432,12 +5458,14 @@ msgstr "Не указан позывной"
 msgid "DXCC has to be Numeric"
 msgstr "DXCC должен быть цифровым"
 
+#: application/models/Logbook_model.php:5361
 #: application/models/Logbook_model.php:5369
 #, php-format
 msgid ""
 "Differing station callsign %s while importing QSO with %s for %s: SKIPPED"
 msgstr "Отличающийся позывной %s при импорте QSO с %s для %s: ПРОПУЩЕНО"
 
+#: application/models/Logbook_model.php:5369
 #: application/models/Logbook_model.php:5377
 #, php-format
 msgid ""
@@ -5447,6 +5475,7 @@ msgstr ""
 "Отличающийся QTH-локатор %s при импорте QSO с %s от QTH-локатора в профиле "
 "QTH %s: ПРОПУЩЕНО"
 
+#: application/models/Logbook_model.php:5385
 #: application/models/Logbook_model.php:5393
 msgid ""
 "You tried to import a QSO without valid date. This QSO wasn't imported. It's "
@@ -5455,6 +5484,7 @@ msgstr ""
 "Вы пытались импортировать QSO без действительной даты. Это QSO не "
 "действительно и не было импортировано"
 
+#: application/models/Logbook_model.php:5395
 #: application/models/Logbook_model.php:5403
 #, php-format
 msgid ""
@@ -5464,6 +5494,7 @@ msgstr ""
 "QSO в %s: Вы пытались импортировать QSO без указания позывного. Это QSO не "
 "было импортировано. Оно недействительно."
 
+#: application/models/Logbook_model.php:5402
 #: application/models/Logbook_model.php:5410
 #, php-format
 msgid ""
@@ -5473,6 +5504,7 @@ msgstr ""
 "QSO в %s: Вы пытались импортировать QSO с недопустимым позывным. Это QSO не "
 "было импортировано. Недопустимый ввод — '%s'."
 
+#: application/models/Logbook_model.php:5408
 #: application/models/Logbook_model.php:5416
 #, php-format
 msgid ""
@@ -5482,6 +5514,7 @@ msgstr ""
 "QSO в %s: Вы пытались импортировать QSO с недопустимым видом распространения "
 "(PROP_MODE). Это QSO не было импортировано. Недопустимый ввод — '%s'."
 
+#: application/models/Logbook_model.php:5414
 #: application/models/Logbook_model.php:5422
 #, php-format
 msgid ""
@@ -5491,6 +5524,7 @@ msgstr ""
 "QSO в %s: Вы пытались импортировать QSO с недопустимым кодом SAT_MODE. Это "
 "QSO не было импортировано. Недопустимый ввод — '%s'."
 
+#: application/models/Logbook_model.php:5420
 #: application/models/Logbook_model.php:5428
 #, php-format
 msgid ""
@@ -5501,6 +5535,7 @@ msgstr ""
 "локатора (MY_GRIDSQUARE). Это QSO не было импортировано. Недопустимый ввод — "
 "'%s'."
 
+#: application/models/Logbook_model.php:5426
 #: application/models/Logbook_model.php:5434
 #, php-format
 msgid ""
@@ -5510,6 +5545,7 @@ msgstr ""
 "QSO в %s: Вы пытались импортировать QSO с недопустимым значением "
 "MY_VUCC_GRIDS. Это QSO не было импортировано. Недопустимый ввод — '%s'."
 
+#: application/models/Logbook_model.php:5496
 #: application/models/Logbook_model.php:5504
 #, php-format
 msgid ""
@@ -5519,6 +5555,7 @@ msgstr ""
 "QSO нв %s: диапазон '%s' отсутствует в конфигурации диапазонов. Этот QSO не "
 "было импортировано."
 
+#: application/models/Logbook_model.php:5503
 #: application/models/Logbook_model.php:5511
 #, php-format
 msgid ""
@@ -5528,63 +5565,77 @@ msgstr ""
 "QSO в %s: Вы пыталсь импортировать QSO без информации о диапазоне. Это QSO "
 "некорректно, импорт отклонён.imported. It's invalid"
 
+#: application/models/Logbook_model.php:5761
 #: application/models/Logbook_model.php:5769
 msgid "the qslrdate is invalid (YYYYMMDD)"
 msgstr "дата получения QSL недействительна (ГГГГММДД)"
 
+#: application/models/Logbook_model.php:5772
 #: application/models/Logbook_model.php:5780
 msgid "the qslsdate is invalid (YYYYMMDD)"
 msgstr "дата отправки QSL недействительна (ГГГГММДД)"
 
+#: application/models/Logbook_model.php:5835
 #: application/models/Logbook_model.php:5843
 msgid "the clublog_qso_upload_date is invalid (YYYYMMDD)"
 msgstr "дата загрузки QSO в Clublog недействительна (ГГГГММДД)"
 
-#: application/models/Logbook_model.php:6189
+#: application/models/Logbook_model.php:6181
 #: application/views/simplefle/index.php:41
+#: application/models/Logbook_model.php:6189
 msgid "Duplicate for"
 msgstr "Дубликат для"
 
+#: application/models/Logbook_model.php:6248
+#: application/models/Logbook_model.php:6348
 #: application/models/Logbook_model.php:6256
 #: application/models/Logbook_model.php:6356
 msgid "QSO could not be matched"
 msgstr "QSO не может быть сопоставлено"
 
+#: application/models/Logbook_model.php:6256
 #: application/models/Logbook_model.php:6264
 msgid "confirmed by LoTW/Clublog/eQSL/Contest"
 msgstr "подтверждено LoTW/Clublog/eQSL/Contest"
 
+#: application/models/Logbook_model.php:6262
 #: application/models/Logbook_model.php:6270
 msgid "confirmed by award manager"
 msgstr "подтверждено менеджером диплома"
 
+#: application/models/Logbook_model.php:6266
 #: application/models/Logbook_model.php:6274
 msgid "confirmed by cross-check of DCL data"
 msgstr "подтверждено кросс-проверкой с данными DCL"
 
+#: application/models/Logbook_model.php:6270
 #: application/models/Logbook_model.php:6278
 msgid "confirmation pending"
 msgstr "подтверждение ожидается"
 
+#: application/models/Logbook_model.php:6273
 #: application/models/Logbook_model.php:6281
 msgid "unconfirmed"
 msgstr "не подтверждено"
 
-#: application/models/Logbook_model.php:6284
+#: application/models/Logbook_model.php:6276
 #: application/views/satellite/index.php:82
 #: application/views/satellite/satinfo.php:41
+#: application/models/Logbook_model.php:6284
 msgid "unknown"
 msgstr "неизвестно"
 
+#: application/models/Logbook_model.php:6351
 #: application/models/Logbook_model.php:6359
 msgid "POTA reference already in log"
 msgstr "Ренференция POTA уже в журнале"
 
+#: application/models/Logbook_model.php:6354
 #: application/models/Logbook_model.php:6362
 msgid "QSO updated"
 msgstr "QSO обновлено"
 
-#: application/models/Logbook_model.php:6788
+#: application/models/Logbook_model.php:6780
 #: application/views/activated_gridmap/index.php:109
 #: application/views/activationplanner/index.php:9
 #: application/views/awards/ffma/index.php:42
@@ -5598,6 +5649,7 @@ msgstr "QSO обновлено"
 #: application/views/user/edit.php:335 application/views/user/edit.php:359
 #: application/views/user/edit.php:383 application/views/user/edit.php:409
 #: application/views/view_log/partial/log_ajax.php:22
+#: application/models/Logbook_model.php:6788
 msgid "Bearing"
 msgstr "Направление"
 
@@ -24465,13 +24517,15 @@ msgstr "Без автозаполнения"
 
 #: application/views/user/edit.php:483
 msgid "Previous QSOs scanned for prefill"
-msgstr ""
+msgstr "Предыдущие QSO просканированы для предварительного заполнения"
 
 #: application/views/user/edit.php:484
 msgid ""
 "How many past QSOs with a callsign are checked for name, QTH, locator etc. 0 "
 "= callbook only (if configured)."
 msgstr ""
+"Сколько предыдущих QSO с позывным проверяется на наличие имени, QTH, "
+"локатора и т. д. 0 = только callbook (если настроен)."
 
 #: application/views/user/edit.php:501
 msgid ""
