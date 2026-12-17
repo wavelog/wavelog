@@ -915,7 +915,9 @@ class User_Model extends CI_Model {
 		// Run the cache garbage collector here, probability check is already built in
 		// We run this only for file cache as other adapters have their own GC methods
 		if ($this->config->item('cache_adapter') == 'file') {
-			$this->load->library('GarbageCollector');
+			if (!$this->load->is_loaded('GarbageCollector')) {
+				$this->load->library('GarbageCollector');
+			}
 			$this->garbagecollector->run();
 		}
 

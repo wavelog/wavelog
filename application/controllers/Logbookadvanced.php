@@ -1051,13 +1051,18 @@ class Logbookadvanced extends CI_Controller {
 		$this->load->view('logbookadvanced/attachContest', $data);
 	}
 
+	/**
+	 * Attach selected QSOs owned by the current user to a contest session.
+	 *
+	 * @return void Outputs JSON status payload.
+	 */
 	public function attachContestQsos() {
 
 		$this->load->model('contesting_model');
 		$this->load->model('logbook_model');
 
 		$qsoIds = $this->input->post('qsoIds', true);
-		$contestId = $this->input->post('selected_contest', true);
+		$contestId = filter_var($this->input->post('selected_contest', true), FILTER_VALIDATE_INT, ['options' => ['min_range' => 1]]);
 
 		if (!is_array($qsoIds) || count($qsoIds) < 1) {
 			header("Content-Type: application/json");
@@ -1066,17 +1071,19 @@ class Logbookadvanced extends CI_Controller {
 		}
 
 		// Check if permission on contest
-		if (!$this->contesting_model->check_user_contest($contestId)) {
+		if ($contestId === false || !$this->contesting_model->check_user_contest($contestId)) {
 			header("Content-Type: application/json");
 			echo json_encode(['success' => false, 'message' => 'Invalid contest']);
 			return;
 		}
 
+		$contest_adif_id = $this->contesting_model->get_session_info($contestId)['contest_id'];
 		$error_count = 0;
 		foreach ($qsoIds as $qsoID) {
+			$qsoID = filter_var($qsoID, FILTER_VALIDATE_INT, ['options' => ['min_range' => 1]]);
 
-			// Check if user has permission on QSO
-			if (!clubaccess_check(3, $qsoID)) {
+			// Check if user owns QSO and has club permission
+			if ($qsoID === false || !$this->logbook_model->check_qso_is_accessible($qsoID) || !clubaccess_check(3, $qsoID)) {
 				$error_count += 1;
 				continue;
 			}
@@ -1085,7 +1092,6 @@ class Logbookadvanced extends CI_Controller {
 			$this->contesting_model->link_qso($qsoID, $contestId);
 
 			// Update QSO
-			$contest_adif_id = $this->contesting_model->get_session_info($contestId)['contest_id'];
 			$this->logbook_model->set_contest($qsoID, $contest_adif_id);
 		}
 
@@ -1111,6 +1117,11 @@ class Logbookadvanced extends CI_Controller {
 		$this->load->view('logbookadvanced/detachContest', $data);
 	}
 
+	/**
+	 * Detach selected QSOs owned by the current user from their linked contest sessions.
+	 *
+	 * @return void Outputs JSON status payload.
+	 */
 	public function detachContestQsos() {
 
 		$this->load->model('contesting_model');
@@ -1127,8 +1138,10 @@ class Logbookadvanced extends CI_Controller {
 
 		$error_count = 0;
 		foreach ($qsoIds as $qsoID) {
-			// Check if user has permission on QSO
-			if (!clubaccess_check(3, $qsoID)) {
+			$qsoID = filter_var($qsoID, FILTER_VALIDATE_INT, ['options' => ['min_range' => 1]]);
+
+			// Check if user owns QSO and has club permission
+			if ($qsoID === false || !$this->logbook_model->check_qso_is_accessible($qsoID) || !clubaccess_check(3, $qsoID)) {
 				$error_count += 1;
 				continue;
 			}

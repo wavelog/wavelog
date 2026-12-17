@@ -4,7 +4,7 @@
 
 <div class="card">
   <div class="card-header">
-    <?php echo $this->session->userdata('user_name')."'s profile"; ?>
+    <?php echo html_escape($this->session->userdata('user_name'))."'s profile"; ?>
   </div>
   <div class="card-body">
     <h5 class="card-title"></h5>
@@ -12,7 +12,7 @@
     <table class="profile">
 	<tr>
 		<td width="100px"><?= __("Username"); ?></td>
-		<td><?php if(isset($user_name)) { echo $user_name; } ?></td>
+		<td><?php if(isset($user_name)) { echo html_escape($user_name); } ?></td>
 	</tr>
 	
 	<tr>
@@ -22,27 +22,27 @@
 
 	<tr>
 		<td><?= __("E-mail"); ?></td>
-		<td><?php if(isset($user_email)) { echo $user_email; } ?></td>
+		<td><?php if(isset($user_email)) { echo html_escape($user_email); } ?></td>
 	</tr>
 	
 	<tr>
 		<td><?= __("Callsign"); ?></td>
-		<td><?php if(isset($user_callsign)) { echo $user_callsign; } ?></td>
+		<td><?php if(isset($user_callsign)) { echo html_escape($user_callsign); } ?></td>
 	</tr>
 	
 	<tr>
 		<td><?= __("Gridsquare"); ?></td>
-		<td><?php if(isset($user_locator)) { echo $user_locator; } ?></td>
+		<td><?php if(isset($user_locator)) { echo html_escape($user_locator); } ?></td>
 	</tr>
 	
 	<tr>
 		<td><?= __("First name"); ?></td>
-		<td><?php if(isset($user_firstname)) { echo $user_firstname; } ?></td>
+		<td><?php if(isset($user_firstname)) { echo html_escape($user_firstname); } ?></td>
 	</tr>
 	
 	<tr>
 		<td><?= __("Last name"); ?></td>
-		<td><?php if(isset($user_lastname)) { echo $user_lastname; } ?></td>
+		<td><?php if(isset($user_lastname)) { echo html_escape($user_lastname); } ?></td>
 	</tr>
 	
 </table>	
