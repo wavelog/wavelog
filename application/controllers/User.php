@@ -1507,6 +1507,9 @@ class User extends CI_Controller {
 			} else if ($login_attempt === 3) {
 				$this->session->set_flashdata('warning', __("Your account is locked, due to too many failed login-attempts. Please reset your password."));
 				redirect('user/login');
+			} else if ($login_attempt === 4) {
+				$this->session->set_flashdata('error', __("Direct login is disabled. Please use the SSO option to log in."));
+				redirect('user/login');
 			} else {
 				if(MAINTENANCE_MODE) {
 					$this->session->set_flashdata('notice', __("Sorry. This instance is currently in maintenance mode. If this message appears unexpectedly or keeps showing up, please contact an administrator. Only administrators are currently allowed to log in."));
