@@ -731,6 +731,10 @@ $config['disable_manual_eqsl'] = false;
 $config['disable_manual_hrdlog'] = false;
 $config['disable_manual_qrz'] = false;
 
+// The same switches apply to uploads through API v2 (POST /api/v2/upload). There,
+// a user can upload to a service only once per this many minutes (0 = no limit).
+$config['api_upload_cooldown'] = 15;
+
 /*
 |--------------------------------------------------------------------------
 | Disables QSL-Image-Feature
