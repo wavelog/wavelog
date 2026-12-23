@@ -11,7 +11,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-23 10:38+0000\n"
+"POT-Creation-Date: 2026-12-23 10:42+0000\n"
 "PO-Revision-Date: 2026-11-09 06:59+0000\n"
 "Last-Translator: om8hop <om8hop@gmail.com>\n"
 "Language-Team: Slovak <https://translate.wavelog.org/projects/wavelog/main-"
@@ -238,9 +238,9 @@ msgstr "Tropo ducting"
 #: application/controllers/User.php:131 application/controllers/User.php:159
 #: application/controllers/User.php:430 application/controllers/User.php:431
 #: application/controllers/User.php:1243 application/controllers/User.php:1261
-#: application/controllers/User.php:1307 application/controllers/User.php:1559
-#: application/controllers/User.php:1697 application/controllers/User.php:1935
-#: application/controllers/User.php:1951 application/controllers/User.php:1975
+#: application/controllers/User.php:1307 application/controllers/User.php:1562
+#: application/controllers/User.php:1700 application/controllers/User.php:1938
+#: application/controllers/User.php:1954 application/controllers/User.php:1978
 #: application/controllers/User_options.php:8
 #: application/controllers/Usermode.php:14
 #: application/controllers/Version_Dialog.php:15
@@ -1287,7 +1287,7 @@ msgid "Access denied"
 msgstr "Prístup zamietnutý"
 
 #: application/controllers/Contesting.php:1058
-#: application/controllers/User.php:1515
+#: application/controllers/User.php:1518
 msgid "Incorrect username or password!"
 msgstr "Nesprávne používateľské meno alebo heslo!"
 
@@ -3813,7 +3813,7 @@ msgid "Duplicate Station Location:"
 msgstr "Duplicitná poloha stanice:"
 
 #: application/controllers/Station.php:305
-#: application/controllers/User.php:1580 application/controllers/User.php:1851
+#: application/controllers/User.php:1583 application/controllers/User.php:1854
 #, php-format
 msgid "Please check value for grid locator (%s)"
 msgstr "Skontroluj hodnotu pre lokátor (%s)"
@@ -4334,7 +4334,11 @@ msgstr ""
 "Váš účet bol uzamknutý z dôvodu príliš veľkého počtu neúspešných pokusov o "
 "prihlásenie. Prosím, obnovte si heslo."
 
-#: application/controllers/User.php:1512
+#: application/controllers/User.php:1511
+msgid "Direct login is disabled. Please use the SSO option to log in."
+msgstr ""
+
+#: application/controllers/User.php:1515
 msgid ""
 "Sorry. This instance is currently in maintenance mode. If this message "
 "appears unexpectedly or keeps showing up, please contact an administrator. "
@@ -4344,18 +4348,18 @@ msgstr ""
 "správa objaví neočakávane alebo sa stále zobrazuje, kontaktujte správcu. Len "
 "administrátori sa môžu momentálne prihlásiť."
 
-#: application/controllers/User.php:1539
+#: application/controllers/User.php:1542
 #, php-format
 msgid "User %s logged out."
 msgstr "Používateľ %s sa odhlásil."
 
-#: application/controllers/User.php:1562
+#: application/controllers/User.php:1565
 #: application/views/oqrs/request_grouped.php:19
 #: application/views/user/modals/first_login_wizard.php:26
 msgid "Station Name"
 msgstr "Názov stanice"
 
-#: application/controllers/User.php:1563 application/views/debug/index.php:848
+#: application/controllers/User.php:1566 application/views/debug/index.php:848
 #: application/views/public_search/result.php:17
 #: application/views/station_profile/create.php:60
 #: application/views/station_profile/edit.php:77
@@ -4365,27 +4369,27 @@ msgstr "Názov stanice"
 msgid "Station Callsign"
 msgstr "Značka stanice"
 
-#: application/controllers/User.php:1564
+#: application/controllers/User.php:1567
 #: application/views/station_profile/create.php:82
 #: application/views/station_profile/edit.php:99
 #: application/views/user/modals/first_login_wizard.php:42
 msgid "Station DXCC"
 msgstr "DXCC stanice"
 
-#: application/controllers/User.php:1565
+#: application/controllers/User.php:1568
 msgid "Station CQ Zone"
 msgstr "CQ zóna stanice"
 
-#: application/controllers/User.php:1566
+#: application/controllers/User.php:1569
 msgid "Station ITU Zone"
 msgstr "ITU zóna stanice"
 
-#: application/controllers/User.php:1567
+#: application/controllers/User.php:1570
 #: application/views/user/modals/first_login_wizard.php:93
 msgid "Station Locator"
 msgstr "Lokátor stanice"
 
-#: application/controllers/User.php:1588
+#: application/controllers/User.php:1591
 #, php-format
 msgid ""
 "Station created successfully! Welcome to Wavelog! To complete your station "
@@ -4394,48 +4398,48 @@ msgstr ""
 "Stanica bola úspešne vytvorená! Vitajte vo Wavelogu! Nastavenie stanice "
 "dokončíte kliknutím %ssem%s."
 
-#: application/controllers/User.php:1591
+#: application/controllers/User.php:1594
 msgid "Station setup failed! Please set up your station manually."
 msgstr "Stanica nebola nastavená! Nastav svoju stanicu manuálne."
 
-#: application/controllers/User.php:1608
+#: application/controllers/User.php:1611
 msgid "Password Reset is disabled on the Demo!"
 msgstr "Obnovenie hesla je v demo režime zakázané!"
 
-#: application/controllers/User.php:1622
+#: application/controllers/User.php:1625
 msgid "Forgot Password"
 msgstr "Zabudnuté heslo"
 
-#: application/controllers/User.php:1672
+#: application/controllers/User.php:1675
 #: application/views/user/modals/more_actions_modal.php:88
 msgid "Email settings are incorrect."
 msgstr "Nastavenia e-mailu sú nesprávne."
 
-#: application/controllers/User.php:1676 application/controllers/User.php:1681
+#: application/controllers/User.php:1679 application/controllers/User.php:1684
 msgid "Password Reset Processed."
 msgstr "Proces resetovania hesla bol spracovaný."
 
-#: application/controllers/User.php:1787
+#: application/controllers/User.php:1790
 #: application/views/user/forgot_password.php:51
 #: application/views/user/reset_password.php:8
 #: application/views/user/reset_password.php:35
 msgid "Reset Password"
 msgstr "Obnoviť heslo"
 
-#: application/controllers/User.php:1813
+#: application/controllers/User.php:1816
 #, php-format
 msgid ""
 "Couldn't set account to this username. Please try another one than \"%s\"."
 msgstr ""
 "Nepodarilo sa nastaviť účet na toto používateľské meno. Skúste iné ako „%s“."
 
-#: application/controllers/User.php:1828
+#: application/controllers/User.php:1831
 #, php-format
 msgid ""
 "Couldn't set account to this email. Please try another address than \"%s\"."
 msgstr "Nedá sa nastaviť účet na tento email. Skúste inú adresu ako \"%s\"."
 
-#: application/controllers/User.php:1873
+#: application/controllers/User.php:1876
 #, php-format
 msgid ""
 "You currently can't impersonate another user. You need to set %s to %s in "
@@ -4444,7 +4448,7 @@ msgstr ""
 "Momentálne sa nemôžete prepnúť do účtu iného používateľa. V súbore "
 "config.php musíte nastaviť %s na %s!"
 
-#: application/controllers/User.php:1884
+#: application/controllers/User.php:1887
 #: application/views/user/modals/admin_impersonate_modal.php:36
 msgid ""
 "You currently can't impersonate another user. Please change the "
@@ -4453,15 +4457,15 @@ msgstr ""
 "Momentálne sa nemôžete prihlásiť v mene iného používateľa. Najprv zmeňte "
 "hodnotu encryption_key v súbore config.php!"
 
-#: application/controllers/User.php:1891
+#: application/controllers/User.php:1894
 msgid "Invalid Hash"
 msgstr "Neplatný hash"
 
-#: application/controllers/User.php:1904
+#: application/controllers/User.php:1907
 msgid "The impersonation hash is too old. Please try again."
 msgstr "Impersonizačný hash je príliš starý. Skúste to znova."
 
-#: application/controllers/User.php:1911
+#: application/controllers/User.php:1914
 msgid ""
 "You can't impersonate another user while you're not logged in as the source "
 "user"
@@ -4469,15 +4473,15 @@ msgstr ""
 "Nemôžeš sa vydávať za iného používateľa, keď nie si prihlásený ako zdrojový "
 "používateľ"
 
-#: application/controllers/User.php:1917
+#: application/controllers/User.php:1920
 msgid "There was a problem with your session. Please try again."
 msgstr "Vyskytol sa problém s vašou reláciou. Skúste to znova."
 
-#: application/controllers/User.php:1924
+#: application/controllers/User.php:1927
 msgid "The requested user to impersonate does not exist"
 msgstr "Požadovaný používateľ na zosobnenie neexistuje"
 
-#: application/controllers/User.php:1945
+#: application/controllers/User.php:1948
 msgid ""
 "Could not determine the correct permission level for the clubstation. Try "
 "again after re-login."
@@ -4485,13 +4489,13 @@ msgstr ""
 "Nepodarilo sa určiť správnu úroveň oprávnení pre klubovú stanicu. Odhláste "
 "sa, znova sa prihláste a skúste to opäť."
 
-#: application/controllers/User.php:1986 application/controllers/User.php:1998
-#: application/controllers/User.php:2004 application/controllers/User.php:2013
-#: application/controllers/User.php:2021
+#: application/controllers/User.php:1989 application/controllers/User.php:2001
+#: application/controllers/User.php:2007 application/controllers/User.php:2016
+#: application/controllers/User.php:2024
 msgid "Ups.. Something went wrong. Try to log back in."
 msgstr "Ups.. Niečo sa pokazilo. Skús sa znovu prihlásiť."
 
-#: application/controllers/User.php:2027
+#: application/controllers/User.php:2030
 msgid ""
 "The ability to return quickly has been disabled after the security hash "
 "expired. Please log in again."
@@ -4499,7 +4503,7 @@ msgstr ""
 "Po vypršaní platnosti bezpečnostného hashu bola možnosť rýchleho návratu "
 "deaktivovaná. Prihláste sa znova."
 
-#: application/controllers/User.php:2043
+#: application/controllers/User.php:2046
 #, php-format
 msgid ""
 "You have been logged out of the account %s. Welcome back, %s, to your "
