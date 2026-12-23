@@ -580,11 +580,6 @@ class User_Model extends CI_Model {
 	// This is really just a wrapper around User_Model::authenticate
 	function login() {
 
-		if (($this->config->item('auth_header_enable') ?? false) && !($this->config->item('auth_header_allow_direct_login') ?? true)) {
-			$this->session->set_flashdata('error', 'Direct login is disabled. Please use the SSO option to log in.');
-			redirect('user/login');
-		}
-
 		$username = $this->input->post('user_name', true);
 		$password = htmlspecialchars_decode($this->input->post('user_password', true));
 
@@ -770,9 +765,22 @@ class User_Model extends CI_Model {
 		}
 	}
 
-	// FUNCTION: bool authenticate($username, $password)
-	// Authenticate a user against the users table
+	/**
+	 * Authenticate a user against the users table
+	 *
+	 * @param string $username
+	 * @param string $password
+	 * @return int 1 success, 0 failed, 2 clubstation login rejected, 3 account locked, 4 direct login disabled (SSO only)
+	 */
 	function authenticate($username, $password) {
+		if ($this->config->item('auth_header_enable') ?? false) {
+			$this->config->load('sso', true, true);
+			if (!($this->config->item('auth_header_allow_direct_login', 'sso') ?? true)) {
+				log_message('debug', "Password login rejected because direct login is disabled (SSO only).");
+				return 4;
+			}
+		}
+
 		$u = $this->get($username);
 		if($u->num_rows() != 0) {
 			// direct login to clubstations are not allowed
