@@ -52,6 +52,7 @@ class Qsl_image_resource extends Api_v2_resource {
 
 		// All QSOs are checked before anything is stored.
 		$this->CI->load->model('logbook_model');
+		$this->CI->load->model('qsl_model');
 		foreach ($qso_ids as $qso_id) {
 			$this->require_accessible_qso($qso_id);
 		}
@@ -93,12 +94,12 @@ class Qsl_image_resource extends Api_v2_resource {
 			@unlink($file);
 			throw new Api_v2_exception('storage_failed', 'The QSL card could not be stored', 500);
 		}
-		// Not Qsl_model::saveQsl(): it checks ownership against the web session.
-		if (!$this->CI->db->insert('qsl_images', ['qsoid' => $qso_id, 'filename' => basename($file)])) {
+		$id = $this->CI->qsl_model->saveQsl($qso_id, basename($file), $this->user_id());
+		if (!$id) {
 			@unlink($file);
 			throw new Api_v2_exception('storage_failed', 'The QSL card could not be stored', 500);
 		}
-		return (int) $this->CI->db->insert_id();
+		return (int) $id;
 	}
 
 	/**
