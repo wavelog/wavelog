@@ -97,9 +97,11 @@ $(document).ready(function () {
 			type: 'post',
 			data: {
 				[ajax_field]: event_target.currentTarget.id,
+				csrf_token: station_csrf_token,
 			},
 			success: function(data) {
 				jdata=JSON.parse(data);
+				if (jdata.csrf_token) { station_csrf_token = jdata.csrf_token; }
 				if (jdata.success == 1) {
 					succ_callback();
 

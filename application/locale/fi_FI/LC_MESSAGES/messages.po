@@ -10,7 +10,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-14 08:34+0000\n"
+"POT-Creation-Date: 2026-12-23 10:38+0000\n"
 "PO-Revision-Date: 2026-09-19 10:21+0000\n"
 "Last-Translator: Lars Granheim <lb3qj.lars@gmail.com>\n"
 "Language-Team: Finnish <https://translate.wavelog.org/projects/wavelog/main-"
@@ -459,6 +459,7 @@ msgstr "API-avaimen %s kuvaus on päivitetty."
 #: application/controllers/Api.php:116 application/controllers/Api.php:150
 #: application/controllers/Api_token.php:27
 #: application/controllers/Api_token.php:80 application/controllers/Qso.php:631
+#: application/controllers/Station.php:204
 msgid "Invalid request method"
 msgstr "Virheellinen pyyntömenetelmä"
 
@@ -1382,7 +1383,7 @@ msgstr "Laske QSO:t per..."
 #: application/views/search/result.php:49
 #: application/views/search/search_result_ajax.php:14
 #: application/views/simplefle/index.php:161
-#: application/views/stationsetup/stationsetup.php:158
+#: application/views/stationsetup/stationsetup.php:159
 #: application/views/statistics/initialresult.php:20
 #: application/views/timeline/index.php:428 application/views/user/edit.php:192
 #: application/views/user/edit.php:307 application/views/user/edit.php:331
@@ -2217,7 +2218,7 @@ msgstr ""
 "alle! Tee se täällä:"
 
 #: application/controllers/Logbook.php:38
-#: application/views/stationsetup/stationsetup.php:30
+#: application/views/stationsetup/stationsetup.php:31
 msgid "Station Logbooks"
 msgstr "Asemalokikirjat"
 
@@ -2554,7 +2555,7 @@ msgstr "RST (V)"
 #: application/views/qslcard/searchresult.php:83
 #: application/views/qso/components/previous_contacts.php:81
 #: application/views/search/search_result_ajax.php:7
-#: application/views/stationsetup/stationsetup.php:157
+#: application/views/stationsetup/stationsetup.php:158
 #: application/views/timeline/index.php:238 application/views/user/edit.php:300
 #: application/views/user/edit.php:324 application/views/user/edit.php:348
 #: application/views/user/edit.php:372 application/views/user/edit.php:397
@@ -2837,7 +2838,7 @@ msgid "Operator"
 msgstr "Operaattori"
 
 #: application/controllers/Logbook.php:1570
-#: application/controllers/Stationsetup.php:423
+#: application/controllers/Stationsetup.php:449
 #: application/views/awards/dxcc/index.php:466
 #: application/views/awards/wae/index.php:239
 #: application/views/countqsoby/index.php:17 application/views/csv/index.php:65
@@ -2855,7 +2856,7 @@ msgstr "Operaattori"
 #: application/views/stationsetup/linkedlocations.php:17
 #: application/views/stationsetup/linkedlocations.php:45
 #: application/views/stationsetup/locationlist.php:76
-#: application/views/stationsetup/stationsetup.php:184
+#: application/views/stationsetup/stationsetup.php:185
 #: application/views/timeline/index.php:261
 #: application/views/timeplotter/index.php:29
 #: application/views/user/modals/first_login_wizard.php:52
@@ -3581,7 +3582,7 @@ msgid "last updated"
 msgstr "viimeksi päivitetty"
 
 #: application/controllers/Radio.php:138
-#: application/controllers/Stationsetup.php:401
+#: application/controllers/Stationsetup.php:427
 #: application/views/api/index.php:74 application/views/bands/bandedges.php:32
 #: application/views/club/permissions.php:313
 #: application/views/contest_admin/add.php:69
@@ -3595,15 +3596,15 @@ msgstr "viimeksi päivitetty"
 #: application/views/mode/index.php:64 application/views/satellite/edit.php:56
 #: application/views/satellite/index.php:58
 #: application/views/search/stored_queries.php:21
-#: application/views/stationsetup/stationsetup.php:162
-#: application/views/stationsetup/stationsetup.php:200
+#: application/views/stationsetup/stationsetup.php:163
+#: application/views/stationsetup/stationsetup.php:201
 #: application/views/themes/index.php:104 application/views/user/index.php:97
 #: application/views/user/index.php:203
 msgid "Edit"
 msgstr "Muokkaa"
 
 #: application/controllers/Radio.php:139
-#: application/controllers/Stationsetup.php:414
+#: application/controllers/Stationsetup.php:440
 #: application/views/api/index.php:84 application/views/api/index.php:174
 #: application/views/bands/bandedges.php:33
 #: application/views/club/permissions.php:370
@@ -3630,9 +3631,9 @@ msgstr "Muokkaa"
 #: application/views/satellite/edit.php:57
 #: application/views/satellite/index.php:59
 #: application/views/search/stored_queries.php:22
-#: application/views/stationsetup/stationsetup.php:46
-#: application/views/stationsetup/stationsetup.php:171
-#: application/views/stationsetup/stationsetup.php:227
+#: application/views/stationsetup/stationsetup.php:47
+#: application/views/stationsetup/stationsetup.php:172
+#: application/views/stationsetup/stationsetup.php:235
 #: application/views/themes/index.php:107 application/views/user/index.php:119
 #: application/views/user/index.php:228 application/views/view_log/qso.php:728
 #: application/views/view_log/qso.php:736
@@ -3782,12 +3783,13 @@ msgid "Empty Logbook"
 msgstr "Tyhjä lokikirja"
 
 #: application/controllers/Station.php:35
-#: application/controllers/Stationsetup.php:251
+#: application/controllers/Stationsetup.php:277
 msgid "Create Station Location"
 msgstr "Luo aseman sijainti"
 
 #: application/controllers/Station.php:72
-#: application/controllers/Station.php:96 application/controllers/User.php:281
+#: application/controllers/Station.php:96
+#: application/controllers/Station.php:209 application/controllers/User.php:281
 #: application/controllers/User.php:1061 application/controllers/User.php:1279
 msgid "Invalid security token"
 msgstr "Virheellinen turvatunniste"
@@ -3805,13 +3807,13 @@ msgstr ""
 msgid "Duplicate Station Location:"
 msgstr "Monista aseman sijainti:"
 
-#: application/controllers/Station.php:266
+#: application/controllers/Station.php:305
 #: application/controllers/User.php:1580 application/controllers/User.php:1851
 #, php-format
 msgid "Please check value for grid locator (%s)"
 msgstr "Tarkista lokaattori (%s)"
 
-#: application/controllers/Stationsetup.php:60
+#: application/controllers/Stationsetup.php:66
 #: application/views/azimuthal/index.php:17
 #: application/views/interface_assets/header.php:509
 #: application/views/interface_assets/header.php:551
@@ -3820,20 +3822,20 @@ msgstr "Tarkista lokaattori (%s)"
 msgid "Station Setup"
 msgstr "Asemakokoonpano"
 
-#: application/controllers/Stationsetup.php:75
-#: application/controllers/Stationsetup.php:93
-#: application/controllers/Stationsetup.php:437
-#: application/controllers/Stationsetup.php:451
+#: application/controllers/Stationsetup.php:91
+#: application/controllers/Stationsetup.php:119
+#: application/controllers/Stationsetup.php:463
+#: application/controllers/Stationsetup.php:477
 msgid "Not allowed"
 msgstr "Ei sallittu"
 
-#: application/controllers/Stationsetup.php:97
-#: application/controllers/Stationsetup.php:111
-#: application/controllers/Stationsetup.php:130
-#: application/controllers/Stationsetup.php:143
+#: application/controllers/Stationsetup.php:123
+#: application/controllers/Stationsetup.php:137
 #: application/controllers/Stationsetup.php:156
-#: application/controllers/Stationsetup.php:177
-#: application/controllers/Stationsetup.php:478
+#: application/controllers/Stationsetup.php:169
+#: application/controllers/Stationsetup.php:182
+#: application/controllers/Stationsetup.php:203
+#: application/controllers/Stationsetup.php:504
 #: application/views/activationplanner/index.php:36
 #: application/views/contesting/logger/components/qso-form.php:31
 #: application/views/contesting/logger/components/qso-form.php:34
@@ -3849,28 +3851,28 @@ msgstr "Ei sallittu"
 msgid "Error"
 msgstr "Virhe"
 
-#: application/controllers/Stationsetup.php:184
-#: application/views/stationsetup/stationsetup.php:34
+#: application/controllers/Stationsetup.php:210
+#: application/views/stationsetup/stationsetup.php:35
 msgid "Create Station Logbook"
 msgstr "Luo aseman lokikirja"
 
-#: application/controllers/Stationsetup.php:191
+#: application/controllers/Stationsetup.php:217
 msgid "Edit container name"
 msgstr "Muokkaa säilön nimeä"
 
-#: application/controllers/Stationsetup.php:206
+#: application/controllers/Stationsetup.php:232
 msgid "Edit linked locations"
 msgstr "Muokkaa linkitettyjä sijainteja"
 
-#: application/controllers/Stationsetup.php:215
+#: application/controllers/Stationsetup.php:241
 msgid "Edit visitor site"
 msgstr "Muokkaa vierailijasivustoa"
 
-#: application/controllers/Stationsetup.php:237
+#: application/controllers/Stationsetup.php:263
 msgid "Error. Link is already in use!"
 msgstr "Virhe. Linkki on jo käytössä!"
 
-#: application/controllers/Stationsetup.php:278
+#: application/controllers/Stationsetup.php:304
 #: application/views/debug/index.php:920
 #: application/views/options/appearance.php:31
 #: application/views/options/appearance.php:40
@@ -3882,25 +3884,25 @@ msgstr "Virhe. Linkki on jo käytössä!"
 #: application/views/station_profile/edit.php:334
 #: application/views/station_profile/edit.php:393
 #: application/views/stationsetup/locationlist.php:55
-#: application/views/stationsetup/stationsetup.php:107
+#: application/views/stationsetup/stationsetup.php:108
 #: application/views/user/edit.php:571
 msgid "Disabled"
 msgstr "Poistettu käytöstä"
 
-#: application/controllers/Stationsetup.php:286
-#: application/views/stationsetup/stationsetup.php:58
+#: application/controllers/Stationsetup.php:312
+#: application/views/stationsetup/stationsetup.php:59
 msgid "Set as Active Logbook"
 msgstr "Aseta aktiiviseksi lokikirjaksi"
 
-#: application/controllers/Stationsetup.php:288
+#: application/controllers/Stationsetup.php:314
 #: application/views/interface_assets/header.php:699
-#: application/views/stationsetup/stationsetup.php:60
+#: application/views/stationsetup/stationsetup.php:61
 #: application/views/view_log/index.php:6
 msgid "Active Logbook"
 msgstr "Aktiivinen Lokikirja"
 
-#: application/controllers/Stationsetup.php:295
-#: application/views/stationsetup/stationsetup.php:69
+#: application/controllers/Stationsetup.php:321
+#: application/views/stationsetup/stationsetup.php:70
 #, php-format
 msgid ""
 "Are you sure you want to delete the station logbook %s? You must re-link any "
@@ -3909,51 +3911,51 @@ msgstr ""
 "Haluatko varmasti poistaa aseman lokikirjan %s? Sinun täytyy linkittää "
 "paikasta riippuvat sijainnit toiseen lokikirjaan."
 
-#: application/controllers/Stationsetup.php:303
+#: application/controllers/Stationsetup.php:329
 #: application/views/stationsetup/stationsetup.php:8
-#: application/views/stationsetup/stationsetup.php:77
+#: application/views/stationsetup/stationsetup.php:78
 msgid "Edit Visitor Link"
 msgstr ""
 
-#: application/controllers/Stationsetup.php:305
-#: application/views/stationsetup/stationsetup.php:84
+#: application/controllers/Stationsetup.php:331
+#: application/views/stationsetup/stationsetup.php:85
 msgid "View Public Page for Logbook: "
 msgstr "Näytä tämän lokikirjan julkinen sivu: "
 
-#: application/controllers/Stationsetup.php:306
-#: application/views/stationsetup/stationsetup.php:91
+#: application/controllers/Stationsetup.php:332
+#: application/views/stationsetup/stationsetup.php:92
 msgid "Are you sure you want to delete the public slug?"
 msgstr "Haluatko varmasti poistaa julkisen tunnuksen?"
 
-#: application/controllers/Stationsetup.php:306
-#: application/views/stationsetup/stationsetup.php:90
+#: application/controllers/Stationsetup.php:332
+#: application/views/stationsetup/stationsetup.php:91
 msgid "Delete Public Slug"
 msgstr ""
 
-#: application/controllers/Stationsetup.php:307
+#: application/controllers/Stationsetup.php:333
 #: application/views/stationsetup/stationsetup.php:5
-#: application/views/stationsetup/stationsetup.php:97
+#: application/views/stationsetup/stationsetup.php:98
 msgid "Edit Export Map Options"
 msgstr ""
 
-#: application/controllers/Stationsetup.php:391
-#: application/views/stationsetup/stationsetup.php:189
+#: application/controllers/Stationsetup.php:417
+#: application/views/stationsetup/stationsetup.php:190
 #, php-format
 msgid ""
 "Are you sure you want to make the station profile %s the active station?"
 msgstr "Oletko varma, että haluat tehdä asemaprofiilista %s aktiivisen aseman?"
 
-#: application/controllers/Stationsetup.php:391
-#: application/views/stationsetup/stationsetup.php:189
+#: application/controllers/Stationsetup.php:417
+#: application/views/stationsetup/stationsetup.php:190
 msgid "Set Active"
 msgstr "Aseta aktiiviseksi"
 
-#: application/controllers/Stationsetup.php:393
-#: application/views/stationsetup/stationsetup.php:191
+#: application/controllers/Stationsetup.php:419
+#: application/views/stationsetup/stationsetup.php:192
 msgid "Active Station"
 msgstr "Aktiivinen asema"
 
-#: application/controllers/Stationsetup.php:396
+#: application/controllers/Stationsetup.php:422
 #: application/views/interface_assets/header.php:138
 #: application/views/logbookadvanced/mergedialog.php:16
 #: application/views/logbookadvanced/mergedialog.php:39
@@ -3961,7 +3963,7 @@ msgstr "Aktiivinen asema"
 #: application/views/logbookadvanced/mergedialog.php:73
 #: application/views/qso/edit_ajax.php:34 application/views/qso/index.php:95
 #: application/views/simplefle/index.php:28
-#: application/views/stationsetup/stationsetup.php:196
+#: application/views/stationsetup/stationsetup.php:197
 #: application/views/user/index.php:82 application/views/user/index.php:86
 #: application/views/user/index.php:193 application/views/user/index.php:195
 #: application/views/visitor/punchcard.php:107
@@ -3971,27 +3973,27 @@ msgid_plural "QSOs"
 msgstr[0] "QSO"
 msgstr[1] "QSO"
 
-#: application/controllers/Stationsetup.php:405
-#: application/views/stationsetup/stationsetup.php:220
+#: application/controllers/Stationsetup.php:431
+#: application/views/stationsetup/stationsetup.php:221
 msgid "Are you sure you want to delete all QSOs within this station profile?"
 msgstr "Haluatko varmasti poistaa kaikki QSO:t tämän asemaprofiilin sisällä?"
 
-#: application/controllers/Stationsetup.php:405
-#: application/views/stationsetup/stationsetup.php:170
-#: application/views/stationsetup/stationsetup.php:222
+#: application/controllers/Stationsetup.php:431
+#: application/views/stationsetup/stationsetup.php:171
+#: application/views/stationsetup/stationsetup.php:226
 msgid "Empty Log"
 msgstr "Tyhjä loki"
 
-#: application/controllers/Stationsetup.php:409
+#: application/controllers/Stationsetup.php:435
 #: application/models/Labeldesigner_model.php:74
 #: application/models/Qslpostcard_model.php:78
-#: application/views/stationsetup/stationsetup.php:163
-#: application/views/stationsetup/stationsetup.php:203
+#: application/views/stationsetup/stationsetup.php:164
+#: application/views/stationsetup/stationsetup.php:204
 msgid "Copy"
 msgstr "Kopioi"
 
-#: application/controllers/Stationsetup.php:414
-#: application/views/stationsetup/stationsetup.php:226
+#: application/controllers/Stationsetup.php:440
+#: application/views/stationsetup/stationsetup.php:231
 #, php-format
 msgid ""
 "Are you sure you want delete station profile '%s'? This will delete all QSOs "
@@ -4000,20 +4002,20 @@ msgstr ""
 "Haluatko varmasti poistaa asemaprofiilin '%s'? Tämä poistaa kaikki tähän "
 "asemaprofiiliin liittyvät QSO:t."
 
-#: application/controllers/Stationsetup.php:421
+#: application/controllers/Stationsetup.php:447
 #: application/views/qso/edit_ajax.php:220
 #: application/views/station_profile/create.php:85
 #: application/views/station_profile/edit.php:102
-#: application/views/stationsetup/stationsetup.php:184
+#: application/views/stationsetup/stationsetup.php:185
 #: application/views/user/modals/first_login_wizard.php:46
 msgid "Please select one"
 msgstr "Valitse yksi"
 
-#: application/controllers/Stationsetup.php:504
+#: application/controllers/Stationsetup.php:530
 msgid "Edit Export Map options"
 msgstr "Edit Export Map options"
 
-#: application/controllers/Stationsetup.php:526
+#: application/controllers/Stationsetup.php:552
 msgid "Station location list"
 msgstr "Asemasijaintien lista"
 
@@ -4352,7 +4354,7 @@ msgstr "Aseman nimi"
 #: application/views/station_profile/create.php:60
 #: application/views/station_profile/edit.php:77
 #: application/views/stationsetup/linkedlocations.php:32
-#: application/views/stationsetup/stationsetup.php:156
+#: application/views/stationsetup/stationsetup.php:157
 #: application/views/user/modals/first_login_wizard.php:34
 msgid "Station Callsign"
 msgstr "Asema kutsu"
@@ -4512,7 +4514,7 @@ msgid "Satellite Gridsquare Map"
 msgstr "Satelliitin lokaattoriruutukartta"
 
 #: application/controllers/Visitor.php:568
-#: application/views/stationsetup/stationsetup.php:48
+#: application/views/stationsetup/stationsetup.php:49
 msgid "Public Search"
 msgstr "Julkinen haku"
 
@@ -6187,7 +6189,7 @@ msgstr "Referenssi (ref)"
 #: application/views/search/result.php:16
 #: application/views/search/search_result_ajax.php:20
 #: application/views/stationsetup/locationlist.php:12
-#: application/views/stationsetup/stationsetup.php:43
+#: application/views/stationsetup/stationsetup.php:44
 #: application/views/themes/index.php:82
 #: application/views/timeline/index.php:355 application/views/user/edit.php:310
 #: application/views/user/edit.php:334 application/views/user/edit.php:358
@@ -6739,7 +6741,7 @@ msgstr "Tiedoston maksimilatauskoko on "
 #: application/views/satellite/pass.php:28
 #: application/views/station_profile/create.php:177
 #: application/views/station_profile/edit.php:199
-#: application/views/stationsetup/stationsetup.php:144
+#: application/views/stationsetup/stationsetup.php:145
 #: application/views/view_log/qso.php:745
 #: application/views/webadif/export.php:34
 #: application/views/webadif/export.php:104
@@ -7263,7 +7265,7 @@ msgstr "POTA REF:t ADIF:ssa"
 #: application/views/mode/index.php:43
 #: application/views/oqrs/showrequests.php:102
 #: application/views/oqrs/status_info.php:4
-#: application/views/stationsetup/stationsetup.php:44
+#: application/views/stationsetup/stationsetup.php:45
 #: application/views/timeline/index.php:242
 #: application/views/usermode/index.php:41
 msgid "Status"
@@ -11797,7 +11799,7 @@ msgstr "Ensimmäinen QSO"
 
 #: application/views/callstats/index.php:142
 #: application/views/contesting/manager/import_legacy.php:41
-#: application/views/stationsetup/stationsetup.php:159
+#: application/views/stationsetup/stationsetup.php:160
 msgid "Last QSO"
 msgstr "Viimeinen QSO"
 
@@ -14179,7 +14181,7 @@ msgstr "Tunniste"
 #: application/views/options/appearance.php:57
 #: application/views/station_profile/create.php:313
 #: application/views/station_profile/edit.php:336
-#: application/views/stationsetup/stationsetup.php:104
+#: application/views/stationsetup/stationsetup.php:105
 #: application/views/user/edit.php:569 application/views/user/edit.php:570
 #: application/views/user/edit.php:1242 application/views/user/edit.php:1322
 msgid "Enabled"
@@ -14300,8 +14302,8 @@ msgstr ""
 
 #: application/views/cron/index.php:74
 #: application/views/stationsetup/locationlist.php:9
-#: application/views/stationsetup/stationsetup.php:42
-#: application/views/stationsetup/stationsetup.php:154
+#: application/views/stationsetup/stationsetup.php:43
+#: application/views/stationsetup/stationsetup.php:155
 msgid "ID"
 msgstr "ID"
 
@@ -17501,7 +17503,7 @@ msgid "Satellite Pass"
 msgstr "Satelliitin ylilento"
 
 #: application/views/interface_assets/header.php:354
-#: application/views/stationsetup/stationsetup.php:146
+#: application/views/stationsetup/stationsetup.php:147
 msgid "Admin"
 msgstr "Ylläpitäjä"
 
@@ -23188,7 +23190,7 @@ msgid "Link Location"
 msgstr "Linkitä sijainti"
 
 #: application/views/stationsetup/linkedlocations.php:31
-#: application/views/stationsetup/stationsetup.php:155
+#: application/views/stationsetup/stationsetup.php:156
 msgid "Profile Name"
 msgstr "Asemaprofiilin nimi"
 
@@ -23267,7 +23269,7 @@ msgid "Edit Container Name"
 msgstr ""
 
 #: application/views/stationsetup/stationsetup.php:7
-#: application/views/stationsetup/stationsetup.php:45
+#: application/views/stationsetup/stationsetup.php:46
 msgid "Edit Linked Locations"
 msgstr "Muokkaa linkitettyjä sijainteja"
 
@@ -23279,7 +23281,7 @@ msgstr ""
 msgid "Create a New Station Location"
 msgstr ""
 
-#: application/views/stationsetup/stationsetup.php:33
+#: application/views/stationsetup/stationsetup.php:34
 msgid ""
 "Station Logbooks allow you to group Station Locations, this allows you to "
 "see all the locations across one session from the logbook areas to the "
@@ -23291,15 +23293,15 @@ msgstr ""
 "analyysiin asti. Tämä on erityisen hyödyllistä, jos työskentelet useista eri "
 "sijainneista, jotka kuitenkin kuuluvat samaan DXCC- tai VUCC-alueeseen."
 
-#: application/views/stationsetup/stationsetup.php:47
+#: application/views/stationsetup/stationsetup.php:48
 msgid "Visitor Site"
 msgstr "Vierailijasivusto"
 
-#: application/views/stationsetup/stationsetup.php:122
+#: application/views/stationsetup/stationsetup.php:123
 msgid "Station Locations"
 msgstr "Aseman sijainnit"
 
-#: application/views/stationsetup/stationsetup.php:126
+#: application/views/stationsetup/stationsetup.php:127
 msgid ""
 "Station Locations define operating locations, such as your QTH, a friends "
 "QTH, or a portable station."
@@ -23307,11 +23309,11 @@ msgstr ""
 "Asemasijainnit määrittävät toiminta­paikat, kuten oman QTH:si, ystävän QTH:n "
 "tai siirrettävän (portable) aseman."
 
-#: application/views/stationsetup/stationsetup.php:127
+#: application/views/stationsetup/stationsetup.php:128
 msgid "Similar to logbooks, a station profile keeps a set of QSOs together."
 msgstr "Lokikirjojen tapaan asemaprofiili pitää joukon QSOja yhdessä."
 
-#: application/views/stationsetup/stationsetup.php:128
+#: application/views/stationsetup/stationsetup.php:129
 msgid ""
 "Only one station may be active at a time. In the table below this is shown "
 "with the -Active Station- badge."
@@ -23319,7 +23321,7 @@ msgstr ""
 "Vain yksi asema voi olla aktiivinen kerrallaan. Alla olevassa taulukossa "
 "tämä näkyy –Aktiivinen asema– -merkinnällä."
 
-#: application/views/stationsetup/stationsetup.php:129
+#: application/views/stationsetup/stationsetup.php:130
 msgid ""
 "The 'Linked' column shows if the station location is linked with the Active "
 "Logbook selected above."
@@ -23327,23 +23329,23 @@ msgstr ""
 "Linked-sarake näyttää, onko asemasijainti liitetty yllä valittuun "
 "aktiiviseen lokikirjaan."
 
-#: application/views/stationsetup/stationsetup.php:132
+#: application/views/stationsetup/stationsetup.php:133
 msgid "Create a Station Location"
 msgstr "Luo aseman sijainti"
 
-#: application/views/stationsetup/stationsetup.php:132
+#: application/views/stationsetup/stationsetup.php:133
 msgid "Show only locations from the active logbook"
 msgstr "Näytä vain aktiivisen lokikirjan sijainnit"
 
-#: application/views/stationsetup/stationsetup.php:133
+#: application/views/stationsetup/stationsetup.php:134
 msgid "Show all locations"
 msgstr "Näytä kaikki sijainnit"
 
-#: application/views/stationsetup/stationsetup.php:134
+#: application/views/stationsetup/stationsetup.php:135
 msgid "Show a location list"
 msgstr "Näytä sijaintiluettelo"
 
-#: application/views/stationsetup/stationsetup.php:138
+#: application/views/stationsetup/stationsetup.php:139
 msgid ""
 "Attention: You need to set an active station location. Go to Callsign-"
 ">Station Location to select one."
@@ -23351,7 +23353,7 @@ msgstr ""
 "Varoitus: Sinun täytyy valita aktiivinen asemasijainti. Siirry kohtaan "
 "Kutsumerkit → Asemasijainnit ja aktivoi jokin niistä."
 
-#: application/views/stationsetup/stationsetup.php:144
+#: application/views/stationsetup/stationsetup.php:145
 msgid ""
 "Due to recent changes within Wavelog you need to reassign QSOs to your "
 "station profiles."
@@ -23359,23 +23361,23 @@ msgstr ""
 "Viimeaikaisten Wavelogin muutosten vuoksi, sinun täytyy osoittaa QSO:t "
 "uudelleen asemaprofiileihisi."
 
-#: application/views/stationsetup/stationsetup.php:146
+#: application/views/stationsetup/stationsetup.php:147
 msgid "Maintenance"
 msgstr "Huolto"
 
-#: application/views/stationsetup/stationsetup.php:146
+#: application/views/stationsetup/stationsetup.php:147
 msgid "Please reassign them at "
 msgstr "Tee uudelleenliitos kohdassa "
 
-#: application/views/stationsetup/stationsetup.php:161
+#: application/views/stationsetup/stationsetup.php:162
 msgid "Linked"
 msgstr "Linkitetty"
 
-#: application/views/stationsetup/stationsetup.php:168
+#: application/views/stationsetup/stationsetup.php:169
 msgid "Favorite"
 msgstr "Suosikki"
 
-#: application/views/stationsetup/stationsetup.php:215
+#: application/views/stationsetup/stationsetup.php:216
 msgid "mark/unmark as favorite"
 msgstr "Merkitse / poista merkintä suosikiksi"
 
