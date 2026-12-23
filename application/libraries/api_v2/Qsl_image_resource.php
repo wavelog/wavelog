@@ -87,6 +87,9 @@ class Qsl_image_resource extends Api_v2_resource {
 	 * Write the image file and its database row; the file is removed again if
 	 * the row cannot be stored.
 	 *
+	 * @param int    $qso_id QSO primary key
+	 * @param string $file   Absolute path of the image file
+	 * @param string $image  Image bytes
 	 * @return int The new qsl_images id.
 	 */
 	protected function store($qso_id, $file, $image) {
@@ -103,6 +106,9 @@ class Qsl_image_resource extends Api_v2_resource {
 	}
 
 	/**
+	 * Validate the qso_ids field.
+	 *
+	 * @param mixed $raw
 	 * @return int[] Unique, positive QSO ids.
 	 */
 	protected function parse_qso_ids($raw) {
@@ -117,13 +123,15 @@ class Qsl_image_resource extends Api_v2_resource {
 	}
 
 	/**
+	 * Decode the base64 image field and enforce the size limit.
+	 *
+	 * @param mixed $raw
 	 * @return string The decoded image bytes; the type is checked separately.
 	 */
 	protected function decode_image($raw) {
 		if (!is_string($raw) || $raw === '') {
 			throw new Api_v2_exception('invalid_image', '"image" must be a base64 encoded JPG, PNG or GIF', 400);
 		}
-		// Checked before decoding too, so an oversized body is not decoded first.
 		$image = strlen($raw) > self::MAX_BYTES * 1.4 ? false : base64_decode($raw, true);
 		if (strlen($raw) > self::MAX_BYTES * 1.4 || ($image !== false && strlen($image) > self::MAX_BYTES)) {
 			throw new Api_v2_exception('image_too_large', 'The image is larger than ' . (self::MAX_BYTES / 1024 / 1024) . ' MB', 413);
@@ -136,6 +144,9 @@ class Qsl_image_resource extends Api_v2_resource {
 
 	/**
 	 * The file extension matching the image's real content.
+	 *
+	 * @param string $image Image bytes
+	 * @return string
 	 */
 	protected function image_ext($image) {
 		$tmp = tempnam(sys_get_temp_dir(), 'qsl');
@@ -155,6 +166,8 @@ class Qsl_image_resource extends Api_v2_resource {
 	/**
 	 * 404 unless the token may write to this QSO. Club members below officer
 	 * level only reach their own QSOs (see Qso_resource::require_own_qso()).
+	 *
+	 * @param int $qso_id QSO primary key
 	 */
 	protected function require_accessible_qso($qso_id) {
 		$accessible = $this->CI->logbook_model->check_qso_is_accessible($qso_id, $this->user_id());
