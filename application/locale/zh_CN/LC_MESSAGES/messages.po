@@ -40,7 +40,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-14 08:34+0000\n"
+"POT-Creation-Date: 2026-12-23 10:38+0000\n"
 "PO-Revision-Date: 2026-12-10 10:06+0000\n"
 "Last-Translator: Yuanhang Liu <cokehotpinya@outlook.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://"
@@ -485,6 +485,7 @@ msgstr "API Key %s 的说明信息已更新。"
 #: application/controllers/Api.php:116 application/controllers/Api.php:150
 #: application/controllers/Api_token.php:27
 #: application/controllers/Api_token.php:80 application/controllers/Qso.php:631
+#: application/controllers/Station.php:204
 msgid "Invalid request method"
 msgstr "无效的请求方法"
 
@@ -1402,7 +1403,7 @@ msgstr "按条件统计 QSO"
 #: application/views/search/result.php:49
 #: application/views/search/search_result_ajax.php:14
 #: application/views/simplefle/index.php:161
-#: application/views/stationsetup/stationsetup.php:158
+#: application/views/stationsetup/stationsetup.php:159
 #: application/views/statistics/initialresult.php:20
 #: application/views/timeline/index.php:428 application/views/user/edit.php:192
 #: application/views/user/edit.php:307 application/views/user/edit.php:331
@@ -2223,7 +2224,7 @@ msgid ""
 msgstr "没有找到日志簿。你需要在电台站日志下添加一个日志簿！在这里添加："
 
 #: application/controllers/Logbook.php:38
-#: application/views/stationsetup/stationsetup.php:30
+#: application/views/stationsetup/stationsetup.php:31
 msgid "Station Logbooks"
 msgstr "台站日志簿"
 
@@ -2558,7 +2559,7 @@ msgstr "我收对方"
 #: application/views/qslcard/searchresult.php:83
 #: application/views/qso/components/previous_contacts.php:81
 #: application/views/search/search_result_ajax.php:7
-#: application/views/stationsetup/stationsetup.php:157
+#: application/views/stationsetup/stationsetup.php:158
 #: application/views/timeline/index.php:238 application/views/user/edit.php:300
 #: application/views/user/edit.php:324 application/views/user/edit.php:348
 #: application/views/user/edit.php:372 application/views/user/edit.php:397
@@ -2841,7 +2842,7 @@ msgid "Operator"
 msgstr "操作员"
 
 #: application/controllers/Logbook.php:1570
-#: application/controllers/Stationsetup.php:423
+#: application/controllers/Stationsetup.php:449
 #: application/views/awards/dxcc/index.php:466
 #: application/views/awards/wae/index.php:239
 #: application/views/countqsoby/index.php:17 application/views/csv/index.php:65
@@ -2859,7 +2860,7 @@ msgstr "操作员"
 #: application/views/stationsetup/linkedlocations.php:17
 #: application/views/stationsetup/linkedlocations.php:45
 #: application/views/stationsetup/locationlist.php:76
-#: application/views/stationsetup/stationsetup.php:184
+#: application/views/stationsetup/stationsetup.php:185
 #: application/views/timeline/index.php:261
 #: application/views/timeplotter/index.php:29
 #: application/views/user/modals/first_login_wizard.php:52
@@ -3579,7 +3580,7 @@ msgid "last updated"
 msgstr "上次更新"
 
 #: application/controllers/Radio.php:138
-#: application/controllers/Stationsetup.php:401
+#: application/controllers/Stationsetup.php:427
 #: application/views/api/index.php:74 application/views/bands/bandedges.php:32
 #: application/views/club/permissions.php:313
 #: application/views/contest_admin/add.php:69
@@ -3593,15 +3594,15 @@ msgstr "上次更新"
 #: application/views/mode/index.php:64 application/views/satellite/edit.php:56
 #: application/views/satellite/index.php:58
 #: application/views/search/stored_queries.php:21
-#: application/views/stationsetup/stationsetup.php:162
-#: application/views/stationsetup/stationsetup.php:200
+#: application/views/stationsetup/stationsetup.php:163
+#: application/views/stationsetup/stationsetup.php:201
 #: application/views/themes/index.php:104 application/views/user/index.php:97
 #: application/views/user/index.php:203
 msgid "Edit"
 msgstr "编辑"
 
 #: application/controllers/Radio.php:139
-#: application/controllers/Stationsetup.php:414
+#: application/controllers/Stationsetup.php:440
 #: application/views/api/index.php:84 application/views/api/index.php:174
 #: application/views/bands/bandedges.php:33
 #: application/views/club/permissions.php:370
@@ -3628,9 +3629,9 @@ msgstr "编辑"
 #: application/views/satellite/edit.php:57
 #: application/views/satellite/index.php:59
 #: application/views/search/stored_queries.php:22
-#: application/views/stationsetup/stationsetup.php:46
-#: application/views/stationsetup/stationsetup.php:171
-#: application/views/stationsetup/stationsetup.php:227
+#: application/views/stationsetup/stationsetup.php:47
+#: application/views/stationsetup/stationsetup.php:172
+#: application/views/stationsetup/stationsetup.php:235
 #: application/views/themes/index.php:107 application/views/user/index.php:119
 #: application/views/user/index.php:228 application/views/view_log/qso.php:728
 #: application/views/view_log/qso.php:736
@@ -3778,12 +3779,13 @@ msgid "Empty Logbook"
 msgstr "日志为空"
 
 #: application/controllers/Station.php:35
-#: application/controllers/Stationsetup.php:251
+#: application/controllers/Stationsetup.php:277
 msgid "Create Station Location"
 msgstr "创建台站位置"
 
 #: application/controllers/Station.php:72
-#: application/controllers/Station.php:96 application/controllers/User.php:281
+#: application/controllers/Station.php:96
+#: application/controllers/Station.php:209 application/controllers/User.php:281
 #: application/controllers/User.php:1061 application/controllers/User.php:1279
 msgid "Invalid security token"
 msgstr "无效的安全令牌"
@@ -3801,13 +3803,13 @@ msgstr "台站位置 %s 已更新"
 msgid "Duplicate Station Location:"
 msgstr "复制台站位置："
 
-#: application/controllers/Station.php:266
+#: application/controllers/Station.php:305
 #: application/controllers/User.php:1580 application/controllers/User.php:1851
 #, php-format
 msgid "Please check value for grid locator (%s)"
 msgstr "请检查网格定位的值 ( %s )"
 
-#: application/controllers/Stationsetup.php:60
+#: application/controllers/Stationsetup.php:66
 #: application/views/azimuthal/index.php:17
 #: application/views/interface_assets/header.php:509
 #: application/views/interface_assets/header.php:551
@@ -3816,20 +3818,20 @@ msgstr "请检查网格定位的值 ( %s )"
 msgid "Station Setup"
 msgstr "台站设置"
 
-#: application/controllers/Stationsetup.php:75
-#: application/controllers/Stationsetup.php:93
-#: application/controllers/Stationsetup.php:437
-#: application/controllers/Stationsetup.php:451
+#: application/controllers/Stationsetup.php:91
+#: application/controllers/Stationsetup.php:119
+#: application/controllers/Stationsetup.php:463
+#: application/controllers/Stationsetup.php:477
 msgid "Not allowed"
 msgstr "不允许"
 
-#: application/controllers/Stationsetup.php:97
-#: application/controllers/Stationsetup.php:111
-#: application/controllers/Stationsetup.php:130
-#: application/controllers/Stationsetup.php:143
+#: application/controllers/Stationsetup.php:123
+#: application/controllers/Stationsetup.php:137
 #: application/controllers/Stationsetup.php:156
-#: application/controllers/Stationsetup.php:177
-#: application/controllers/Stationsetup.php:478
+#: application/controllers/Stationsetup.php:169
+#: application/controllers/Stationsetup.php:182
+#: application/controllers/Stationsetup.php:203
+#: application/controllers/Stationsetup.php:504
 #: application/views/activationplanner/index.php:36
 #: application/views/contesting/logger/components/qso-form.php:31
 #: application/views/contesting/logger/components/qso-form.php:34
@@ -3845,28 +3847,28 @@ msgstr "不允许"
 msgid "Error"
 msgstr "错误"
 
-#: application/controllers/Stationsetup.php:184
-#: application/views/stationsetup/stationsetup.php:34
+#: application/controllers/Stationsetup.php:210
+#: application/views/stationsetup/stationsetup.php:35
 msgid "Create Station Logbook"
 msgstr "新建台站日志簿"
 
-#: application/controllers/Stationsetup.php:191
+#: application/controllers/Stationsetup.php:217
 msgid "Edit container name"
 msgstr "编辑容器名"
 
-#: application/controllers/Stationsetup.php:206
+#: application/controllers/Stationsetup.php:232
 msgid "Edit linked locations"
 msgstr "编辑关联的位置"
 
-#: application/controllers/Stationsetup.php:215
+#: application/controllers/Stationsetup.php:241
 msgid "Edit visitor site"
 msgstr "编辑访客站点地址"
 
-#: application/controllers/Stationsetup.php:237
+#: application/controllers/Stationsetup.php:263
 msgid "Error. Link is already in use!"
 msgstr "错误，链接已被使用！"
 
-#: application/controllers/Stationsetup.php:278
+#: application/controllers/Stationsetup.php:304
 #: application/views/debug/index.php:920
 #: application/views/options/appearance.php:31
 #: application/views/options/appearance.php:40
@@ -3878,25 +3880,25 @@ msgstr "错误，链接已被使用！"
 #: application/views/station_profile/edit.php:334
 #: application/views/station_profile/edit.php:393
 #: application/views/stationsetup/locationlist.php:55
-#: application/views/stationsetup/stationsetup.php:107
+#: application/views/stationsetup/stationsetup.php:108
 #: application/views/user/edit.php:571
 msgid "Disabled"
 msgstr "已禁用"
 
-#: application/controllers/Stationsetup.php:286
-#: application/views/stationsetup/stationsetup.php:58
+#: application/controllers/Stationsetup.php:312
+#: application/views/stationsetup/stationsetup.php:59
 msgid "Set as Active Logbook"
 msgstr "设为激活日志簿"
 
-#: application/controllers/Stationsetup.php:288
+#: application/controllers/Stationsetup.php:314
 #: application/views/interface_assets/header.php:699
-#: application/views/stationsetup/stationsetup.php:60
+#: application/views/stationsetup/stationsetup.php:61
 #: application/views/view_log/index.php:6
 msgid "Active Logbook"
 msgstr "启用"
 
-#: application/controllers/Stationsetup.php:295
-#: application/views/stationsetup/stationsetup.php:69
+#: application/controllers/Stationsetup.php:321
+#: application/views/stationsetup/stationsetup.php:70
 #, php-format
 msgid ""
 "Are you sure you want to delete the station logbook %s? You must re-link any "
@@ -3905,51 +3907,51 @@ msgstr ""
 "你确定要删除电台日志簿%s吗？你必须将任何关联于此的台站位置重新关联到另一个日"
 "志簿。"
 
-#: application/controllers/Stationsetup.php:303
+#: application/controllers/Stationsetup.php:329
 #: application/views/stationsetup/stationsetup.php:8
-#: application/views/stationsetup/stationsetup.php:77
+#: application/views/stationsetup/stationsetup.php:78
 msgid "Edit Visitor Link"
 msgstr "编辑外部链接"
 
-#: application/controllers/Stationsetup.php:305
-#: application/views/stationsetup/stationsetup.php:84
+#: application/controllers/Stationsetup.php:331
+#: application/views/stationsetup/stationsetup.php:85
 msgid "View Public Page for Logbook: "
 msgstr "浏览日志公开页: "
 
-#: application/controllers/Stationsetup.php:306
-#: application/views/stationsetup/stationsetup.php:91
+#: application/controllers/Stationsetup.php:332
+#: application/views/stationsetup/stationsetup.php:92
 msgid "Are you sure you want to delete the public slug?"
 msgstr "确定要删除此公开个性标识符？"
 
-#: application/controllers/Stationsetup.php:306
-#: application/views/stationsetup/stationsetup.php:90
+#: application/controllers/Stationsetup.php:332
+#: application/views/stationsetup/stationsetup.php:91
 msgid "Delete Public Slug"
 msgstr "删除外部链接"
 
-#: application/controllers/Stationsetup.php:307
+#: application/controllers/Stationsetup.php:333
 #: application/views/stationsetup/stationsetup.php:5
-#: application/views/stationsetup/stationsetup.php:97
+#: application/views/stationsetup/stationsetup.php:98
 msgid "Edit Export Map Options"
 msgstr "编辑导出地图选项"
 
-#: application/controllers/Stationsetup.php:391
-#: application/views/stationsetup/stationsetup.php:189
+#: application/controllers/Stationsetup.php:417
+#: application/views/stationsetup/stationsetup.php:190
 #, php-format
 msgid ""
 "Are you sure you want to make the station profile %s the active station?"
 msgstr "你确定要将台站位置 %s 设定为激活状态吗?"
 
-#: application/controllers/Stationsetup.php:391
-#: application/views/stationsetup/stationsetup.php:189
+#: application/controllers/Stationsetup.php:417
+#: application/views/stationsetup/stationsetup.php:190
 msgid "Set Active"
 msgstr "设置启用"
 
-#: application/controllers/Stationsetup.php:393
-#: application/views/stationsetup/stationsetup.php:191
+#: application/controllers/Stationsetup.php:419
+#: application/views/stationsetup/stationsetup.php:192
 msgid "Active Station"
 msgstr "启用"
 
-#: application/controllers/Stationsetup.php:396
+#: application/controllers/Stationsetup.php:422
 #: application/views/interface_assets/header.php:138
 #: application/views/logbookadvanced/mergedialog.php:16
 #: application/views/logbookadvanced/mergedialog.php:39
@@ -3957,7 +3959,7 @@ msgstr "启用"
 #: application/views/logbookadvanced/mergedialog.php:73
 #: application/views/qso/edit_ajax.php:34 application/views/qso/index.php:95
 #: application/views/simplefle/index.php:28
-#: application/views/stationsetup/stationsetup.php:196
+#: application/views/stationsetup/stationsetup.php:197
 #: application/views/user/index.php:82 application/views/user/index.php:86
 #: application/views/user/index.php:193 application/views/user/index.php:195
 #: application/views/visitor/punchcard.php:107
@@ -3966,47 +3968,47 @@ msgid "QSO"
 msgid_plural "QSOs"
 msgstr[0] "QSO"
 
-#: application/controllers/Stationsetup.php:405
-#: application/views/stationsetup/stationsetup.php:220
+#: application/controllers/Stationsetup.php:431
+#: application/views/stationsetup/stationsetup.php:221
 msgid "Are you sure you want to delete all QSOs within this station profile?"
 msgstr "确认删除此台站位置下的所有 QSO？"
 
-#: application/controllers/Stationsetup.php:405
-#: application/views/stationsetup/stationsetup.php:170
-#: application/views/stationsetup/stationsetup.php:222
+#: application/controllers/Stationsetup.php:431
+#: application/views/stationsetup/stationsetup.php:171
+#: application/views/stationsetup/stationsetup.php:226
 msgid "Empty Log"
 msgstr "清空日志"
 
-#: application/controllers/Stationsetup.php:409
+#: application/controllers/Stationsetup.php:435
 #: application/models/Labeldesigner_model.php:74
 #: application/models/Qslpostcard_model.php:78
-#: application/views/stationsetup/stationsetup.php:163
-#: application/views/stationsetup/stationsetup.php:203
+#: application/views/stationsetup/stationsetup.php:164
+#: application/views/stationsetup/stationsetup.php:204
 msgid "Copy"
 msgstr "复制"
 
-#: application/controllers/Stationsetup.php:414
-#: application/views/stationsetup/stationsetup.php:226
+#: application/controllers/Stationsetup.php:440
+#: application/views/stationsetup/stationsetup.php:231
 #, php-format
 msgid ""
 "Are you sure you want delete station profile '%s'? This will delete all QSOs "
 "within this station profile."
 msgstr "确定要删除台站位置 '%s' 吗？这会删除此台站位置下的所有 QSO。"
 
-#: application/controllers/Stationsetup.php:421
+#: application/controllers/Stationsetup.php:447
 #: application/views/qso/edit_ajax.php:220
 #: application/views/station_profile/create.php:85
 #: application/views/station_profile/edit.php:102
-#: application/views/stationsetup/stationsetup.php:184
+#: application/views/stationsetup/stationsetup.php:185
 #: application/views/user/modals/first_login_wizard.php:46
 msgid "Please select one"
 msgstr "请选择一项"
 
-#: application/controllers/Stationsetup.php:504
+#: application/controllers/Stationsetup.php:530
 msgid "Edit Export Map options"
 msgstr "编辑导出地图选项"
 
-#: application/controllers/Stationsetup.php:526
+#: application/controllers/Stationsetup.php:552
 msgid "Station location list"
 msgstr "台站位置列表"
 
@@ -4340,7 +4342,7 @@ msgstr "台站名称"
 #: application/views/station_profile/create.php:60
 #: application/views/station_profile/edit.php:77
 #: application/views/stationsetup/linkedlocations.php:32
-#: application/views/stationsetup/stationsetup.php:156
+#: application/views/stationsetup/stationsetup.php:157
 #: application/views/user/modals/first_login_wizard.php:34
 msgid "Station Callsign"
 msgstr "电台呼号"
@@ -4483,7 +4485,7 @@ msgid "Satellite Gridsquare Map"
 msgstr "卫星网格地图"
 
 #: application/controllers/Visitor.php:568
-#: application/views/stationsetup/stationsetup.php:48
+#: application/views/stationsetup/stationsetup.php:49
 msgid "Public Search"
 msgstr "公开搜索"
 
@@ -6154,7 +6156,7 @@ msgstr "编号"
 #: application/views/search/result.php:16
 #: application/views/search/search_result_ajax.php:20
 #: application/views/stationsetup/locationlist.php:12
-#: application/views/stationsetup/stationsetup.php:43
+#: application/views/stationsetup/stationsetup.php:44
 #: application/views/themes/index.php:82
 #: application/views/timeline/index.php:355 application/views/user/edit.php:310
 #: application/views/user/edit.php:334 application/views/user/edit.php:358
@@ -6708,7 +6710,7 @@ msgstr "最大上传文件大小是 "
 #: application/views/satellite/pass.php:28
 #: application/views/station_profile/create.php:177
 #: application/views/station_profile/edit.php:199
-#: application/views/stationsetup/stationsetup.php:144
+#: application/views/stationsetup/stationsetup.php:145
 #: application/views/view_log/qso.php:745
 #: application/views/webadif/export.php:34
 #: application/views/webadif/export.php:104
@@ -7205,7 +7207,7 @@ msgstr "ADIF中的POTA编号"
 #: application/views/mode/index.php:43
 #: application/views/oqrs/showrequests.php:102
 #: application/views/oqrs/status_info.php:4
-#: application/views/stationsetup/stationsetup.php:44
+#: application/views/stationsetup/stationsetup.php:45
 #: application/views/timeline/index.php:242
 #: application/views/usermode/index.php:41
 msgid "Status"
@@ -11599,7 +11601,7 @@ msgstr "第一个 QSO"
 
 #: application/views/callstats/index.php:142
 #: application/views/contesting/manager/import_legacy.php:41
-#: application/views/stationsetup/stationsetup.php:159
+#: application/views/stationsetup/stationsetup.php:160
 msgid "Last QSO"
 msgstr "最近的 QSO"
 
@@ -13969,7 +13971,7 @@ msgstr "标识符"
 #: application/views/options/appearance.php:57
 #: application/views/station_profile/create.php:313
 #: application/views/station_profile/edit.php:336
-#: application/views/stationsetup/stationsetup.php:104
+#: application/views/stationsetup/stationsetup.php:105
 #: application/views/user/edit.php:569 application/views/user/edit.php:570
 #: application/views/user/edit.php:1242 application/views/user/edit.php:1322
 msgid "Enabled"
@@ -14084,8 +14086,8 @@ msgstr "在具有 shell 访问权限的基本 Linux 服务器上，使用以下�
 
 #: application/views/cron/index.php:74
 #: application/views/stationsetup/locationlist.php:9
-#: application/views/stationsetup/stationsetup.php:42
-#: application/views/stationsetup/stationsetup.php:154
+#: application/views/stationsetup/stationsetup.php:43
+#: application/views/stationsetup/stationsetup.php:155
 msgid "ID"
 msgstr "ID"
 
@@ -17196,7 +17198,7 @@ msgid "Satellite Pass"
 msgstr "卫星过境"
 
 #: application/views/interface_assets/header.php:354
-#: application/views/stationsetup/stationsetup.php:146
+#: application/views/stationsetup/stationsetup.php:147
 msgid "Admin"
 msgstr "管理员"
 
@@ -22785,7 +22787,7 @@ msgid "Link Location"
 msgstr "关联台站位置"
 
 #: application/views/stationsetup/linkedlocations.php:31
-#: application/views/stationsetup/stationsetup.php:155
+#: application/views/stationsetup/stationsetup.php:156
 msgid "Profile Name"
 msgstr "名称"
 
@@ -22864,7 +22866,7 @@ msgid "Edit Container Name"
 msgstr "编辑容器名"
 
 #: application/views/stationsetup/stationsetup.php:7
-#: application/views/stationsetup/stationsetup.php:45
+#: application/views/stationsetup/stationsetup.php:46
 msgid "Edit Linked Locations"
 msgstr "编辑关联的位置"
 
@@ -22876,7 +22878,7 @@ msgstr "新建一个台站日志簿"
 msgid "Create a New Station Location"
 msgstr "新建台站位置"
 
-#: application/views/stationsetup/stationsetup.php:33
+#: application/views/stationsetup/stationsetup.php:34
 msgid ""
 "Station Logbooks allow you to group Station Locations, this allows you to "
 "see all the locations across one session from the logbook areas to the "
@@ -22887,53 +22889,53 @@ msgstr ""
 "话期间的所有位置。当您在多个位置操作，但这些位置都属于同一个 DXCC 或 VUCC "
 "时，此功能非常有用。"
 
-#: application/views/stationsetup/stationsetup.php:47
+#: application/views/stationsetup/stationsetup.php:48
 msgid "Visitor Site"
 msgstr "外部链接"
 
-#: application/views/stationsetup/stationsetup.php:122
+#: application/views/stationsetup/stationsetup.php:123
 msgid "Station Locations"
 msgstr "台站位置"
 
-#: application/views/stationsetup/stationsetup.php:126
+#: application/views/stationsetup/stationsetup.php:127
 msgid ""
 "Station Locations define operating locations, such as your QTH, a friends "
 "QTH, or a portable station."
 msgstr "台站位置为电台使用位置，如你的，朋友的或移动台的 QTH。"
 
-#: application/views/stationsetup/stationsetup.php:127
+#: application/views/stationsetup/stationsetup.php:128
 msgid "Similar to logbooks, a station profile keeps a set of QSOs together."
 msgstr "和日志簿类似，一个台站位置会和其产生的 QSO 关联起来。"
 
-#: application/views/stationsetup/stationsetup.php:128
+#: application/views/stationsetup/stationsetup.php:129
 msgid ""
 "Only one station may be active at a time. In the table below this is shown "
 "with the -Active Station- badge."
 msgstr "同一时间只允许启用一个台站位置，详见如下表格中的 “启用” 标志。"
 
-#: application/views/stationsetup/stationsetup.php:129
+#: application/views/stationsetup/stationsetup.php:130
 msgid ""
 "The 'Linked' column shows if the station location is linked with the Active "
 "Logbook selected above."
 msgstr "上方的已启用日志簿，会显示在关联的台站位置的 “已关联” 栏中。"
 
-#: application/views/stationsetup/stationsetup.php:132
+#: application/views/stationsetup/stationsetup.php:133
 msgid "Create a Station Location"
 msgstr "创建台站位置"
 
-#: application/views/stationsetup/stationsetup.php:132
+#: application/views/stationsetup/stationsetup.php:133
 msgid "Show only locations from the active logbook"
 msgstr "仅显示已启用日志簿中的台站位置"
 
-#: application/views/stationsetup/stationsetup.php:133
+#: application/views/stationsetup/stationsetup.php:134
 msgid "Show all locations"
 msgstr "显示全部台站位置"
 
-#: application/views/stationsetup/stationsetup.php:134
+#: application/views/stationsetup/stationsetup.php:135
 msgid "Show a location list"
 msgstr "显示台站位置列表"
 
-#: application/views/stationsetup/stationsetup.php:138
+#: application/views/stationsetup/stationsetup.php:139
 msgid ""
 "Attention: You need to set an active station location. Go to Callsign-"
 ">Station Location to select one."
@@ -22941,29 +22943,29 @@ msgstr ""
 "警告：应事先设置一个 “启用” 中的台站位置，请在右上角 “你的呼号” -> “台站位"
 "置” 中选择一个。"
 
-#: application/views/stationsetup/stationsetup.php:144
+#: application/views/stationsetup/stationsetup.php:145
 msgid ""
 "Due to recent changes within Wavelog you need to reassign QSOs to your "
 "station profiles."
 msgstr "由于 Wavelog 设置更改，你需要重新在电台设置中重新分配 QSO。"
 
-#: application/views/stationsetup/stationsetup.php:146
+#: application/views/stationsetup/stationsetup.php:147
 msgid "Maintenance"
 msgstr "维护"
 
-#: application/views/stationsetup/stationsetup.php:146
+#: application/views/stationsetup/stationsetup.php:147
 msgid "Please reassign them at "
 msgstr "重新分配 "
 
-#: application/views/stationsetup/stationsetup.php:161
+#: application/views/stationsetup/stationsetup.php:162
 msgid "Linked"
 msgstr "已关联"
 
-#: application/views/stationsetup/stationsetup.php:168
+#: application/views/stationsetup/stationsetup.php:169
 msgid "Favorite"
 msgstr "收藏"
 
-#: application/views/stationsetup/stationsetup.php:215
+#: application/views/stationsetup/stationsetup.php:216
 msgid "mark/unmark as favorite"
 msgstr "标记/取消 收藏"
 
