@@ -64,8 +64,9 @@
 			};
 			echo '</td>';
 			echo '<td style=\'text-align: center\'>';
-			$timestamp = strtotime($qsl->COL_QSLRDATE ?? '');
-			echo date($custom_date_format, $timestamp);
+			if ($qsl->COL_QSLRDATE) {
+				echo date($custom_date_format, strtotime($qsl->COL_QSLRDATE));
+			}
 			echo '</td>';
 			echo '<td id="'.$qsl->id.'" style=\'text-align: center\'><button onclick="deleteQsl(\''.$qsl->id.'\')" class="btn btn-sm btn-danger">' . __("Delete") . '</button></td>';
 			echo '<td style=\'text-align: center\'><button onclick="addQsosToQsl(\''.$qsl->filename.'\')" class="btn btn-sm btn-success">' . __("Add Qsos") . '</button></td>';

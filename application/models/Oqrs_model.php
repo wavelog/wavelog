@@ -33,7 +33,7 @@ class Oqrs_model extends CI_Model {
     function get_qsos($station_id, $callsign, $bands){
 		$modes = $this->get_worked_modes($station_id);
         $resultArray = [];
-        
+
 		// Creating an empty array with all the bands and modes from the database
 		foreach ($modes as $mode) {
 			foreach ($bands as $band) {
@@ -639,7 +639,13 @@ class Oqrs_model extends CI_Model {
 	}
 
 	public function add_qso_match_to_oqrs($qsoid, $oqrsid) {
-		// Step 1: Check if this QSO belongs to the current user
+		// The QSO has to belong to the current user: the other OQRS actions update the matched QSO
+		$this->load->model('logbook_model');
+		if (!$this->logbook_model->check_qso_is_accessible($qsoid)) {
+			return false;
+		}
+
+		// Step 1: Check if this OQRS request belongs to the current user
 		$this->db->select('oqrs.id');
 		$this->db->from('oqrs');
 		$this->db->join('station_profile', 'station_profile.station_id = oqrs.station_id');

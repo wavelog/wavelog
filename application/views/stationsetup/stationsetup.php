@@ -9,6 +9,7 @@
 	let lang_stationsetup_create_new_station_logbook = "<?= __("Create a New Station Logbook") ?>";
 	let lang_stationsetup_create_new_station_location = "<?= __("Create a New Station Location") ?>";
 	let lang_stationsetup_reload_error = "<?= __("An error occurred while making the request") ?>";
+	let station_csrf_token = <?= json_encode($csrf_token, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>;
 </script>
 <div class="container">
 
@@ -217,14 +218,22 @@
 					<?php } ?>
 			<td>
 				<?php
-				$cnfmsg = __("Are you sure you want to delete all QSOs within this station profile?")
+				$cnfmsg = __("Are you sure you want to delete all QSOs within this station profile?");
 				?>
-				<a href="<?php echo site_url('station/deletelog')."/".$row->station_id; ?>" class="btn btn-danger btn-sm" title=<?= __("Empty Log"); ?> onclick="return confirm('<?php echo $cnfmsg; ?>');"><i class="fas fa-trash-alt"></i></a></td>
+				<form method="post" action="<?php echo site_url('station/deletelog'); ?>" style="display:inline;">
+					<input type="hidden" name="id" value="<?php echo htmlspecialchars((string)$row->station_id, ENT_QUOTES, 'UTF-8'); ?>">
+					<input type="hidden" name="csrf_token" value="<?php echo htmlspecialchars((string)$csrf_token, ENT_QUOTES, 'UTF-8'); ?>">
+					<button type="submit" class="btn btn-danger btn-sm" title="<?= htmlspecialchars(__("Empty Log"), ENT_QUOTES, 'UTF-8'); ?>" onclick="return confirm(<?= htmlspecialchars(json_encode($cnfmsg), ENT_QUOTES, 'UTF-8'); ?>);"><i class="fas fa-trash-alt"></i></button>
+				</form>
 			</td>
 			<td>
 				<?php if($row->station_active != 1) {
 					$cnfmsg = sprintf(__("Are you sure you want delete station profile '%s'? This will delete all QSOs within this station profile."), $row->station_profile_name); ?>
-					<a href="<?php echo site_url('station/delete')."/".$row->station_id; ?>" class="btn btn-danger btn-sm" title=<?= __("Delete"); ?> onclick="return confirm('<?= $cnfmsg ?>');"><i class="fas fa-trash-alt"></i></a>
+					<form method="post" action="<?php echo site_url('station/delete'); ?>" style="display:inline;">
+						<input type="hidden" name="id" value="<?php echo htmlspecialchars((string)$row->station_id, ENT_QUOTES, 'UTF-8'); ?>">
+						<input type="hidden" name="csrf_token" value="<?php echo htmlspecialchars((string)$csrf_token, ENT_QUOTES, 'UTF-8'); ?>">
+						<button type="submit" class="btn btn-danger btn-sm" title="<?= htmlspecialchars(__("Delete"), ENT_QUOTES, 'UTF-8'); ?>" onclick="return confirm(<?= htmlspecialchars(json_encode($cnfmsg), ENT_QUOTES, 'UTF-8'); ?>);"><i class="fas fa-trash-alt"></i></button>
+					</form>
 				<?php } ?>
 			</td>
 		</tr>
