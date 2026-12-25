@@ -311,7 +311,7 @@ class Calendar_model extends CI_Model {
 	 * Parse DXpedition XML and return all DXpeditions with worked/confirmed status.
 	 * Used by the DX Calendar page and the Dashboard card.
 	 *
-	 * Worked/confirmed statuses are fetched in two batched queries
+	 * Worked/confirmed statuses are fetched in batched queries
 	 * (Logbook_model::get_status_batch()) instead of one query per item.
 	 */
 	public function get_all_dxpeditions() {
@@ -339,6 +339,7 @@ class Calendar_model extends CI_Model {
 		$dxpeds = array();
 		$calls_to_check = array();
 		$dxccs_to_check = array();
+		$iotas_to_check = array();
 
 		foreach ($rssdata->channel->item as $item) {
 			$dxped = (object)[];
@@ -351,6 +352,10 @@ class Calendar_model extends CI_Model {
 			if ($dxped->dates === false) {
 				continue;
 			}
+
+			// Flags for the DX Calendar page: is the DXpedition on air right now / already ended?
+			$dxped->onair = ($dxped->dates[2]->format('Y-m-d') <= $this->today && $dxped->dates[3]->format('Y-m-d') >= $this->today);
+			$dxped->ended = ($dxped->dates[3]->format('Y-m-d') < $this->today);
 
 			$dxped->description = $item->description;
 			$descsplit = explode("\n", $item->description);
@@ -385,12 +390,22 @@ class Calendar_model extends CI_Model {
 			$dxped->info = (string) ($descsplit[6] ?? '');
 			$dxped->link = (string) $item->link;
 
+			// Extract IOTA reference (e.g. "AF-090") from the description text, if present.
+			// Restricted to the IOTA continent prefixes so that e.g. "QO-100" (satellite) is not matched.
+			$dxped->iota_ref = null;
+			$dxped->iota_wked = false;
+			$dxped->iota_cnfmd = false;
+			if (preg_match('/\b((?:AF|AN|AS|EU|NA|OC|SA)-[0-9]{3})\b/', (string) $item->description, $iota_match)) {
+				$dxped->iota_ref = $iota_match[1];
+				$iotas_to_check[$iota_match[1]] = true;
+			}
+
 			$calls_to_check[$dxped->call] = true;
 
 			$dxpeds[] = $dxped;
 		}
 
-		$statuses = $this->logbook_model->get_status_batch(array_keys($calls_to_check), array_keys($dxccs_to_check));
+		$statuses = $this->logbook_model->get_status_batch(array_keys($calls_to_check), array_keys($dxccs_to_check), array_keys($iotas_to_check));
 		foreach ($dxpeds as $dxped) {
 			$call_status = $statuses['call'][$dxped->call] ?? [];
 			$dxcc_status = $statuses['dxcc'][$dxped->dxcc_adif] ?? [];
@@ -398,6 +413,11 @@ class Calendar_model extends CI_Model {
 			$dxped->call_cnfmd = $call_status['cnfmd'] ?? false;
 			$dxped->dxcc_wked = $dxcc_status['wked'] ?? false;
 			$dxped->dxcc_cnfmd = $dxcc_status['cnfmd'] ?? false;
+			if ($dxped->iota_ref !== null) {
+				$iota_status = $statuses['iota'][$dxped->iota_ref] ?? [];
+				$dxped->iota_wked = $iota_status['wked'] ?? false;
+				$dxped->iota_cnfmd = $iota_status['cnfmd'] ?? false;
+			}
 		}
 
 		return $dxpeds;

@@ -40,3 +40,10 @@
 	</div>
 
 </div>
+
+<?php // If the page was called with a POSTed callsign (e.g. from the DX Calendar), run the search automatically
+if ($this->input->post('callsign') !== null) { ?>
+	<script>
+		$(function () { searchButtonPress(); });
+	</script>
+<?php } ?>

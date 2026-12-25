@@ -2826,3 +2826,143 @@ body.map-high-contrast span.grid-text-worked > font { color: rgba(0, 0, 0, 0.4) 
 	width: 100%;
 	height: 100%;
 }
+
+/* ============ DX Calendar page ============ */
+.dxcal-search { width: 22rem; }
+@media (max-width: 575.98px) {
+	.dxcal-search { width: 100%; }
+}
+
+.dxcal-search-input { position: relative; flex: 1 1 auto; min-width: 0; }
+.dxcal-search-input .form-control { width: 100%; padding-right: 2rem; }
+
+.dxcal-search-input .dxcal-search-clear {
+	position: absolute;
+	top: 50%;
+	right: .3rem;
+	transform: translateY(-50%);
+	display: none;
+	padding: 0 .3rem;
+	line-height: 1;
+	--bs-btn-color: var(--bs-secondary-color);
+	--bs-btn-hover-color: var(--bs-danger);
+	--bs-btn-hover-bg: rgba(var(--bs-danger-rgb), .1);
+	--bs-btn-focus-box-shadow: none;
+	border: 0;
+}
+.dxcal-search-clear.visible { display: inline-flex; align-items: center; }
+.dxcal-filter {
+	display: inline-flex;
+	align-items: center;
+	gap: .4rem;
+	padding: .32rem .8rem;
+	border-radius: 1rem;
+	border: 1px solid var(--bs-border-color);
+	background: var(--bs-body-bg);
+	color: var(--bs-body-color);
+	font-size: .8rem;
+	font-weight: 600;
+	cursor: pointer;
+}
+.dxcal-filter:hover { border-color: rgba(var(--bs-primary-rgb), .5); }
+.dxcal-filter.active { background: var(--bs-primary); border-color: var(--bs-primary); color: #fff; }
+.dxcal-count {
+	font-size: .68rem;
+	font-weight: 700;
+	padding: .05rem .45rem;
+	border-radius: 1rem;
+	background: rgba(var(--bs-body-color-rgb), .12);
+	color: var(--bs-body-color);
+}
+.dxcal-filter.active .dxcal-count { background: rgba(255, 255, 255, .25); color: #fff; }
+.dxcal-fi-onair { color: var(--bs-success); }
+.dxcal-fi-needdxcc { color: var(--bs-danger); }
+.dxcal-fi-unconf { color: var(--bs-warning); }
+.dxcal-fi-neediota { color: var(--bs-primary); }
+.dxcal-filter.active .dxcal-fi-onair,
+.dxcal-filter.active .dxcal-fi-needdxcc,
+.dxcal-filter.active .dxcal-fi-unconf,
+.dxcal-filter.active .dxcal-fi-neediota { color: #fff; }
+.dxcal-month { margin-bottom: 1rem; }
+.dxcal-head, .dxcal-row {
+	display: grid;
+	grid-template-columns: 13rem minmax(8rem, 1.2fr) minmax(10rem, 12rem) minmax(12rem, 15rem) minmax(8rem, 11rem) minmax(13rem, 2.2fr);
+	gap: .4rem 1rem;
+	align-items: start;
+}
+
+.dxcal-head > div {
+	font-size: .8rem;
+	font-weight: 700;
+	letter-spacing: .07em;
+	text-transform: uppercase;
+	color: var(--bs-secondary-color);
+	padding: 0 .75rem;
+}
+.dxcal-row {
+	padding: .65rem .75rem;
+	margin-bottom: .4rem;
+	border-radius: .5rem;
+	background: rgba(var(--bs-body-color-rgb), .06);
+}
+.dxcal-month .dxcal-row:last-child { margin-bottom: 0; }
+.dxcal-row:hover { 
+	border-color: rgba(var(--bs-primary-rgb), .45); 
+	background: rgba(var(--bs-body-color-rgb), .09); }
+.dxcal-dates {
+	font-variant-numeric: tabular-nums;
+}
+.dxcal-date-status { font-size: .8rem; font-weight: 600; margin-top: .2rem; }
+.dxcal-status-onair { color: var(--bs-success); }
+.dxcal-status-ended { color: var(--bs-secondary-color); }
+.dxcal-status-upcoming { color: var(--bs-link-color); }
+.dxcal-entity { font-weight: 600; }
+.dxcal-entity a { color: inherit; text-decoration: none; }
+.dxcal-entity a:hover { color: var(--bs-primary); }
+
+.dxcal-chip {
+	display: inline-block;
+	font-family: var(--bs-font-monospace);
+	font-size: .82rem;
+	font-weight: 700;
+	padding: .22rem .6rem;
+	border-radius: .4rem;
+	white-space: nowrap;
+	text-decoration: none;
+}
+.dxcal-iota-line { display: flex; align-items: center; gap: .35rem; margin-top: .3rem; }
+.dxcal-info { font-size: .8rem; }
+.dxcal-meta { font-size: .7rem; color: var(--bs-secondary-color); margin-top: .15rem; }
+.dxcal-qsl { font-size: .8rem; font-weight: 600; }
+.dxcal-cell-call { display: flex; align-items: center; gap: .45rem; flex-wrap: wrap; }
+.dxcal-chip-link {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 1.7rem;
+	height: 1.7rem;
+	border-radius: .45rem;
+	border: 1px solid var(--bs-border-color);
+	background: var(--bs-body-bg);
+	color: var(--bs-body-color);
+	font-size: .75rem;
+}
+.dxcal-chip-link:hover { color: var(--bs-primary); border-color: rgba(var(--bs-primary-rgb), .5); }
+@media (max-width: 991.98px) {
+	.dxcal-head { display: none; }
+	.dxcal-head, .dxcal-row { grid-template-columns: 1fr auto; }
+	.dxcal-row {
+		grid-template-areas:
+			"entity entity"
+			"dates call"
+			"status status"
+			"qsl qsl"
+			"notes notes";
+	}
+	.dxcal-cell-dates { grid-area: dates; }
+	.dxcal-cell-entity { grid-area: entity; }
+	.dxcal-cell-call { grid-area: call; justify-content: flex-end; }
+	.dxcal-cell-status { grid-area: status; }
+	.dxcal-cell-qsl { grid-area: qsl; }
+	.dxcal-cell-notes { grid-area: notes; }
+}
