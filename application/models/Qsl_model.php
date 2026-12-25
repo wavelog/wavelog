@@ -63,13 +63,21 @@ class Qsl_model extends CI_Model {
 		return $this->db->get()->result();
 	}
 
-	function saveQsl($qsoid, $filename) {
+	/**
+	 * Store a QSL card image for a QSO
+	 *
+	 * @param int $qsoid QSO primary key
+	 * @param string $filename Name of the stored image file
+	 * @param int|null $user_id Owner of the QSO (null for the session user)
+	 * @return int|null Id of the new entry, null if the QSO is not accessible
+	 */
+	function saveQsl($qsoid, $filename, $user_id = null) {
 		// Clean ID
 		$clean_id = $this->security->xss_clean($qsoid);
 
 		// be sure that QSO belongs to user
 		$this->load->model('logbook_model');
-		if (!$this->logbook_model->check_qso_is_accessible($clean_id)) {
+		if (!$this->logbook_model->check_qso_is_accessible($clean_id, $user_id)) {
 			return;
 		}
 
