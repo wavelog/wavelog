@@ -15,6 +15,11 @@ class Stationsetup extends CI_Controller {
 		if(!$this->user_model->authorize(2) || !clubaccess_check(9)) { $this->session->set_flashdata('error', __("You're not allowed to do that!")); redirect('dashboard'); }
 	}
 
+	/**
+	 * Render the Station Setup overview page.
+	 *
+	 * @return void
+	 */
 	public function index() {
 		$this->load->model('stations');
 		$this->load->model('stationsetup_model');
@@ -26,6 +31,7 @@ class Stationsetup extends CI_Controller {
 		$data['stations'] = $this->stationsetup_model->get_all_locations();
 		$data['current_active'] = $this->stations->find_active();
 		$data['is_there_qsos_with_no_station_id'] = $this->Logbook_model->check_for_station_id();
+		$data['csrf_token'] = $this->paths->csrf_generate('station_delete');
 
 		$footerData = [];
 		$footerData['scripts'] = [
@@ -63,7 +69,17 @@ class Stationsetup extends CI_Controller {
 		$this->load->view('interface_assets/footer', $footerData);
 	}
 
+	/**
+	 * Delete a station profile via AJAX POST.
+	 *
+	 * @return void
+	 */
 	public function DeleteStation_json() {
+		if ($this->input->method() !== 'post' || !$this->input->is_ajax_request() || !$this->paths->csrf_verify('station_delete')) {
+			$this->output->set_status_header(403)->set_content_type('application/json')->set_output(json_encode(['error' => 'Forbidden']));
+			return;
+		}
+		$data['csrf_token'] = $this->session->userdata('station_delete');
 		$id2del=$this->input->post('id2del',true);
 		if ($id2del ?? '' != '') {
 			$this->load->model('stations');
@@ -81,7 +97,17 @@ class Stationsetup extends CI_Controller {
 		echo json_encode($data);
 	}
 
+	/**
+	 * Empty all QSOs of a station profile via AJAX POST.
+	 *
+	 * @return void
+	 */
 	public function EmptyStation_json() {
+		if ($this->input->method() !== 'post' || !$this->input->is_ajax_request() || !$this->paths->csrf_verify('station_delete')) {
+			$this->output->set_status_header(403)->set_content_type('application/json')->set_output(json_encode(['error' => 'Forbidden']));
+			return;
+		}
+		$data['csrf_token'] = $this->session->userdata('station_delete');
 		$id2empty=$this->input->post('id2Empty',true);
 		if ($id2empty ?? '' != '') {
 			$this->load->model('stations');

@@ -4,7 +4,7 @@ FROM php:8.5-apache-trixie
 ENV CI_ENV=docker
 
 # prepare the php install helper
-COPY --from=ghcr.io/mlocati/php-extension-installer /usr/bin/install-php-extensions /usr/local/bin/
+COPY --from=ghcr.io/mlocati/install-php-extensions:0.14.0 /usr/bin/install-php-extensions /usr/local/bin/
 
 # system packages
 RUN apt-get update \
@@ -19,7 +19,7 @@ RUN install-php-extensions \
         mbstring \
         xml \
         zip \
-        redis \
+        redis:6.4.0 \
         memcached \
         apcu \
         gd

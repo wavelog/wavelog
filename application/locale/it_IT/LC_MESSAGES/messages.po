@@ -11,8 +11,8 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-14 08:34+0000\n"
-"PO-Revision-Date: 2026-12-08 20:26+0000\n"
+"POT-Creation-Date: 2026-12-24 08:43+0000\n"
+"PO-Revision-Date: 2026-12-18 17:26+0000\n"
 "Last-Translator: iv3cvn <ricentis@gmail.com>\n"
 "Language-Team: Italian <https://translate.wavelog.org/projects/wavelog/main-"
 "translation/it/>\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: application/config/adif_propmodes.php:7
 msgctxt "Propagation Mode"
@@ -239,9 +239,9 @@ msgstr "Canalizzazioni troposferiche"
 #: application/controllers/User.php:131 application/controllers/User.php:159
 #: application/controllers/User.php:430 application/controllers/User.php:431
 #: application/controllers/User.php:1243 application/controllers/User.php:1261
-#: application/controllers/User.php:1307 application/controllers/User.php:1559
-#: application/controllers/User.php:1697 application/controllers/User.php:1935
-#: application/controllers/User.php:1951 application/controllers/User.php:1975
+#: application/controllers/User.php:1307 application/controllers/User.php:1562
+#: application/controllers/User.php:1700 application/controllers/User.php:1938
+#: application/controllers/User.php:1954 application/controllers/User.php:1978
 #: application/controllers/User_options.php:8
 #: application/controllers/Usermode.php:14
 #: application/controllers/Version_Dialog.php:15
@@ -459,6 +459,7 @@ msgstr "La descrizione per la chiave %s è stata aggiornata."
 #: application/controllers/Api.php:116 application/controllers/Api.php:150
 #: application/controllers/Api_token.php:27
 #: application/controllers/Api_token.php:80 application/controllers/Qso.php:631
+#: application/controllers/Station.php:204
 msgid "Invalid request method"
 msgstr "Metodo di richiesta non valido"
 
@@ -1294,7 +1295,7 @@ msgid "Access denied"
 msgstr "Accesso negato"
 
 #: application/controllers/Contesting.php:1058
-#: application/controllers/User.php:1515
+#: application/controllers/User.php:1518
 msgid "Incorrect username or password!"
 msgstr "Username o password non validi!"
 
@@ -1391,7 +1392,7 @@ msgstr "Conta i QSO per..."
 #: application/views/search/result.php:49
 #: application/views/search/search_result_ajax.php:14
 #: application/views/simplefle/index.php:161
-#: application/views/stationsetup/stationsetup.php:158
+#: application/views/stationsetup/stationsetup.php:159
 #: application/views/statistics/initialresult.php:20
 #: application/views/timeline/index.php:428 application/views/user/edit.php:192
 #: application/views/user/edit.php:307 application/views/user/edit.php:331
@@ -1522,7 +1523,7 @@ msgstr "Luogo Stazione"
 #: application/controllers/Countychecker.php:73
 #: application/views/dbtools/index.php:156
 msgid "Gridsquare County checker"
-msgstr ""
+msgstr "Verificatore di locatore e contea"
 
 #: application/controllers/Countychecker.php:500
 msgid "Invalid request"
@@ -2230,7 +2231,7 @@ msgstr ""
 "nel menù dei registri di stazione! Vai qui:"
 
 #: application/controllers/Logbook.php:38
-#: application/views/stationsetup/stationsetup.php:30
+#: application/views/stationsetup/stationsetup.php:31
 msgid "Station Logbooks"
 msgstr "Registri di stazione"
 
@@ -2565,7 +2566,7 @@ msgstr "RST (R)"
 #: application/views/qslcard/searchresult.php:83
 #: application/views/qso/components/previous_contacts.php:81
 #: application/views/search/search_result_ajax.php:7
-#: application/views/stationsetup/stationsetup.php:157
+#: application/views/stationsetup/stationsetup.php:158
 #: application/views/timeline/index.php:238 application/views/user/edit.php:300
 #: application/views/user/edit.php:324 application/views/user/edit.php:348
 #: application/views/user/edit.php:372 application/views/user/edit.php:397
@@ -2848,7 +2849,7 @@ msgid "Operator"
 msgstr "Operatore"
 
 #: application/controllers/Logbook.php:1570
-#: application/controllers/Stationsetup.php:423
+#: application/controllers/Stationsetup.php:449
 #: application/views/awards/dxcc/index.php:466
 #: application/views/awards/wae/index.php:239
 #: application/views/countqsoby/index.php:17 application/views/csv/index.php:65
@@ -2866,7 +2867,7 @@ msgstr "Operatore"
 #: application/views/stationsetup/linkedlocations.php:17
 #: application/views/stationsetup/linkedlocations.php:45
 #: application/views/stationsetup/locationlist.php:76
-#: application/views/stationsetup/stationsetup.php:184
+#: application/views/stationsetup/stationsetup.php:185
 #: application/views/timeline/index.php:261
 #: application/views/timeplotter/index.php:29
 #: application/views/user/modals/first_login_wizard.php:52
@@ -3613,7 +3614,7 @@ msgid "last updated"
 msgstr "ultimo aggiornamento"
 
 #: application/controllers/Radio.php:138
-#: application/controllers/Stationsetup.php:401
+#: application/controllers/Stationsetup.php:427
 #: application/views/api/index.php:74 application/views/bands/bandedges.php:32
 #: application/views/club/permissions.php:313
 #: application/views/contest_admin/add.php:69
@@ -3627,15 +3628,15 @@ msgstr "ultimo aggiornamento"
 #: application/views/mode/index.php:64 application/views/satellite/edit.php:56
 #: application/views/satellite/index.php:58
 #: application/views/search/stored_queries.php:21
-#: application/views/stationsetup/stationsetup.php:162
-#: application/views/stationsetup/stationsetup.php:200
+#: application/views/stationsetup/stationsetup.php:163
+#: application/views/stationsetup/stationsetup.php:201
 #: application/views/themes/index.php:104 application/views/user/index.php:97
 #: application/views/user/index.php:203
 msgid "Edit"
 msgstr "Modifica"
 
 #: application/controllers/Radio.php:139
-#: application/controllers/Stationsetup.php:414
+#: application/controllers/Stationsetup.php:440
 #: application/views/api/index.php:84 application/views/api/index.php:174
 #: application/views/bands/bandedges.php:33
 #: application/views/club/permissions.php:370
@@ -3656,15 +3657,15 @@ msgstr "Modifica"
 #: application/views/lotw_views/index.php:143
 #: application/views/mode/index.php:67
 #: application/views/oqrs/showrequests.php:80
-#: application/views/qslcard/index.php:70
+#: application/views/qslcard/index.php:71
 #: application/views/qslpostcard/designer.php:321
 #: application/views/qslpostcard/designer.php:360
 #: application/views/satellite/edit.php:57
 #: application/views/satellite/index.php:59
 #: application/views/search/stored_queries.php:22
-#: application/views/stationsetup/stationsetup.php:46
-#: application/views/stationsetup/stationsetup.php:171
-#: application/views/stationsetup/stationsetup.php:227
+#: application/views/stationsetup/stationsetup.php:47
+#: application/views/stationsetup/stationsetup.php:172
+#: application/views/stationsetup/stationsetup.php:235
 #: application/views/themes/index.php:107 application/views/user/index.php:119
 #: application/views/user/index.php:228 application/views/view_log/qso.php:728
 #: application/views/view_log/qso.php:736
@@ -3819,12 +3820,13 @@ msgid "Empty Logbook"
 msgstr "Svuota registro di stazione"
 
 #: application/controllers/Station.php:35
-#: application/controllers/Stationsetup.php:251
+#: application/controllers/Stationsetup.php:277
 msgid "Create Station Location"
 msgstr "Crea postazione"
 
 #: application/controllers/Station.php:72
-#: application/controllers/Station.php:96 application/controllers/User.php:281
+#: application/controllers/Station.php:96
+#: application/controllers/Station.php:209 application/controllers/User.php:281
 #: application/controllers/User.php:1061 application/controllers/User.php:1279
 msgid "Invalid security token"
 msgstr "Token di sicurezza non valido"
@@ -3842,13 +3844,13 @@ msgstr "Posizione della stazione %s aggiornata"
 msgid "Duplicate Station Location:"
 msgstr "Duplica postazione:"
 
-#: application/controllers/Station.php:266
-#: application/controllers/User.php:1580 application/controllers/User.php:1851
+#: application/controllers/Station.php:305
+#: application/controllers/User.php:1583 application/controllers/User.php:1854
 #, php-format
 msgid "Please check value for grid locator (%s)"
 msgstr "Prego verifica il locatore (%s)"
 
-#: application/controllers/Stationsetup.php:60
+#: application/controllers/Stationsetup.php:66
 #: application/views/azimuthal/index.php:17
 #: application/views/interface_assets/header.php:509
 #: application/views/interface_assets/header.php:551
@@ -3857,20 +3859,20 @@ msgstr "Prego verifica il locatore (%s)"
 msgid "Station Setup"
 msgstr "Impostazioni stazione"
 
-#: application/controllers/Stationsetup.php:75
-#: application/controllers/Stationsetup.php:93
-#: application/controllers/Stationsetup.php:437
-#: application/controllers/Stationsetup.php:451
+#: application/controllers/Stationsetup.php:91
+#: application/controllers/Stationsetup.php:119
+#: application/controllers/Stationsetup.php:463
+#: application/controllers/Stationsetup.php:477
 msgid "Not allowed"
 msgstr "Non permesso"
 
-#: application/controllers/Stationsetup.php:97
-#: application/controllers/Stationsetup.php:111
-#: application/controllers/Stationsetup.php:130
-#: application/controllers/Stationsetup.php:143
+#: application/controllers/Stationsetup.php:123
+#: application/controllers/Stationsetup.php:137
 #: application/controllers/Stationsetup.php:156
-#: application/controllers/Stationsetup.php:177
-#: application/controllers/Stationsetup.php:478
+#: application/controllers/Stationsetup.php:169
+#: application/controllers/Stationsetup.php:182
+#: application/controllers/Stationsetup.php:203
+#: application/controllers/Stationsetup.php:504
 #: application/views/activationplanner/index.php:36
 #: application/views/contesting/logger/components/qso-form.php:31
 #: application/views/contesting/logger/components/qso-form.php:34
@@ -3886,28 +3888,28 @@ msgstr "Non permesso"
 msgid "Error"
 msgstr "Errore"
 
-#: application/controllers/Stationsetup.php:184
-#: application/views/stationsetup/stationsetup.php:34
+#: application/controllers/Stationsetup.php:210
+#: application/views/stationsetup/stationsetup.php:35
 msgid "Create Station Logbook"
 msgstr "Crea registro di stazione"
 
-#: application/controllers/Stationsetup.php:191
+#: application/controllers/Stationsetup.php:217
 msgid "Edit container name"
 msgstr "Modifica nome contenitore"
 
-#: application/controllers/Stationsetup.php:206
+#: application/controllers/Stationsetup.php:232
 msgid "Edit linked locations"
 msgstr "Modifica postazioni collegate"
 
-#: application/controllers/Stationsetup.php:215
+#: application/controllers/Stationsetup.php:241
 msgid "Edit visitor site"
 msgstr "Modifica sito visitatori"
 
-#: application/controllers/Stationsetup.php:237
+#: application/controllers/Stationsetup.php:263
 msgid "Error. Link is already in use!"
 msgstr "Errore. Collegamento già in uso!"
 
-#: application/controllers/Stationsetup.php:278
+#: application/controllers/Stationsetup.php:304
 #: application/views/debug/index.php:920
 #: application/views/options/appearance.php:31
 #: application/views/options/appearance.php:40
@@ -3919,25 +3921,25 @@ msgstr "Errore. Collegamento già in uso!"
 #: application/views/station_profile/edit.php:334
 #: application/views/station_profile/edit.php:393
 #: application/views/stationsetup/locationlist.php:55
-#: application/views/stationsetup/stationsetup.php:107
+#: application/views/stationsetup/stationsetup.php:108
 #: application/views/user/edit.php:571
 msgid "Disabled"
 msgstr "Disabilitato"
 
-#: application/controllers/Stationsetup.php:286
-#: application/views/stationsetup/stationsetup.php:58
+#: application/controllers/Stationsetup.php:312
+#: application/views/stationsetup/stationsetup.php:59
 msgid "Set as Active Logbook"
 msgstr "Imposta come registro attivo"
 
-#: application/controllers/Stationsetup.php:288
+#: application/controllers/Stationsetup.php:314
 #: application/views/interface_assets/header.php:699
-#: application/views/stationsetup/stationsetup.php:60
+#: application/views/stationsetup/stationsetup.php:61
 #: application/views/view_log/index.php:6
 msgid "Active Logbook"
 msgstr "Registro attivo"
 
-#: application/controllers/Stationsetup.php:295
-#: application/views/stationsetup/stationsetup.php:69
+#: application/controllers/Stationsetup.php:321
+#: application/views/stationsetup/stationsetup.php:70
 #, php-format
 msgid ""
 "Are you sure you want to delete the station logbook %s? You must re-link any "
@@ -3946,52 +3948,52 @@ msgstr ""
 "Sei sicuro di voler eliminare il registro delle stazioni %s? Devi "
 "ricollegare qualsiasi località collegata qui a un altro registro."
 
-#: application/controllers/Stationsetup.php:303
+#: application/controllers/Stationsetup.php:329
 #: application/views/stationsetup/stationsetup.php:8
-#: application/views/stationsetup/stationsetup.php:77
+#: application/views/stationsetup/stationsetup.php:78
 msgid "Edit Visitor Link"
 msgstr "Modifica link pagina visitatore"
 
-#: application/controllers/Stationsetup.php:305
-#: application/views/stationsetup/stationsetup.php:84
+#: application/controllers/Stationsetup.php:331
+#: application/views/stationsetup/stationsetup.php:85
 msgid "View Public Page for Logbook: "
 msgstr "Visualizza pagina pubblica del registro di stazione: "
 
-#: application/controllers/Stationsetup.php:306
-#: application/views/stationsetup/stationsetup.php:91
+#: application/controllers/Stationsetup.php:332
+#: application/views/stationsetup/stationsetup.php:92
 msgid "Are you sure you want to delete the public slug?"
 msgstr "Sei sicuro di voler eliminare questo identificativo pubblico?"
 
-#: application/controllers/Stationsetup.php:306
-#: application/views/stationsetup/stationsetup.php:90
+#: application/controllers/Stationsetup.php:332
+#: application/views/stationsetup/stationsetup.php:91
 msgid "Delete Public Slug"
 msgstr "Elimina Slug Pubblico"
 
-#: application/controllers/Stationsetup.php:307
+#: application/controllers/Stationsetup.php:333
 #: application/views/stationsetup/stationsetup.php:5
-#: application/views/stationsetup/stationsetup.php:97
+#: application/views/stationsetup/stationsetup.php:98
 msgid "Edit Export Map Options"
 msgstr "Modifica opzioni di esportazione mappa"
 
-#: application/controllers/Stationsetup.php:391
-#: application/views/stationsetup/stationsetup.php:189
+#: application/controllers/Stationsetup.php:417
+#: application/views/stationsetup/stationsetup.php:190
 #, php-format
 msgid ""
 "Are you sure you want to make the station profile %s the active station?"
 msgstr ""
 "Sei sicuro di voler rendere il profilo della stazione %s la stazione attiva?"
 
-#: application/controllers/Stationsetup.php:391
-#: application/views/stationsetup/stationsetup.php:189
+#: application/controllers/Stationsetup.php:417
+#: application/views/stationsetup/stationsetup.php:190
 msgid "Set Active"
 msgstr "Imposta come attiva"
 
-#: application/controllers/Stationsetup.php:393
-#: application/views/stationsetup/stationsetup.php:191
+#: application/controllers/Stationsetup.php:419
+#: application/views/stationsetup/stationsetup.php:192
 msgid "Active Station"
 msgstr "Stazione attiva"
 
-#: application/controllers/Stationsetup.php:396
+#: application/controllers/Stationsetup.php:422
 #: application/views/interface_assets/header.php:138
 #: application/views/logbookadvanced/mergedialog.php:16
 #: application/views/logbookadvanced/mergedialog.php:39
@@ -3999,7 +4001,7 @@ msgstr "Stazione attiva"
 #: application/views/logbookadvanced/mergedialog.php:73
 #: application/views/qso/edit_ajax.php:34 application/views/qso/index.php:95
 #: application/views/simplefle/index.php:28
-#: application/views/stationsetup/stationsetup.php:196
+#: application/views/stationsetup/stationsetup.php:197
 #: application/views/user/index.php:82 application/views/user/index.php:86
 #: application/views/user/index.php:193 application/views/user/index.php:195
 #: application/views/visitor/punchcard.php:107
@@ -4009,29 +4011,29 @@ msgid_plural "QSOs"
 msgstr[0] "QSO"
 msgstr[1] "QSO"
 
-#: application/controllers/Stationsetup.php:405
-#: application/views/stationsetup/stationsetup.php:220
+#: application/controllers/Stationsetup.php:431
+#: application/views/stationsetup/stationsetup.php:221
 msgid "Are you sure you want to delete all QSOs within this station profile?"
 msgstr ""
 "Sei sicuro di voler eliminare tutti i QSO all'interno di questo profilo "
 "stazione?"
 
-#: application/controllers/Stationsetup.php:405
-#: application/views/stationsetup/stationsetup.php:170
-#: application/views/stationsetup/stationsetup.php:222
+#: application/controllers/Stationsetup.php:431
+#: application/views/stationsetup/stationsetup.php:171
+#: application/views/stationsetup/stationsetup.php:226
 msgid "Empty Log"
 msgstr "Svuota log"
 
-#: application/controllers/Stationsetup.php:409
+#: application/controllers/Stationsetup.php:435
 #: application/models/Labeldesigner_model.php:74
 #: application/models/Qslpostcard_model.php:78
-#: application/views/stationsetup/stationsetup.php:163
-#: application/views/stationsetup/stationsetup.php:203
+#: application/views/stationsetup/stationsetup.php:164
+#: application/views/stationsetup/stationsetup.php:204
 msgid "Copy"
 msgstr "Copia"
 
-#: application/controllers/Stationsetup.php:414
-#: application/views/stationsetup/stationsetup.php:226
+#: application/controllers/Stationsetup.php:440
+#: application/views/stationsetup/stationsetup.php:231
 #, php-format
 msgid ""
 "Are you sure you want delete station profile '%s'? This will delete all QSOs "
@@ -4040,20 +4042,20 @@ msgstr ""
 "Sei sicuro di voler eliminare il profilo della stazione ‘%s’? Questa "
 "operazione eliminerà tutti i QSO presenti in questo profilo della stazione."
 
-#: application/controllers/Stationsetup.php:421
+#: application/controllers/Stationsetup.php:447
 #: application/views/qso/edit_ajax.php:220
 #: application/views/station_profile/create.php:85
 #: application/views/station_profile/edit.php:102
-#: application/views/stationsetup/stationsetup.php:184
+#: application/views/stationsetup/stationsetup.php:185
 #: application/views/user/modals/first_login_wizard.php:46
 msgid "Please select one"
 msgstr "Per favore seleziona uno"
 
-#: application/controllers/Stationsetup.php:504
+#: application/controllers/Stationsetup.php:530
 msgid "Edit Export Map options"
 msgstr "Modifica opzioni di esportazione mappa"
 
-#: application/controllers/Stationsetup.php:526
+#: application/controllers/Stationsetup.php:552
 msgid "Station location list"
 msgstr "Elenco delle posizioni delle stazioni"
 
@@ -4368,7 +4370,11 @@ msgstr ""
 "Il tuo account è stato bloccato a causa di troppi tentativi di accesso non "
 "riusciti. Ti preghiamo di reimpostare la tua password."
 
-#: application/controllers/User.php:1512
+#: application/controllers/User.php:1511
+msgid "Direct login is disabled. Please use the SSO option to log in."
+msgstr ""
+
+#: application/controllers/User.php:1515
 msgid ""
 "Sorry. This instance is currently in maintenance mode. If this message "
 "appears unexpectedly or keeps showing up, please contact an administrator. "
@@ -4379,48 +4385,48 @@ msgstr ""
 "un amministratore. Al momento solo gli amministratori possono effettuare "
 "l'accesso."
 
-#: application/controllers/User.php:1539
+#: application/controllers/User.php:1542
 #, php-format
 msgid "User %s logged out."
 msgstr "Utente %s scollegato."
 
-#: application/controllers/User.php:1562
+#: application/controllers/User.php:1565
 #: application/views/oqrs/request_grouped.php:19
 #: application/views/user/modals/first_login_wizard.php:26
 msgid "Station Name"
 msgstr "Nome della stazione"
 
-#: application/controllers/User.php:1563 application/views/debug/index.php:848
+#: application/controllers/User.php:1566 application/views/debug/index.php:848
 #: application/views/public_search/result.php:17
 #: application/views/station_profile/create.php:60
 #: application/views/station_profile/edit.php:77
 #: application/views/stationsetup/linkedlocations.php:32
-#: application/views/stationsetup/stationsetup.php:156
+#: application/views/stationsetup/stationsetup.php:157
 #: application/views/user/modals/first_login_wizard.php:34
 msgid "Station Callsign"
 msgstr "Nominativo di stazione"
 
-#: application/controllers/User.php:1564
+#: application/controllers/User.php:1567
 #: application/views/station_profile/create.php:82
 #: application/views/station_profile/edit.php:99
 #: application/views/user/modals/first_login_wizard.php:42
 msgid "Station DXCC"
 msgstr "DXCC della stazione"
 
-#: application/controllers/User.php:1565
+#: application/controllers/User.php:1568
 msgid "Station CQ Zone"
 msgstr "Zona CQ della stazione"
 
-#: application/controllers/User.php:1566
+#: application/controllers/User.php:1569
 msgid "Station ITU Zone"
 msgstr "Zona ITU della stazione"
 
-#: application/controllers/User.php:1567
+#: application/controllers/User.php:1570
 #: application/views/user/modals/first_login_wizard.php:93
 msgid "Station Locator"
 msgstr "Locatore della stazione"
 
-#: application/controllers/User.php:1588
+#: application/controllers/User.php:1591
 #, php-format
 msgid ""
 "Station created successfully! Welcome to Wavelog! To complete your station "
@@ -4429,36 +4435,36 @@ msgstr ""
 "Stazione creata con successo! Benvenuto su Wavelog! Per completare la "
 "configurazione della tua stazione, clicca %squi%s."
 
-#: application/controllers/User.php:1591
+#: application/controllers/User.php:1594
 msgid "Station setup failed! Please set up your station manually."
 msgstr ""
 "Impostazione della stazione non riuscita! Impostare manualmente la stazione."
 
-#: application/controllers/User.php:1608
+#: application/controllers/User.php:1611
 msgid "Password Reset is disabled on the Demo!"
 msgstr "La reimpostazione della password è disabilitata nella versione demo!"
 
-#: application/controllers/User.php:1622
+#: application/controllers/User.php:1625
 msgid "Forgot Password"
 msgstr "Password dimenticata"
 
-#: application/controllers/User.php:1672
+#: application/controllers/User.php:1675
 #: application/views/user/modals/more_actions_modal.php:88
 msgid "Email settings are incorrect."
 msgstr "Le impostazioni dell'e-mail non sono corrette."
 
-#: application/controllers/User.php:1676 application/controllers/User.php:1681
+#: application/controllers/User.php:1679 application/controllers/User.php:1684
 msgid "Password Reset Processed."
 msgstr "Reimpostazione password completata."
 
-#: application/controllers/User.php:1787
+#: application/controllers/User.php:1790
 #: application/views/user/forgot_password.php:51
 #: application/views/user/reset_password.php:8
 #: application/views/user/reset_password.php:35
 msgid "Reset Password"
 msgstr "Reimposta password"
 
-#: application/controllers/User.php:1813
+#: application/controllers/User.php:1816
 #, php-format
 msgid ""
 "Couldn't set account to this username. Please try another one than \"%s\"."
@@ -4466,7 +4472,7 @@ msgstr ""
 "Impossibile impostare l'account con questo nome utente. Prova con un nome "
 "diverso da “%s”."
 
-#: application/controllers/User.php:1828
+#: application/controllers/User.php:1831
 #, php-format
 msgid ""
 "Couldn't set account to this email. Please try another address than \"%s\"."
@@ -4474,7 +4480,7 @@ msgstr ""
 "Impossibile impostare l'account con questo nome utente. Prova con un nome "
 "diverso da “%s”."
 
-#: application/controllers/User.php:1873
+#: application/controllers/User.php:1876
 #, php-format
 msgid ""
 "You currently can't impersonate another user. You need to set %s to %s in "
@@ -4483,7 +4489,7 @@ msgstr ""
 "Al momento non è possibile impersonare un altro utente. È necessario "
 "impostare %s su %s nel file config.php!"
 
-#: application/controllers/User.php:1884
+#: application/controllers/User.php:1887
 #: application/views/user/modals/admin_impersonate_modal.php:36
 msgid ""
 "You currently can't impersonate another user. Please change the "
@@ -4492,15 +4498,15 @@ msgstr ""
 "You currently can't impersonate another user. Please change the "
 "encryption_key in your config.php file first!"
 
-#: application/controllers/User.php:1891
+#: application/controllers/User.php:1894
 msgid "Invalid Hash"
 msgstr "Hash non valido"
 
-#: application/controllers/User.php:1904
+#: application/controllers/User.php:1907
 msgid "The impersonation hash is too old. Please try again."
 msgstr "L'hash di impersonificazione è troppo vecchio. Riprova."
 
-#: application/controllers/User.php:1911
+#: application/controllers/User.php:1914
 msgid ""
 "You can't impersonate another user while you're not logged in as the source "
 "user"
@@ -4508,15 +4514,15 @@ msgstr ""
 "Non è possibile impersonare un altro utente se non si è connessi come utente "
 "di origine"
 
-#: application/controllers/User.php:1917
+#: application/controllers/User.php:1920
 msgid "There was a problem with your session. Please try again."
 msgstr "Si è verificato un problema con la tua sessione. Riprova."
 
-#: application/controllers/User.php:1924
+#: application/controllers/User.php:1927
 msgid "The requested user to impersonate does not exist"
 msgstr "L'utente richiesto da impersonare non esiste"
 
-#: application/controllers/User.php:1945
+#: application/controllers/User.php:1948
 msgid ""
 "Could not determine the correct permission level for the clubstation. Try "
 "again after re-login."
@@ -4524,14 +4530,14 @@ msgstr ""
 "Impossibile determinare il livello di autorizzazione corretto per la "
 "clubstation. Riprova dopo aver effettuato nuovamente l'accesso."
 
-#: application/controllers/User.php:1986 application/controllers/User.php:1998
-#: application/controllers/User.php:2004 application/controllers/User.php:2013
-#: application/controllers/User.php:2021
+#: application/controllers/User.php:1989 application/controllers/User.php:2001
+#: application/controllers/User.php:2007 application/controllers/User.php:2016
+#: application/controllers/User.php:2024
 msgid "Ups.. Something went wrong. Try to log back in."
 msgstr ""
 "Ops... Qualcosa è andato storto. Prova a effettuare nuovamente l'accesso."
 
-#: application/controllers/User.php:2027
+#: application/controllers/User.php:2030
 msgid ""
 "The ability to return quickly has been disabled after the security hash "
 "expired. Please log in again."
@@ -4539,7 +4545,7 @@ msgstr ""
 "La possibilità di tornare rapidamente è stata disabilitata dopo la scadenza "
 "dell'hash di sicurezza. Effettua nuovamente l'accesso."
 
-#: application/controllers/User.php:2043
+#: application/controllers/User.php:2046
 #, php-format
 msgid ""
 "You have been logged out of the account %s. Welcome back, %s, to your "
@@ -4557,7 +4563,7 @@ msgid "Satellite Gridsquare Map"
 msgstr "Mappa locatori sallite"
 
 #: application/controllers/Visitor.php:568
-#: application/views/stationsetup/stationsetup.php:48
+#: application/views/stationsetup/stationsetup.php:49
 msgid "Public Search"
 msgstr "Ricerca pubblica"
 
@@ -6286,7 +6292,7 @@ msgstr "Riferenza"
 #: application/views/search/result.php:16
 #: application/views/search/search_result_ajax.php:20
 #: application/views/stationsetup/locationlist.php:12
-#: application/views/stationsetup/stationsetup.php:43
+#: application/views/stationsetup/stationsetup.php:44
 #: application/views/themes/index.php:82
 #: application/views/timeline/index.php:355 application/views/user/edit.php:310
 #: application/views/user/edit.php:334 application/views/user/edit.php:358
@@ -6841,7 +6847,7 @@ msgstr "Dimensione massima del file caricabile: "
 #: application/views/satellite/pass.php:28
 #: application/views/station_profile/create.php:177
 #: application/views/station_profile/edit.php:199
-#: application/views/stationsetup/stationsetup.php:144
+#: application/views/stationsetup/stationsetup.php:145
 #: application/views/view_log/qso.php:745
 #: application/views/webadif/export.php:34
 #: application/views/webadif/export.php:104
@@ -7380,7 +7386,7 @@ msgstr "Referenze POTA in ADIF"
 #: application/views/mode/index.php:43
 #: application/views/oqrs/showrequests.php:102
 #: application/views/oqrs/status_info.php:4
-#: application/views/stationsetup/stationsetup.php:44
+#: application/views/stationsetup/stationsetup.php:45
 #: application/views/timeline/index.php:242
 #: application/views/usermode/index.php:41
 msgid "Status"
@@ -11984,7 +11990,7 @@ msgstr "Primo QSO"
 
 #: application/views/callstats/index.php:142
 #: application/views/contesting/manager/import_legacy.php:41
-#: application/views/stationsetup/stationsetup.php:159
+#: application/views/stationsetup/stationsetup.php:160
 msgid "Last QSO"
 msgstr "Ultimo QSO"
 
@@ -14437,7 +14443,7 @@ msgstr "Identificativo"
 #: application/views/options/appearance.php:57
 #: application/views/station_profile/create.php:313
 #: application/views/station_profile/edit.php:336
-#: application/views/stationsetup/stationsetup.php:104
+#: application/views/stationsetup/stationsetup.php:105
 #: application/views/user/edit.php:569 application/views/user/edit.php:570
 #: application/views/user/edit.php:1242 application/views/user/edit.php:1322
 msgid "Enabled"
@@ -14560,8 +14566,8 @@ msgstr ""
 
 #: application/views/cron/index.php:74
 #: application/views/stationsetup/locationlist.php:9
-#: application/views/stationsetup/stationsetup.php:42
-#: application/views/stationsetup/stationsetup.php:154
+#: application/views/stationsetup/stationsetup.php:43
+#: application/views/stationsetup/stationsetup.php:155
 msgid "ID"
 msgstr "ID"
 
@@ -16848,7 +16854,7 @@ msgstr "Data QSL"
 #: application/views/interface_assets/footer.php:2718
 #: application/views/interface_assets/footer.php:2737
 #: application/views/interface_assets/footer.php:2755
-#: application/views/qslcard/index.php:72
+#: application/views/qslcard/index.php:73
 #: application/views/statistics/antennaanalytics.php:85
 #: application/views/view_log/qso.php:729
 #: application/views/view_log/qso.php:737
@@ -17796,7 +17802,7 @@ msgid "Satellite Pass"
 msgstr "Passaggio del satellite"
 
 #: application/views/interface_assets/header.php:354
-#: application/views/stationsetup/stationsetup.php:146
+#: application/views/stationsetup/stationsetup.php:147
 msgid "Admin"
 msgstr "Amministratore"
 
@@ -21543,7 +21549,7 @@ msgstr ""
 "Stai utilizzando %s dello spazio su disco per memorizzare le risorse delle "
 "QSL"
 
-#: application/views/qslcard/index.php:71
+#: application/views/qslcard/index.php:72
 msgid "Add Qsos"
 msgstr "Aggiungi QSO"
 
@@ -23632,7 +23638,7 @@ msgid "Link Location"
 msgstr "Collega posizione"
 
 #: application/views/stationsetup/linkedlocations.php:31
-#: application/views/stationsetup/stationsetup.php:155
+#: application/views/stationsetup/stationsetup.php:156
 msgid "Profile Name"
 msgstr "Nome Profilo"
 
@@ -23711,7 +23717,7 @@ msgid "Edit Container Name"
 msgstr "Modifica nome del contenitore"
 
 #: application/views/stationsetup/stationsetup.php:7
-#: application/views/stationsetup/stationsetup.php:45
+#: application/views/stationsetup/stationsetup.php:46
 msgid "Edit Linked Locations"
 msgstr "Modifica postazioni collegate"
 
@@ -23723,7 +23729,7 @@ msgstr "Crea un nuovo registro di stazione"
 msgid "Create a New Station Location"
 msgstr "Crea una nuova posizione della stazione"
 
-#: application/views/stationsetup/stationsetup.php:33
+#: application/views/stationsetup/stationsetup.php:34
 msgid ""
 "Station Logbooks allow you to group Station Locations, this allows you to "
 "see all the locations across one session from the logbook areas to the "
@@ -23735,15 +23741,15 @@ msgstr ""
 "sessione dalle aree del registro alla analisi. Ottimo quando operi in più "
 "posizioni ma fanno parte dello stesso cerchio DXCC o VUCC."
 
-#: application/views/stationsetup/stationsetup.php:47
+#: application/views/stationsetup/stationsetup.php:48
 msgid "Visitor Site"
 msgstr "Sito dei visitatori"
 
-#: application/views/stationsetup/stationsetup.php:122
+#: application/views/stationsetup/stationsetup.php:123
 msgid "Station Locations"
 msgstr "Posizioni delle stazioni"
 
-#: application/views/stationsetup/stationsetup.php:126
+#: application/views/stationsetup/stationsetup.php:127
 msgid ""
 "Station Locations define operating locations, such as your QTH, a friends "
 "QTH, or a portable station."
@@ -23751,13 +23757,13 @@ msgstr ""
 "Le posizioni delle stazioni definiscono le sedi operative, come il tuo QTH, "
 "il QTH di un amico o una stazione portatile."
 
-#: application/views/stationsetup/stationsetup.php:127
+#: application/views/stationsetup/stationsetup.php:128
 msgid "Similar to logbooks, a station profile keeps a set of QSOs together."
 msgstr ""
 "Simile ai registri di stazione, un profilo della stazione raggruppa un "
 "insieme di QSO."
 
-#: application/views/stationsetup/stationsetup.php:128
+#: application/views/stationsetup/stationsetup.php:129
 msgid ""
 "Only one station may be active at a time. In the table below this is shown "
 "with the -Active Station- badge."
@@ -23765,7 +23771,7 @@ msgstr ""
 "Solo una stazione può essere attiva alla volta. Nella tabella qui sotto "
 "questo è mostrato con il badge -Stazione Attiva-."
 
-#: application/views/stationsetup/stationsetup.php:129
+#: application/views/stationsetup/stationsetup.php:130
 msgid ""
 "The 'Linked' column shows if the station location is linked with the Active "
 "Logbook selected above."
@@ -23773,23 +23779,23 @@ msgstr ""
 "La colonna 'Collegato' mostra se la posizione della stazione è collegata con "
 "il registro di stazione attivo selezionato sopra."
 
-#: application/views/stationsetup/stationsetup.php:132
+#: application/views/stationsetup/stationsetup.php:133
 msgid "Create a Station Location"
 msgstr "Crea una posizione della stazione"
 
-#: application/views/stationsetup/stationsetup.php:132
+#: application/views/stationsetup/stationsetup.php:133
 msgid "Show only locations from the active logbook"
 msgstr "Mostra solo le posizioni dal registro di stazione"
 
-#: application/views/stationsetup/stationsetup.php:133
+#: application/views/stationsetup/stationsetup.php:134
 msgid "Show all locations"
 msgstr "Mostra tutte le posizioni"
 
-#: application/views/stationsetup/stationsetup.php:134
+#: application/views/stationsetup/stationsetup.php:135
 msgid "Show a location list"
 msgstr "Mostra un elenco di località"
 
-#: application/views/stationsetup/stationsetup.php:138
+#: application/views/stationsetup/stationsetup.php:139
 msgid ""
 "Attention: You need to set an active station location. Go to Callsign-"
 ">Station Location to select one."
@@ -23797,7 +23803,7 @@ msgstr ""
 "Attenzione: è necessario impostare una posizione della stazione attiva. Vai "
 "su Chiamata->Posizione della stazione per selezionarne una."
 
-#: application/views/stationsetup/stationsetup.php:144
+#: application/views/stationsetup/stationsetup.php:145
 msgid ""
 "Due to recent changes within Wavelog you need to reassign QSOs to your "
 "station profiles."
@@ -23805,23 +23811,23 @@ msgstr ""
 "A causa di recenti modifiche all'interno di Wavelog, è necessario "
 "riassegnare i QSO ai profili della tua stazione."
 
-#: application/views/stationsetup/stationsetup.php:146
+#: application/views/stationsetup/stationsetup.php:147
 msgid "Maintenance"
 msgstr "Manutenzione"
 
-#: application/views/stationsetup/stationsetup.php:146
+#: application/views/stationsetup/stationsetup.php:147
 msgid "Please reassign them at "
 msgstr "Per favore, riassegna loro a "
 
-#: application/views/stationsetup/stationsetup.php:161
+#: application/views/stationsetup/stationsetup.php:162
 msgid "Linked"
 msgstr "Collegato"
 
-#: application/views/stationsetup/stationsetup.php:168
+#: application/views/stationsetup/stationsetup.php:169
 msgid "Favorite"
 msgstr "Favorito"
 
-#: application/views/stationsetup/stationsetup.php:215
+#: application/views/stationsetup/stationsetup.php:216
 msgid "mark/unmark as favorite"
 msgstr "segna/non segnare come preferito"
 
@@ -24473,7 +24479,7 @@ msgstr "Nessun riempimento automatico"
 
 #: application/views/user/edit.php:483
 msgid "Previous QSOs scanned for prefill"
-msgstr ""
+msgstr "QSO precedenti analizzati per il precompilamento"
 
 #: application/views/user/edit.php:484
 msgid ""

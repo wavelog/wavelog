@@ -36,7 +36,17 @@ class Bands extends CI_Model {
 		"SAT"=>0,
 	);
 
+	/**
+	 * Returns the active bands of the logged-in user, optionally filtered by award
+	 *
+	 * @param string $award Award column (cq, dok, dxcc, ...) or 'None' for no award filter
+	 * @return array List of band names
+	 */
 	function get_user_bands($award = 'None') {
+		$valid_awards = array('cq', 'dok', 'dxcc', 'helvetia', 'iota', 'jcc', 'jcg', 'pota', 'rac', 'sig', 'sota', 'uscounties', 'vucc', 'wap', 'wapc', 'waja', 'was', 'wwff');
+		if (!in_array($award, $valid_awards, true)) {
+			$award = 'None';
+		}
 		$this->db->from('bands');
 		$this->db->join('bandxuser', 'bandxuser.bandid = bands.id');
 		$this->db->where('bandxuser.userid', $this->session->userdata('user_id'));
@@ -383,15 +393,11 @@ class Bands extends CI_Model {
 		   $this->db->insert('bands', $band_data);
 		}
 
-		$binding = [];
-		$sql = "insert into bandxuser (bandid, userid) select bands.id, "
-			. $this->session->userdata('user_id')
-			. " from bands where band = ?
-			and not exists (select 1 from bandxuser where userid = " . $this->session->userdata('user_id') . "
-			and bandid = bands.id);";
-		$binding[] = $band_data['band'];
+		$userid = $this->session->userdata('user_id');
+		$sql = "insert into bandxuser (bandid, userid) select bands.id, ? from bands where band = ?"
+			. " and not exists (select 1 from bandxuser where userid = ? and bandid = bands.id)";
 
-		$this->db->query($sql, $binding);
+		$this->db->query($sql, [$userid, $band_data['band'], $userid]);
 	}
 
 	function getband($id) {

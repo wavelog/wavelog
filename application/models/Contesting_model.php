@@ -286,7 +286,7 @@ class Contesting_model extends CI_Model {
 	 * @param int $contest_session_id The ID of the contest session to delete.
 	 * @param bool $delete_qsos Also delete the linked QSOs from the logbook, otherwise only unlink them.
 	 * @param int|null $user_id Owner to authorise against, defaults to the session user.
-	 * @return bool True on success, false on failure.
+	 * @return bool True on success, false if the session is not owned by the user.
 	 */
 	function delete_contest_session($contest_session_id, $delete_qsos = false, $user_id = null) {
 		if (!clubaccess_check(9)) {
@@ -294,6 +294,11 @@ class Contesting_model extends CI_Model {
 			redirect('contesting');
 		}
 		$user_id = $user_id ?? $this->session->userdata('user_id');
+
+		// Verify ownership before any QSO links are touched
+		if ($this->db->query("SELECT 1 FROM contest_session WHERE id = ? AND user_id = ?", [$contest_session_id, $user_id])->num_rows() === 0) {
+			return false;
+		}
 
 		$qsos = [];
 		if ($delete_qsos) {
