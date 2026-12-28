@@ -204,7 +204,7 @@ class Logbookadvanced extends CI_Controller {
 	}
 
 	public function updateFromCallbook() {
-		if(!clubaccess_check(9)) return;
+		if(!clubaccess_qsl()) return;
 
 		$this->load->model('logbook_model');
 		$this->load->model('logbookadvanced_model');
@@ -239,7 +239,7 @@ class Logbookadvanced extends CI_Controller {
 	}
 
 	function export_to_adif() {
-		if(!clubaccess_check(9)) return;
+		if(!clubaccess_qsl()) return;
 
 		ini_set('memory_limit', '-1');
 		set_time_limit(0);
@@ -257,7 +257,7 @@ class Logbookadvanced extends CI_Controller {
 	}
 
 	function export_to_adif_params() {
-		if(!clubaccess_check(9)) return;
+		if(!clubaccess_qsl()) return;
 
 		ini_set('memory_limit', '-1');
 		set_time_limit(0);

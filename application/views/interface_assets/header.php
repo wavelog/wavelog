@@ -588,7 +588,7 @@
 									echo "<span id=\"oqrs_requests\" class=\"badge text-bg-light\">" . $oqrs_requests . "</span>";
 									} ?></a></li>
 								<?php } ?>
-								<?php } if(clubaccess_check(9)) { ?>
+								<?php } if(clubaccess_qsl()) { ?>
 								<li><a class="dropdown-item" href="<?php echo site_url('qslprint'); ?>" title="<?= __("QSL Queue"); ?>"><i class="fas fa-print"></i> <?= __("QSL Queue"); ?></a></li>
 								<li><a class="dropdown-item" href="<?php echo site_url('labels'); ?>" title="Label setup"><i class="fas fa-print"></i> <?= __("Labels"); ?></a></li>
 								<li>
@@ -596,6 +596,7 @@
 										<i class="fas fa-id-card"></i> <?= __("QSL Postcard Designer"); ?>
 									</a>
 								</li>
+								<?php } if(clubaccess_check(9)) { ?>
 								<li><hr class="dropdown-divider"></li>
 								<li><a class="dropdown-item dropdown-toggle dropdown-toggle-submenu" data-bs-toggle="dropdown"><i class="fas fa-sync"></i> <?= __("Third-Party Services"); ?></a>
 									<ul class="submenu submenu-left dropdown-menu">

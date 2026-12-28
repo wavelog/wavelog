@@ -829,10 +829,9 @@ $options = json_decode($options);
                         <i class="fas fa-tasks me-1"></i> <?= __("Actions"); ?>
                     </button>
                     <ul class="dropdown-menu dropdown-menu-start" aria-labelledby="actionsDropdown">
-                        <?php if(clubaccess_check(9)) { ?>
+                        <?php if(clubaccess_qsl()) { ?>
                             <li><button type="button" class="dropdown-item dropdown-action" id="btnUpdateFromCallbook"><i class="fas fa-fw fa-sync-alt me-1"></i><?= __("Update from Callbook"); ?></button></li>
                             <li><hr class="dropdown-divider"></li>
-                            <?php } if (clubaccess_qsl()) { ?>
                             <li><button type="button" class="dropdown-item dropdown-action" id="queueBureau"><i class="fas fa-fw fa-inbox me-1"></i><?= __("Queue Bureau"); ?></button></li>
                             <li><button type="button" class="dropdown-item dropdown-action" id="queueDirect"><i class="fas fa-fw fa-inbox me-1"></i><?= __("Queue Direct"); ?></button></li>
                             <li><button type="button" class="dropdown-item dropdown-action" id="queueElectronic"><i class="fas fa-fw fa-inbox me-1"></i><?= __("Queue Electronic"); ?></button></li>
@@ -848,12 +847,12 @@ $options = json_decode($options);
                             <li><button type="button" class="dropdown-item dropdown-action" id="receivedBureau"><i class="fas fa-fw fa-check-circle me-1"></i><?= __("Received (Bureau)"); ?></button></li>
                             <li><button type="button" class="dropdown-item dropdown-action" id="receivedDirect"><i class="fas fa-fw fa-check-circle me-1"></i><?= __("Received (Direct)"); ?></button></li>
                             <li><button type="button" class="dropdown-item dropdown-action" id="receivedElectronic"><i class="fas fa-fw fa-check-circle me-1"></i><?= __("Received (Electronic)"); ?></button></li>
-                            <?php } if(clubaccess_check(9)) { ?>
                             <li><hr class="dropdown-divider"></li>
                             <li><button type="button" class="dropdown-item dropdown-action" id="exportAdif"><i class="fas fa-fw fa-file-export me-1"></i><?= __("Create ADIF"); ?></button></li>
                             <li><button type="button" class="dropdown-item dropdown-action" id="printLabel"><i class="fas fa-fw fa-tag me-1"></i><?= __("Print Label"); ?></button></li>
                             <li><button type="button" class="dropdown-item dropdown-action" id="qslSlideshow"><i class="fas fa-fw fa-images me-1"></i><?= __("QSL Slideshow"); ?></button></li>
                             <li><button type="button" class="dropdown-item dropdown-action" id="printQslCard"><i class="fas fa-fw fa-id-card me-1"></i><?= __("Print QSL Card"); ?></button></li>
+                            <?php } if(clubaccess_check(9)) { ?>
                             <li><hr class="dropdown-divider"></li>
                             <li><button type="button" class="dropdown-item dropdown-action" id="fixState"><i class="fas fa-fw fa-map-marker-alt me-1"></i><?= __("Fix State"); ?></button></li>
                             <li><button type="button" class="dropdown-item dropdown-action" id="mergeQsos"><i class="fas fa-fw fa-code-branch me-1"></i><?= __("Merge QSOs"); ?></button></li>
