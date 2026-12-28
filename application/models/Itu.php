@@ -79,7 +79,7 @@ class ITU extends CI_Model{
 			}
 
 			if ($isConfirmed) {
-				$bandItu[$itu->col_ituz][$itu->col_band] = '<div class="bg-success awardsBgSuccess"><a href=\'javascript:displayContacts("' . str_replace("&", "%26", $itu->col_ituz) . '","' . $itu->col_band . '","All", "All","'. $postdata['mode'] . '","ITUZone","'.$qsl.'")\'>' . $confirmationLetters . '</a></div>';
+				$bandItu[$itu->col_ituz][$itu->col_band] = '<div class="bg-success awardsBgSuccess"><a href=\'javascript:displayContacts("' . str_replace("&", "%26", $itu->col_ituz) . '","' . $itu->col_band . '","All", "All",' . js_escape($postdata['mode']) . ',"ITUZone","'.$qsl.'")\'>' . $confirmationLetters . '</a></div>';
 				// Track confirmed zones for summary
 				if (!isset($confirmedZones[$itu->col_band][$itu->col_ituz])) {
 					$confirmedZones[$itu->col_band][$itu->col_ituz] = true;
@@ -87,7 +87,7 @@ class ITU extends CI_Model{
 				}
 			} else {
 				if ($postdata['worked'] != NULL) {
-					$bandItu[$itu->col_ituz][$itu->col_band] = '<div class="bg-danger awardsBgWarning"><a href=\'javascript:displayContacts("' . str_replace("&", "%26", $itu->col_ituz) . '","' . $itu->col_band . '","All", "All","'. $postdata['mode'] . '","ITUZone","")\'>W</a></div>';
+					$bandItu[$itu->col_ituz][$itu->col_band] = '<div class="bg-danger awardsBgWarning"><a href=\'javascript:displayContacts("' . str_replace("&", "%26", $itu->col_ituz) . '","' . $itu->col_band . '","All", "All",' . js_escape($postdata['mode']) . ',"ITUZone","")\'>W</a></div>';
 				}
 			}
 
@@ -132,7 +132,7 @@ class ITU extends CI_Model{
 				}
 
 				if ($isConfirmed) {
-					$bandItu[$itu->col_ituz][$itu->col_band] = '<div class="bg-success awardsBgSuccess"><a href=\'javascript:displayContacts("' . str_replace("&", "%26", $itu->col_ituz) . '","' . $itu->col_band . '","All", "All","'. $postdata['mode'] . '","ITUZone","'.$qsl.'")\'>' . $confirmationLetters . '</a></div>';
+					$bandItu[$itu->col_ituz][$itu->col_band] = '<div class="bg-success awardsBgSuccess"><a href=\'javascript:displayContacts("' . str_replace("&", "%26", $itu->col_ituz) . '","' . $itu->col_band . '","All", "All",' . js_escape($postdata['mode']) . ',"ITUZone","'.$qsl.'")\'>' . $confirmationLetters . '</a></div>';
 					// Track confirmed zones for summary
 					if (!isset($confirmedZones[$itu->col_band][$itu->col_ituz])) {
 						$confirmedZones[$itu->col_band][$itu->col_ituz] = true;
@@ -140,7 +140,7 @@ class ITU extends CI_Model{
 					}
 				} else {
 					if ($postdata['worked'] != NULL) {
-						$bandItu[$itu->col_ituz][$itu->col_band] = '<div class="bg-danger awardsBgWarning"><a href=\'javascript:displayContacts("' . str_replace("&", "%26", $itu->col_ituz) . '","' . $itu->col_band . '","All", "All","'. $postdata['mode'] . '","ITUZone","")\'>W</a></div>';
+						$bandItu[$itu->col_ituz][$itu->col_band] = '<div class="bg-danger awardsBgWarning"><a href=\'javascript:displayContacts("' . str_replace("&", "%26", $itu->col_ituz) . '","' . $itu->col_band . '","All", "All",' . js_escape($postdata['mode']) . ',"ITUZone","")\'>W</a></div>';
 					}
 				}
 

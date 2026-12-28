@@ -79,7 +79,7 @@ class CQ extends CI_Model{
 			}
 
 			if ($isConfirmed) {
-				$bandCq[$cq->col_cqz][$cq->col_band] = '<div class="bg-success awardsBgSuccess"><a href=\'javascript:displayContacts("' . str_replace("&", "%26", $cq->col_cqz) . '","' . $cq->col_band . '","All", "All","'. $postdata['mode'] . '","CQZone","'.$qsl.'")\'>' . $confirmationLetters . '</a></div>';
+				$bandCq[$cq->col_cqz][$cq->col_band] = '<div class="bg-success awardsBgSuccess"><a href=\'javascript:displayContacts("' . str_replace("&", "%26", $cq->col_cqz) . '","' . $cq->col_band . '","All", "All",' . js_escape($postdata['mode']) . ',"CQZone","'.$qsl.'")\'>' . $confirmationLetters . '</a></div>';
 				// Track confirmed zones for summary
 				if (!isset($confirmedZones[$cq->col_band][$cq->col_cqz])) {
 					$confirmedZones[$cq->col_band][$cq->col_cqz] = true;
@@ -87,7 +87,7 @@ class CQ extends CI_Model{
 				}
 			} else {
 				if ($postdata['worked'] != NULL) {
-					$bandCq[$cq->col_cqz][$cq->col_band] = '<div class="bg-danger awardsBgWarning"><a href=\'javascript:displayContacts("' . str_replace("&", "%26", $cq->col_cqz) . '","' . $cq->col_band . '","All", "All","'. $postdata['mode'] . '","CQZone","")\'>W</a></div>';
+					$bandCq[$cq->col_cqz][$cq->col_band] = '<div class="bg-danger awardsBgWarning"><a href=\'javascript:displayContacts("' . str_replace("&", "%26", $cq->col_cqz) . '","' . $cq->col_band . '","All", "All",' . js_escape($postdata['mode']) . ',"CQZone","")\'>W</a></div>';
 				}
 			}
 
@@ -132,7 +132,7 @@ class CQ extends CI_Model{
 				}
 
 				if ($isConfirmed) {
-					$bandCq[$cq->col_cqz][$cq->col_band] = '<div class="bg-success awardsBgSuccess"><a href=\'javascript:displayContacts("' . str_replace("&", "%26", $cq->col_cqz) . '","' . $cq->col_band . '","All", "All","'. $postdata['mode'] . '","CQZone","'.$qsl.'")\'>' . $confirmationLetters . '</a></div>';
+					$bandCq[$cq->col_cqz][$cq->col_band] = '<div class="bg-success awardsBgSuccess"><a href=\'javascript:displayContacts("' . str_replace("&", "%26", $cq->col_cqz) . '","' . $cq->col_band . '","All", "All",' . js_escape($postdata['mode']) . ',"CQZone","'.$qsl.'")\'>' . $confirmationLetters . '</a></div>';
 					// Track confirmed zones for summary
 					if (!isset($confirmedZones[$cq->col_band][$cq->col_cqz])) {
 						$confirmedZones[$cq->col_band][$cq->col_cqz] = true;
@@ -140,7 +140,7 @@ class CQ extends CI_Model{
 					}
 				} else {
 					if ($postdata['worked'] != NULL) {
-						$bandCq[$cq->col_cqz][$cq->col_band] = '<div class="bg-danger awardsBgWarning"><a href=\'javascript:displayContacts("' . str_replace("&", "%26", $cq->col_cqz) . '","' . $cq->col_band . '","All", "All","'. $postdata['mode'] . '","CQZone","")\'>W</a></div>';
+						$bandCq[$cq->col_cqz][$cq->col_band] = '<div class="bg-danger awardsBgWarning"><a href=\'javascript:displayContacts("' . str_replace("&", "%26", $cq->col_cqz) . '","' . $cq->col_band . '","All", "All",' . js_escape($postdata['mode']) . ',"CQZone","")\'>W</a></div>';
 					}
 				}
 

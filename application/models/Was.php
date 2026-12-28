@@ -37,7 +37,7 @@ class was extends CI_Model {
 				$wasBand = $this->getWasWorked($location_list, $band, $postdata);
 				foreach ($wasBand as $line) {
 					$state = $this->normalizeState($line->col_state); // DC counts as MD
-					$bandWas[$state][$band] = '<div class="bg-danger awardsBgWarning"><a href=\'javascript:displayContacts("' . $state . '","' . $band . '","All","All","'. $postdata['mode'] . '","WAS", "")\'>W</a></div>';
+					$bandWas[$state][$band] = '<div class="bg-danger awardsBgWarning"><a href=\'javascript:displayContacts("' . $state . '","' . $band . '","All","All",' . js_escape($postdata['mode']) . ',"WAS", "")\'>W</a></div>';
 					$states[$state]['count']++;
 				}
 			}
@@ -45,7 +45,7 @@ class was extends CI_Model {
 				$wasBand = $this->getWasConfirmed($location_list, $band, $postdata);
 				foreach ($wasBand as $line) {
 					$state = $this->normalizeState($line->col_state); // DC counts as MD
-					$bandWas[$state][$band] = '<div class="bg-success awardsBgSuccess"><a href=\'javascript:displayContacts("' . $state . '","' . $band . '","All","All","'. $postdata['mode'] . '","WAS", "'.$qsl.'")\'>C</a></div>';
+					$bandWas[$state][$band] = '<div class="bg-success awardsBgSuccess"><a href=\'javascript:displayContacts("' . $state . '","' . $band . '","All","All",' . js_escape($postdata['mode']) . ',"WAS", "'.$qsl.'")\'>C</a></div>';
 					$states[$state]['count']++;
 				}
 			}
