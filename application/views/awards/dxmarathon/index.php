@@ -80,11 +80,9 @@
 		</div>
 	</div>
 
-	<?php if (empty($country_array) && empty($zone_array)) { ?>
-
-		<div class="alert alert-danger mt-3" role="alert"><?= __("Nothing found!"); ?></div>
-
-	<?php } else { ?>
+	<?php if (empty($country_array) && empty($zone_array)) {
+		echo '<div class="alert alert-danger" role="alert">' . __("No results found for your search criteria. Please try again.") . '</div>';
+	} else { ?>
 
 	<div class="mt-4">
 		<h3><?= __("Summary"); ?></h3>
