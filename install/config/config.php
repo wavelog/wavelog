@@ -9,7 +9,7 @@ defined('BASEPATH') OR exit('No direct script access allowed');
 |
 |	'app_name'		Name of the App 'Wavelog'
 |	'directory'		directory where wavelog is installed eg "logger"
-|	'callbook'		Selects which Callbook lookup to use defaults "hamqth" but also supports: "qrz", "qrzcq", "qrzru" and "qrzcall"
+|	'callbook'		Selects which Callbook lookup to use defaults "hamqth" but also supports: "qrz", "qrzcq", "qrzru", "qrzcall" and "hamdb"
 */
 
 $config['app_name'] = 'Wavelog';
@@ -19,11 +19,15 @@ $config['directory'] = '%directory%';
 |--------------------------------------------------------------------------
 | Callbook Settings
 |--------------------------------------------------------------------------
-| Options are hamqth, qrz, qrzcq, qrzru or qrzcall
+| Options are hamqth, qrz, qrzcq, qrzru, qrzcall or hamdb
 | For a single callbook configure just one value as string. Example:
 | $config['callbook'] = 'hamqth';
 | This can also be set to an array of callbooks to search sequentially until a match is found. Example:
 | $config['callbook'] = ['qrz', 'hamqth'];
+|
+| HamDB requires no account or API key. Use 'hamdb' alone or as a fallback, e.g. ['qrz', 'hamdb'].
+| API details and coverage: https://hamdb.org/api
+| HamDB permits on-demand lookups and caching of requested callsigns, not bulk lookups or pre-caching.
 |
 | Successful lookups can be cached to save callbook requests, e.g. with a daily lookup limit or when the
 | same stations are worked for days (special event stations). Lifetime in seconds, 0 disables the cache (default).
@@ -55,7 +59,7 @@ $config['display_freq'] = true;
 |
 | 	'qrz_username'	QRZ.com user login (callsign, not email)
 |	'qrz_password'	QRZ.com user password
-|	'use_fullname'  Get full names from QRZ, may not be GDPR compliant
+|	'use_fullname'  Get full names from QRZ, QRZCALL or HamDB, may not be GDPR compliant
 */
 
 $config['qrz_username'] = '%qrz_username%';

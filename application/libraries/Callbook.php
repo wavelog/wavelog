@@ -133,7 +133,7 @@ class Callbook {
 	 * Errors and "not found" are not cached.
 	 *
 	 * @param string $callsign Callsign to look up
-	 * @param string $source Callbook name (qrz, qrzcq, hamqth, qrzru, qrzcall)
+	 * @param string $source Callbook name (qrz, qrzcq, hamqth, hamdb, qrzru, qrzcall)
 	 * @return array Callbook data, or an array with 'error'
 	 */
 	function queryCallbook($callsign, $source) {
@@ -156,6 +156,9 @@ class Callbook {
 				break;
 			case 'hamqth':
 				$callbook = $this->_hamqth($callsign);
+				break;
+			case 'hamdb':
+				$callbook = $this->_hamdb($callsign, $this->ci->config->item('use_fullname'));
 				break;
 			case 'qrzru':
 				$callbook = $this->_qrzru($callsign);
@@ -480,6 +483,18 @@ class Callbook {
 		if (strpos($callbook['error'] ?? '', 'not found') !== false && strpos($callsign, "/") !== false) {
 			$plaincall = $this->get_plaincall($callsign);
 			$callbook  = $this->ci->qrzcall->search($plaincall, $token, $fullname, true);
+		}
+
+		return $callbook;
+	}
+
+	private function _hamdb($callsign, $fullname) {
+		$this->ci->load->is_loaded('hamdb') ?: $this->ci->load->library('hamdb');
+
+		$callbook = $this->ci->hamdb->search($callsign, $fullname);
+		if (strpos($callbook['error'] ?? '', 'not found') !== false && strpos($callsign, "/") !== false) {
+			$plaincall = $this->get_plaincall($callsign);
+			$callbook = $this->ci->hamdb->search($plaincall, $fullname, true);
 		}
 
 		return $callbook;
