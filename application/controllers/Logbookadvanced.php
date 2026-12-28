@@ -204,7 +204,7 @@ class Logbookadvanced extends CI_Controller {
 	}
 
 	public function updateFromCallbook() {
-		if(!clubaccess_check(9)) return;
+		if(!clubaccess_qsl()) return;
 
 		$this->load->model('logbook_model');
 		$this->load->model('logbookadvanced_model');
@@ -239,7 +239,7 @@ class Logbookadvanced extends CI_Controller {
 	}
 
 	function export_to_adif() {
-		if(!clubaccess_check(9)) return;
+		if(!clubaccess_qsl()) return;
 
 		ini_set('memory_limit', '-1');
 		set_time_limit(0);
@@ -257,7 +257,7 @@ class Logbookadvanced extends CI_Controller {
 	}
 
 	function export_to_adif_params() {
-		if(!clubaccess_check(9)) return;
+		if(!clubaccess_qsl()) return;
 
 		ini_set('memory_limit', '-1');
 		set_time_limit(0);
@@ -272,7 +272,7 @@ class Logbookadvanced extends CI_Controller {
 	}
 
 	function update_qsl() {
-		if(!clubaccess_check(9)) return;
+		if(!clubaccess_qsl()) return;
 
 		$this->load->model('logbookadvanced_model');
 
@@ -305,7 +305,7 @@ class Logbookadvanced extends CI_Controller {
 	}
 
 	function update_qsl_received() {
-		if(!clubaccess_check(9)) return;
+		if(!clubaccess_qsl()) return;
 
 		$this->load->model('logbookadvanced_model');
 
@@ -792,7 +792,9 @@ class Logbookadvanced extends CI_Controller {
 		$value4 = xss_clean($this->input->post('value4'));
 
 		// Club Member may only edit QSOs he made himself; officers and normal users are unaffected 
-		$ids_array = clubaccess_filter_qso_ids(json_decode($ids, true) ?? []);
+		$requested_ids = json_decode($ids, true) ?? [];
+		$qsl_column = in_array($column, ['qslsent', 'qslreceived', 'qslsentmethod', 'qslreceivedmethod'], true);
+		$ids_array = ($qsl_column && clubaccess_qsl()) ? array_values($requested_ids) : clubaccess_filter_qso_ids($requested_ids);
 		if (empty($ids_array)) {
 			header("Content-Type: application/json");
 			print json_encode([]);

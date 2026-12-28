@@ -9,8 +9,8 @@ class Labeldesigner extends CI_Controller {
 		$this->load->helper(array('form', 'url', 'psr4_autoloader'));
 
         // Same guard as the Labels controller: label templates reference
-        // user-scoped label_types, so club access (9) applies here too.
-		if (!$this->user_model->authorize(2) || !clubaccess_check(9)) {
+        // user-scoped label_types, so the Labels controller's access rule applies here too.
+		if (!$this->user_model->authorize(2) || !clubaccess_qsl()) {
 			$this->session->set_flashdata('error', __("You're not allowed to do that!"));
 			redirect('dashboard');
 		}
