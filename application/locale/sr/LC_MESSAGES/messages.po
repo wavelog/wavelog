@@ -9,7 +9,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-24 08:43+0000\n"
+"POT-Creation-Date: 2026-12-28 10:18+0000\n"
 "PO-Revision-Date: 2026-03-21 17:42+0000\n"
 "Last-Translator: Dariusz Koryto <dariusz@koryto.eu>\n"
 "Language-Team: Serbian <https://translate.wavelog.org/projects/wavelog/main-"
@@ -586,7 +586,7 @@ msgstr "DOK"
 #: application/views/dbtools/showUpdateResult.php:84
 #: application/views/dbtools/statecheckresult.php:15
 #: application/views/dxatlas/index.php:58
-#: application/views/dxcalendar/index.php:16
+#: application/views/dxcalendar/index.php:120
 #: application/views/interface_assets/header.php:208
 #: application/views/kml/index.php:47
 #: application/views/logbookadvanced/edit.php:33
@@ -1792,7 +1792,6 @@ msgid "DX Atlas Gridsquare Export"
 msgstr "Izvoz polja za DX Atlas"
 
 #: application/controllers/Dxcalendar.php:8
-#: application/views/dxcalendar/index.php:7
 #: application/views/interface_assets/header.php:330
 msgid "DX Calendar"
 msgstr "DX kalendar"
@@ -2247,6 +2246,7 @@ msgstr "Dnevnik"
 #: application/views/countqsoby/index.php:164
 #: application/views/countychecker/result.php:84
 #: application/views/dashboard/index.php:420
+#: application/views/dxcalendar/index.php:123
 #: application/views/gridmap/index.php:174
 #: application/views/interface_assets/footer.php:119
 #: application/views/logbookadvanced/index.php:978
@@ -2860,6 +2860,7 @@ msgid "Advanced logbook"
 msgstr "Nepredni dnevnik"
 
 #: application/controllers/Lookup.php:21
+#: application/views/dxcalendar/index.php:152
 msgid "Quick Lookup"
 msgstr "Brza pretraga"
 
@@ -3066,6 +3067,7 @@ msgid "Last Activations"
 msgstr ""
 
 #: application/controllers/Notes.php:31
+#: application/views/dxcalendar/index.php:124
 #: application/views/interface_assets/header.php:158
 #: application/views/notes/add.php:5 application/views/notes/edit.php:6
 #: application/views/notes/main.php:5 application/views/notes/view.php:6
@@ -5336,138 +5338,138 @@ msgstr "Није дат позивни знак"
 msgid "DXCC has to be Numeric"
 msgstr "DXCC мора бити нумерички"
 
-#: application/models/Logbook_model.php:5369
+#: application/models/Logbook_model.php:5381
 #, php-format
 msgid ""
 "Differing station callsign %s while importing QSO with %s for %s: SKIPPED"
 msgstr ""
 
-#: application/models/Logbook_model.php:5377
+#: application/models/Logbook_model.php:5389
 #, php-format
 msgid ""
 "Differing locator %s while importing QSO with %s for station locator %s: "
 "SKIPPED"
 msgstr ""
 
-#: application/models/Logbook_model.php:5393
+#: application/models/Logbook_model.php:5405
 msgid ""
 "You tried to import a QSO without valid date. This QSO wasn't imported. It's "
 "invalid"
 msgstr ""
 
-#: application/models/Logbook_model.php:5403
+#: application/models/Logbook_model.php:5415
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO without any given CALL. This QSO wasn't "
 "imported. It's invalid."
 msgstr ""
 
-#: application/models/Logbook_model.php:5410
+#: application/models/Logbook_model.php:5422
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid CALL. This QSO wasn't "
 "imported. The invalid input is '%s'."
 msgstr ""
 
-#: application/models/Logbook_model.php:5416
+#: application/models/Logbook_model.php:5428
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid PROP_MODE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
 
-#: application/models/Logbook_model.php:5422
+#: application/models/Logbook_model.php:5434
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid SAT_MODE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
 
-#: application/models/Logbook_model.php:5428
+#: application/models/Logbook_model.php:5440
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_GRIDSQUARE. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
 
-#: application/models/Logbook_model.php:5434
+#: application/models/Logbook_model.php:5446
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_VUCC_GRIDS. This QSO "
 "wasn't imported. The invalid input is '%s'."
 msgstr ""
 
-#: application/models/Logbook_model.php:5504
+#: application/models/Logbook_model.php:5516
 #, php-format
 msgid ""
 "QSO on %s: Band '%s' is not in the band configuration. This QSO wasn't "
 "imported."
 msgstr ""
 
-#: application/models/Logbook_model.php:5511
+#: application/models/Logbook_model.php:5523
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO without any given Band. This QSO wasn't "
 "imported. It's invalid"
 msgstr ""
 
-#: application/models/Logbook_model.php:5769
+#: application/models/Logbook_model.php:5781
 msgid "the qslrdate is invalid (YYYYMMDD)"
 msgstr "датум пријема QSL је неисправан (YYYYMMDD)"
 
-#: application/models/Logbook_model.php:5780
+#: application/models/Logbook_model.php:5792
 msgid "the qslsdate is invalid (YYYYMMDD)"
 msgstr "датум слања QSL је неисправан (YYYYMMDD)"
 
-#: application/models/Logbook_model.php:5843
+#: application/models/Logbook_model.php:5855
 msgid "the clublog_qso_upload_date is invalid (YYYYMMDD)"
 msgstr "Датум учитавања веза на Clublog је неисправан (YYYYMMDD)"
 
-#: application/models/Logbook_model.php:6189
+#: application/models/Logbook_model.php:6201
 #: application/views/simplefle/index.php:41
 msgid "Duplicate for"
 msgstr "Дупликат за"
 
-#: application/models/Logbook_model.php:6256
-#: application/models/Logbook_model.php:6356
+#: application/models/Logbook_model.php:6268
+#: application/models/Logbook_model.php:6368
 msgid "QSO could not be matched"
 msgstr "QSO се не поклапа"
 
-#: application/models/Logbook_model.php:6264
+#: application/models/Logbook_model.php:6276
 msgid "confirmed by LoTW/Clublog/eQSL/Contest"
 msgstr "потврђено преко LoTW/Clublog/eQSL/Контест"
 
-#: application/models/Logbook_model.php:6270
+#: application/models/Logbook_model.php:6282
 msgid "confirmed by award manager"
 msgstr "потврђено од стране менаџера за дипломе"
 
-#: application/models/Logbook_model.php:6274
+#: application/models/Logbook_model.php:6286
 msgid "confirmed by cross-check of DCL data"
 msgstr "потврђено унакрсном провером DCL података"
 
-#: application/models/Logbook_model.php:6278
+#: application/models/Logbook_model.php:6290
 msgid "confirmation pending"
 msgstr "чека потврђивање"
 
-#: application/models/Logbook_model.php:6281
+#: application/models/Logbook_model.php:6293
 msgid "unconfirmed"
 msgstr "непотврђено"
 
-#: application/models/Logbook_model.php:6284
+#: application/models/Logbook_model.php:6296
 #: application/views/satellite/index.php:82
 #: application/views/satellite/satinfo.php:41
 msgid "unknown"
 msgstr "непознато"
 
-#: application/models/Logbook_model.php:6359
+#: application/models/Logbook_model.php:6371
 msgid "POTA reference already in log"
 msgstr "POTA референца је већ у дневнику"
 
-#: application/models/Logbook_model.php:6362
+#: application/models/Logbook_model.php:6374
 msgid "QSO updated"
 msgstr "QSO ажуриран"
 
-#: application/models/Logbook_model.php:6788
+#: application/models/Logbook_model.php:6800
 #: application/views/activated_gridmap/index.php:109
 #: application/views/activationplanner/index.php:9
 #: application/views/awards/ffma/index.php:42
@@ -5712,6 +5714,7 @@ msgstr "Разлика"
 #: application/views/dxatlas/index.php:60
 #: application/views/dxatlas/index.php:82
 #: application/views/dxatlas/index.php:94
+#: application/views/dxcalendar/index.php:89
 #: application/views/gridmap/index.php:81
 #: application/views/gridmap/index.php:94
 #: application/views/gridmap/index.php:112
@@ -6319,6 +6322,7 @@ msgstr ""
 #: application/views/awards/wae/index.php:65
 #: application/views/awards/wwff/index.php:66
 #: application/views/countqsoby/index.php:44
+#: application/views/dxcalendar/index.php:100
 #: application/views/gridmap/index.php:54
 #: application/views/interface_assets/footer.php:58
 #: application/views/logbookadvanced/index.php:360
@@ -6437,6 +6441,7 @@ msgstr "Ништа није пронађено!"
 #: application/views/dcl_views/index.php:27
 #: application/views/distancerecords/index.php:22
 #: application/views/dxatlas/index.php:23
+#: application/views/dxcalendar/index.php:121
 #: application/views/email/oqrs_request.php:56
 #: application/views/eqsl/import.php:42 application/views/eqslcard/index.php:32
 #: application/views/gridmap/index.php:71 application/views/hamsat/index.php:41
@@ -6633,7 +6638,6 @@ msgstr "Време"
 #: application/views/dbtools/showStateQsos.php:21
 #: application/views/dcl_views/key_import.php:45
 #: application/views/debug/index.php:845 application/views/debug/index.php:880
-#: application/views/dxcalendar/index.php:17
 #: application/views/eqsl/analysis.php:38
 #: application/views/eqsl/download.php:38 application/views/eqsl/result.php:35
 #: application/views/logbookadvanced/mergedialog.php:28
@@ -7198,6 +7202,7 @@ msgstr "POTA REF у ADIF-у"
 #: application/views/dashboard/index.php:639
 #: application/views/dashboard/index.php:669
 #: application/views/dashboard/index.php:699
+#: application/views/dxcalendar/index.php:122
 #: application/views/logbookadvanced/attachContest.php:11
 #: application/views/lotw/satupdate.php:7
 #: application/views/lotw_views/index.php:48
@@ -7518,8 +7523,7 @@ msgstr "API URL"
 msgid "The API URL for this Wavelog instance is"
 msgstr "API URL за ову верзију Waveloga је"
 
-#: application/views/api/index.php:20 application/views/dxcalendar/index.php:20
-#: application/views/eqsl/export.php:33
+#: application/views/api/index.php:20 application/views/eqsl/export.php:33
 #: application/views/interface_assets/footer.php:40
 #: application/views/qso/index.php:47 application/views/radio/index.php:32
 #: application/views/search/filter.php:66
@@ -8234,6 +8238,7 @@ msgstr ""
 #: application/views/dashboard/index.php:507
 #: application/views/dashboard/index.php:710
 #: application/views/dbtools/missinggridlist.php:49
+#: application/views/dxcalendar/index.php:178
 #: application/views/hamsat/index.php:19
 #: application/views/interface_assets/footer.php:49
 #: application/views/map/qso_map.php:25 application/views/search/result.php:32
@@ -8492,7 +8497,6 @@ msgstr "Прошле године"
 #: application/views/awards/wae/index.php:71
 #: application/views/awards/wwff/index.php:72
 #: application/views/countqsoby/index.php:49
-#: application/views/dxcalendar/index.php:14
 #: application/views/gridmap/index.php:60
 #: application/views/statistics/index.php:73
 msgid "Date from"
@@ -8506,7 +8510,6 @@ msgstr "Од датума"
 #: application/views/awards/wae/index.php:75
 #: application/views/awards/wwff/index.php:76
 #: application/views/countqsoby/index.php:55
-#: application/views/dxcalendar/index.php:15
 #: application/views/gridmap/index.php:64
 #: application/views/statistics/index.php:77
 msgid "Date to"
@@ -9330,6 +9333,7 @@ msgstr "Rađene nepotvrđene"
 #: application/views/bandmap/list.php:90 application/views/bandmap/list.php:305
 #: application/views/dashboard/index.php:431
 #: application/views/dashboard/index.php:440
+#: application/views/dxcalendar/index.php:167
 #: application/views/hamsat/index.php:21
 #: application/views/interface_assets/footer.php:51
 #: application/views/map/qso_map.php:27
@@ -10878,7 +10882,7 @@ msgstr "Кликните за приказ на IOTA-World.org"
 
 #: application/views/bandmap/list.php:125
 #: application/views/bandmap/list.php:413
-#: application/views/dxcalendar/index.php:19
+#: application/views/dxcalendar/index.php:219
 msgid "Source"
 msgstr "Izvor"
 
@@ -12422,7 +12426,7 @@ msgid "Set to active if to be listed in Contest-list"
 msgstr "Postavite na aktivno ako želite da bude prikazano u listi takmičenja"
 
 #: application/views/contestcalendar/index.php:10
-#: application/views/dxcalendar/index.php:3
+#: application/views/dxcalendar/index.php:4
 #: application/views/hamsat/index.php:13
 msgid "This data comes from"
 msgstr "Ovi podaci dolaze od"
@@ -14355,6 +14359,7 @@ msgstr[1] ""
 msgstr[2] ""
 
 #: application/views/dashboard/index.php:419
+#: application/views/dxcalendar/index.php:119
 msgid "Dates"
 msgstr ""
 
@@ -14374,6 +14379,7 @@ msgid "Deleted DXCCs"
 msgstr ""
 
 #: application/views/dashboard/index.php:515
+#: application/views/dxcalendar/index.php:186
 #: application/views/visitor/index.php:279
 msgid "Needed"
 msgstr "Potrebno"
@@ -15902,10 +15908,113 @@ msgstr ""
 msgid "Only QSOs with a gridsquare defined will be exported!"
 msgstr "Biće izvezeni samo QSO sa definisanim poljem!"
 
-#: application/views/dxcalendar/index.php:18
-#: application/views/view_log/qso.php:444
-msgid "QSL Info"
-msgstr "QSL info"
+#: application/views/dxcalendar/index.php:9
+msgid "No DXpeditions found"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:43
+#: application/views/dxcalendar/index.php:90
+#: application/views/dxcalendar/index.php:141
+msgid "On air now"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:47
+msgid "Active DXpeditions today"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:54
+#: application/views/dxcalendar/index.php:91
+msgid "Needed DXCC"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:58
+msgid "Not worked in active logbook"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:65
+msgid "Worked, unconfirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:69
+msgid "Entities needing confirmation"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:76
+msgid "Total upcoming"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:80
+#, php-format
+msgid "%d needed IOTA refs"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:92
+#: application/views/dxcalendar/index.php:182
+msgid "Unconfirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:93
+msgid "Needed IOTA"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:99
+msgid "Search callsign, DXCC, IOTA …"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:103
+#, php-format
+msgid "%d shown"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:141
+msgid "Ended"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:141
+msgid "Upcoming"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:167
+msgid "Callsign worked"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:167
+msgid "Callsign worked and confirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:168
+msgid "Search in logbook"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:169
+msgid "External info"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:178
+msgid "DXCC confirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:182
+msgid "DXCC worked, not confirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:186
+msgid "DXCC not worked in active logbook"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:205
+msgid "Island reference not worked in active logbook"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:209
+#: application/views/station_profile/create.php:201
+#: application/views/station_profile/edit.php:223
+msgid "IOTA World website"
+msgstr "IOTA World web sajt"
+
+#: application/views/dxcalendar/index.php:235
+msgid "No matching DXpeditions"
+msgstr ""
 
 #: application/views/email/admin_reset_password.php:3
 #: application/views/email/forgot_password.php:3
@@ -22542,11 +22651,6 @@ msgstr "IOTA referenca stanice. Na primer: EU-005"
 
 #: application/views/station_profile/create.php:201
 #: application/views/station_profile/edit.php:223
-msgid "IOTA World website"
-msgstr "IOTA World web sajt"
-
-#: application/views/station_profile/create.php:201
-#: application/views/station_profile/edit.php:223
 #, php-format
 msgid "You can look up IOTA references at the %s."
 msgstr "Možete potražiti IOTA reference na %s."
@@ -24664,6 +24768,10 @@ msgstr "Elevacija antene"
 #: application/views/view_log/qso.php:285
 msgid "Show all QSOs with this DXCC"
 msgstr ""
+
+#: application/views/view_log/qso.php:444
+msgid "QSL Info"
+msgstr "QSL info"
 
 #: application/views/view_log/qso.php:448
 msgid "QSL Card has been sent via the bureau"
