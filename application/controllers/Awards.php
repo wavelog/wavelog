@@ -409,6 +409,9 @@ class Awards extends CI_Controller {
 		// Set memory limit to unlimited to allow heavy usage
 		ini_set('memory_limit', '-1');
 
+		if (!clubaccess_check(6) && !clubaccess_check(9)) { $this->session->set_flashdata('error', __("You're not allowed to do that!")); redirect('awards/dxmarathon'); }
+		$onlyop = (clubaccess_check(6) && !clubaccess_check(9)) ? ($this->session->userdata('operator_callsign') ?? '') : null;
+
 		$this->load->model('dxmarathon');
 		$this->load->model('logbooks_model');
 
@@ -419,7 +422,7 @@ class Awards extends CI_Controller {
 		// list_logbook_relationships returns -1 if the logbook has no station locations
 		if ($logbooks_locations_array && $logbooks_locations_array[0] !== -1) {
 			$location_list = "'" . implode("','", $logbooks_locations_array) . "'";
-			$data['qsos'] = $this->dxmarathon->get_marathon_qsos($location_list, $postdata);
+			$data['qsos'] = $this->dxmarathon->get_marathon_qsos($location_list, $postdata, $onlyop);
 		} else {
 			$data['qsos'] = $this->db->query("SELECT * FROM " . $this->config->item('table_name') . " WHERE 1=0");
 		}

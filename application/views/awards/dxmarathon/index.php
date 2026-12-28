@@ -73,7 +73,7 @@
 					</div>
 					<div class="col-sm-6 col-md-3">
 						<button type="submit" class="btn btn-sm btn-primary me-1"><?= __("Show"); ?></button>
-						<button type="submit" formaction="<?php echo site_url('awards/dxmarathon_export'); ?>" class="btn btn-sm btn-secondary"><?= __("Export ADIF"); ?></button>
+						<?php if (clubaccess_check(6)) { ?><button type="submit" formaction="<?php echo site_url('awards/dxmarathon_export'); ?>" class="btn btn-sm btn-secondary"><?= __("Export ADIF"); ?></button><?php } ?>
 					</div>
 				</div>
 			</form>

@@ -170,9 +170,10 @@ class Dxmarathon extends CI_Model {
 		Returns all QSOs eligible for the DX Marathon in the given period,
 		with station data attached, for the ADIF export. The export keeps
 		the REGION and IOTA fields, so the official submission tool can do
-		the same entity matching as the scoring above.
+		the same entity matching as the scoring above. If $onlyop is set,
+		only QSOs operated by that callsign are returned (club members).
 	*/
-	function get_marathon_qsos($location_list, $postdata) {
+	function get_marathon_qsos($location_list, $postdata, $onlyop = null) {
 		$bindings = [];
 
 		$sql = "SELECT thcv.*, station_profile.*, dxcc_entities.name AS station_country
@@ -180,6 +181,11 @@ class Dxmarathon extends CI_Model {
 			JOIN station_profile ON station_profile.station_id = thcv.station_id
 			LEFT OUTER JOIN dxcc_entities ON station_profile.station_dxcc = dxcc_entities.adif
 			WHERE thcv.station_id IN (" . $location_list . ")";
+
+		if ($onlyop) {
+			$sql .= " AND UPPER(thcv.col_operator) = ?";
+			$bindings[] = $onlyop;
+		}
 
 		// Same conditions as the scoring queries: year/month, mode, eligible bands, no SAT
 		$sql .= $this->marathon_conditions($bindings, $postdata);
