@@ -233,7 +233,7 @@ function echo_table_header_col($name) {
 <div class="container dashboard px-3 px-lg-4 mt-3 mb-3" id="kpi-cards"<?php if (clubaccess_check(9)) { ?> title="<?= __("Right-click for options"); ?>"<?php } ?>>
 	<div class="row g-3">
 		<div class="col-6 col-md-4 col-lg-2">
-			<div class="card h-100">
+			<div class="card h-100 kpi-card">
 				<div class="card-header py-2">
 					<h6 class="mb-0"><i class="fas fa-list-ol"></i> <?= __("Total QSOs"); ?></h6>
 				</div>
@@ -243,7 +243,7 @@ function echo_table_header_col($name) {
 			</div>
 		</div>
 		<div class="col-6 col-md-4 col-lg-2">
-			<div class="card h-100">
+			<div class="card h-100 kpi-card">
 				<div class="card-header py-2">
 					<h6 class="mb-0"><i class="fas fa-calendar"></i> <?= __("QSOs this year"); ?></h6>
 				</div>
@@ -253,7 +253,7 @@ function echo_table_header_col($name) {
 			</div>
 		</div>
 		<div class="col-6 col-md-4 col-lg-2">
-			<div class="card h-100">
+			<div class="card h-100 kpi-card">
 				<div class="card-header py-2">
 					<h6 class="mb-0"><i class="fas fa-calendar-day"></i> <?= __("QSOs this month"); ?></h6>
 				</div>
@@ -263,7 +263,7 @@ function echo_table_header_col($name) {
 			</div>
 		</div>
 		<div class="col-6 col-md-4 col-lg-2">
-			<div class="card h-100">
+			<div class="card h-100 kpi-card">
 				<div class="card-header py-2">
 					<h6 class="mb-0"><i class="fas fa-clock"></i> <?= __("QSOs today"); ?></h6>
 				</div>
@@ -273,7 +273,7 @@ function echo_table_header_col($name) {
 			</div>
 		</div>
 		<div class="col-6 col-md-4 col-lg-2">
-			<div class="card h-100">
+			<div class="card h-100 kpi-card">
 				<div class="card-header py-2">
 					<h6 class="mb-0"><i class="fas fa-fire"></i> <?= __("Current Streak"); ?> <a href="<?php echo site_url('dayswithqso'); ?>#streaks" aria-label="<?= __("Current Streak"); ?>"><i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a></h6>
 				</div>
@@ -283,7 +283,7 @@ function echo_table_header_col($name) {
 			</div>
 		</div>
 		<div class="col-6 col-md-4 col-lg-2">
-			<div class="card h-100">
+			<div class="card h-100 kpi-card">
 				<div class="card-header py-2">
 					<h6 class="mb-0"><i class="fas fa-users"></i> <?= __("Unique callsigns"); ?> <a href="<?php echo site_url('statistics'); ?>#uniquetab" aria-label="<?= __("Unique callsigns"); ?>"><i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i></a></h6>
 				</div>
@@ -434,15 +434,15 @@ function echo_table_header_col($name) {
 								</td>
 								<td>
 									<?php if ($dxped->dxcc_adif >= 1) { ?>
-										<button type="button" class="btn btn-link text-decoration-none p-0 align-baseline" onclick="spawnLookupModal('<?= $dxped->dxcc_adif; ?>','dxcc')" aria-label="<?= __("Lookup DXCC"); ?> <?= $dxped->dxcc; ?>">
+										<button type="button" class="btn btn-link text-decoration-none p-0 align-baseline" onclick="spawnLookupModal('<?= $dxped->dxcc_adif; ?>','dxcc')" aria-label="<?= __("Lookup DXCC"); ?> <?= html_escape($dxped->dxcc); ?>">
 									<?php } ?>
 								<span class="badge <?= $dxped->dxcc_cnfmd ? 'bg-success' : ($dxped->dxcc_wked ? 'bg-warning' : ($dxped->no_dxcc ? '' : 'bg-danger')); ?>">
-									<?= $dxped->dxcc; ?><span class="visually-hidden"> (<?= $dxped->dxcc_cnfmd ? __("Confirmed") : ($dxped->dxcc_wked ? __("Worked") : __("Not worked")); ?>)</span>
+									<?= html_escape($dxped->dxcc); ?><span class="visually-hidden"> (<?= $dxped->dxcc_cnfmd ? __("Confirmed") : ($dxped->dxcc_wked ? __("Worked") : __("Not worked")); ?>)</span>
 								</span>
 									<?php if ($dxped->dxcc_adif >= 1) { echo '</button>'; } ?>
 								</td>
 								<td><small><?= ($dxped->dates[0] ?? '') . ' - ' . ($dxped->dates[1] ?? ''); ?></small></td>
-								<td><small><?= $dxped->qslinfo; ?></small></td>
+								<td><small><?= html_escape($dxped->qslinfo); ?></small></td>
 							</tr>
 							<?php } ?>
 						</tbody>
