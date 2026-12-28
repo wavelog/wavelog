@@ -12,8 +12,8 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
 "POT-Creation-Date: 2026-12-24 08:43+0000\n"
-"PO-Revision-Date: 2026-12-26 17:26+0000\n"
-"Last-Translator: Luca <lucabennati1996@gmail.com>\n"
+"PO-Revision-Date: 2026-12-29 09:17+0000\n"
+"Last-Translator: iv3cvn <ricentis@gmail.com>\n"
 "Language-Team: Italian <https://translate.wavelog.org/projects/wavelog/main-"
 "translation/it/>\n"
 "Language: it_IT\n"
@@ -26453,120 +26453,122 @@ msgstr "Utente LoTW. L'ultimo caricamento è stato "
 
 #: application/views/dxcalendar/index.php:9
 msgid "No DXpeditions found"
-msgstr ""
+msgstr "Nessuna DXpedition trovata"
 
 #: application/views/dxcalendar/index.php:43
 #: application/views/dxcalendar/index.php:90
 #: application/views/dxcalendar/index.php:141
 msgid "On air now"
-msgstr ""
+msgstr "In onda ora"
 
 #: application/views/dxcalendar/index.php:47
 msgid "Active DXpeditions today"
-msgstr ""
+msgstr "DXpedition attive oggi"
 
 #: application/views/dxcalendar/index.php:54
 #: application/views/dxcalendar/index.php:91
 msgid "Needed DXCC"
-msgstr ""
+msgstr "DXCC necessari"
 
 #: application/views/dxcalendar/index.php:58
 msgid "Not worked in active logbook"
-msgstr ""
+msgstr "Non lavorato nel logbook attivo"
 
 #: application/views/dxcalendar/index.php:65
 msgid "Worked, unconfirmed"
-msgstr ""
+msgstr "Collegato, non confermato"
 
 #: application/views/dxcalendar/index.php:69
 msgid "Entities needing confirmation"
-msgstr ""
+msgstr "Entità che necessitano di conferma"
 
 #: application/views/dxcalendar/index.php:76
 msgid "Total upcoming"
-msgstr ""
+msgstr "Totale imminenti"
 
 #: application/views/dxcalendar/index.php:80
 #, php-format
 msgid "%d needed IOTA refs"
-msgstr ""
+msgstr "%d referenze IOTA necessarie"
 
 #: application/views/dxcalendar/index.php:92
 #: application/views/dxcalendar/index.php:182
 msgid "Unconfirmed"
-msgstr ""
+msgstr "Non confermato"
 
 #: application/views/dxcalendar/index.php:93
 msgid "Needed IOTA"
-msgstr ""
+msgstr "IOTA necessarie"
 
 #: application/views/dxcalendar/index.php:99
 msgid "Search callsign, DXCC, IOTA …"
-msgstr ""
+msgstr "Cerca nominativo, DXCC, IOTA …"
 
 #: application/views/dxcalendar/index.php:103
 #, php-format
 msgid "%d shown"
-msgstr ""
+msgstr "%d visualizzati"
 
 #: application/views/dxcalendar/index.php:141
 msgid "Ended"
-msgstr ""
+msgstr "Terminato"
 
 #: application/views/dxcalendar/index.php:141
 msgid "Upcoming"
-msgstr ""
+msgstr "In arrivo"
 
 #: application/views/dxcalendar/index.php:167
 msgid "Callsign worked"
-msgstr ""
+msgstr "Nominativo collegato"
 
 #: application/views/dxcalendar/index.php:167
 msgid "Callsign worked and confirmed"
-msgstr ""
+msgstr "Nominativo collegato e confermato"
 
 #: application/views/dxcalendar/index.php:168
 msgid "Search in logbook"
-msgstr ""
+msgstr "Cerca nel logbook"
 
 #: application/views/dxcalendar/index.php:169
 msgid "External info"
-msgstr ""
+msgstr "Informazioni esterne"
 
 #: application/views/dxcalendar/index.php:178
 msgid "DXCC confirmed"
-msgstr ""
+msgstr "DXCC confermato"
 
 #: application/views/dxcalendar/index.php:182
 msgid "DXCC worked, not confirmed"
-msgstr ""
+msgstr "DXCC lavorato, non confermato"
 
 #: application/views/dxcalendar/index.php:186
 msgid "DXCC not worked in active logbook"
-msgstr ""
+msgstr "DXCC non lavorato nel logbook attivo"
 
 #: application/views/dxcalendar/index.php:205
 msgid "Island reference not worked in active logbook"
-msgstr ""
+msgstr "Referenza isola non lavorata nel logbook attivo"
 
 #: application/views/dxcalendar/index.php:235
 msgid "No matching DXpeditions"
-msgstr ""
+msgstr "Nessuna DXpedition corrispondente"
 
 #: application/controllers/Awards.php:363
 #: application/views/interface_assets/header.php:208
 msgid "DX Marathon"
-msgstr ""
+msgstr "DX Marathon"
 
 #: application/views/awards/dxmarathon/index.php:3
 msgid "CQ DX Marathon"
-msgstr ""
+msgstr "CQ DX Marathon"
 
 #: application/views/awards/dxmarathon/index.php:4
 msgid ""
 "The CQ DX Marathon is a yearlong activity beginning at 00:00 UTC January 1 "
 "and ending at 23:59 UTC December 31."
 msgstr ""
+"Il CQ DX Marathon è un'attività annuale che inizia alle 00:00 UTC del 1° "
+"gennaio e termina alle 23:59 UTC del 31 dicembre."
 
 #: application/views/awards/dxmarathon/index.php:5
 msgid ""
@@ -26576,25 +26578,33 @@ msgid ""
 "Italy Islands, Bear Island and Shetland Islands, which are identified by the "
 "REGION tag, otherwise by callsign, prefix or IOTA reference."
 msgstr ""
+"Assegna un punto per ogni paese e un punto per ogni zona CQ collegata "
+"durante l'anno. L'elenco dei paesi segue la CQ DX Countries List: le entità "
+"DXCC più le regioni WAE UN Vienna, Turchia europea, Sicilia, isole italiane "
+"africane, Isola degli Orsi e Isole Shetland, identificate dal tag REGION, "
+"altrimenti dal nominativo, dal prefisso o dal riferimento IOTA."
 
 #: application/views/awards/dxmarathon/index.php:6
 msgid ""
 "Only contacts on the 160m - 6m bands (including 60m and the WARC bands) are "
 "eligible, satellite contacts do not count. QSL confirmation is not required."
 msgstr ""
+"Sono validi solo i contatti sulle bande da 160 m a 6 m (incluse la banda dei "
+"60 m e le bande WARC); i contatti via satellite non sono conteggiati. Non è "
+"richiesta la conferma QSL."
 
 #: application/views/awards/dxmarathon/index.php:7
 #, php-format
 msgid "For more information, please visit: %s"
-msgstr ""
+msgstr "Per maggiori informazioni, visita %s"
 
 #: application/views/awards/dxmarathon/index.php:92
 msgid "Countries"
-msgstr ""
+msgstr "Countries"
 
 #: application/views/awards/dxmarathon/index.php:94
 msgid "Score"
-msgstr ""
+msgstr "Punteggio"
 
 #: application/views/awards/dxmarathon/index.php:108
 msgid "CQ zones worked"
@@ -26602,11 +26612,11 @@ msgstr ""
 
 #: application/views/awards/dxmarathon/index.php:158
 msgid "Countries worked"
-msgstr ""
+msgstr "Countries lavorati"
 
 #: application/models/Club_model.php:14
 msgid "Club QSL Manager"
-msgstr ""
+msgstr "Club QSL Manager"
 
 #: application/views/club/permissions.php:24
 #, php-format
@@ -26614,6 +26624,9 @@ msgid ""
 "%s has the same rights as %s, and may additionally set QSL Sent / Received "
 "on all QSOs of this clubstation and manage its OQRS requests."
 msgstr ""
+"%s ha gli stessi diritti di %s, e può inoltre impostare QSL inviata / "
+"ricevuta su tutti i QSO di questa stazione del club e gestire le relative "
+"richieste OQRS."
 
 #~ msgid "Search spots..."
 #~ msgstr "Cerca spot..."
