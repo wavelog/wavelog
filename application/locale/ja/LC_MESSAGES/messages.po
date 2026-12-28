@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
 "POT-Creation-Date: 2026-12-28 10:18+0000\n"
-"PO-Revision-Date: 2026-12-28 12:06+0000\n"
+"PO-Revision-Date: 2026-12-29 09:17+0000\n"
 "Last-Translator: \"S.NAKAO(JG3HLX)\" <hlx.nakao@gmail.com>\n"
 "Language-Team: Japanese <https://translate.wavelog.org/projects/wavelog/main-"
 "translation/ja/>\n"
@@ -26219,17 +26219,19 @@ msgstr "LoTWユーザー。最後のアップロードは "
 #: application/controllers/Awards.php:363
 #: application/views/interface_assets/header.php:208
 msgid "DX Marathon"
-msgstr ""
+msgstr "DXマラソン"
 
 #: application/views/awards/dxmarathon/index.php:3
 msgid "CQ DX Marathon"
-msgstr ""
+msgstr "CQ DXマラソン"
 
 #: application/views/awards/dxmarathon/index.php:4
 msgid ""
 "The CQ DX Marathon is a yearlong activity beginning at 00:00 UTC January 1 "
 "and ending at 23:59 UTC December 31."
 msgstr ""
+"CQ DXマラソンは、1月1日00:00 UTCに開始し、12月31日23:59 UTCに終了する、1年間"
+"にわたるイベントです。"
 
 #: application/views/awards/dxmarathon/index.php:5
 msgid ""
@@ -26239,37 +26241,44 @@ msgid ""
 "Italy Islands, Bear Island and Shetland Islands, which are identified by the "
 "REGION tag, otherwise by callsign, prefix or IOTA reference."
 msgstr ""
+"国ごとに1ポイント、交信したCQゾーンごとに1ポイントが加算されます 年間を通して"
+"交信した 。国リストはCQ DX国リストに準拠しており、DXCCエンティティに加え、WAE"
+"地域である国連ウィーン、ヨーロッパ・トルコ、シチリア、アフリカ・イタリア諸島"
+"、ベア島、シェトランド諸島が含まれます。これらの地域はREGIONタグで識別され、"
+"それ以外の場合はコールサイン、プレフィックス、またはIOTA参照で識別されます。"
 
 #: application/views/awards/dxmarathon/index.php:6
 msgid ""
 "Only contacts on the 160m - 6m bands (including 60m and the WARC bands) are "
 "eligible, satellite contacts do not count. QSL confirmation is not required."
 msgstr ""
+"160m～6mバンド（60mバンドおよびWARCバンドを含む）での交信のみが対象となり、衛"
+"星通信は対象外です。QSLカードの確認は不要です。"
 
 #: application/views/awards/dxmarathon/index.php:7
 #, php-format
 msgid "For more information, please visit: %s"
-msgstr ""
+msgstr "詳細については、以下をご覧ください。 %s"
 
 #: application/views/awards/dxmarathon/index.php:92
 msgid "Countries"
-msgstr ""
+msgstr "国々"
 
 #: application/views/awards/dxmarathon/index.php:94
 msgid "Score"
-msgstr ""
+msgstr "スコア"
 
 #: application/views/awards/dxmarathon/index.php:108
 msgid "CQ zones worked"
-msgstr ""
+msgstr "CQゾーン 交信済み"
 
 #: application/views/awards/dxmarathon/index.php:158
 msgid "Countries worked"
-msgstr ""
+msgstr "交信済(国・地域)数"
 
 #: application/models/Club_model.php:14
 msgid "Club QSL Manager"
-msgstr ""
+msgstr "クラブQSLマネージャー"
 
 #: application/views/club/permissions.php:24
 #, php-format
@@ -26277,6 +26286,8 @@ msgid ""
 "%s has the same rights as %s, and may additionally set QSL Sent / Received "
 "on all QSOs of this clubstation and manage its OQRS requests."
 msgstr ""
+"%s は %s と同じ権限を持ち、さらにこのクラブ局のすべてのQSOについて「QSL送信済"
+"み／受信済み」を設定したり、OQRSのリクエストを管理したりすることができます。"
 
 #~ msgid "Search spots..."
 #~ msgstr "スポットを検索..."
