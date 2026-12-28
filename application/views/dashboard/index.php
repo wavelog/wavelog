@@ -434,15 +434,15 @@ function echo_table_header_col($name) {
 								</td>
 								<td>
 									<?php if ($dxped->dxcc_adif >= 1) { ?>
-										<button type="button" class="btn btn-link text-decoration-none p-0 align-baseline" onclick="spawnLookupModal('<?= $dxped->dxcc_adif; ?>','dxcc')" aria-label="<?= __("Lookup DXCC"); ?> <?= $dxped->dxcc; ?>">
+										<button type="button" class="btn btn-link text-decoration-none p-0 align-baseline" onclick="spawnLookupModal('<?= $dxped->dxcc_adif; ?>','dxcc')" aria-label="<?= __("Lookup DXCC"); ?> <?= html_escape($dxped->dxcc); ?>">
 									<?php } ?>
 								<span class="badge <?= $dxped->dxcc_cnfmd ? 'bg-success' : ($dxped->dxcc_wked ? 'bg-warning' : ($dxped->no_dxcc ? '' : 'bg-danger')); ?>">
-									<?= $dxped->dxcc; ?><span class="visually-hidden"> (<?= $dxped->dxcc_cnfmd ? __("Confirmed") : ($dxped->dxcc_wked ? __("Worked") : __("Not worked")); ?>)</span>
+									<?= html_escape($dxped->dxcc); ?><span class="visually-hidden"> (<?= $dxped->dxcc_cnfmd ? __("Confirmed") : ($dxped->dxcc_wked ? __("Worked") : __("Not worked")); ?>)</span>
 								</span>
 									<?php if ($dxped->dxcc_adif >= 1) { echo '</button>'; } ?>
 								</td>
 								<td><small><?= ($dxped->dates[0] ?? '') . ' - ' . ($dxped->dates[1] ?? ''); ?></small></td>
-								<td><small><?= $dxped->qslinfo; ?></small></td>
+								<td><small><?= html_escape($dxped->qslinfo); ?></small></td>
 							</tr>
 							<?php } ?>
 						</tbody>

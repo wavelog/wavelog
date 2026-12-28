@@ -19,20 +19,8 @@ $(function () {
 	var searchTerm = '';
 
 	function rowMatches(row) {
-		var ok = true;
-		if (activeFilter === 'onair') {
-			ok = row.data('onair') == 1;
-		} else if (activeFilter === 'needdxcc') {
-			ok = row.data('needdxcc') == 1;
-		} else if (activeFilter === 'unconf') {
-			ok = row.data('unconf') == 1;
-		} else if (activeFilter === 'neediota') {
-			ok = row.data('neediota') == 1;
-		}
-		if (ok && searchTerm !== '') {
-			ok = (row.data('search') || '').indexOf(searchTerm) !== -1;
-		}
-		return ok;
+		var ok = activeFilter === 'all' || row.data(activeFilter) == 1;
+		return ok && searchTerm !== '' ? (row.data('search') || '').indexOf(searchTerm) !== -1 : ok;
 	}
 
 	function applyFilters() {
@@ -78,9 +66,6 @@ $(function () {
 
 	// Escape key while focused on the search input clears it as well
 	$('#dxcal-search').on('keydown', function (e) {
-		if (e.key === 'Escape' && $(this).val() !== '') {
-			e.preventDefault();
-			$(this).val('').trigger('input');
-		}
+		if (e.key === 'Escape' && this.value !== '') { e.preventDefault(); $('#dxcal-search-clear').trigger('click'); }
 	});
 });

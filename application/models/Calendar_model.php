@@ -357,7 +357,6 @@ class Calendar_model extends CI_Model {
 			$dxped->onair = ($dxped->dates[2]->format('Y-m-d') <= $this->today && $dxped->dates[3]->format('Y-m-d') >= $this->today);
 			$dxped->ended = ($dxped->dates[3]->format('Y-m-d') < $this->today);
 
-			$dxped->description = $item->description;
 			$descsplit = explode("\n", $item->description);
 
 			$dxped->call = preg_replace('/[^A-Za-z0-9\/]/', '', $descsplit[3] ?? '');
@@ -372,10 +371,6 @@ class Calendar_model extends CI_Model {
 				$dxped->no_dxcc = true;
 			}
 
-			$dxped->call_wked = false;
-			$dxped->call_cnfmd = false;
-			$dxped->dxcc_wked = false;
-			$dxped->dxcc_cnfmd = false;
 			$dxped->dxcc_adif = $chk_dxcc_val;
 
 			$qslinfo = (string) $descsplit[4];
@@ -391,13 +386,8 @@ class Calendar_model extends CI_Model {
 
 			// Extract IOTA reference (e.g. "AF-090") from the description text, if present.
 			// Restricted to the IOTA continent prefixes so that e.g. "QO-100" (satellite) is not matched.
-			$dxped->iota_ref = null;
-			$dxped->iota_wked = false;
-			$dxped->iota_cnfmd = false;
-			if (preg_match('/\b((?:AF|AN|AS|EU|NA|OC|SA)-[0-9]{3})\b/', (string) $item->description, $iota_match)) {
-				$dxped->iota_ref = $iota_match[1];
-				$iotas_to_check[$iota_match[1]] = true;
-			}
+			$dxped->iota_ref = preg_match('/\b((?:AF|AN|AS|EU|NA|OC|SA)-[0-9]{3})\b/', (string) $item->description, $iota_match) ? $iota_match[1] : null;
+			if ($dxped->iota_ref !== null) { $iotas_to_check[$dxped->iota_ref] = true; }
 
 			$calls_to_check[$dxped->call] = true;
 
@@ -412,11 +402,9 @@ class Calendar_model extends CI_Model {
 			$dxped->call_cnfmd = $call_status['cnfmd'] ?? false;
 			$dxped->dxcc_wked = $dxcc_status['wked'] ?? false;
 			$dxped->dxcc_cnfmd = $dxcc_status['cnfmd'] ?? false;
-			if ($dxped->iota_ref !== null) {
-				$iota_status = $statuses['iota'][$dxped->iota_ref] ?? [];
-				$dxped->iota_wked = $iota_status['wked'] ?? false;
-				$dxped->iota_cnfmd = $iota_status['cnfmd'] ?? false;
-			}
+			$iota_status = $statuses['iota'][$dxped->iota_ref ?? ''] ?? [];
+			$dxped->iota_wked = $iota_status['wked'] ?? false;
+			$dxped->iota_cnfmd = $iota_status['cnfmd'] ?? false;
 		}
 
 		return $dxpeds;

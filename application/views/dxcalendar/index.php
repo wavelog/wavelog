@@ -137,21 +137,10 @@
 			<!-- Dates + operation status -->
 			<div class="dxcal-cell-dates">
 				<div class="dxcal-dates"><?= htmlspecialchars($item->dates[0], ENT_QUOTES, 'UTF-8'); ?> – <?= htmlspecialchars($item->dates[1], ENT_QUOTES, 'UTF-8'); ?></div>
-<?php
-			if ($item->onair) {
-?>
-				<div class="dxcal-date-status dxcal-status-onair"><i class="fas fa-tower-broadcast"></i> <?= __("On air now"); ?></div>
-<?php
-			} elseif ($item->ended) {
-?>
-				<div class="dxcal-date-status dxcal-status-ended"><?= __("Ended"); ?></div>
-<?php
-			} else {
-?>
-				<div class="dxcal-date-status dxcal-status-upcoming"><?= __("Upcoming"); ?></div>
-<?php
-			}
-?>
+			<?php
+			$st = $item->onair ? array('onair', __("On air now")) : ($item->ended ? array('ended', __("Ended")) : array('upcoming', __("Upcoming")));
+			?>
+				<div class="dxcal-date-status dxcal-status-<?= $st[0]; ?>"><?= $item->onair ? '<i class="fas fa-tower-broadcast"></i> ' : ''; ?><?= $st[1]; ?></div>
 			</div>
 
 			<!-- DXCC entity -->
@@ -232,13 +221,7 @@
 
 			<!-- Notes -->
 			<div class="dxcal-cell-notes">
-<?php
-			if ($item->info != '') {
-?>
-				<div class="dxcal-info"><?= htmlspecialchars($item->info, ENT_QUOTES, 'UTF-8'); ?></div>
-<?php
-			}
-?>
+				<?= $item->info != '' ? '<div class="dxcal-info">' . htmlspecialchars($item->info, ENT_QUOTES, 'UTF-8') . '</div>' : ''; ?>
 			</div>
 		</div>
 <?php
