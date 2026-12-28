@@ -137,13 +137,15 @@
 					if ($zone->qrz) $letters .= 'Z';
 					if ($zone->clublog) $letters .= 'C';
 
+					$qso_link = 'javascript:displayContacts(' . js_escape($zone->cqz) . ',"All","All","All",' . js_escape($postdata['mode']) . ',"CQZone","",' . js_escape($postdata['datefrom']) . ',' . js_escape($postdata['dateto']) . ')';
+
 					echo '<tr>';
 					echo '<td>' . $i++ . '</td>';
-					echo '<td><a href=\'javascript:displayContacts("' . $zone->cqz . '","All","All","All","' . $postdata['mode'] . '","CQZone","","' . $postdata['datefrom'] . '","' . $postdata['dateto'] . '")\'>' . $zone->cqz . '</a></td>';
+					echo '<td><a href=\'' . $qso_link . '\'>' . $zone->cqz . '</a></td>';
 					if ($letters != '') {
-						echo '<td><div class="bg-success awardsBgSuccess"><a href=\'javascript:displayContacts("' . $zone->cqz . '","All","All","All","' . $postdata['mode'] . '","CQZone","","' . $postdata['datefrom'] . '","' . $postdata['dateto'] . '")\'>' . $letters . '</a></div></td>';
+						echo '<td><div class="bg-success awardsBgSuccess"><a href=\'' . $qso_link . '\'>' . $letters . '</a></div></td>';
 					} else {
-						echo '<td><div class="bg-danger awardsBgWarning"><a href=\'javascript:displayContacts("' . $zone->cqz . '","All","All","All","' . $postdata['mode'] . '","CQZone","","' . $postdata['datefrom'] . '","' . $postdata['dateto'] . '")\'>W</a></div></td>';
+						echo '<td><div class="bg-danger awardsBgWarning"><a href=\'' . $qso_link . '\'>W</a></div></td>';
 					}
 					echo '</tr>' . "\n";
 				}
@@ -175,7 +177,7 @@
 					if ($entity->clublog) $letters .= 'C';
 
 					// Popup shows the QSOs that scored this country in the selected period
-					$qso_link = 'javascript:displayContacts("' . $entity->key . '","All","All","All","' . $postdata['mode'] . '","DXMarathon","","' . $postdata['datefrom'] . '","' . $postdata['dateto'] . '")';
+					$qso_link = 'javascript:displayContacts(' . js_escape($entity->key) . ',"All","All","All",' . js_escape($postdata['mode']) . ',"DXMarathon","",' . js_escape($postdata['datefrom']) . ',' . js_escape($postdata['dateto']) . ')';
 
 					echo '<tr>';
 					echo '<td>' . $i++ . '</td>';
