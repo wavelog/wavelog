@@ -20,14 +20,14 @@
 	$sections = array();
 
 	foreach ($rss as $item) {
-		$need_dxcc = ($item->dxcc_adif >= 1 && !$item->dxcc_wked);
-		$unconf_dxcc = ($item->dxcc_adif >= 1 && $item->dxcc_wked && !$item->dxcc_cnfmd);
-		$need_iota = ($item->iota_ref !== null && !$item->iota_wked);
+		$item->need_dxcc = ($item->dxcc_adif >= 1 && !$item->dxcc_wked);
+		$item->unconf_dxcc = ($item->dxcc_adif >= 1 && $item->dxcc_wked && !$item->dxcc_cnfmd);
+		$item->need_iota = ($item->iota_ref !== null && !$item->iota_wked);
 
 		if ($item->onair) { $onair_rows++; }
-		if ($need_dxcc) { $needdxcc_rows++; $needed_dxcc_adifs[$item->dxcc_adif] = true; }
-		if ($unconf_dxcc) { $unconf_rows++; $unconfirmed_dxcc_adifs[$item->dxcc_adif] = true; }
-		if ($need_iota) { $neediota_rows++; $needed_iota_refs[$item->iota_ref] = true; }
+		if ($item->need_dxcc) { $needdxcc_rows++; $needed_dxcc_adifs[$item->dxcc_adif] = true; }
+		if ($item->unconf_dxcc) { $unconf_rows++; $unconfirmed_dxcc_adifs[$item->dxcc_adif] = true; }
+		if ($item->need_iota) { $neediota_rows++; $needed_iota_refs[$item->iota_ref] = true; }
 
 		$month_key = $item->dates[2]->format('Y-m');
 		if (!isset($sections[$month_key])) { $sections[$month_key] = array(); }
@@ -125,17 +125,13 @@
 			</div>
 <?php
 		foreach ($items as $item) {
-			$need_dxcc = ($item->dxcc_adif >= 1 && !$item->dxcc_wked);
-			$unconf_dxcc = ($item->dxcc_adif >= 1 && $item->dxcc_wked && !$item->dxcc_cnfmd);
-			$need_iota = ($item->iota_ref !== null && !$item->iota_wked);
-
 			$search_haystack = mb_strtolower(implode(' ', array($item->call, $item->dxcc, (string) $item->iota_ref, $item->info, $item->qslinfo, $item->source)));
 ?>
 		<div class="dxcal-row"
 			data-onair="<?php echo $item->onair ? 1 : 0; ?>"
-			data-needdxcc="<?php echo $need_dxcc ? 1 : 0; ?>"
-			data-unconf="<?php echo $unconf_dxcc ? 1 : 0; ?>"
-			data-neediota="<?php echo $need_iota ? 1 : 0; ?>"
+			data-needdxcc="<?php echo $item->need_dxcc ? 1 : 0; ?>"
+			data-unconf="<?php echo $item->unconf_dxcc ? 1 : 0; ?>"
+			data-neediota="<?php echo $item->need_iota ? 1 : 0; ?>"
 			data-search="<?= htmlspecialchars($search_haystack, ENT_QUOTES, 'UTF-8'); ?>">
 
 			<!-- Dates + operation status -->
@@ -192,11 +188,11 @@
 ?>
 				<a class="dxcal-chip text-bg-success" href="javascript:spawnLookupModal('<?= (int) $item->dxcc_adif; ?>','dxcc')" data-bs-toggle="tooltip" data-bs-title="<?= __("DXCC confirmed"); ?>">✓ <?= __("Confirmed"); ?></a>
 <?php
-				} elseif ($unconf_dxcc) {
+				} elseif ($item->unconf_dxcc) {
 ?>
 				<a class="dxcal-chip text-bg-warning" href="javascript:spawnLookupModal('<?= (int) $item->dxcc_adif; ?>','dxcc')" data-bs-toggle="tooltip" data-bs-title="<?= __("DXCC worked, not confirmed"); ?>"><?= __("Unconfirmed"); ?></a>
 <?php
-				} elseif ($need_dxcc) {
+				} elseif ($item->need_dxcc) {
 ?>
 				<a class="dxcal-chip text-bg-danger" href="javascript:spawnLookupModal('<?= (int) $item->dxcc_adif; ?>','dxcc')" data-bs-toggle="tooltip" data-bs-title="<?= __("DXCC not worked in active logbook"); ?>">★ <?= __("Needed"); ?></a>
 <?php

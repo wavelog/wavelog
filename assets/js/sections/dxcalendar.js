@@ -1,7 +1,7 @@
 // DX Calendar page: client-side filtering, search and counters
 
 // Navigate to the Search page with the callsign POSTed, so the search
-// input is pre-filled and the search auto-runs (see search/main.php)
+// input is pre-filled and the search auto-runs (see interface_assets/footer.php)
 function dxcalSearchLogbook(call) {
 	var form = document.createElement('form');
 	form.method = 'post';

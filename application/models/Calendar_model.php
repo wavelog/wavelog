@@ -360,8 +360,7 @@ class Calendar_model extends CI_Model {
 			$dxped->description = $item->description;
 			$descsplit = explode("\n", $item->description);
 
-			$call = (string) $descsplit[3];
-			$dxped->call = trim(str_replace('--', '', $call));
+			$dxped->call = preg_replace('/[^A-Za-z0-9\/]/', '', $descsplit[3] ?? '');
 
 			$chk_dxcc = $dxccobj->dxcc_lookup($dxped->call . "X", $dxped->dates[2]->format('Y-m-d'));
 			if (($chk_dxcc['adif'] ?? '') != '') {
@@ -388,7 +387,7 @@ class Calendar_model extends CI_Model {
 			$dxped->source = str_replace('Source: ', '', $source);
 
 			$dxped->info = (string) ($descsplit[6] ?? '');
-			$dxped->link = (string) $item->link;
+			$dxped->link = preg_match('#^https?://#i', (string) $item->link) ? (string) $item->link : '#';
 
 			// Extract IOTA reference (e.g. "AF-090") from the description text, if present.
 			// Restricted to the IOTA continent prefixes so that e.g. "QO-100" (satellite) is not matched.
@@ -426,22 +425,10 @@ class Calendar_model extends CI_Model {
 	/**
 	 * Get DXpeditions active on today's date with worked/confirmed status.
 	 * Used by the Dashboard card.
+	 *
+	 * @return array<object> DXpeditions currently on air (onair flag set)
 	 */
 	public function get_active_dxpeditions() {
-		$all = $this->get_all_dxpeditions();
-
-		$active = array();
-		foreach ($all as $dxped) {
-			if ($dxped->dates === false) {
-				continue;
-			}
-			$startDate = $dxped->dates[2]->format('Y-m-d');
-			$endDate = $dxped->dates[3]->format('Y-m-d');
-			if ($startDate <= $this->today && $endDate >= $this->today) {
-				$active[] = $dxped;
-			}
-		}
-
-		return $active;
+		return array_filter($this->get_all_dxpeditions(), fn($dxped) => $dxped->onair);
 	}
 }
