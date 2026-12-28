@@ -256,7 +256,7 @@ msgstr "Ducting troposférico"
 #: application/controllers/Webadif.php:10
 #: application/controllers/Webadif.php:103
 #: application/controllers/Zonechecker.php:16
-#: application/models/Club_model.php:84
+#: application/models/Club_model.php:84 application/controllers/Awards.php:412
 msgid "You're not allowed to do that!"
 msgstr "¡No está permitido hacer eso!"
 
@@ -288,6 +288,8 @@ msgstr "Mapa de Cuadrículas Activado"
 #: application/views/interface_assets/footer.php:54
 #: application/views/visitor/layout/footer.php:12
 #: application/views/visitor/layout/header.php:68
+#: application/controllers/Awards.php:1690
+#: application/controllers/Awards.php:1727
 msgid "Gridsquares"
 msgstr "Cuadrículas"
 
@@ -347,6 +349,7 @@ msgstr "Zonas"
 #: application/controllers/Activationplanner.php:33
 #: application/controllers/Awards.php:2780
 #: application/views/awards/itu/index.php:27
+#: application/controllers/Awards.php:2894
 msgid "ITU Zones"
 msgstr "Zonas ITU"
 
@@ -356,6 +359,7 @@ msgstr "Estados / Provincias"
 
 #: application/controllers/Activationplanner.php:75
 #: application/views/interface_assets/header.php:342
+#: application/views/interface_assets/header.php:344
 msgid "Activation Planner"
 msgstr "Planificador de Activación"
 
@@ -385,6 +389,7 @@ msgstr "fecha incorrecta"
 
 #: application/controllers/Adif.php:264
 #: application/views/interface_assets/header.php:553
+#: application/views/interface_assets/header.php:555
 msgid "ADIF Import / Export"
 msgstr "Importar / Exportar ADIF"
 
@@ -438,6 +443,7 @@ msgstr ""
 #: application/controllers/Amsatstatus.php:195
 #: application/views/amsatstatus/index.php:10
 #: application/views/interface_assets/header.php:336
+#: application/views/interface_assets/header.php:338
 msgid "AMSAT Satellite Status"
 msgstr "Estado de Satélite AMSAT"
 
@@ -547,6 +553,30 @@ msgstr "Diplomas"
 #: application/controllers/Awards.php:2997
 #: application/controllers/Awards.php:3072
 #: application/controllers/Awards.php:3214
+#: application/controllers/Awards.php:363
+#: application/controllers/Awards.php:640
+#: application/controllers/Awards.php:728
+#: application/controllers/Awards.php:778
+#: application/controllers/Awards.php:900
+#: application/controllers/Awards.php:998
+#: application/controllers/Awards.php:1098
+#: application/controllers/Awards.php:1268
+#: application/controllers/Awards.php:1330
+#: application/controllers/Awards.php:1392
+#: application/controllers/Awards.php:1454
+#: application/controllers/Awards.php:1539
+#: application/controllers/Awards.php:1572
+#: application/controllers/Awards.php:1712
+#: application/controllers/Awards.php:1919
+#: application/controllers/Awards.php:2070
+#: application/controllers/Awards.php:2121
+#: application/controllers/Awards.php:2702
+#: application/controllers/Awards.php:2894
+#: application/controllers/Awards.php:3024
+#: application/controllers/Awards.php:3098
+#: application/controllers/Awards.php:3111
+#: application/controllers/Awards.php:3186
+#: application/controllers/Awards.php:3328
 #, php-format
 msgid "Awards - %s"
 msgstr "Diplomas - %s"
@@ -578,6 +608,7 @@ msgstr "Diplomas - %s"
 #: application/views/view_log/partial/log_ajax.php:13
 #: application/views/view_log/qso.php:415
 #: application/views/visitor/index.php:23
+#: application/views/interface_assets/header.php:259
 msgid "DOK"
 msgstr "DOK"
 
@@ -615,33 +646,43 @@ msgstr "DOK"
 #: application/views/stationsetup/locationlist.php:16
 #: application/views/timeplotter/index.php:21
 #: application/views/dxcalendar/index.php:120
+#: application/views/interface_assets/header.php:210
 msgid "DXCC"
 msgstr "DXCC"
 
 #: application/controllers/Awards.php:393
+#: application/controllers/Awards.php:507
 msgid "Awards - WAPC"
 msgstr "Premios - WAPC"
 
 #: application/controllers/Awards.php:473
+#: application/controllers/Awards.php:587
 msgid "Awards - WAJA"
 msgstr "Diplomas - WAJA"
 
 #: application/controllers/Awards.php:526 application/views/bands/index.php:54
 #: application/views/interface_assets/header.php:279
+#: application/controllers/Awards.php:640
+#: application/views/interface_assets/header.php:281
 msgid "JCC"
 msgstr "JCC"
 
 #: application/controllers/Awards.php:614 application/views/bands/index.php:55
 #: application/views/interface_assets/header.php:281
+#: application/controllers/Awards.php:728
+#: application/views/interface_assets/header.php:283
 msgid "JCG"
 msgstr "JCG"
 
 #: application/controllers/Awards.php:664 application/views/bands/index.php:61
 #: application/views/interface_assets/header.php:214
+#: application/controllers/Awards.php:778
+#: application/views/interface_assets/header.php:216
 msgid "VUCC"
 msgstr "VUCC"
 
 #: application/controllers/Awards.php:695
+#: application/controllers/Awards.php:809
 msgid "Log View - VUCC"
 msgstr "Vista de registro - VUCC"
 
@@ -655,11 +696,13 @@ msgstr "Vista de registro - VUCC"
 #: application/controllers/Timeline.php:137
 #: application/controllers/Timeline.php:140
 #: application/controllers/Timeline.php:143
+#: application/controllers/Awards.php:860
 msgid "Log View"
 msgstr "Vista de registro"
 
 #: application/controllers/Awards.php:747
 #: application/controllers/Countqsoby.php:102
+#: application/controllers/Awards.php:861
 msgid "and"
 msgstr "y"
 
@@ -680,39 +723,46 @@ msgstr "y"
 #: application/views/awards/wwff/index.php:3
 #: application/views/awards/wwff/index.php:132
 #: application/views/countqsoby/index.php:81
+#: application/controllers/Awards.php:862
 msgid "Every band (w/o SAT)"
 msgstr "Todas las bandas (sin SAT)"
 
 #: application/controllers/Awards.php:748
 #: application/controllers/Countqsoby.php:103
+#: application/controllers/Awards.php:862
 msgid "band"
 msgstr "banda"
 
 #: application/controllers/Awards.php:751
 #: application/controllers/Countqsoby.php:106
+#: application/controllers/Awards.php:865
 msgid " and satellite "
 msgstr " y satélite "
 
 #: application/controllers/Awards.php:754
 #: application/controllers/Callstats.php:108
 #: application/controllers/Countqsoby.php:109
+#: application/controllers/Awards.php:868
 msgid " and orbit type "
 msgstr " y tipo de órbita "
 
 #: application/controllers/Awards.php:758
 #: application/controllers/Callstats.php:112
 #: application/controllers/Countqsoby.php:113
+#: application/controllers/Awards.php:872
 msgid " and propagation "
 msgstr " y propagación "
 
 #: application/controllers/Awards.php:761
 #: application/controllers/Callstats.php:115
 #: application/controllers/Countqsoby.php:116
+#: application/controllers/Awards.php:875
 msgid " and mode "
 msgstr " y modo "
 
 #: application/controllers/Awards.php:764
 #: application/controllers/Countqsoby.php:125
+#: application/controllers/Awards.php:878
 msgid " and "
 msgstr " y "
 
@@ -744,6 +794,8 @@ msgstr " y "
 #: application/views/user/edit.php:399
 #: application/views/view_log/partial/log_ajax.php:10
 #: application/views/visitor/index.php:21
+#: application/controllers/Awards.php:900
+#: application/views/interface_assets/header.php:237
 msgid "SOTA"
 msgstr "SOTA"
 
@@ -767,6 +819,7 @@ msgstr "SOTA"
 #: application/views/user/edit.php:351 application/views/user/edit.php:375
 #: application/views/user/edit.php:400
 #: application/views/view_log/partial/log_ajax.php:11
+#: application/controllers/Awards.php:998
 msgid "WWFF"
 msgstr "WWFF"
 
@@ -792,66 +845,87 @@ msgstr "WWFF"
 #: application/views/user/edit.php:352 application/views/user/edit.php:376
 #: application/views/user/edit.php:401
 #: application/views/view_log/partial/log_ajax.php:12
+#: application/controllers/Awards.php:1098
+#: application/views/interface_assets/header.php:241
 msgid "POTA"
 msgstr "POTA"
 
 #: application/controllers/Awards.php:1154
+#: application/controllers/Awards.php:1268
 msgid "CQ WAZ (Worked All Zones)"
 msgstr "CQ WAZ (Trabajado en Todas las Zonas)"
 
 #: application/controllers/Awards.php:1216
 #: application/views/accumulate/index.php:60
 #: application/views/timeline/index.php:52
+#: application/controllers/Awards.php:1330
 msgid "Worked All States (WAS)"
 msgstr "Worked All States (WAS)"
 
 #: application/controllers/Awards.php:1278 application/views/bands/index.php:57
 #: application/views/interface_assets/header.php:245
+#: application/controllers/Awards.php:1392
+#: application/views/interface_assets/header.php:247
 msgid "RAC"
 msgstr "RAC"
 
 #: application/controllers/Awards.php:1340 application/views/bands/index.php:52
+#: application/controllers/Awards.php:1454
 msgid "H26"
 msgstr "H26"
 
 #: application/controllers/Awards.php:1425
+#: application/controllers/Awards.php:1539
 msgid "IOTA (Island On The Air)"
 msgstr "IOTA (Islas en el Aire)"
 
 #: application/controllers/Awards.php:1458
 #: application/views/interface_assets/header.php:313
+#: application/controllers/Awards.php:1572
+#: application/views/interface_assets/header.php:315
 msgid "US Counties"
 msgstr "Condados de EEUU"
 
 #: application/controllers/Awards.php:1542
+#: application/controllers/Awards.php:1656
 msgid "Log View - Counties"
 msgstr "Vista de registro - Condados"
 
 #: application/controllers/Awards.php:1558
+#: application/controllers/Awards.php:1672
 msgid "Awards - "
 msgstr "Diplomas - "
 
 #: application/controllers/Awards.php:1577
 #: application/controllers/Awards.php:1614
+#: application/controllers/Awards.php:1691
+#: application/controllers/Awards.php:1728
 msgid "Gridsquares worked"
 msgstr "Cuadrículas trabajadas"
 
 #: application/controllers/Awards.php:1578
 #: application/controllers/Awards.php:1615
+#: application/controllers/Awards.php:1692
+#: application/controllers/Awards.php:1729
 msgid "Gridsquares confirmed on LoTW"
 msgstr "Cuadrículas confirmadas en LoTW"
 
 #: application/controllers/Awards.php:1579
 #: application/controllers/Awards.php:1616
+#: application/controllers/Awards.php:1693
+#: application/controllers/Awards.php:1730
 msgid "Gridsquares confirmed by paper QSL"
 msgstr "Cuadrículas confirmadas por QSL físicas"
 
 #: application/controllers/Awards.php:1580
 #: application/controllers/Awards.php:1617
+#: application/controllers/Awards.php:1694
+#: application/controllers/Awards.php:1731
 msgid "Total Gridsquares worked"
 msgstr "Total de Cuadrículas trabajadas"
 
 #: application/controllers/Awards.php:1598
+#: application/controllers/Awards.php:1712
 msgid "Fred Fish Memorial Award (FFMA)"
 msgstr "Diploma Memorial Fred Fish (FFMA)"
 
@@ -864,87 +938,111 @@ msgstr "Diploma Memorial Fred Fish (FFMA)"
 #: application/views/stationsetup/locationlist.php:26
 #: application/views/user/edit.php:936 application/views/view_log/qso.php:380
 #: application/views/view_log/qso.php:700
+#: application/controllers/Awards.php:1919
+#: application/views/interface_assets/header.php:214
 msgid "SIG"
 msgstr "SIG"
 
 #: application/controllers/Awards.php:1824
+#: application/controllers/Awards.php:1938
 msgid "Awards - SIG - "
 msgstr "Diplomas - SIG - "
 
 #: application/controllers/Awards.php:1956 application/views/bands/index.php:62
+#: application/controllers/Awards.php:2070
 msgid "WAP"
 msgstr "WAP"
 
 #: application/controllers/Awards.php:2007
 #: application/views/interface_assets/header.php:271
+#: application/controllers/Awards.php:2121
+#: application/views/interface_assets/header.php:273
 msgid "WAIP"
 msgstr "WAIP"
 
 #: application/controllers/Awards.php:2688
+#: application/controllers/Awards.php:2802
 msgid "England"
 msgstr "Inglaterra"
 
 #: application/controllers/Awards.php:2689
+#: application/controllers/Awards.php:2803
 msgid "Isle of Man"
 msgstr "Isla de Man"
 
 #: application/controllers/Awards.php:2690
+#: application/controllers/Awards.php:2804
 msgid "Northern Ireland"
 msgstr "Irlanda del Norte"
 
 #: application/controllers/Awards.php:2691
+#: application/controllers/Awards.php:2805
 msgid "Jersey"
 msgstr "Jersey"
 
 #: application/controllers/Awards.php:2692
+#: application/controllers/Awards.php:2806
 msgid "Scotland"
 msgstr "Escocia"
 
 #: application/controllers/Awards.php:2693
+#: application/controllers/Awards.php:2807
 msgid "Guernsey"
 msgstr "Guernsey"
 
 #: application/controllers/Awards.php:2694
+#: application/controllers/Awards.php:2808
 msgid "Wales"
 msgstr "Gales"
 
 #: application/controllers/Awards.php:2910
 #: application/views/awards/wac/index.php:7
 #: application/views/interface_assets/header.php:218
+#: application/controllers/Awards.php:3024
+#: application/views/interface_assets/header.php:220
 msgid "Worked All Continents (WAC)"
 msgstr "Worked All Continents (WAC)"
 
 #: application/controllers/Awards.php:2984
+#: application/controllers/Awards.php:3098
 msgid "WAE"
 msgstr "WAE"
 
 #: application/controllers/Awards.php:2997
 #: application/views/interface_assets/header.php:228
+#: application/controllers/Awards.php:3111
+#: application/views/interface_assets/header.php:230
 msgid "73 on 73"
 msgstr "73 en 73"
 
 #: application/controllers/Awards.php:3072
 #: application/views/awards/wpx/wpx_details.php:19
+#: application/controllers/Awards.php:3186
 msgid "WPX"
 msgstr "WPX"
 
 #: application/controllers/Awards.php:3214
 #: application/views/awards/pl_polska/index.php:41
 #: application/views/interface_assets/header.php:295
+#: application/controllers/Awards.php:3328
+#: application/views/interface_assets/header.php:297
 msgid "\"Polska\" Award"
 msgstr "Premio \"Polska\""
 
 #: application/controllers/Awards.php:3258
+#: application/controllers/Awards.php:3372
 msgid "Awards - AMSAT Rover"
 msgstr "Premios - AMSAT Rover"
 
 #: application/controllers/Azimuthal.php:14
 #: application/views/interface_assets/header.php:344
+#: application/views/interface_assets/header.php:346
 msgid "Azimuthal Map"
 msgstr "Mapa Azimutal"
 
 #: application/controllers/Backup.php:14 application/views/backup/main.php:14
 #: application/views/interface_assets/header.php:369
+#: application/views/interface_assets/header.php:371
 msgid "Backup"
 msgstr "Copia de seguridad"
 
@@ -959,6 +1057,7 @@ msgstr "Notas - Copia de seguridad"
 #: application/views/statistics/index.php:17
 #: application/views/statistics/index.php:110
 #: application/views/statistics/qsltable.php:115
+#: application/views/interface_assets/header.php:512
 msgid "Bands"
 msgstr "Bandas"
 
@@ -1193,6 +1292,7 @@ msgstr "Concurso %s actualizado"
 
 #: application/controllers/Contestcalendar.php:11
 #: application/views/interface_assets/header.php:332
+#: application/views/interface_assets/header.php:334
 msgid "Contest Calendar"
 msgstr "Calendario de Concursos"
 
@@ -1460,6 +1560,7 @@ msgstr "Zona ITU"
 #: application/views/timeplotter/index.php:39
 #: application/views/user/modals/first_login_wizard.php:75
 #: application/views/zonechecker/index.php:23
+#: application/views/awards/dxmarathon/index.php:125
 msgid "CQ Zone"
 msgstr "Zona CQ"
 
@@ -1541,6 +1642,7 @@ msgstr "Cuadrícula inválida"
 
 #: application/controllers/Cron.php:37
 #: application/views/interface_assets/header.php:373
+#: application/views/interface_assets/header.php:375
 msgid "Cron Manager"
 msgstr "Gestión de Cron"
 
@@ -1640,6 +1742,7 @@ msgstr "No funciona"
 
 #: application/controllers/Csv.php:19 application/views/csv/index.php:3
 #: application/views/interface_assets/header.php:564
+#: application/views/interface_assets/header.php:566
 msgid "SOTA CSV Export"
 msgstr "Exportar CSV de SOTA"
 
@@ -1677,6 +1780,7 @@ msgstr "Días con QSOs"
 
 #: application/controllers/Dbtools.php:22
 #: application/views/interface_assets/header.php:347
+#: application/views/interface_assets/header.php:349
 msgid "Database Tools"
 msgstr "Herramientas de bases de datos"
 
@@ -1808,12 +1912,14 @@ msgstr "y propagación"
 
 #: application/controllers/Dxatlas.php:18
 #: application/views/interface_assets/header.php:560
+#: application/views/interface_assets/header.php:562
 msgid "DX Atlas Gridsquare Export"
 msgstr "Exportar Cuadrícula DX Atlas"
 
 #: application/controllers/Dxcalendar.php:8
 #: application/views/dxcalendar/index.php:7
 #: application/views/interface_assets/header.php:330
+#: application/views/interface_assets/header.php:332
 msgid "DX Calendar"
 msgstr "Calendario DX"
 
@@ -2026,6 +2132,7 @@ msgstr "No se encontraron QSOs para subir."
 #: application/controllers/Kmlexport.php:24
 #: application/views/interface_assets/header.php:558
 #: application/views/kml/index.php:3
+#: application/views/interface_assets/header.php:560
 msgid "KML Export"
 msgstr "Exportación KML"
 
@@ -2507,6 +2614,7 @@ msgstr "Todas las búsquedas de callbook fallaron o no obtuvieron resultados."
 #: application/views/view_log/partial/log_ajax.php:5
 #: application/views/view_log/qso.php:115 application/views/visitor/index.php:6
 #: application/views/visitor/mini.php:185 application/views/widgets/qsos.php:18
+#: application/views/awards/dxmarathon/index.php:56
 msgid "Mode"
 msgstr "Modo"
 
@@ -2616,6 +2724,7 @@ msgstr "País"
 #: application/views/user/edit.php:373 application/views/user/edit.php:398
 #: application/views/view_log/partial/log_ajax.php:9
 #: application/views/visitor/index.php:18
+#: application/views/interface_assets/header.php:239
 msgid "IOTA"
 msgstr "IOTA"
 
@@ -2901,6 +3010,7 @@ msgstr "Búsqueda rápida"
 #: application/views/lotw_views/index.php:19
 #: application/views/lotw_views/upload_cert.php:3
 #: application/views/user/edit.php:1132 application/views/visitor/index.php:328
+#: application/views/interface_assets/header.php:602
 msgid "Logbook of the World"
 msgstr "Libro de Registro del Mundo"
 
@@ -3069,6 +3179,8 @@ msgstr "Mapa de QSO"
 #: application/views/mode/index.php:27
 #: application/views/statistics/qsltable.php:111
 #: application/views/usermode/index.php:25
+#: application/views/interface_assets/header.php:363
+#: application/views/interface_assets/header.php:514
 msgid "Modes"
 msgstr "Modos"
 
@@ -3083,6 +3195,7 @@ msgstr "Modo %s actualizado"
 
 #: application/controllers/Most_wanted_squares.php:22
 #: application/views/interface_assets/header.php:562
+#: application/views/interface_assets/header.php:564
 msgid "Most Wanted Squares"
 msgstr "Cuadrículas más buscadas"
 
@@ -3215,7 +3328,7 @@ msgstr ""
 #: application/models/Logbook_model.php:163
 #: application/models/Logbook_model.php:1698
 #: application/views/contesting/logger/components/qso-form.php:44
-#: application/views/qso/index.php:40
+#: application/views/qso/index.php:40 application/models/Logbook_model.php:1710
 msgid "Invalid callsign"
 msgstr "Indicativo de llamada no válido"
 
@@ -3385,6 +3498,7 @@ msgstr "Identificador de estación no válido"
 
 #: application/controllers/Oqrs.php:180
 #: application/views/interface_assets/header.php:585
+#: application/views/interface_assets/header.php:587
 msgid "OQRS Requests"
 msgstr "Solicitudes OQRS"
 
@@ -3454,6 +3568,7 @@ msgstr ""
 
 #: application/controllers/Qrz.php:300
 #: application/views/interface_assets/header.php:603
+#: application/views/interface_assets/header.php:605
 msgid "QRZ Logbook"
 msgstr "Libro de registro QRZ"
 
@@ -3510,6 +3625,7 @@ msgstr ""
 
 #: application/controllers/Qslpostcard.php:34
 #: application/views/interface_assets/header.php:594
+#: application/views/interface_assets/header.php:596
 msgid "QSL Postcard Designer"
 msgstr "Diseñador de postales QSL"
 
@@ -3582,6 +3698,7 @@ msgstr "Transferencia de llamada"
 
 #: application/controllers/Radio.php:16
 #: application/views/interface_assets/header.php:617
+#: application/views/interface_assets/header.php:619
 msgid "Hardware Interfaces"
 msgstr "Interfaces de hardware"
 
@@ -3690,6 +3807,10 @@ msgstr "Editar"
 #: application/views/themes/index.php:107 application/views/user/index.php:119
 #: application/views/user/index.php:228 application/views/view_log/qso.php:728
 #: application/views/view_log/qso.php:736
+#: application/views/interface_assets/footer.php:2751
+#: application/views/interface_assets/footer.php:2769
+#: application/views/interface_assets/footer.php:2788
+#: application/views/interface_assets/footer.php:2806
 msgid "Delete"
 msgstr "Eliminar"
 
@@ -3725,6 +3846,7 @@ msgstr "Radio eliminado con éxito"
 #: application/views/statistics/index.php:90
 #: application/views/statistics/index.php:158
 #: application/views/statistics/qsltable.php:120
+#: application/views/interface_assets/header.php:367
 msgid "Satellites"
 msgstr "Satélites"
 
@@ -3738,6 +3860,7 @@ msgstr "Editar satélite"
 
 #: application/controllers/Satellite.php:201
 #: application/views/interface_assets/header.php:338
+#: application/views/interface_assets/header.php:340
 msgid "Satellite Flightpath"
 msgstr "Trayectoria de vuelo del satélite"
 
@@ -3806,6 +3929,8 @@ msgstr "Error genérico al publicar en hams.at. Inténtalo de nuevo más tarde."
 #: application/views/visitor/layout/footer.php:14
 #: application/views/visitor/layout/header.php:97
 #: application/views/visitor/layout/header.php:98
+#: application/views/interface_assets/header.php:427
+#: application/views/interface_assets/header.php:434
 msgid "Search"
 msgstr "Buscar"
 
@@ -3874,6 +3999,9 @@ msgstr "Por favor, verifica el valor del localizador de cuadrícula (%s)"
 #: application/views/interface_assets/header.php:551
 #: application/views/interface_assets/header.php:701
 #: application/views/most_wanted_squares/index.php:9
+#: application/views/interface_assets/header.php:511
+#: application/views/interface_assets/header.php:553
+#: application/views/interface_assets/header.php:703
 msgid "Station Setup"
 msgstr "Configuración de la estación"
 
@@ -3953,6 +4081,7 @@ msgstr "Establecer como Libro de Guardia Activo"
 #: application/views/interface_assets/header.php:699
 #: application/views/stationsetup/stationsetup.php:61
 #: application/views/view_log/index.php:6
+#: application/views/interface_assets/header.php:701
 msgid "Active Logbook"
 msgstr "Libro de registro activo"
 
@@ -4108,6 +4237,8 @@ msgstr "Iniciales EME"
 #: application/views/interface_assets/header.php:367
 #: application/views/interface_assets/header.php:463
 #: application/views/interface_assets/header.php:465
+#: application/views/interface_assets/header.php:369
+#: application/views/interface_assets/header.php:467
 msgid "Themes"
 msgstr "Temas"
 
@@ -4269,6 +4400,7 @@ msgstr "Actualización de archivo de cuadricula VUCC fallida. Resultado: "
 
 #: application/controllers/User.php:51
 #: application/views/interface_assets/header.php:357
+#: application/views/interface_assets/header.php:359
 msgid "User Accounts"
 msgstr "Cuentas de Usuario"
 
@@ -4376,6 +4508,7 @@ msgstr "Error de inicio de sesión. Inténtalo de nuevo."
 #: application/views/interface_assets/header.php:445
 #: application/views/user/login.php:84
 #: application/views/visitor/layout/header.php:87
+#: application/views/interface_assets/header.php:447
 msgid "Login"
 msgstr "Iniciar Sesión"
 
@@ -4609,6 +4742,7 @@ msgstr "No se han seleccionado QSOs"
 #: application/controllers/Webadif.php:108
 #: application/controllers/Webadif.php:189
 #: application/views/interface_assets/header.php:604
+#: application/views/interface_assets/header.php:606
 msgid "QO-100 Dx Club Upload"
 msgstr "Subida del Club Dx QO-100"
 
@@ -5444,24 +5578,30 @@ msgid "Station not accessible"
 msgstr "Estación no accesible"
 
 #: application/models/Logbook_model.php:1094
+#: application/models/Logbook_model.php:1106
 msgid "Realtime upload disabled"
 msgstr "Carga en tiempo real desactivada"
 
 #: application/models/Logbook_model.php:1688
+#: application/models/Logbook_model.php:1700
 msgid "Station ID not allowed"
 msgstr "ID de estación no permitida"
 
 #: application/models/Logbook_model.php:1693
+#: application/models/Logbook_model.php:1705
 msgid "No Call given"
 msgstr "Ningún indicativo dado"
 
 #: application/models/Logbook_model.php:1769
 #: application/models/Logbook_model.php:1968
+#: application/models/Logbook_model.php:1781
+#: application/models/Logbook_model.php:1980
 msgid "DXCC has to be Numeric"
 msgstr "DXCC tiene que ser numérico"
 
 #: application/models/Logbook_model.php:5369
 #: application/models/Logbook_model.php:5381
+#: application/models/Logbook_model.php:5393
 #, php-format
 msgid ""
 "Differing station callsign %s while importing QSO with %s for %s: SKIPPED"
@@ -5470,6 +5610,7 @@ msgstr ""
 
 #: application/models/Logbook_model.php:5377
 #: application/models/Logbook_model.php:5389
+#: application/models/Logbook_model.php:5401
 #, php-format
 msgid ""
 "Differing locator %s while importing QSO with %s for station locator %s: "
@@ -5480,6 +5621,7 @@ msgstr ""
 
 #: application/models/Logbook_model.php:5393
 #: application/models/Logbook_model.php:5405
+#: application/models/Logbook_model.php:5417
 msgid ""
 "You tried to import a QSO without valid date. This QSO wasn't imported. It's "
 "invalid"
@@ -5489,6 +5631,7 @@ msgstr ""
 
 #: application/models/Logbook_model.php:5403
 #: application/models/Logbook_model.php:5415
+#: application/models/Logbook_model.php:5427
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO without any given CALL. This QSO wasn't "
@@ -5499,6 +5642,7 @@ msgstr ""
 
 #: application/models/Logbook_model.php:5410
 #: application/models/Logbook_model.php:5422
+#: application/models/Logbook_model.php:5434
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid CALL. This QSO wasn't "
@@ -5509,6 +5653,7 @@ msgstr ""
 
 #: application/models/Logbook_model.php:5416
 #: application/models/Logbook_model.php:5428
+#: application/models/Logbook_model.php:5440
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid PROP_MODE. This QSO "
@@ -5519,6 +5664,7 @@ msgstr ""
 
 #: application/models/Logbook_model.php:5422
 #: application/models/Logbook_model.php:5434
+#: application/models/Logbook_model.php:5446
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid SAT_MODE. This QSO "
@@ -5529,6 +5675,7 @@ msgstr ""
 
 #: application/models/Logbook_model.php:5428
 #: application/models/Logbook_model.php:5440
+#: application/models/Logbook_model.php:5452
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_GRIDSQUARE. This QSO "
@@ -5539,6 +5686,7 @@ msgstr ""
 
 #: application/models/Logbook_model.php:5434
 #: application/models/Logbook_model.php:5446
+#: application/models/Logbook_model.php:5458
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_VUCC_GRIDS. This QSO "
@@ -5549,6 +5697,7 @@ msgstr ""
 
 #: application/models/Logbook_model.php:5504
 #: application/models/Logbook_model.php:5516
+#: application/models/Logbook_model.php:5528
 #, php-format
 msgid ""
 "QSO on %s: Band '%s' is not in the band configuration. This QSO wasn't "
@@ -5559,6 +5708,7 @@ msgstr ""
 
 #: application/models/Logbook_model.php:5511
 #: application/models/Logbook_model.php:5523
+#: application/models/Logbook_model.php:5535
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO without any given Band. This QSO wasn't "
@@ -5569,22 +5719,26 @@ msgstr ""
 
 #: application/models/Logbook_model.php:5769
 #: application/models/Logbook_model.php:5781
+#: application/models/Logbook_model.php:5793
 msgid "the qslrdate is invalid (YYYYMMDD)"
 msgstr "la qslrfecha es inválida (AAAAMMDD)"
 
 #: application/models/Logbook_model.php:5780
 #: application/models/Logbook_model.php:5792
+#: application/models/Logbook_model.php:5804
 msgid "the qslsdate is invalid (YYYYMMDD)"
 msgstr "la qslfecha es inválida (YYYYMMDD)"
 
 #: application/models/Logbook_model.php:5843
 #: application/models/Logbook_model.php:5855
+#: application/models/Logbook_model.php:5867
 msgid "the clublog_qso_upload_date is invalid (YYYYMMDD)"
 msgstr "la fecha de carga de clublog_qso es inválida (AAAAMMDD)"
 
 #: application/models/Logbook_model.php:6189
 #: application/views/simplefle/index.php:41
 #: application/models/Logbook_model.php:6201
+#: application/models/Logbook_model.php:6213
 msgid "Duplicate for"
 msgstr "Duplicado para"
 
@@ -5592,31 +5746,38 @@ msgstr "Duplicado para"
 #: application/models/Logbook_model.php:6356
 #: application/models/Logbook_model.php:6268
 #: application/models/Logbook_model.php:6368
+#: application/models/Logbook_model.php:6280
+#: application/models/Logbook_model.php:6380
 msgid "QSO could not be matched"
 msgstr "QSOs que no concuerdan"
 
 #: application/models/Logbook_model.php:6264
 #: application/models/Logbook_model.php:6276
+#: application/models/Logbook_model.php:6288
 msgid "confirmed by LoTW/Clublog/eQSL/Contest"
 msgstr "confirmados por LoTW/Clublog/eQSL/Concurso"
 
 #: application/models/Logbook_model.php:6270
 #: application/models/Logbook_model.php:6282
+#: application/models/Logbook_model.php:6294
 msgid "confirmed by award manager"
 msgstr "confirmados por el administrador del premio"
 
 #: application/models/Logbook_model.php:6274
 #: application/models/Logbook_model.php:6286
+#: application/models/Logbook_model.php:6298
 msgid "confirmed by cross-check of DCL data"
 msgstr "confirmados al hacer chequeo cruzadoc on datos de DCL"
 
 #: application/models/Logbook_model.php:6278
 #: application/models/Logbook_model.php:6290
+#: application/models/Logbook_model.php:6302
 msgid "confirmation pending"
 msgstr "pendiente de confirmación"
 
 #: application/models/Logbook_model.php:6281
 #: application/models/Logbook_model.php:6293
+#: application/models/Logbook_model.php:6305
 msgid "unconfirmed"
 msgstr "sin confirmar"
 
@@ -5624,16 +5785,19 @@ msgstr "sin confirmar"
 #: application/views/satellite/index.php:82
 #: application/views/satellite/satinfo.php:41
 #: application/models/Logbook_model.php:6296
+#: application/models/Logbook_model.php:6308
 msgid "unknown"
 msgstr "desconocido"
 
 #: application/models/Logbook_model.php:6359
 #: application/models/Logbook_model.php:6371
+#: application/models/Logbook_model.php:6383
 msgid "POTA reference already in log"
 msgstr "La referencia POTA ya se encuentra en el log"
 
 #: application/models/Logbook_model.php:6362
 #: application/models/Logbook_model.php:6374
+#: application/models/Logbook_model.php:6386
 msgid "QSO updated"
 msgstr "QSO actualizado"
 
@@ -5652,6 +5816,7 @@ msgstr "QSO actualizado"
 #: application/views/user/edit.php:383 application/views/user/edit.php:409
 #: application/views/view_log/partial/log_ajax.php:22
 #: application/models/Logbook_model.php:6800
+#: application/models/Logbook_model.php:6812
 msgid "Bearing"
 msgstr "Dirección"
 
@@ -5783,6 +5948,7 @@ msgstr "Número acumulado de WAJA trabajados"
 #: application/views/statistics/qsltable.php:77
 #: application/views/timeline/index.php:99
 #: application/views/visitor/index.php:252
+#: application/views/awards/dxmarathon/index.php:27
 msgid "Year"
 msgstr "Año"
 
@@ -5795,6 +5961,7 @@ msgstr "Anualmente"
 #: application/views/accumulate/index.php:10
 #: application/views/statistics/index.php:22
 #: application/views/visitor/index.php:257
+#: application/views/awards/dxmarathon/index.php:37
 msgid "Month"
 msgstr "Mes"
 
@@ -5946,6 +6113,8 @@ msgstr "Diferencia"
 #: application/views/visitor/layout/footer.php:170
 #: application/views/wabtool/index.php:20
 #: application/views/dxcalendar/index.php:89
+#: application/views/awards/dxmarathon/index.php:39
+#: application/views/awards/dxmarathon/index.php:58
 msgid "All"
 msgstr "Todo"
 
@@ -6054,6 +6223,7 @@ msgstr "Ninguno/Vacío"
 #: application/views/timeline/index.php:413
 #: application/views/timeline/index.php:448
 #: application/views/timeplotter/index.php:75
+#: application/views/awards/dxmarathon/index.php:75
 msgid "Show"
 msgstr "Mostrar"
 
@@ -6167,6 +6337,7 @@ msgstr "Gridsquares Activadas"
 #: application/views/timeline/index.php:358
 #: application/views/timeline/index.php:395
 #: application/views/timeline/index.php:430
+#: application/views/interface_assets/header.php:228
 msgid "Satellite"
 msgstr "Satélite"
 
@@ -6966,6 +7137,7 @@ msgstr ""
 #: application/views/interface_assets/footer.php:34
 #: application/views/interface_assets/footer.php:666
 #: application/views/interface_assets/footer.php:2466
+#: application/views/interface_assets/footer.php:2518
 msgid "DANGER"
 msgstr "PELIGRO"
 
@@ -7449,6 +7621,8 @@ msgstr "Referencia POTA en ADIF"
 #: application/views/timeline/index.php:242
 #: application/views/usermode/index.php:41
 #: application/views/dxcalendar/index.php:122
+#: application/views/awards/dxmarathon/index.php:126
+#: application/views/awards/dxmarathon/index.php:165
 msgid "Status"
 msgstr "Estado"
 
@@ -7967,6 +8141,8 @@ msgstr ""
 #: application/views/awards/was/index.php:34
 #: application/views/awards/wwff/index.php:19
 #: application/views/awards/wwff/index.php:27
+#: application/views/awards/dxmarathon/index.php:2
+#: application/views/awards/dxmarathon/index.php:15
 msgid "Award Info"
 msgstr "Información del premio"
 
@@ -8096,6 +8272,7 @@ msgstr "Ir a Perfil de Estación"
 #: application/views/gridmap/index.php:35
 #: application/views/logbookadvanced/index.php:344
 #: application/views/mode/index.php:80 application/views/usermode/index.php:68
+#: application/views/awards/dxmarathon/index.php:21
 msgid "Filters"
 msgstr "Filtros"
 
@@ -8873,6 +9050,7 @@ msgstr "Mostrar no trabajados"
 #: application/views/logbookadvanced/index.php:54
 #: application/views/qso/edit_ajax.php:404
 #: application/views/view_log/qso.php:25
+#: application/views/interface_assets/footer.php:2497
 msgid "QSL Card"
 msgstr "Tarjeta QSL"
 
@@ -8882,6 +9060,7 @@ msgstr "Tarjeta QSL"
 #: application/views/awards/wac/index.php:134
 #: application/views/awards/wae/index.php:210
 #: application/views/lookup/result.php:37
+#: application/views/awards/dxmarathon/index.php:112
 msgid "Legend:"
 msgstr "Leyenda:"
 
@@ -8891,6 +9070,7 @@ msgstr "Leyenda:"
 #: application/views/awards/wac/index.php:135
 #: application/views/awards/wae/index.php:211
 #: application/views/lookup/result.php:29
+#: application/views/awards/dxmarathon/index.php:113
 msgid "(Q)SL-Paper-Card"
 msgstr "Tarjeta de papel (Q)SL"
 
@@ -8900,6 +9080,7 @@ msgstr "Tarjeta de papel (Q)SL"
 #: application/views/awards/wac/index.php:136
 #: application/views/awards/wae/index.php:212
 #: application/views/lookup/result.php:30
+#: application/views/awards/dxmarathon/index.php:114
 msgid "(L)oTW"
 msgstr "(L)oTW"
 
@@ -8909,6 +9090,7 @@ msgstr "(L)oTW"
 #: application/views/awards/wac/index.php:137
 #: application/views/awards/wae/index.php:213
 #: application/views/lookup/result.php:31
+#: application/views/awards/dxmarathon/index.php:115
 msgid "(e)QSL"
 msgstr "(e)QSL"
 
@@ -8918,6 +9100,7 @@ msgstr "(e)QSL"
 #: application/views/awards/wac/index.php:138
 #: application/views/awards/wae/index.php:214
 #: application/views/lookup/result.php:32
+#: application/views/awards/dxmarathon/index.php:116
 msgid "QR(Z)-\"confirmation\""
 msgstr "QR(Z)-\"confirmación\""
 
@@ -8927,6 +9110,7 @@ msgstr "QR(Z)-\"confirmación\""
 #: application/views/awards/wac/index.php:139
 #: application/views/awards/wae/index.php:215
 #: application/views/lookup/result.php:33
+#: application/views/awards/dxmarathon/index.php:117
 msgid "(C)lublog"
 msgstr "(C)lublog"
 
@@ -8936,6 +9120,7 @@ msgstr "(C)lublog"
 #: application/views/awards/wac/index.php:140
 #: application/views/awards/wae/index.php:216
 #: application/views/lookup/result.php:34
+#: application/views/awards/dxmarathon/index.php:118
 msgid "(W)orked"
 msgstr "(W) Trabajado"
 
@@ -8953,6 +9138,7 @@ msgstr "(W) Trabajado"
 #: application/views/awards/wapc/index.php:198
 #: application/views/awards/was/index.php:190
 #: application/views/awards/wpx/index.php:156
+#: application/views/awards/dxmarathon/index.php:88
 msgid "Summary"
 msgstr "Resumen"
 
@@ -9288,6 +9474,7 @@ msgstr "Nombre DXCC"
 #: application/views/dbtools/statecheckresult.php:14
 #: application/views/timeline/index.php:237
 #: application/views/timeline/index.php:356
+#: application/views/awards/dxmarathon/index.php:164
 msgid "Prefix"
 msgstr "Prefijo"
 
@@ -9296,6 +9483,7 @@ msgid "Slots"
 msgstr "Slots"
 
 #: application/views/awards/dxcc/index.php:557
+#: application/views/awards/dxmarathon/index.php:84
 msgid "No results found for your search criteria. Please try again."
 msgstr ""
 "No se encontraron resultados para el criterio de búsqueda. Por favor intente "
@@ -9307,6 +9495,7 @@ msgstr "No hay datos de modo disponibles."
 
 #: application/views/awards/ffma/index.php:11
 #: application/views/interface_assets/header.php:319
+#: application/views/interface_assets/header.php:321
 msgid "Fred Fish Memorial Award"
 msgstr "Premio Conmemorativo Fred Fish"
 
@@ -10880,6 +11069,7 @@ msgid "Maidenhead fields"
 msgstr "Campos de Maidenhead"
 
 #: application/views/azimuthal/index.php:48
+#: application/views/awards/dxmarathon/index.php:93
 msgid "CQ zones"
 msgstr "Zonas CQ"
 
@@ -11491,6 +11681,7 @@ msgstr "Regresar a casa"
 
 #: application/views/bandmap/list.php:212
 #: application/views/interface_assets/header.php:328
+#: application/views/interface_assets/header.php:330
 msgid "DX Cluster"
 msgstr "DX Cluster"
 
@@ -11775,6 +11966,7 @@ msgstr "Estación DX"
 
 #: application/views/bandmap/list.php:570
 #: application/views/bandmap/list.php:609
+#: application/views/awards/dxmarathon/index.php:163
 msgid "Entity"
 msgstr "Entidad"
 
@@ -11961,16 +12153,19 @@ msgstr "Condado USA"
 
 #: application/views/bands/index.php:63
 #: application/views/interface_assets/header.php:251
+#: application/views/interface_assets/header.php:253
 msgid "WAPC"
 msgstr "WAPC"
 
 #: application/views/bands/index.php:64
 #: application/views/interface_assets/header.php:277
+#: application/views/interface_assets/header.php:279
 msgid "WAJA"
 msgstr "WAJA"
 
 #: application/views/bands/index.php:65
 #: application/views/interface_assets/header.php:315
+#: application/views/interface_assets/header.php:317
 msgid "WAS"
 msgstr "WAS"
 
@@ -12855,6 +13050,7 @@ msgstr "Nombre ADIF"
 #: application/views/stationsetup/locationlist.php:10
 #: application/views/usermode/index.php:6
 #: application/views/usermode/index.php:51
+#: application/views/interface_assets/header.php:680
 msgid "Active"
 msgstr "Activo"
 
@@ -13450,6 +13646,7 @@ msgstr "Recargar ahora"
 #: application/views/contesting/logger/index.php:171
 #: application/views/contesting/logger/index.php:198
 #: application/views/interface_assets/header.php:643
+#: application/views/interface_assets/header.php:645
 msgid "Switch Operator"
 msgstr "Cambiar operador"
 
@@ -13829,6 +14026,7 @@ msgstr ""
 
 #: application/views/contesting/manager/export_cbr.php:46
 #: application/views/interface_assets/header.php:566
+#: application/views/interface_assets/header.php:568
 msgid "Cabrillo Export"
 msgstr "Exportación Cabrillo"
 
@@ -14019,6 +14217,7 @@ msgstr "Descargar Cabrillo"
 
 #: application/views/contesting/manager/export_edi.php:46
 #: application/views/interface_assets/header.php:568
+#: application/views/interface_assets/header.php:570
 msgid "EDI Export"
 msgstr "Exportación EDI"
 
@@ -14225,6 +14424,7 @@ msgstr ""
 
 #: application/views/contesting/manager/index.php:17
 #: application/views/interface_assets/header.php:363
+#: application/views/interface_assets/header.php:365
 msgid "Contests"
 msgstr "Concursos"
 
@@ -14269,6 +14469,7 @@ msgid "START"
 msgstr "EMPEZAR"
 
 #: application/views/contesting/manager/index.php:95
+#: application/views/awards/dxmarathon/index.php:76
 msgid "Export ADIF"
 msgstr "Exportar ADIF"
 
@@ -14406,6 +14607,7 @@ msgstr "GeoJSON"
 
 #: application/views/countychecker/index.php:13
 #: application/views/interface_assets/header.php:424
+#: application/views/interface_assets/header.php:426
 msgid "Log"
 msgstr "Registro"
 
@@ -16768,6 +16970,7 @@ msgstr "Subir QSOs"
 #: application/views/eqsl/import.php:15 application/views/eqsl/result.php:17
 #: application/views/eqsl/tools.php:15
 #: application/views/interface_assets/header.php:326
+#: application/views/interface_assets/header.php:328
 msgid "Tools"
 msgstr "Herramientas"
 
@@ -16958,6 +17161,10 @@ msgstr "Fecha QSL"
 #: application/views/statistics/antennaanalytics.php:85
 #: application/views/view_log/qso.php:729
 #: application/views/view_log/qso.php:737
+#: application/views/interface_assets/footer.php:2752
+#: application/views/interface_assets/footer.php:2770
+#: application/views/interface_assets/footer.php:2789
+#: application/views/interface_assets/footer.php:2807
 msgid "View"
 msgstr "Ver."
 
@@ -17552,6 +17759,7 @@ msgstr ""
 #: application/views/interface_assets/footer.php:231
 #: application/views/interface_assets/header.php:631
 #: application/views/options/tabs.php:37
+#: application/views/interface_assets/header.php:633
 msgid "Version Info"
 msgstr "Información de Versión"
 
@@ -17677,71 +17885,89 @@ msgid "Total count"
 msgstr "Cuenta total"
 
 #: application/views/interface_assets/footer.php:2447
+#: application/views/interface_assets/footer.php:2499
 msgid "QSL Card for "
 msgstr "Tarjeta QSL para "
 
 #: application/views/interface_assets/footer.php:2467
+#: application/views/interface_assets/footer.php:2519
 msgid "Warning! Are you sure you want to delete this QSL card?"
 msgstr "¡Advertencia! ¿Estás seguro de que deseas eliminar esta tarjeta QSL?"
 
 #: application/views/interface_assets/footer.php:2507
 #: application/views/view_log/qso.php:43
+#: application/views/interface_assets/footer.php:2559
 msgid "eQSL Card"
 msgstr "Tarjeta eQSL"
 
 #: application/views/interface_assets/footer.php:2509
+#: application/views/interface_assets/footer.php:2561
 msgid "eQSL Card for "
 msgstr "Tarjeta eQSL para "
 
 #: application/views/interface_assets/footer.php:2711
 #: application/views/interface_assets/footer.php:2748
 #: application/views/view_log/qso.php:727
+#: application/views/interface_assets/footer.php:2763
+#: application/views/interface_assets/footer.php:2800
 msgid "QSL image file"
 msgstr "Archivo de imagen QSL"
 
 #: application/views/interface_assets/footer.php:2730
+#: application/views/interface_assets/footer.php:2782
 msgid "Front QSL Card"
 msgstr "Frente de la tarjeta QSL"
 
 #: application/views/interface_assets/footer.php:2766
+#: application/views/interface_assets/footer.php:2818
 msgid "Back QSL Card"
 msgstr "Tarjeta QSL trasera"
 
 #: application/views/interface_assets/footer.php:2770
+#: application/views/interface_assets/footer.php:2822
 msgid "The QSL card upload could not be completed."
 msgstr "La carga de la tarjeta QSL no se pudo completar."
 
 #: application/views/interface_assets/footer.php:2770
 #: application/views/qslpostcard/designer.php:31
+#: application/views/interface_assets/footer.php:2822
 msgid "Upload failed"
 msgstr "Fallo de carga"
 
 #: application/views/interface_assets/footer.php:2778
 #: application/views/interface_assets/footer.php:2803
+#: application/views/interface_assets/footer.php:2830
+#: application/views/interface_assets/footer.php:2855
 msgid "Add additional QSOs to a QSL Card"
 msgstr "Agregar QSOs adicionales a una tarjeta QSL"
 
 #: application/views/interface_assets/footer.php:2814
+#: application/views/interface_assets/footer.php:2866
 msgid "Something went wrong. Please try again!"
 msgstr "Algo salió mal. ¡Inténtalo de nuevo!"
 
 #: application/views/interface_assets/footer.php:2900
+#: application/views/interface_assets/footer.php:2952
 msgid "US Counties for state"
 msgstr "Condados de EE.UU. por estado"
 
 #: application/views/interface_assets/footer.php:2948
+#: application/views/interface_assets/footer.php:3000
 msgid "Worked counties for state:"
 msgstr "Condados trabajados para el estado:"
 
 #: application/views/interface_assets/footer.php:2949
+#: application/views/interface_assets/footer.php:3001
 msgid "Confirmed counties for state:"
 msgstr "Condados confirmados para el estado:"
 
 #: application/views/interface_assets/footer.php:2950
+#: application/views/interface_assets/footer.php:3002
 msgid "Counties in state:"
 msgstr "Condados en el estado:"
 
 #: application/views/interface_assets/footer.php:2951
+#: application/views/interface_assets/footer.php:3003
 msgid "Needed counties for state:"
 msgstr "Condados necesarios para el estado:"
 
@@ -17812,115 +18038,143 @@ msgid "CQ WAZ"
 msgstr "CQ WAZ"
 
 #: application/views/interface_assets/header.php:210
+#: application/views/interface_assets/header.php:212
 msgid "ITU"
 msgstr "ITU"
 
 #: application/views/interface_assets/header.php:216
+#: application/views/interface_assets/header.php:218
 msgid "Worked All Europe (WAE)"
 msgstr "Trabajado Toda Europa (WAE)"
 
 #: application/views/interface_assets/header.php:220
+#: application/views/interface_assets/header.php:222
 msgid "Worked All Prefixes (WPX)"
 msgstr "Trabajado Todos los Prefijos (WPX)"
 
 #: application/views/interface_assets/header.php:222
+#: application/views/interface_assets/header.php:224
 msgid "World Wide Flora Fauna (WWFF)"
 msgstr "World Wide Flora Fauna (WWFF)"
 
 #: application/views/interface_assets/header.php:229
+#: application/views/interface_assets/header.php:231
 msgid "AMSAT Rover"
 msgstr "AMSAT Rover"
 
 #: application/views/interface_assets/header.php:243
+#: application/views/interface_assets/header.php:245
 msgid "Canada"
 msgstr "Canadá"
 
 #: application/views/interface_assets/header.php:249
+#: application/views/interface_assets/header.php:251
 msgid "China"
 msgstr "China"
 
 #: application/views/interface_assets/header.php:255
+#: application/views/interface_assets/header.php:257
 msgid "Germany"
 msgstr "Alemania"
 
 #: application/views/interface_assets/header.php:259
+#: application/views/interface_assets/header.php:261
 msgid "DL Gridmaster"
 msgstr "DL Gridmaster"
 
 #: application/views/interface_assets/header.php:263
+#: application/views/interface_assets/header.php:265
 msgid "Great Britain"
 msgstr "Gran Bretaña"
 
 #: application/views/interface_assets/header.php:265
+#: application/views/interface_assets/header.php:267
 msgid "WAB"
 msgstr "WAB"
 
 #: application/views/interface_assets/header.php:269
+#: application/views/interface_assets/header.php:271
 msgid "Italy"
 msgstr "Italia"
 
 #: application/views/interface_assets/header.php:275
+#: application/views/interface_assets/header.php:277
 msgid "Japan"
 msgstr "Japón"
 
 #: application/views/interface_assets/header.php:283
+#: application/views/interface_assets/header.php:285
 msgid "JA Gridmaster"
 msgstr "JA Gridmaster"
 
 #: application/views/interface_assets/header.php:287
+#: application/views/interface_assets/header.php:289
 msgid "Luxemburg"
 msgstr "Luxemburgo"
 
 #: application/views/interface_assets/header.php:289
+#: application/views/interface_assets/header.php:291
 msgid "LX Gridmaster"
 msgstr "LX Gridmaster"
 
 #: application/views/interface_assets/header.php:293
+#: application/views/interface_assets/header.php:295
 msgid "Poland"
 msgstr "Polonia"
 
 #: application/views/interface_assets/header.php:299
+#: application/views/interface_assets/header.php:301
 msgid "Switzerland"
 msgstr "Suiza"
 
 #: application/views/interface_assets/header.php:305
+#: application/views/interface_assets/header.php:307
 msgid "The Netherlands"
 msgstr "Los Países Bajos"
 
 #: application/views/interface_assets/header.php:307
+#: application/views/interface_assets/header.php:309
 msgid "WAP Worked All Provinces"
 msgstr "WAP Trabajado Todas las Provincias"
 
 #: application/views/interface_assets/header.php:311
+#: application/views/interface_assets/header.php:313
 msgid "USA"
 msgstr "EE.UU."
 
 #: application/views/interface_assets/header.php:317
+#: application/views/interface_assets/header.php:319
 msgid "US Gridmaster"
 msgstr "EE.UU Gridmaster"
 
 #: application/views/interface_assets/header.php:340
+#: application/views/interface_assets/header.php:342
 msgid "Satellite Pass"
 msgstr "Paso de satélite"
 
 #: application/views/interface_assets/header.php:354
 #: application/views/stationsetup/stationsetup.php:147
+#: application/views/interface_assets/header.php:356
 msgid "Admin"
 msgstr "Administrador"
 
 #: application/views/interface_assets/header.php:359
+#: application/views/interface_assets/header.php:361
 msgid "Global Options"
 msgstr "Opciones Globales"
 
 #: application/views/interface_assets/header.php:371
+#: application/views/interface_assets/header.php:373
 msgid "Update Country Files"
 msgstr "Actualizar Archivos de Países"
 
 #: application/views/interface_assets/header.php:375
+#: application/views/interface_assets/header.php:377
 msgid "Debug Information"
 msgstr "Información de Depuración"
 
 #: application/views/interface_assets/header.php:422
+#: application/views/interface_assets/header.php:424
 msgid "Add/Search Callsign"
 msgstr "Agregar/Buscar Indicativo"
 
@@ -17928,10 +18182,12 @@ msgstr "Agregar/Buscar Indicativo"
 #: application/views/logbookadvanced/index.php:779
 #: application/views/oqrs/index.php:28 application/views/user/edit.php:615
 #: application/views/visitor/layout/header.php:95
+#: application/views/interface_assets/header.php:433
 msgid "Search Callsign"
 msgstr "Guardar Indicativo"
 
 #: application/views/interface_assets/header.php:495
+#: application/views/interface_assets/header.php:497
 #, php-format
 msgctxt "Operator: Callsign"
 msgid "Op: %s"
@@ -17939,128 +18195,157 @@ msgstr "Op: %s"
 
 #: application/views/interface_assets/header.php:505
 #: application/views/user/edit.php:58
+#: application/views/interface_assets/header.php:507
 msgid "Account"
 msgstr "Información de la Cuenta"
 
 #: application/views/interface_assets/header.php:511
+#: application/views/interface_assets/header.php:513
 msgid "Band Edges"
 msgstr "Límites de banda"
 
 #: application/views/interface_assets/header.php:519
+#: application/views/interface_assets/header.php:521
 msgid "Switch to Clubstation"
 msgstr "Cambiar a estación del club"
 
 #: application/views/interface_assets/header.php:522
+#: application/views/interface_assets/header.php:524
 msgid "Switch to Clubstation:"
 msgstr "Cambiar a estación del club:"
 
 #: application/views/interface_assets/header.php:527
 #: application/views/user/modals/first_login_wizard.php:119
 #: application/views/user/modals/first_login_wizard.php:133
+#: application/views/interface_assets/header.php:529
 #, php-format
 msgid "Switch to %s"
 msgstr "Cambiar a %s"
 
 #: application/views/interface_assets/header.php:531
+#: application/views/interface_assets/header.php:533
 #, php-format
 msgctxt "Managing a Club Callsign"
 msgid "Manage %s"
 msgstr "Gestionar %s"
 
 #: application/views/interface_assets/header.php:544
+#: application/views/interface_assets/header.php:546
 msgid "No Clubstations available"
 msgstr "No hay estaciones de club disponibles"
 
 #: application/views/interface_assets/header.php:556
+#: application/views/interface_assets/header.php:558
 msgid "Other Export Options"
 msgstr "Otras opciones de exportación"
 
 #: application/views/interface_assets/header.php:590
+#: application/views/interface_assets/header.php:592
 msgid "QSL Queue"
 msgstr "Cola de QSL"
 
 #: application/views/interface_assets/header.php:591
+#: application/views/interface_assets/header.php:593
 msgid "Labels"
 msgstr "Etiquetas"
 
 #: application/views/interface_assets/header.php:598
+#: application/views/interface_assets/header.php:600
 msgid "Third-Party Services"
 msgstr "Servicios de terceros"
 
 #: application/views/interface_assets/header.php:601
+#: application/views/interface_assets/header.php:603
 msgid "eQSL Import / Export"
 msgstr "Importación / Exportación de eQSL"
 
 #: application/views/interface_assets/header.php:602
+#: application/views/interface_assets/header.php:604
 msgid "HRDLog Logbook"
 msgstr "Libro de registro de HRDLog"
 
 #: application/views/interface_assets/header.php:605
+#: application/views/interface_assets/header.php:607
 msgid "Clublog Import / Export"
 msgstr "Importación / Exportación de Clublog"
 
 #: application/views/interface_assets/header.php:608
+#: application/views/interface_assets/header.php:610
 msgid "DCL Export"
 msgstr "Exportación DCL"
 
 #: application/views/interface_assets/header.php:616
+#: application/views/interface_assets/header.php:618
 msgid "API Keys"
 msgstr "Claves API"
 
 #: application/views/interface_assets/header.php:621
+#: application/views/interface_assets/header.php:623
 msgid "Internal tools"
 msgstr "Herramientas internas"
 
 #: application/views/interface_assets/header.php:623
+#: application/views/interface_assets/header.php:625
 msgid "Callsign DXCC checker"
 msgstr "Verificador de indicativos DXCC"
 
 #: application/views/interface_assets/header.php:624
+#: application/views/interface_assets/header.php:626
 msgid "GeoJSON QSO Map"
 msgstr "Mapa de QSO GeoJSON"
 
 #: application/views/interface_assets/header.php:625
+#: application/views/interface_assets/header.php:627
 msgid "Gridsquare Zone checker"
 msgstr "Verificador de cuadrícula de zona"
 
 #: application/views/interface_assets/header.php:632
 #: application/views/logbookadvanced/index.php:919
+#: application/views/interface_assets/header.php:634
 msgid "Help"
 msgstr "Ayuda"
 
 #: application/views/interface_assets/header.php:633
+#: application/views/interface_assets/header.php:635
 msgid "Forum"
 msgstr "Foro"
 
 #: application/views/interface_assets/header.php:637
+#: application/views/interface_assets/header.php:639
 #, php-format
 msgid "Stop impersonate and switch back to %s"
 msgstr "Deja de suplantar y vuelve a %s"
 
 #: application/views/interface_assets/header.php:638
+#: application/views/interface_assets/header.php:640
 #, php-format
 msgid "Switch back to %s"
 msgstr "Cambia de nuevo a %s"
 
 #: application/views/interface_assets/header.php:645
+#: application/views/interface_assets/header.php:647
 msgid "Logout"
 msgstr "Cerrar sesión"
 
 #: application/views/interface_assets/header.php:651
+#: application/views/interface_assets/header.php:653
 msgid "Station locations and logbooks"
 msgstr "Ubicaciones de estaciones y cuadernos de registro"
 
 #: application/views/interface_assets/header.php:653
+#: application/views/interface_assets/header.php:655
 msgid "Select a Location"
 msgstr "Selecciona una ubicación"
 
 #: application/views/interface_assets/header.php:701
+#: application/views/interface_assets/header.php:703
 msgid "You miss station-locations here? Go to stationsetup and fav them"
 msgstr ""
 "¿Te faltan ubicaciones de estaciones aquí? Ve a la configuración de "
 "estaciones y márcalas como favoritas"
 
 #: application/views/interface_assets/header.php:738
+#: application/views/interface_assets/header.php:740
 msgid "Extras"
 msgstr "Extras"
 
@@ -24022,50 +24307,62 @@ msgid "Number of QSOs worked each month"
 msgstr "Número de QSOs trabajados cada mes"
 
 #: application/views/statistics/index.php:31
+#: application/views/awards/dxmarathon/index.php:42
 msgid "January"
 msgstr "Enero"
 
 #: application/views/statistics/index.php:32
+#: application/views/awards/dxmarathon/index.php:42
 msgid "February"
 msgstr "Febrero"
 
 #: application/views/statistics/index.php:33
+#: application/views/awards/dxmarathon/index.php:42
 msgid "March"
 msgstr "Marzo"
 
 #: application/views/statistics/index.php:34
+#: application/views/awards/dxmarathon/index.php:43
 msgid "April"
 msgstr "Abril"
 
 #: application/views/statistics/index.php:35
+#: application/views/awards/dxmarathon/index.php:43
 msgid "May"
 msgstr "Mayo"
 
 #: application/views/statistics/index.php:36
+#: application/views/awards/dxmarathon/index.php:43
 msgid "June"
 msgstr "Junio"
 
 #: application/views/statistics/index.php:37
+#: application/views/awards/dxmarathon/index.php:44
 msgid "July"
 msgstr "Julio"
 
 #: application/views/statistics/index.php:38
+#: application/views/awards/dxmarathon/index.php:44
 msgid "August"
 msgstr "Agosto"
 
 #: application/views/statistics/index.php:39
+#: application/views/awards/dxmarathon/index.php:44
 msgid "September"
 msgstr "Septiembre"
 
 #: application/views/statistics/index.php:40
+#: application/views/awards/dxmarathon/index.php:45
 msgid "October"
 msgstr "Octubre"
 
 #: application/views/statistics/index.php:41
+#: application/views/awards/dxmarathon/index.php:45
 msgid "November"
 msgstr "Noviembre"
 
 #: application/views/statistics/index.php:42
+#: application/views/awards/dxmarathon/index.php:45
 msgid "December"
 msgstr "Diciembre"
 
@@ -26154,6 +26451,57 @@ msgstr ""
 
 #: application/views/dxcalendar/index.php:235
 msgid "No matching DXpeditions"
+msgstr ""
+
+#: application/controllers/Awards.php:363
+#: application/views/interface_assets/header.php:208
+msgid "DX Marathon"
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:3
+msgid "CQ DX Marathon"
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:4
+msgid ""
+"The CQ DX Marathon is a yearlong activity beginning at 00:00 UTC January 1 "
+"and ending at 23:59 UTC December 31."
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:5
+msgid ""
+"Score one point for each country and one point for each CQ zone worked "
+"during the year. The country list follows the CQ DX Countries List: the DXCC "
+"entities plus the WAE regions UN Vienna, European Turkey, Sicily, African "
+"Italy Islands, Bear Island and Shetland Islands, which are identified by the "
+"REGION tag, otherwise by callsign, prefix or IOTA reference."
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:6
+msgid ""
+"Only contacts on the 160m - 6m bands (including 60m and the WARC bands) are "
+"eligible, satellite contacts do not count. QSL confirmation is not required."
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:7
+#, php-format
+msgid "For more information, please visit: %s"
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:92
+msgid "Countries"
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:94
+msgid "Score"
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:108
+msgid "CQ zones worked"
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:158
+msgid "Countries worked"
 msgstr ""
 
 #~ msgid "Search spots..."
