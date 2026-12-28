@@ -458,7 +458,7 @@ $ci =& get_instance();
                             <a class="dropdown-item" id="edit_qso" href="javascript:qso_edit(<?php echo $row->COL_PRIMARY_KEY; ?>)"><i class="fas fa-edit"></i> <?= __("Edit QSO"); ?></a>
                             <?php } ?>
                             
-                            <?php if (clubaccess_check(9)) { ?>
+                            <?php if (clubaccess_qsl()) { ?>
                                 <?php if($row->COL_QSL_SENT !='Y') { ?>
                                     <div class="qsl_sent_<?php echo $row->COL_PRIMARY_KEY; ?>">
                                         <div class="dropdown-divider"></div>

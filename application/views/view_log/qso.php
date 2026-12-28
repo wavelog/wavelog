@@ -24,7 +24,7 @@
                 echo 'class="qslcardtab nav-item">
                 <a class="nav-link" id="qsltab" data-bs-toggle="tab" href="#qslcard" role="tab" aria-controls="qslcard" aria-selected="false">'. __("QSL Card") .'</a>
                 </li>';
-            if (clubaccess_check(9)) {
+            if (clubaccess_qsl()) {
                 echo '<li class="nav-item">
                 <a class="nav-link" id="qslmanagementtab" data-bs-toggle="tab" href="#qslupload" role="tab" aria-controls="qslupload" aria-selected="false">'. __("QSL Management") .'</a>
                 </li>';

@@ -1,6 +1,6 @@
 <div class="container-fluid pt-3 ps-4 pe-4">
 <h2><?= $page_title ?></h2>
-<?php if (in_array($cd_p_level, [3,6]) && $stations_active_log_only) { ?><p class="card-text"><span class="badge text-bg-info"><i class="fa-solid fa-info"></i></span> <?= __("Limited to station locations linked to active logbook") ?></p><?php } ?>
+<?php if (in_array($cd_p_level, [3,5,6]) && $stations_active_log_only) { ?><p class="card-text"><span class="badge text-bg-info"><i class="fa-solid fa-info"></i></span> <?= __("Limited to station locations linked to active logbook") ?></p><?php } ?>
 
         <div class="table-responsive mt-3">
 			<table style="width:100%" class="table-sm table table-hover table-striped table-bordered table-condensed" id="qsoList">
@@ -63,7 +63,7 @@
                             <td><?php echo $loc->station_id; ?></td>
                             <td><?php echo $loc->station_active ? 'Yes' : 'No' ?></td>
                             <td><?php echo $loc->qso_total; ?></td>
-			<?php if (!($cd_p_level == 3) && !($cd_p_level == 6)) { // ClubOfficer (9) and normal User can click on a link, while ClubOfficer (ADIF) (3,6) can only see. ?>
+			<?php if (!($cd_p_level == 3) && !($cd_p_level == 6) && !($cd_p_level == 5)) { // ClubOfficer (9) and normal User can click on a link, while ClubOfficer (ADIF) (3,6) can only see. ?>
                             <td><a href="<?php echo site_url('station/edit')."/".$loc->station_id; ?>"><?php echo $loc->station_profile_name; ?></a></td>
 			<?php } else { ?>
                             <td><?php echo $loc->station_profile_name; ?></td>
@@ -128,7 +128,7 @@
 						$(node).removeClass('dt-button').addClass('btn btn-primary');
 					},
 				},
-				<?php if (!($cd_p_level == 3) && !($cd_p_level == 6)) { // ClubOfficer (9) and normal User can export/import, while ClubMember (ADIF) (3,6) can only see. ?>
+				<?php if (!($cd_p_level == 3) && !($cd_p_level == 6) && !($cd_p_level == 5)) { // ClubOfficer (9) and normal User can export/import, while ClubMember (ADIF) (3,6) can only see. ?>
 				{
 					text: '<?= _pgettext("Station Locations", "Export All Locations") ?>',
 					className: 'mb-1 btn btn-sm btn-primary', // same Bootstrap style

@@ -832,6 +832,7 @@ $options = json_decode($options);
                         <?php if(clubaccess_check(9)) { ?>
                             <li><button type="button" class="dropdown-item dropdown-action" id="btnUpdateFromCallbook"><i class="fas fa-fw fa-sync-alt me-1"></i><?= __("Update from Callbook"); ?></button></li>
                             <li><hr class="dropdown-divider"></li>
+                            <?php } if (clubaccess_qsl()) { ?>
                             <li><button type="button" class="dropdown-item dropdown-action" id="queueBureau"><i class="fas fa-fw fa-inbox me-1"></i><?= __("Queue Bureau"); ?></button></li>
                             <li><button type="button" class="dropdown-item dropdown-action" id="queueDirect"><i class="fas fa-fw fa-inbox me-1"></i><?= __("Queue Direct"); ?></button></li>
                             <li><button type="button" class="dropdown-item dropdown-action" id="queueElectronic"><i class="fas fa-fw fa-inbox me-1"></i><?= __("Queue Electronic"); ?></button></li>
@@ -847,6 +848,7 @@ $options = json_decode($options);
                             <li><button type="button" class="dropdown-item dropdown-action" id="receivedBureau"><i class="fas fa-fw fa-check-circle me-1"></i><?= __("Received (Bureau)"); ?></button></li>
                             <li><button type="button" class="dropdown-item dropdown-action" id="receivedDirect"><i class="fas fa-fw fa-check-circle me-1"></i><?= __("Received (Direct)"); ?></button></li>
                             <li><button type="button" class="dropdown-item dropdown-action" id="receivedElectronic"><i class="fas fa-fw fa-check-circle me-1"></i><?= __("Received (Electronic)"); ?></button></li>
+                            <?php } if(clubaccess_check(9)) { ?>
                             <li><hr class="dropdown-divider"></li>
                             <li><button type="button" class="dropdown-item dropdown-action" id="exportAdif"><i class="fas fa-fw fa-file-export me-1"></i><?= __("Create ADIF"); ?></button></li>
                             <li><button type="button" class="dropdown-item dropdown-action" id="printLabel"><i class="fas fa-fw fa-tag me-1"></i><?= __("Print Label"); ?></button></li>

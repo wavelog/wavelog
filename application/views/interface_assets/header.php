@@ -572,6 +572,7 @@
 								<li><hr class="dropdown-divider"></li>
 
 								<?php
+								} if (clubaccess_qsl()) {
 								$logbooks_locations_array = $this->logbooks_model->list_logbook_relationships($this->session->userdata('active_station_logbook'));
 								if ($logbooks_locations_array[0] !== -1) {
 									$location_list = "'" . implode("','", $logbooks_locations_array) . "'";
@@ -587,6 +588,7 @@
 									echo "<span id=\"oqrs_requests\" class=\"badge text-bg-light\">" . $oqrs_requests . "</span>";
 									} ?></a></li>
 								<?php } ?>
+								<?php } if(clubaccess_check(9)) { ?>
 								<li><a class="dropdown-item" href="<?php echo site_url('qslprint'); ?>" title="<?= __("QSL Queue"); ?>"><i class="fas fa-print"></i> <?= __("QSL Queue"); ?></a></li>
 								<li><a class="dropdown-item" href="<?php echo site_url('labels'); ?>" title="Label setup"><i class="fas fa-print"></i> <?= __("Labels"); ?></a></li>
 								<li>

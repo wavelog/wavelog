@@ -610,7 +610,7 @@ function getDistance($distance) {
                             <button type="button" class="dropdown-item" id="edit_qso" onclick="qso_edit(<?php echo $row->COL_PRIMARY_KEY; ?>)"><i class="fas fa-edit" aria-hidden="true"></i> <?= __("Edit QSO"); ?></button>
                             <?php } ?>
 
-                            <?php if (clubaccess_check(9)) { ?>
+                            <?php if (clubaccess_qsl()) { ?>
                                 <?php if($row->COL_QSL_SENT !='Y') { ?>
                                     <div class="qsl_sent_<?php echo $row->COL_PRIMARY_KEY; ?>">
                                         <div class="dropdown-divider"></div>
