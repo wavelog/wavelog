@@ -633,6 +633,7 @@ msgstr "DOK"
 #: application/views/stationsetup/linkedlocations.php:33
 #: application/views/stationsetup/locationlist.php:16
 #: application/views/timeplotter/index.php:21
+#: application/views/dxcalendar/index.php:120
 msgid "DXCC"
 msgstr "DXCC"
 
@@ -2273,6 +2274,7 @@ msgstr "日志簿"
 #: application/views/qso/edit_ajax.php:39 application/views/qso/index.php:117
 #: application/views/timeline/index.php:65 application/views/user/edit.php:779
 #: application/views/user/edit.php:1068 application/views/visitor/mini.php:187
+#: application/views/dxcalendar/index.php:123
 msgid "QSL"
 msgstr "QSL"
 
@@ -2875,6 +2877,7 @@ msgid "Advanced logbook"
 msgstr "详细日志"
 
 #: application/controllers/Lookup.php:21
+#: application/views/dxcalendar/index.php:152
 msgid "Quick Lookup"
 msgstr "快速查找"
 
@@ -3097,6 +3100,7 @@ msgstr "最后激活"
 #: application/views/qso/edit_ajax.php:37
 #: application/views/qso/edit_ajax.php:394 application/views/qso/index.php:113
 #: application/views/view_log/qso.php:14 application/views/view_log/qso.php:713
+#: application/views/dxcalendar/index.php:124
 msgid "Notes"
 msgstr "笔记"
 
@@ -5320,6 +5324,7 @@ msgid "DXCC has to be Numeric"
 msgstr "DXCC 应该是数字"
 
 #: application/models/Logbook_model.php:5369
+#: application/models/Logbook_model.php:5381
 #, php-format
 msgid ""
 "Differing station callsign %s while importing QSO with %s for %s: SKIPPED"
@@ -5328,6 +5333,7 @@ msgstr ""
 "跳过"
 
 #: application/models/Logbook_model.php:5377
+#: application/models/Logbook_model.php:5389
 #, php-format
 msgid ""
 "Differing locator %s while importing QSO with %s for station locator %s: "
@@ -5337,12 +5343,14 @@ msgstr ""
 "跳过"
 
 #: application/models/Logbook_model.php:5393
+#: application/models/Logbook_model.php:5405
 msgid ""
 "You tried to import a QSO without valid date. This QSO wasn't imported. It's "
 "invalid"
 msgstr "导入 QSO 时使用了无效日期，该 QSO 未被导入。这是无效的"
 
 #: application/models/Logbook_model.php:5403
+#: application/models/Logbook_model.php:5415
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO without any given CALL. This QSO wasn't "
@@ -5350,6 +5358,7 @@ msgid ""
 msgstr "%s的QSO:你尝试导入一个未指定呼号的 QSO，该 QSO 未被导入因为是 无效的。"
 
 #: application/models/Logbook_model.php:5410
+#: application/models/Logbook_model.php:5422
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid CALL. This QSO wasn't "
@@ -5357,6 +5366,7 @@ msgid ""
 msgstr "%s的QSO:你尝试导入一个未指定呼号的QSO，该QSO未被导入，无效内容为“%s”。"
 
 #: application/models/Logbook_model.php:5416
+#: application/models/Logbook_model.php:5428
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid PROP_MODE. This QSO "
@@ -5366,6 +5376,7 @@ msgstr ""
 "为“%s”。"
 
 #: application/models/Logbook_model.php:5422
+#: application/models/Logbook_model.php:5434
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid SAT_MODE. This QSO "
@@ -5375,6 +5386,7 @@ msgstr ""
 "为“%s”。"
 
 #: application/models/Logbook_model.php:5428
+#: application/models/Logbook_model.php:5440
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_GRIDSQUARE. This QSO "
@@ -5384,6 +5396,7 @@ msgstr ""
 "内容为“%s”。"
 
 #: application/models/Logbook_model.php:5434
+#: application/models/Logbook_model.php:5446
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_VUCC_GRIDS. This QSO "
@@ -5393,6 +5406,7 @@ msgstr ""
 "内容为“%s”。"
 
 #: application/models/Logbook_model.php:5504
+#: application/models/Logbook_model.php:5516
 #, php-format
 msgid ""
 "QSO on %s: Band '%s' is not in the band configuration. This QSO wasn't "
@@ -5400,6 +5414,7 @@ msgid ""
 msgstr "%s的QSO:频段“%s”不在频段配置中。该 QSO 未被导入。"
 
 #: application/models/Logbook_model.php:5511
+#: application/models/Logbook_model.php:5523
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO without any given Band. This QSO wasn't "
@@ -5408,58 +5423,72 @@ msgstr ""
 "在 %s 上的 QSO：你尝试导入一个未指定频段的 QSO。该 QSO 未被导入。此 QSO 无效"
 
 #: application/models/Logbook_model.php:5769
+#: application/models/Logbook_model.php:5781
 msgid "the qslrdate is invalid (YYYYMMDD)"
 msgstr "qslrdate 字段错误（YYYYMMDD）"
 
 #: application/models/Logbook_model.php:5780
+#: application/models/Logbook_model.php:5792
 msgid "the qslsdate is invalid (YYYYMMDD)"
 msgstr "qslsdate 字段错误（YYYYMMDD）"
 
 #: application/models/Logbook_model.php:5843
+#: application/models/Logbook_model.php:5855
 msgid "the clublog_qso_upload_date is invalid (YYYYMMDD)"
 msgstr "clublog_qso_upload_date 字段错误（ YYYYMMDD）"
 
 #: application/models/Logbook_model.php:6189
 #: application/views/simplefle/index.php:41
+#: application/models/Logbook_model.php:6201
 msgid "Duplicate for"
 msgstr "内容重复"
 
 #: application/models/Logbook_model.php:6256
 #: application/models/Logbook_model.php:6356
+#: application/models/Logbook_model.php:6268
+#: application/models/Logbook_model.php:6368
 msgid "QSO could not be matched"
 msgstr "QSO 无法匹配"
 
 #: application/models/Logbook_model.php:6264
+#: application/models/Logbook_model.php:6276
 msgid "confirmed by LoTW/Clublog/eQSL/Contest"
 msgstr "已经通过 LoTW/Clublog/eQSL/竞赛 确认"
 
 #: application/models/Logbook_model.php:6270
+#: application/models/Logbook_model.php:6282
 msgid "confirmed by award manager"
 msgstr "已经通过奖项管理员确认"
 
 #: application/models/Logbook_model.php:6274
+#: application/models/Logbook_model.php:6286
 msgid "confirmed by cross-check of DCL data"
 msgstr "已经通过 DCL 数据交叉检查确认"
 
 #: application/models/Logbook_model.php:6278
+#: application/models/Logbook_model.php:6290
 msgid "confirmation pending"
 msgstr "等待确认"
 
 #: application/models/Logbook_model.php:6281
+#: application/models/Logbook_model.php:6293
 msgid "unconfirmed"
 msgstr "未确认"
 
 #: application/models/Logbook_model.php:6284
 #: application/views/satellite/index.php:82
 #: application/views/satellite/satinfo.php:41
+#: application/models/Logbook_model.php:6296
 msgid "unknown"
 msgstr "未知"
 
 #: application/models/Logbook_model.php:6359
+#: application/models/Logbook_model.php:6371
 msgid "POTA reference already in log"
 msgstr "日志中已存在 POTA 编号"
 
 #: application/models/Logbook_model.php:6362
+#: application/models/Logbook_model.php:6374
 msgid "QSO updated"
 msgstr "QSO 已上传"
 
@@ -5477,6 +5506,7 @@ msgstr "QSO 已上传"
 #: application/views/user/edit.php:335 application/views/user/edit.php:359
 #: application/views/user/edit.php:383 application/views/user/edit.php:409
 #: application/views/view_log/partial/log_ajax.php:22
+#: application/models/Logbook_model.php:6800
 msgid "Bearing"
 msgstr "方位角"
 
@@ -5765,6 +5795,7 @@ msgstr "差异"
 #: application/views/user/edit.php:1052
 #: application/views/visitor/layout/footer.php:170
 #: application/views/wabtool/index.php:20
+#: application/views/dxcalendar/index.php:89
 msgid "All"
 msgstr "所有"
 
@@ -6317,6 +6348,7 @@ msgstr "Go"
 #: application/views/interface_assets/footer.php:58
 #: application/views/logbookadvanced/index.php:360
 #: application/views/qso/index.php:757 application/views/user/edit.php:1440
+#: application/views/dxcalendar/index.php:100
 msgid "Clear"
 msgstr "清除"
 
@@ -6466,6 +6498,7 @@ msgstr "未找到！"
 #: application/views/wabtool/table.php:18
 #: application/views/widgets/lotw_upload.php:97
 #: application/views/zonechecker/result.php:50
+#: application/views/dxcalendar/index.php:121
 msgid "Callsign"
 msgstr "呼号"
 
@@ -7214,6 +7247,7 @@ msgstr "ADIF中的POTA编号"
 #: application/views/stationsetup/stationsetup.php:45
 #: application/views/timeline/index.php:242
 #: application/views/usermode/index.php:41
+#: application/views/dxcalendar/index.php:122
 msgid "Status"
 msgstr "状态"
 
@@ -8257,6 +8291,7 @@ msgstr "已确认 %s%%"
 #: application/views/map/qso_map.php:25 application/views/search/result.php:32
 #: application/views/visitor/index.php:272
 #: application/views/wabtool/table.php:23
+#: application/views/dxcalendar/index.php:178
 msgid "Confirmed"
 msgstr "已确认"
 
@@ -9326,6 +9361,7 @@ msgstr "已通联未确认"
 #: application/views/hamsat/index.php:21
 #: application/views/interface_assets/footer.php:51
 #: application/views/map/qso_map.php:27
+#: application/views/dxcalendar/index.php:167
 msgid "Not worked"
 msgstr "未通联"
 
@@ -10889,6 +10925,7 @@ msgstr "点击即可在 IOTA-World.org 上查看"
 #: application/views/bandmap/list.php:125
 #: application/views/bandmap/list.php:413
 #: application/views/dxcalendar/index.php:19
+#: application/views/dxcalendar/index.php:219
 msgid "Source"
 msgstr "来源"
 
@@ -12439,6 +12476,7 @@ msgstr "如果要列在竞赛列表中，则设置为启用"
 #: application/views/contestcalendar/index.php:10
 #: application/views/dxcalendar/index.php:3
 #: application/views/hamsat/index.php:13
+#: application/views/dxcalendar/index.php:4
 msgid "This data comes from"
 msgstr "该数据来自"
 
@@ -14360,6 +14398,7 @@ msgid_plural "Max. %d previous contacts are shown"
 msgstr[0] "已显示最多 %d 个先前通联"
 
 #: application/views/dashboard/index.php:419
+#: application/views/dxcalendar/index.php:119
 msgid "Dates"
 msgstr "日期"
 
@@ -14380,6 +14419,7 @@ msgstr "删除 DXCC"
 
 #: application/views/dashboard/index.php:515
 #: application/views/visitor/index.php:279
+#: application/views/dxcalendar/index.php:186
 msgid "Needed"
 msgstr "待通联"
 
@@ -22499,6 +22539,7 @@ msgstr "台站 IOTA 编号，例如 EU-005"
 
 #: application/views/station_profile/create.php:201
 #: application/views/station_profile/edit.php:223
+#: application/views/dxcalendar/index.php:209
 msgid "IOTA World website"
 msgstr "IOTA World 网站"
 
@@ -24951,6 +24992,108 @@ msgstr "Clublog 日志搜索"
 #: src/QSLManager/QSO.php:921
 msgid "LoTW User. Last upload was "
 msgstr "LoTW 用户。最后上传于 "
+
+#: application/views/dxcalendar/index.php:9
+msgid "No DXpeditions found"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:43
+#: application/views/dxcalendar/index.php:90
+#: application/views/dxcalendar/index.php:141
+msgid "On air now"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:47
+msgid "Active DXpeditions today"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:54
+#: application/views/dxcalendar/index.php:91
+msgid "Needed DXCC"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:58
+msgid "Not worked in active logbook"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:65
+msgid "Worked, unconfirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:69
+msgid "Entities needing confirmation"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:76
+msgid "Total upcoming"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:80
+#, php-format
+msgid "%d needed IOTA refs"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:92
+#: application/views/dxcalendar/index.php:182
+msgid "Unconfirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:93
+msgid "Needed IOTA"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:99
+msgid "Search callsign, DXCC, IOTA …"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:103
+#, php-format
+msgid "%d shown"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:141
+msgid "Ended"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:141
+msgid "Upcoming"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:167
+msgid "Callsign worked"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:167
+msgid "Callsign worked and confirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:168
+msgid "Search in logbook"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:169
+msgid "External info"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:178
+msgid "DXCC confirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:182
+msgid "DXCC worked, not confirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:186
+msgid "DXCC not worked in active logbook"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:205
+msgid "Island reference not worked in active logbook"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:235
+msgid "No matching DXpeditions"
+msgstr ""
 
 #~ msgid "Search spots..."
 #~ msgstr "搜索 spot…"

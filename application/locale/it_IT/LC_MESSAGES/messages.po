@@ -607,6 +607,7 @@ msgstr "DOK"
 #: application/views/stationsetup/linkedlocations.php:33
 #: application/views/stationsetup/locationlist.php:16
 #: application/views/timeplotter/index.php:21
+#: application/views/dxcalendar/index.php:120
 msgid "DXCC"
 msgstr "DXCC"
 
@@ -2280,6 +2281,7 @@ msgstr "Registro"
 #: application/views/qso/edit_ajax.php:39 application/views/qso/index.php:117
 #: application/views/timeline/index.php:65 application/views/user/edit.php:779
 #: application/views/user/edit.php:1068 application/views/visitor/mini.php:187
+#: application/views/dxcalendar/index.php:123
 msgid "QSL"
 msgstr "QSL"
 
@@ -2882,6 +2884,7 @@ msgid "Advanced logbook"
 msgstr "Registro avanzato"
 
 #: application/controllers/Lookup.php:21
+#: application/views/dxcalendar/index.php:152
 msgid "Quick Lookup"
 msgstr "Ricerca rapida"
 
@@ -3116,6 +3119,7 @@ msgstr "Ultime attivazioni"
 #: application/views/qso/edit_ajax.php:37
 #: application/views/qso/edit_ajax.php:394 application/views/qso/index.php:113
 #: application/views/view_log/qso.php:14 application/views/view_log/qso.php:713
+#: application/views/dxcalendar/index.php:124
 msgid "Notes"
 msgstr "Note"
 
@@ -5433,6 +5437,7 @@ msgid "DXCC has to be Numeric"
 msgstr "DXCC deve essere numerico"
 
 #: application/models/Logbook_model.php:5369
+#: application/models/Logbook_model.php:5381
 #, php-format
 msgid ""
 "Differing station callsign %s while importing QSO with %s for %s: SKIPPED"
@@ -5441,6 +5446,7 @@ msgstr ""
 "per %s: SALTATO"
 
 #: application/models/Logbook_model.php:5377
+#: application/models/Logbook_model.php:5389
 #, php-format
 msgid ""
 "Differing locator %s while importing QSO with %s for station locator %s: "
@@ -5450,6 +5456,7 @@ msgstr ""
 "della stazione %s: SALTATO"
 
 #: application/models/Logbook_model.php:5393
+#: application/models/Logbook_model.php:5405
 msgid ""
 "You tried to import a QSO without valid date. This QSO wasn't imported. It's "
 "invalid"
@@ -5458,6 +5465,7 @@ msgstr ""
 "stato importato. Non è valido"
 
 #: application/models/Logbook_model.php:5403
+#: application/models/Logbook_model.php:5415
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO without any given CALL. This QSO wasn't "
@@ -5467,6 +5475,7 @@ msgstr ""
 "Questo QSO non è stato importato. Non è valido."
 
 #: application/models/Logbook_model.php:5410
+#: application/models/Logbook_model.php:5422
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid CALL. This QSO wasn't "
@@ -5476,6 +5485,7 @@ msgstr ""
 "non è stato importato. L'input non valido è '%s'."
 
 #: application/models/Logbook_model.php:5416
+#: application/models/Logbook_model.php:5428
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid PROP_MODE. This QSO "
@@ -5486,6 +5496,7 @@ msgstr ""
 "valido è '%s'."
 
 #: application/models/Logbook_model.php:5422
+#: application/models/Logbook_model.php:5434
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid SAT_MODE. This QSO "
@@ -5496,6 +5507,7 @@ msgstr ""
 "valido è '%s'."
 
 #: application/models/Logbook_model.php:5428
+#: application/models/Logbook_model.php:5440
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_GRIDSQUARE. This QSO "
@@ -5506,6 +5518,7 @@ msgstr ""
 "valido è '%s'."
 
 #: application/models/Logbook_model.php:5434
+#: application/models/Logbook_model.php:5446
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_VUCC_GRIDS. This QSO "
@@ -5516,6 +5529,7 @@ msgstr ""
 "valido è '%s'."
 
 #: application/models/Logbook_model.php:5504
+#: application/models/Logbook_model.php:5516
 #, php-format
 msgid ""
 "QSO on %s: Band '%s' is not in the band configuration. This QSO wasn't "
@@ -5525,6 +5539,7 @@ msgstr ""
 "non è stato importato."
 
 #: application/models/Logbook_model.php:5511
+#: application/models/Logbook_model.php:5523
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO without any given Band. This QSO wasn't "
@@ -5534,58 +5549,72 @@ msgstr ""
 "Questo QSO non è stato importato. È non valido"
 
 #: application/models/Logbook_model.php:5769
+#: application/models/Logbook_model.php:5781
 msgid "the qslrdate is invalid (YYYYMMDD)"
 msgstr "La data di ricezione QSL non è valida (AAAAMMGG)"
 
 #: application/models/Logbook_model.php:5780
+#: application/models/Logbook_model.php:5792
 msgid "the qslsdate is invalid (YYYYMMDD)"
 msgstr "La data di invio QSL non è valida (AAAAMMGG)"
 
 #: application/models/Logbook_model.php:5843
+#: application/models/Logbook_model.php:5855
 msgid "the clublog_qso_upload_date is invalid (YYYYMMDD)"
 msgstr "La data di upload Clublog non è valida (AAAAMMGG)"
 
 #: application/models/Logbook_model.php:6189
 #: application/views/simplefle/index.php:41
+#: application/models/Logbook_model.php:6201
 msgid "Duplicate for"
 msgstr "Duplicata"
 
 #: application/models/Logbook_model.php:6256
 #: application/models/Logbook_model.php:6356
+#: application/models/Logbook_model.php:6268
+#: application/models/Logbook_model.php:6368
 msgid "QSO could not be matched"
 msgstr "Impossibile abbinare QSO"
 
 #: application/models/Logbook_model.php:6264
+#: application/models/Logbook_model.php:6276
 msgid "confirmed by LoTW/Clublog/eQSL/Contest"
 msgstr "confermato da LoTW/Clublog/eQSL/Contest"
 
 #: application/models/Logbook_model.php:6270
+#: application/models/Logbook_model.php:6282
 msgid "confirmed by award manager"
 msgstr "confermato dal responsabile del diploma"
 
 #: application/models/Logbook_model.php:6274
+#: application/models/Logbook_model.php:6286
 msgid "confirmed by cross-check of DCL data"
 msgstr "confermato dal controllo incrociato dei dati DCL"
 
 #: application/models/Logbook_model.php:6278
+#: application/models/Logbook_model.php:6290
 msgid "confirmation pending"
 msgstr "Conferma in sospeso"
 
 #: application/models/Logbook_model.php:6281
+#: application/models/Logbook_model.php:6293
 msgid "unconfirmed"
 msgstr "Non confermato"
 
 #: application/models/Logbook_model.php:6284
 #: application/views/satellite/index.php:82
 #: application/views/satellite/satinfo.php:41
+#: application/models/Logbook_model.php:6296
 msgid "unknown"
 msgstr "sconosciuto"
 
 #: application/models/Logbook_model.php:6359
+#: application/models/Logbook_model.php:6371
 msgid "POTA reference already in log"
 msgstr "Riferimento POTA già presente nel registro di stazione"
 
 #: application/models/Logbook_model.php:6362
+#: application/models/Logbook_model.php:6374
 msgid "QSO updated"
 msgstr "QSO aggiornato"
 
@@ -5603,6 +5632,7 @@ msgstr "QSO aggiornato"
 #: application/views/user/edit.php:335 application/views/user/edit.php:359
 #: application/views/user/edit.php:383 application/views/user/edit.php:409
 #: application/views/view_log/partial/log_ajax.php:22
+#: application/models/Logbook_model.php:6800
 msgid "Bearing"
 msgstr "Direzione"
 
@@ -5894,6 +5924,7 @@ msgstr "Differenza"
 #: application/views/user/edit.php:1052
 #: application/views/visitor/layout/footer.php:170
 #: application/views/wabtool/index.php:20
+#: application/views/dxcalendar/index.php:89
 msgid "All"
 msgstr "Tutti"
 
@@ -6449,6 +6480,7 @@ msgstr "Vai"
 #: application/views/interface_assets/footer.php:58
 #: application/views/logbookadvanced/index.php:360
 #: application/views/qso/index.php:757 application/views/user/edit.php:1440
+#: application/views/dxcalendar/index.php:100
 msgid "Clear"
 msgstr "Pulisci"
 
@@ -6598,6 +6630,7 @@ msgstr "Non ho trovato nulla!"
 #: application/views/wabtool/table.php:18
 #: application/views/widgets/lotw_upload.php:97
 #: application/views/zonechecker/result.php:50
+#: application/views/dxcalendar/index.php:121
 msgid "Callsign"
 msgstr "Nominativo"
 
@@ -7389,6 +7422,7 @@ msgstr "Referenze POTA in ADIF"
 #: application/views/stationsetup/stationsetup.php:45
 #: application/views/timeline/index.php:242
 #: application/views/usermode/index.php:41
+#: application/views/dxcalendar/index.php:122
 msgid "Status"
 msgstr "Stato"
 
@@ -8466,6 +8500,7 @@ msgstr "%s%% confermato complessivamente"
 #: application/views/map/qso_map.php:25 application/views/search/result.php:32
 #: application/views/visitor/index.php:272
 #: application/views/wabtool/table.php:23
+#: application/views/dxcalendar/index.php:178
 msgid "Confirmed"
 msgstr "Confermato"
 
@@ -9595,6 +9630,7 @@ msgstr "Collegato ma non confermato"
 #: application/views/hamsat/index.php:21
 #: application/views/interface_assets/footer.php:51
 #: application/views/map/qso_map.php:27
+#: application/views/dxcalendar/index.php:167
 msgid "Not worked"
 msgstr "Non collegato"
 
@@ -11260,6 +11296,7 @@ msgstr "Clicca per visualizzare su IOTA-World.org"
 #: application/views/bandmap/list.php:125
 #: application/views/bandmap/list.php:413
 #: application/views/dxcalendar/index.php:19
+#: application/views/dxcalendar/index.php:219
 msgid "Source"
 msgstr "Fonte"
 
@@ -12855,6 +12892,7 @@ msgstr "Imposta su attivo se deve essere elencato nella lista dei contest"
 #: application/views/contestcalendar/index.php:10
 #: application/views/dxcalendar/index.php:3
 #: application/views/hamsat/index.php:13
+#: application/views/dxcalendar/index.php:4
 msgid "This data comes from"
 msgstr "Questi dati provengono da"
 
@@ -14851,6 +14889,7 @@ msgstr[0] "Viene mostrato fino a %d contatto precedente"
 msgstr[1] "Vengono mostrati fino a %d contatti precedenti"
 
 #: application/views/dashboard/index.php:419
+#: application/views/dxcalendar/index.php:119
 msgid "Dates"
 msgstr "Date"
 
@@ -14871,6 +14910,7 @@ msgstr "DXCC eliminati"
 
 #: application/views/dashboard/index.php:515
 #: application/views/visitor/index.php:279
+#: application/views/dxcalendar/index.php:186
 msgid "Needed"
 msgstr "Mancanti"
 
@@ -23335,6 +23375,7 @@ msgstr "Riferimento della stazione IOTA. Ad esempio: EU-005"
 
 #: application/views/station_profile/create.php:201
 #: application/views/station_profile/edit.php:223
+#: application/views/dxcalendar/index.php:209
 msgid "IOTA World website"
 msgstr "Sito web di IOTA World"
 
@@ -25933,6 +25974,108 @@ msgstr "Ricerca Log Clublog"
 #: src/QSLManager/QSO.php:921
 msgid "LoTW User. Last upload was "
 msgstr "Utente LoTW. L'ultimo caricamento è stato "
+
+#: application/views/dxcalendar/index.php:9
+msgid "No DXpeditions found"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:43
+#: application/views/dxcalendar/index.php:90
+#: application/views/dxcalendar/index.php:141
+msgid "On air now"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:47
+msgid "Active DXpeditions today"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:54
+#: application/views/dxcalendar/index.php:91
+msgid "Needed DXCC"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:58
+msgid "Not worked in active logbook"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:65
+msgid "Worked, unconfirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:69
+msgid "Entities needing confirmation"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:76
+msgid "Total upcoming"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:80
+#, php-format
+msgid "%d needed IOTA refs"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:92
+#: application/views/dxcalendar/index.php:182
+msgid "Unconfirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:93
+msgid "Needed IOTA"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:99
+msgid "Search callsign, DXCC, IOTA …"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:103
+#, php-format
+msgid "%d shown"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:141
+msgid "Ended"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:141
+msgid "Upcoming"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:167
+msgid "Callsign worked"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:167
+msgid "Callsign worked and confirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:168
+msgid "Search in logbook"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:169
+msgid "External info"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:178
+msgid "DXCC confirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:182
+msgid "DXCC worked, not confirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:186
+msgid "DXCC not worked in active logbook"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:205
+msgid "Island reference not worked in active logbook"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:235
+msgid "No matching DXpeditions"
+msgstr ""
 
 #~ msgid "Search spots..."
 #~ msgstr "Cerca spot..."
