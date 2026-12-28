@@ -1059,7 +1059,7 @@ function searchButtonPress(searchDxcc) {
 
 $(document).ready(function(){
     <?php if($this->input->post('callsign') != "") { ?>
-        $('#callsign').val('<?php echo $this->input->post('callsign'); ?>');
+        $('#callsign').val(<?php echo js_escape($this->input->post('callsign')); ?>);
         searchButtonPress();
     <?php } ?>
     <?php if($this->input->post('dxcc') !== null && is_numeric($this->input->post('dxcc'))) { ?>

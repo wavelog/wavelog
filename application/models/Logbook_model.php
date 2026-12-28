@@ -3630,8 +3630,8 @@ class Logbook_model extends CI_Model {
 	 *               'dxcc' => [adif => ['wked' => bool, 'cnfmd' => bool]]]
 	 *               Absent key means not worked (wked/cnfmd both false).
 	 */
-	function get_status_batch($callsigns, $dxccs) {
-		$result = ['call' => [], 'dxcc' => []];
+	function get_status_batch($callsigns, $dxccs, $iotas = array()) {
+		$result = ['call' => [], 'dxcc' => [], 'iota' => []];
 
 		$this->load->model('logbooks_model');
 		$logbooks_locations_array = $this->logbooks_model->list_logbook_relationships($this->session->userdata('active_station_logbook'));
@@ -3664,6 +3664,18 @@ class Logbook_model extends CI_Model {
 				. " GROUP BY COL_DXCC";
 			foreach ($this->db->query($sql, array_merge($logbooks_locations_array, $dxccs))->result() as $row) {
 				$result['dxcc'][$row->k] = ['wked' => true, 'cnfmd' => $row->cnf == 1];
+			}
+		}
+
+		if (!empty($iotas)) {
+			$iotas = array_map('strtoupper', $iotas);
+			$iota_marks = implode(',', array_fill(0, count($iotas), '?'));
+			$sql = "SELECT UPPER(COL_IOTA) AS k, MAX(CASE WHEN (" . $extrawhere . ") THEN 1 ELSE 0 END) AS cnf"
+				. " FROM " . $table
+				. " WHERE station_id IN (" . $loc_marks . ") AND UPPER(COL_IOTA) IN (" . $iota_marks . ")"
+				. " GROUP BY UPPER(COL_IOTA)";
+			foreach ($this->db->query($sql, array_merge($logbooks_locations_array, $iotas))->result() as $row) {
+				$result['iota'][$row->k] = ['wked' => true, 'cnfmd' => $row->cnf == 1];
 			}
 		}
 
