@@ -39,14 +39,14 @@ class wap extends CI_Model {
 			if ($postdata['worked'] != NULL) {
 				$wapBand = $this->getwapWorked($location_list, $band, $postdata);
 				foreach ($wapBand as $line) {
-					$bandwap[$line->col_state][$band] = '<div class="bg-danger awardsBgWarning"><a href=\'javascript:displayContacts("' . $line->col_state . '","' . $band . '","All","All","'. $postdata['mode'] . '","WAP", "")\'>W</a></div>';
+					$bandwap[$line->col_state][$band] = '<div class="bg-danger awardsBgWarning"><a href=\'javascript:displayContacts("' . $line->col_state . '","' . $band . '","All","All",' . js_escape($postdata['mode']) . ',"WAP", "")\'>W</a></div>';
 					$states[$line->col_state]['count']++;
 				}
 			}
 			if ($postdata['confirmed'] != NULL) {
 				$wapBand = $this->getwapConfirmed($location_list, $band, $postdata);
 				foreach ($wapBand as $line) {
-					$bandwap[$line->col_state][$band] = '<div class="bg-success awardsBgSuccess"><a href=\'javascript:displayContacts("' . $line->col_state . '","' . $band . '","All","All","'. $postdata['mode'] . '","WAP", "'.$qsl.'")\'>C</a></div>';
+					$bandwap[$line->col_state][$band] = '<div class="bg-success awardsBgSuccess"><a href=\'javascript:displayContacts("' . $line->col_state . '","' . $band . '","All","All",' . js_escape($postdata['mode']) . ',"WAP", "'.$qsl.'")\'>C</a></div>';
 					$states[$line->col_state]['count']++;
 				}
 			}

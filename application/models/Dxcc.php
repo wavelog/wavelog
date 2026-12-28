@@ -165,7 +165,7 @@ class DXCC extends CI_Model {
 			}
 
 			if ($isConfirmed) {
-				$dxccMatrix[$dxcc->dxcc][$dxcc->col_band] = '<div class="bg-success awardsBgSuccess" additional_successinfo=">C<"><a href=\'javascript:displayContacts("'.$dxcc->dxcc.'","'. $dxcc->col_band . '","'. $postdata['sat'] . '","'. $postdata['orbit'] . '","' . $postdata['mode'] . '","DXCC2","'.$qsl.'","'.$postdata['dateFrom'].'","'.$postdata['dateTo'].'","'.$postdata['prop_mode'].'")\'>'.$confirmationLetters.'</a></div>';
+				$dxccMatrix[$dxcc->dxcc][$dxcc->col_band] = '<div class="bg-success awardsBgSuccess" additional_successinfo=">C<"><a href=\'javascript:displayContacts("'.$dxcc->dxcc.'","'. $dxcc->col_band . '",' . js_escape($postdata['sat']) . ',' . js_escape($postdata['orbit']) . ',' . js_escape($postdata['mode']) . ',"DXCC2","'.$qsl.'",' . js_escape($postdata['dateFrom']) . ',' . js_escape($postdata['dateTo']) . ',' . js_escape($postdata['prop_mode']) . ')\'>'.$confirmationLetters.'</a></div>';
 				// Track confirmed DXCCs for summary
 				if (!isset($confirmedDxccs[$dxcc->col_band][$dxcc->dxcc])) {
 					$confirmedDxccs[$dxcc->col_band][$dxcc->dxcc] = true;
@@ -183,7 +183,7 @@ class DXCC extends CI_Model {
 				}
 			} else {
 				if ($postdata['worked'] != NULL) {
-					$dxccMatrix[$dxcc->dxcc][$dxcc->col_band] = '<div class="bg-danger awardsBgWarning" ><a href=\'javascript:displayContacts("'.$dxcc->dxcc.'","'. $dxcc->col_band . '","'. $postdata['sat'] . '","' . $postdata['orbit'] . '","'. $postdata['mode'] . '","DXCC2", "", "'.$postdata['dateFrom'].'", "'.$postdata['dateTo'].'","'.$postdata['prop_mode'].'")\'>W</a></div>';
+					$dxccMatrix[$dxcc->dxcc][$dxcc->col_band] = '<div class="bg-danger awardsBgWarning" ><a href=\'javascript:displayContacts("'.$dxcc->dxcc.'","'. $dxcc->col_band . '",' . js_escape($postdata['sat']) . ',' . js_escape($postdata['orbit']) . ',' . js_escape($postdata['mode']) . ',"DXCC2", "", ' . js_escape($postdata['dateFrom']) . ', ' . js_escape($postdata['dateTo']) . ',' . js_escape($postdata['prop_mode']) . ')\'>W</a></div>';
 				}
 			}
 
@@ -245,7 +245,7 @@ class DXCC extends CI_Model {
 				}
 
 				if ($isConfirmed) {
-					$dxccMatrix[$dxccKey][$dxcc->col_band] = '<div class="bg-success awardsBgSuccess" additional_successinfo=">C<"><a href=\'javascript:displayContacts("'.$dxcc->dxcc.'","'. $dxcc->col_band . '","'. $postdata['sat'] . '","'. $postdata['orbit'] . '","' . $postdata['mode'] . '","DXCC2","'.$qsl.'","'.$postdata['dateFrom'].'","'.$postdata['dateTo'].'","'.$postdata['prop_mode'].'")\'>'.$confirmationLetters.'</a></div>';
+					$dxccMatrix[$dxccKey][$dxcc->col_band] = '<div class="bg-success awardsBgSuccess" additional_successinfo=">C<"><a href=\'javascript:displayContacts("'.$dxcc->dxcc.'","'. $dxcc->col_band . '",' . js_escape($postdata['sat']) . ',' . js_escape($postdata['orbit']) . ',' . js_escape($postdata['mode']) . ',"DXCC2","'.$qsl.'",' . js_escape($postdata['dateFrom']) . ',' . js_escape($postdata['dateTo']) . ',' . js_escape($postdata['prop_mode']) . ')\'>'.$confirmationLetters.'</a></div>';
 					// Track confirmed DXCCs for summary
 					if (!isset($confirmedDxccs[$dxcc->col_band][$dxccKey])) {
 						$confirmedDxccs[$dxcc->col_band][$dxccKey] = true;
@@ -261,7 +261,7 @@ class DXCC extends CI_Model {
 					}
 				} else {
 					if ($postdata['worked'] != NULL) {
-						$dxccMatrix[$dxccKey][$dxcc->col_band] = '<div class="bg-danger awardsBgWarning" ><a href=\'javascript:displayContacts("'.$dxcc->dxcc.'","'. $dxcc->col_band . '","'. $postdata['sat'] . '","' . $postdata['orbit'] . '","'. $postdata['mode'] . '","DXCC2", "", "'.$postdata['dateFrom'].'", "'.$postdata['dateTo'].'","'.$postdata['prop_mode'].'")\'>W</a></div>';
+						$dxccMatrix[$dxccKey][$dxcc->col_band] = '<div class="bg-danger awardsBgWarning" ><a href=\'javascript:displayContacts("'.$dxcc->dxcc.'","'. $dxcc->col_band . '",' . js_escape($postdata['sat']) . ',' . js_escape($postdata['orbit']) . ',' . js_escape($postdata['mode']) . ',"DXCC2", "", ' . js_escape($postdata['dateFrom']) . ', ' . js_escape($postdata['dateTo']) . ',' . js_escape($postdata['prop_mode']) . ')\'>W</a></div>';
 					}
 				}
 
