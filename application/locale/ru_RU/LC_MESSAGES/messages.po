@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
 "POT-Creation-Date: 2026-12-28 12:34+0000\n"
-"PO-Revision-Date: 2026-12-14 07:47+0000\n"
+"PO-Revision-Date: 2026-12-29 09:17+0000\n"
 "Last-Translator: Michael Skolsky <r1blh@yandex.ru>\n"
 "Language-Team: Russian <https://translate.wavelog.org/projects/wavelog/main-"
 "translation/ru/>\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: application/config/adif_propmodes.php:7
 msgctxt "Propagation Mode"
@@ -617,7 +617,7 @@ msgstr "DXCC"
 #: application/controllers/Awards.php:363
 #: application/views/interface_assets/header.php:208
 msgid "DX Marathon"
-msgstr ""
+msgstr "DX Marathon"
 
 #: application/controllers/Awards.php:507
 msgid "Awards - WAPC"
@@ -4387,7 +4387,7 @@ msgstr ""
 
 #: application/controllers/User.php:1511
 msgid "Direct login is disabled. Please use the SSO option to log in."
-msgstr ""
+msgstr "Прямой вход отключён. Для входа используйте вариант SSO."
 
 #: application/controllers/User.php:1515
 msgid ""
@@ -5183,7 +5183,7 @@ msgstr "ADIF-оператор коллективной станции"
 
 #: application/models/Club_model.php:14
 msgid "Club QSL Manager"
-msgstr ""
+msgstr "QSL менеджер коллективной станции"
 
 #: application/models/Club_model.php:15
 msgid "Club Member"
@@ -9280,13 +9280,15 @@ msgstr "Нет данных о виде модуляции."
 
 #: application/views/awards/dxmarathon/index.php:3
 msgid "CQ DX Marathon"
-msgstr ""
+msgstr "CQ DX Marathon"
 
 #: application/views/awards/dxmarathon/index.php:4
 msgid ""
 "The CQ DX Marathon is a yearlong activity beginning at 00:00 UTC January 1 "
 "and ending at 23:59 UTC December 31."
 msgstr ""
+"CQ DX Marathon — это мероприятие, продолжающееся весь год: оно начинается 1 "
+"января в 00:00 UTC и заканчивается 31 декабря в 23:59 UTC."
 
 #: application/views/awards/dxmarathon/index.php:5
 msgid ""
@@ -9296,17 +9298,25 @@ msgid ""
 "Italy Islands, Bear Island and Shetland Islands, which are identified by the "
 "REGION tag, otherwise by callsign, prefix or IOTA reference."
 msgstr ""
+"За каждую страну и каждую зону CQ, с которыми была проведена связь в течение "
+"года, начисляется по одному очку. Список стран соответствует списку стран CQ "
+"DX: DXCC, а также регионы WAE: Венский международный центр ООН, Европейская "
+"Турция, Сицилия, Африканские острова Италии, остров Медвежий и Шетландские "
+"острова, которые определяются по тегу REGION, а в остальных случаях — по "
+"позывному, префиксу или ссылке IOTA."
 
 #: application/views/awards/dxmarathon/index.php:6
 msgid ""
 "Only contacts on the 160m - 6m bands (including 60m and the WARC bands) are "
 "eligible, satellite contacts do not count. QSL confirmation is not required."
 msgstr ""
+"Засчитываются QSO на диапазонах 160m - 6m (включая 60m и диапазоны WARC), "
+"спутниковые связи не учитываются. Подтверждение QSL не требуется."
 
 #: application/views/awards/dxmarathon/index.php:7
 #, php-format
 msgid "For more information, please visit: %s"
-msgstr ""
+msgstr "Дополнительная информация по ссылке: %s"
 
 #: application/views/awards/dxmarathon/index.php:42
 #: application/views/statistics/index.php:32
@@ -9375,7 +9385,7 @@ msgstr "Экспортировать в ADIF"
 
 #: application/views/awards/dxmarathon/index.php:92
 msgid "Countries"
-msgstr ""
+msgstr "Страны"
 
 #: application/views/awards/dxmarathon/index.php:93
 #: application/views/azimuthal/index.php:48
@@ -9384,15 +9394,15 @@ msgstr "Зоны CQ"
 
 #: application/views/awards/dxmarathon/index.php:94
 msgid "Score"
-msgstr ""
+msgstr "Результат"
 
 #: application/views/awards/dxmarathon/index.php:108
 msgid "CQ zones worked"
-msgstr ""
+msgstr "Сработанные зоны CQ"
 
 #: application/views/awards/dxmarathon/index.php:158
 msgid "Countries worked"
-msgstr ""
+msgstr "Сработанные страны"
 
 #: application/views/awards/dxmarathon/index.php:163
 #: application/views/bandmap/list.php:570
@@ -12410,6 +12420,9 @@ msgid ""
 "%s has the same rights as %s, and may additionally set QSL Sent / Received "
 "on all QSOs of this clubstation and manage its OQRS requests."
 msgstr ""
+"%s имеет те же права, что и %s, а также может устанавливать статус отправки/"
+"получения QSL для всех QSO этой коллективной станции и управлять её "
+"запросами OQRS."
 
 #: application/views/club/permissions.php:25
 msgid "See available Permissions"
@@ -16628,101 +16641,101 @@ msgstr ""
 
 #: application/views/dxcalendar/index.php:9
 msgid "No DXpeditions found"
-msgstr ""
+msgstr "DX-экспедиций не найдено"
 
 #: application/views/dxcalendar/index.php:43
 #: application/views/dxcalendar/index.php:90
 #: application/views/dxcalendar/index.php:141
 msgid "On air now"
-msgstr ""
+msgstr "Сейчас в эфире"
 
 #: application/views/dxcalendar/index.php:47
 msgid "Active DXpeditions today"
-msgstr ""
+msgstr "DX-экспедиции, активные сегодня"
 
 #: application/views/dxcalendar/index.php:54
 #: application/views/dxcalendar/index.php:91
 msgid "Needed DXCC"
-msgstr ""
+msgstr "Необходимые DXCC"
 
 #: application/views/dxcalendar/index.php:58
 msgid "Not worked in active logbook"
-msgstr ""
+msgstr "Не отмечено, как сработанное, в активном журнале"
 
 #: application/views/dxcalendar/index.php:65
 msgid "Worked, unconfirmed"
-msgstr ""
+msgstr "Сработано, не подтверждено"
 
 #: application/views/dxcalendar/index.php:69
 msgid "Entities needing confirmation"
-msgstr ""
+msgstr "DXCC, нуждающиеся в подтверждении"
 
 #: application/views/dxcalendar/index.php:76
 msgid "Total upcoming"
-msgstr ""
+msgstr "Всего в ожидании"
 
 #: application/views/dxcalendar/index.php:80
 #, php-format
 msgid "%d needed IOTA refs"
-msgstr ""
+msgstr "%d необходимых референций IOTA"
 
 #: application/views/dxcalendar/index.php:92
 #: application/views/dxcalendar/index.php:182
 msgid "Unconfirmed"
-msgstr ""
+msgstr "Не подтверждено"
 
 #: application/views/dxcalendar/index.php:93
 msgid "Needed IOTA"
-msgstr ""
+msgstr "Необходимые референции IOTA"
 
 #: application/views/dxcalendar/index.php:99
 msgid "Search callsign, DXCC, IOTA …"
-msgstr ""
+msgstr "Поиск позывного, DXCC, IOTA …"
 
 #: application/views/dxcalendar/index.php:103
 #, php-format
 msgid "%d shown"
-msgstr ""
+msgstr "показано %d"
 
 #: application/views/dxcalendar/index.php:141
 msgid "Ended"
-msgstr ""
+msgstr "Завершено"
 
 #: application/views/dxcalendar/index.php:141
 msgid "Upcoming"
-msgstr ""
+msgstr "Предстоящие"
 
 #: application/views/dxcalendar/index.php:167
 msgid "Callsign worked"
-msgstr ""
+msgstr "Позывной сработан"
 
 #: application/views/dxcalendar/index.php:167
 msgid "Callsign worked and confirmed"
-msgstr ""
+msgstr "Позывной сработан и подтверждён"
 
 #: application/views/dxcalendar/index.php:168
 msgid "Search in logbook"
-msgstr ""
+msgstr "Поиск в журнале"
 
 #: application/views/dxcalendar/index.php:169
 msgid "External info"
-msgstr ""
+msgstr "Внешняя информация"
 
 #: application/views/dxcalendar/index.php:178
 msgid "DXCC confirmed"
-msgstr ""
+msgstr "DXCC подтверждено"
 
 #: application/views/dxcalendar/index.php:182
 msgid "DXCC worked, not confirmed"
-msgstr ""
+msgstr "DXCC сработано, но не подтверждено"
 
 #: application/views/dxcalendar/index.php:186
 msgid "DXCC not worked in active logbook"
-msgstr ""
+msgstr "DXCC не отмечено, как сработанное, в активном журнале"
 
 #: application/views/dxcalendar/index.php:205
 msgid "Island reference not worked in active logbook"
-msgstr ""
+msgstr "Референция IOTA не отмечена, как сработанная, в активном журнале"
 
 #: application/views/dxcalendar/index.php:209
 #: application/views/station_profile/create.php:201
@@ -16732,7 +16745,7 @@ msgstr "Веб-сайт IOTA"
 
 #: application/views/dxcalendar/index.php:235
 msgid "No matching DXpeditions"
-msgstr ""
+msgstr "Нет подходящих DX-экспедиций"
 
 #: application/views/email/admin_reset_password.php:3
 #: application/views/email/forgot_password.php:3
