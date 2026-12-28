@@ -316,6 +316,120 @@ class Awards extends CI_Controller {
 		}
 	}
 
+	/*
+		DX Marathon (https://www.dxmarathon.com)
+
+		Score = number of countries + number of CQ zones worked during a
+		calendar year. Countries follow the CQ DX Countries List: DXCC
+		entities plus the WAE regions scored as separate countries.
+		Filters: year (default: current year), month (default: all months)
+		and mode (default: All).
+	*/
+	public function dxmarathon() {
+		$this->load->model('dxmarathon');
+		$this->load->model('modes');
+		$this->load->model('logbooks_model');
+
+		$logbooks_locations_array = $this->logbooks_model->list_logbook_relationships($this->session->userdata('active_station_logbook'));
+
+		$postdata = $this->dxmarathon_postdata();
+
+		$data['postdata'] = $postdata;
+		$data['modes'] = $this->modes->active();
+		$data['user_map_custom'] = $this->optionslib->get_map_custom();
+
+		if ($logbooks_locations_array && $logbooks_locations_array[0] !== -1) {
+			$location_list = "'" . implode("','", $logbooks_locations_array) . "'";
+
+			// Years selectable in the filter; the current year is always offered
+			$years = $this->dxmarathon->get_marathon_years($location_list);
+			if (!in_array((int)date('Y'), $years)) {
+				array_unshift($years, (int)date('Y'));
+			}
+			$data['years'] = $years;
+
+			$data['country_array'] = $this->dxmarathon->get_countries($location_list, $postdata);
+			$data['zone_array'] = $this->dxmarathon->get_cq_zones($location_list, $postdata);
+		} else {
+			$data['years'] = [(int)date('Y')];
+			$data['country_array'] = [];
+			$data['zone_array'] = [];
+		}
+
+		// One point per worked country plus one point per worked CQ zone
+		$data['score'] = count($data['country_array']) + count($data['zone_array']);
+
+		// Render Page
+		$data['page_title'] = sprintf(__("Awards - %s"), __("DX Marathon"));
+		$this->load->view('interface_assets/header', $data);
+		$this->load->view('awards/dxmarathon/index');
+		$this->load->view('interface_assets/footer');
+	}
+
+	/*
+		Builds the filter postdata shared by the DX Marathon page and its
+		ADIF export: year (default: current year), month (default: all
+		months) and mode (default: All), plus the resulting date range.
+	*/
+	private function dxmarathon_postdata() {
+		$postdata = [];
+
+		$year = (int)($this->input->post('year', true) ?? date('Y'));
+		if ($year < 1900 || $year > 2100) {
+			$year = (int)date('Y');
+		}
+
+		$month = (int)($this->input->post('month', true) ?? 0);
+		if ($month < 0 || $month > 12) {
+			$month = 0;
+		}
+
+		$postdata['year'] = $year;
+		$postdata['month'] = $month;
+		$postdata['mode'] = $this->input->post('mode', true) ?? 'All';
+
+		// Date range of the selected year/month
+		if ($month == 0) {
+			$postdata['datefrom'] = $year . '-01-01';
+			$postdata['dateto'] = $year . '-12-31';
+		} else {
+			$month_padded = str_pad((string)$month, 2, '0', STR_PAD_LEFT);
+			$postdata['datefrom'] = $year . '-' . $month_padded . '-01';
+			$postdata['dateto'] = $year . '-' . $month_padded . '-' . date('t', mktime(0, 0, 0, $month, 1, $year));
+		}
+
+		return $postdata;
+	}
+
+	/*
+		Exports the QSOs matching the DX Marathon filters as ADIF, e.g. for
+		submission at https://entry.dxmarathon.com
+	*/
+	public function dxmarathon_export() {
+		// Set memory limit to unlimited to allow heavy usage
+		ini_set('memory_limit', '-1');
+
+		if (!clubaccess_check(6) && !clubaccess_check(9)) { $this->session->set_flashdata('error', __("You're not allowed to do that!")); redirect('awards/dxmarathon'); }
+		$onlyop = (clubaccess_check(6) && !clubaccess_check(9)) ? ($this->session->userdata('operator_callsign') ?? '') : null;
+
+		$this->load->model('dxmarathon');
+		$this->load->model('logbooks_model');
+
+		$postdata = $this->dxmarathon_postdata();
+
+		$logbooks_locations_array = $this->logbooks_model->list_logbook_relationships($this->session->userdata('active_station_logbook'));
+
+		// list_logbook_relationships returns -1 if the logbook has no station locations
+		if ($logbooks_locations_array && $logbooks_locations_array[0] !== -1) {
+			$location_list = "'" . implode("','", $logbooks_locations_array) . "'";
+			$data['qsos'] = $this->dxmarathon->get_marathon_qsos($location_list, $postdata, $onlyop);
+		} else {
+			$data['qsos'] = $this->db->query("SELECT * FROM " . $this->config->item('table_name') . " WHERE 1=0");
+		}
+
+		$this->load->view('adif/data/exportall', $data);
+	}
+
 	public function wapc ()	{
 		$footerData = [];
 		$footerData['scripts'] = [
