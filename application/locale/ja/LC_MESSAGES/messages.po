@@ -12,9 +12,9 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-28 12:34+0000\n"
-"PO-Revision-Date: 2026-12-23 11:55+0000\n"
-"Last-Translator: \"Xu, Zefan (BI1GHZ)\" <ceba_robot@outlook.com>\n"
+"POT-Creation-Date: 2026-12-28 10:18+0000\n"
+"PO-Revision-Date: 2026-12-29 09:17+0000\n"
+"Last-Translator: \"S.NAKAO(JG3HLX)\" <hlx.nakao@gmail.com>\n"
 "Language-Team: Japanese <https://translate.wavelog.org/projects/wavelog/main-"
 "translation/ja/>\n"
 "Language: ja\n"
@@ -135,7 +135,7 @@ msgstr "対流圏ダクト"
 #: application/controllers/Api.php:82 application/controllers/Api.php:121
 #: application/controllers/Api.php:155 application/controllers/Api_token.php:32
 #: application/controllers/Api_token.php:85
-#: application/controllers/Awards.php:19 application/controllers/Awards.php:412
+#: application/controllers/Awards.php:19
 #: application/controllers/Azimuthal.php:8
 #: application/controllers/Backup.php:12 application/controllers/Backup.php:24
 #: application/controllers/Backup.php:68 application/controllers/Band.php:14
@@ -143,10 +143,10 @@ msgstr "対流圏ダクト"
 #: application/controllers/Cabrillo.php:10
 #: application/controllers/Callstats.php:12
 #: application/controllers/Calltester.php:13
-#: application/controllers/Club.php:44 application/controllers/Club.php:82
-#: application/controllers/Club.php:120 application/controllers/Club.php:146
-#: application/controllers/Club.php:179 application/controllers/Club.php:248
-#: application/controllers/Club.php:300 application/controllers/Clublog.php:102
+#: application/controllers/Club.php:42 application/controllers/Club.php:80
+#: application/controllers/Club.php:118 application/controllers/Club.php:144
+#: application/controllers/Club.php:177 application/controllers/Club.php:246
+#: application/controllers/Club.php:298 application/controllers/Clublog.php:102
 #: application/controllers/Clublog.php:135
 #: application/controllers/Clublog.php:167
 #: application/controllers/Clublog.php:213
@@ -249,7 +249,11 @@ msgstr "対流圏ダクト"
 #: application/controllers/Webadif.php:10
 #: application/controllers/Webadif.php:103
 #: application/controllers/Zonechecker.php:16
-#: application/models/Club_model.php:85
+#: application/models/Club_model.php:84 application/controllers/Awards.php:412
+#: application/controllers/Club.php:44 application/controllers/Club.php:82
+#: application/controllers/Club.php:120 application/controllers/Club.php:146
+#: application/controllers/Club.php:179 application/controllers/Club.php:248
+#: application/controllers/Club.php:300 application/models/Club_model.php:85
 msgid "You're not allowed to do that!"
 msgstr "それは禁止です！"
 
@@ -272,8 +276,8 @@ msgid "Activated Gridsquare Map"
 msgstr "アクティブなグリッドロケーターマップ"
 
 #: application/controllers/Activated_gridmap.php:33
-#: application/controllers/Awards.php:1690
-#: application/controllers/Awards.php:1727
+#: application/controllers/Awards.php:1576
+#: application/controllers/Awards.php:1613
 #: application/controllers/Gridmap.php:34
 #: application/controllers/Visitor.php:532
 #: application/views/activators/index.php:107
@@ -281,6 +285,8 @@ msgstr "アクティブなグリッドロケーターマップ"
 #: application/views/interface_assets/footer.php:54
 #: application/views/visitor/layout/footer.php:12
 #: application/views/visitor/layout/header.php:68
+#: application/controllers/Awards.php:1690
+#: application/controllers/Awards.php:1727
 msgid "Gridsquares"
 msgstr "グリッドスクウェア"
 
@@ -338,8 +344,9 @@ msgid "Zones"
 msgstr "ゾーン"
 
 #: application/controllers/Activationplanner.php:33
-#: application/controllers/Awards.php:2894
+#: application/controllers/Awards.php:2780
 #: application/views/awards/itu/index.php:27
+#: application/controllers/Awards.php:2894
 msgid "ITU Zones"
 msgstr "ITUゾーン"
 
@@ -348,6 +355,7 @@ msgid "States / Provinces"
 msgstr "州／県"
 
 #: application/controllers/Activationplanner.php:75
+#: application/views/interface_assets/header.php:342
 #: application/views/interface_assets/header.php:344
 msgid "Activation Planner"
 msgstr "アクティベーションプランナー"
@@ -377,6 +385,7 @@ msgid "date incorrect"
 msgstr "日付が間違っています"
 
 #: application/controllers/Adif.php:264
+#: application/views/interface_assets/header.php:553
 #: application/views/interface_assets/header.php:555
 msgid "ADIF Import / Export"
 msgstr "ADIF インポート/エクスポート"
@@ -430,6 +439,7 @@ msgstr ""
 #: application/controllers/Amsatstatus.php:37
 #: application/controllers/Amsatstatus.php:195
 #: application/views/amsatstatus/index.php:10
+#: application/views/interface_assets/header.php:336
 #: application/views/interface_assets/header.php:338
 msgid "AMSAT Satellite Status"
 msgstr "AMSAT衛星の状態"
@@ -517,6 +527,29 @@ msgstr "アワード"
 
 #: application/controllers/Awards.php:100
 #: application/controllers/Awards.php:211
+#: application/controllers/Awards.php:526
+#: application/controllers/Awards.php:614
+#: application/controllers/Awards.php:664
+#: application/controllers/Awards.php:786
+#: application/controllers/Awards.php:884
+#: application/controllers/Awards.php:984
+#: application/controllers/Awards.php:1154
+#: application/controllers/Awards.php:1216
+#: application/controllers/Awards.php:1278
+#: application/controllers/Awards.php:1340
+#: application/controllers/Awards.php:1425
+#: application/controllers/Awards.php:1458
+#: application/controllers/Awards.php:1598
+#: application/controllers/Awards.php:1805
+#: application/controllers/Awards.php:1956
+#: application/controllers/Awards.php:2007
+#: application/controllers/Awards.php:2588
+#: application/controllers/Awards.php:2780
+#: application/controllers/Awards.php:2910
+#: application/controllers/Awards.php:2984
+#: application/controllers/Awards.php:2997
+#: application/controllers/Awards.php:3072
+#: application/controllers/Awards.php:3214
 #: application/controllers/Awards.php:363
 #: application/controllers/Awards.php:640
 #: application/controllers/Awards.php:728
@@ -551,9 +584,9 @@ msgstr "アワード - %s"
 #: application/views/bands/index.php:50
 #: application/views/contesting/manager/components/session_modal.php:119
 #: application/views/dashboard/index.php:13
-#: application/views/interface_assets/header.php:259
+#: application/views/interface_assets/header.php:257
 #: application/views/logbookadvanced/index.php:489
-#: application/views/logbookadvanced/index.php:1024
+#: application/views/logbookadvanced/index.php:1023
 #: application/views/logbookadvanced/useroptions.php:238
 #: application/views/lookup/index.php:14
 #: application/views/qslcard/searchresult.php:18
@@ -572,6 +605,8 @@ msgstr "アワード - %s"
 #: application/views/view_log/partial/log_ajax.php:13
 #: application/views/view_log/qso.php:415
 #: application/views/visitor/index.php:23
+#: application/views/interface_assets/header.php:259
+#: application/views/logbookadvanced/index.php:1024
 msgid "DOK"
 msgstr "DOK"
 
@@ -592,11 +627,11 @@ msgstr "DOK"
 #: application/views/dbtools/statecheckresult.php:15
 #: application/views/dxatlas/index.php:58
 #: application/views/dxcalendar/index.php:120
-#: application/views/interface_assets/header.php:210
+#: application/views/interface_assets/header.php:208
 #: application/views/kml/index.php:47
 #: application/views/logbookadvanced/edit.php:33
 #: application/views/logbookadvanced/index.php:378
-#: application/views/logbookadvanced/index.php:1000
+#: application/views/logbookadvanced/index.php:999
 #: application/views/logbookadvanced/qslcarousel.php:35
 #: application/views/logbookadvanced/useroptions.php:175
 #: application/views/lookup/index.php:5
@@ -608,42 +643,48 @@ msgstr "DOK"
 #: application/views/stationsetup/linkedlocations.php:33
 #: application/views/stationsetup/locationlist.php:16
 #: application/views/timeplotter/index.php:21
+#: application/views/interface_assets/header.php:210
+#: application/views/logbookadvanced/index.php:1000
 msgid "DXCC"
 msgstr "DXCC"
 
-#: application/controllers/Awards.php:363
-#: application/views/interface_assets/header.php:208
-msgid "DX Marathon"
-msgstr ""
-
+#: application/controllers/Awards.php:393
 #: application/controllers/Awards.php:507
 msgid "Awards - WAPC"
 msgstr "アワード - WAPC"
 
+#: application/controllers/Awards.php:473
 #: application/controllers/Awards.php:587
 msgid "Awards - WAJA"
 msgstr "アワード- WAJA"
 
-#: application/controllers/Awards.php:640 application/views/bands/index.php:54
+#: application/controllers/Awards.php:526 application/views/bands/index.php:54
+#: application/views/interface_assets/header.php:279
+#: application/controllers/Awards.php:640
 #: application/views/interface_assets/header.php:281
 msgid "JCC"
 msgstr "JCC"
 
-#: application/controllers/Awards.php:728 application/views/bands/index.php:55
+#: application/controllers/Awards.php:614 application/views/bands/index.php:55
+#: application/views/interface_assets/header.php:281
+#: application/controllers/Awards.php:728
 #: application/views/interface_assets/header.php:283
 msgid "JCG"
 msgstr "JCG"
 
-#: application/controllers/Awards.php:778 application/views/bands/index.php:61
+#: application/controllers/Awards.php:664 application/views/bands/index.php:61
+#: application/views/interface_assets/header.php:214
+#: application/controllers/Awards.php:778
 #: application/views/interface_assets/header.php:216
 msgid "VUCC"
 msgstr "VUCC"
 
+#: application/controllers/Awards.php:695
 #: application/controllers/Awards.php:809
 msgid "Log View - VUCC"
 msgstr "ログ表示 - VUCC"
 
-#: application/controllers/Awards.php:860
+#: application/controllers/Awards.php:746
 #: application/controllers/Callstats.php:101
 #: application/controllers/Distancerecords.php:87
 #: application/controllers/Statistics.php:399
@@ -653,15 +694,17 @@ msgstr "ログ表示 - VUCC"
 #: application/controllers/Timeline.php:137
 #: application/controllers/Timeline.php:140
 #: application/controllers/Timeline.php:143
+#: application/controllers/Awards.php:860
 msgid "Log View"
 msgstr "ログ表示"
 
-#: application/controllers/Awards.php:861
+#: application/controllers/Awards.php:747
 #: application/controllers/Countqsoby.php:102
+#: application/controllers/Awards.php:861
 msgid "and"
 msgstr "及び"
 
-#: application/controllers/Awards.php:862
+#: application/controllers/Awards.php:748
 #: application/controllers/Countqsoby.php:103
 #: application/views/awards/cq/index.php:146
 #: application/views/awards/dxcc/index.php:20
@@ -678,49 +721,56 @@ msgstr "及び"
 #: application/views/awards/wwff/index.php:3
 #: application/views/awards/wwff/index.php:132
 #: application/views/countqsoby/index.php:81
+#: application/controllers/Awards.php:862
 msgid "Every band (w/o SAT)"
 msgstr "全バンド（SATを除く）"
 
-#: application/controllers/Awards.php:862
+#: application/controllers/Awards.php:748
 #: application/controllers/Countqsoby.php:103
+#: application/controllers/Awards.php:862
 msgid "band"
 msgstr "バンド"
 
-#: application/controllers/Awards.php:865
+#: application/controllers/Awards.php:751
 #: application/controllers/Countqsoby.php:106
+#: application/controllers/Awards.php:865
 msgid " and satellite "
 msgstr " 及び衛星 "
 
-#: application/controllers/Awards.php:868
+#: application/controllers/Awards.php:754
 #: application/controllers/Callstats.php:108
 #: application/controllers/Countqsoby.php:109
+#: application/controllers/Awards.php:868
 msgid " and orbit type "
 msgstr " 及び軌道の種類 "
 
-#: application/controllers/Awards.php:872
+#: application/controllers/Awards.php:758
 #: application/controllers/Callstats.php:112
 #: application/controllers/Countqsoby.php:113
+#: application/controllers/Awards.php:872
 msgid " and propagation "
 msgstr " および伝播 "
 
-#: application/controllers/Awards.php:875
+#: application/controllers/Awards.php:761
 #: application/controllers/Callstats.php:115
 #: application/controllers/Countqsoby.php:116
+#: application/controllers/Awards.php:875
 msgid " and mode "
 msgstr " とモード "
 
-#: application/controllers/Awards.php:878
+#: application/controllers/Awards.php:764
 #: application/controllers/Countqsoby.php:125
+#: application/controllers/Awards.php:878
 msgid " and "
 msgstr " 及び "
 
-#: application/controllers/Awards.php:900
+#: application/controllers/Awards.php:786
 #: application/controllers/Logbook.php:1540
 #: application/views/activationplanner/index.php:102
 #: application/views/awards/index.php:8 application/views/bandmap/list.php:335
 #: application/views/bands/index.php:59
 #: application/views/dashboard/index.php:10
-#: application/views/interface_assets/header.php:237
+#: application/views/interface_assets/header.php:235
 #: application/views/logbookadvanced/edit.php:39
 #: application/views/logbookadvanced/index.php:493
 #: application/views/logbookadvanced/useroptions.php:232
@@ -742,10 +792,12 @@ msgstr " 及び "
 #: application/views/user/edit.php:399
 #: application/views/view_log/partial/log_ajax.php:10
 #: application/views/visitor/index.php:21
+#: application/controllers/Awards.php:900
+#: application/views/interface_assets/header.php:237
 msgid "SOTA"
 msgstr "SOTA"
 
-#: application/controllers/Awards.php:998
+#: application/controllers/Awards.php:884
 #: application/controllers/Logbook.php:1541
 #: application/views/activationplanner/index.php:100
 #: application/views/bandmap/list.php:337 application/views/bands/index.php:66
@@ -765,19 +817,20 @@ msgstr "SOTA"
 #: application/views/user/edit.php:351 application/views/user/edit.php:375
 #: application/views/user/edit.php:400
 #: application/views/view_log/partial/log_ajax.php:11
+#: application/controllers/Awards.php:998
 msgid "WWFF"
 msgstr "WWFF"
 
-#: application/controllers/Awards.php:1098
+#: application/controllers/Awards.php:984
 #: application/controllers/Logbook.php:1542
 #: application/views/activationplanner/index.php:101
 #: application/views/adif/import.php:65 application/views/bandmap/list.php:336
 #: application/views/bands/index.php:56
 #: application/views/dashboard/index.php:12
-#: application/views/interface_assets/header.php:241
+#: application/views/interface_assets/header.php:239
 #: application/views/logbookadvanced/edit.php:37
 #: application/views/logbookadvanced/index.php:497
-#: application/views/logbookadvanced/index.php:1018
+#: application/views/logbookadvanced/index.php:1017
 #: application/views/logbookadvanced/useroptions.php:226
 #: application/views/lookup/index.php:9 application/views/qso/award_tabs.php:57
 #: application/views/qso/components/previous_contacts.php:85
@@ -790,71 +843,93 @@ msgstr "WWFF"
 #: application/views/user/edit.php:352 application/views/user/edit.php:376
 #: application/views/user/edit.php:401
 #: application/views/view_log/partial/log_ajax.php:12
+#: application/controllers/Awards.php:1098
+#: application/views/interface_assets/header.php:241
+#: application/views/logbookadvanced/index.php:1018
 msgid "POTA"
 msgstr "POTA"
 
+#: application/controllers/Awards.php:1154
 #: application/controllers/Awards.php:1268
 msgid "CQ WAZ (Worked All Zones)"
 msgstr "CQ WAZ（全ゾーン交信アワード）"
 
-#: application/controllers/Awards.php:1330
+#: application/controllers/Awards.php:1216
 #: application/views/accumulate/index.php:60
 #: application/views/timeline/index.php:52
+#: application/controllers/Awards.php:1330
 msgid "Worked All States (WAS)"
 msgstr "米国全州交信アワード（WAS）"
 
-#: application/controllers/Awards.php:1392 application/views/bands/index.php:57
+#: application/controllers/Awards.php:1278 application/views/bands/index.php:57
+#: application/views/interface_assets/header.php:245
+#: application/controllers/Awards.php:1392
 #: application/views/interface_assets/header.php:247
 msgid "RAC"
 msgstr "RAC"
 
-#: application/controllers/Awards.php:1454 application/views/bands/index.php:52
+#: application/controllers/Awards.php:1340 application/views/bands/index.php:52
+#: application/controllers/Awards.php:1454
 msgid "H26"
 msgstr "H26"
 
+#: application/controllers/Awards.php:1425
 #: application/controllers/Awards.php:1539
 msgid "IOTA (Island On The Air)"
 msgstr "IOTA (Island On The Air)"
 
+#: application/controllers/Awards.php:1458
+#: application/views/interface_assets/header.php:313
 #: application/controllers/Awards.php:1572
 #: application/views/interface_assets/header.php:315
 msgid "US Counties"
 msgstr "米国・Counties"
 
+#: application/controllers/Awards.php:1542
 #: application/controllers/Awards.php:1656
 msgid "Log View - Counties"
 msgstr "ログ表示 - Counties"
 
+#: application/controllers/Awards.php:1558
 #: application/controllers/Awards.php:1672
 msgid "Awards - "
 msgstr "アワード - "
 
+#: application/controllers/Awards.php:1577
+#: application/controllers/Awards.php:1614
 #: application/controllers/Awards.php:1691
 #: application/controllers/Awards.php:1728
 msgid "Gridsquares worked"
 msgstr "交信したグリッドスクエア"
 
+#: application/controllers/Awards.php:1578
+#: application/controllers/Awards.php:1615
 #: application/controllers/Awards.php:1692
 #: application/controllers/Awards.php:1729
 msgid "Gridsquares confirmed on LoTW"
 msgstr "LoTWで確認されたグリッドスクエア"
 
+#: application/controllers/Awards.php:1579
+#: application/controllers/Awards.php:1616
 #: application/controllers/Awards.php:1693
 #: application/controllers/Awards.php:1730
 msgid "Gridsquares confirmed by paper QSL"
 msgstr "紙QSLで確認されたグリッドスクエア"
 
+#: application/controllers/Awards.php:1580
+#: application/controllers/Awards.php:1617
 #: application/controllers/Awards.php:1694
 #: application/controllers/Awards.php:1731
 msgid "Total Gridsquares worked"
 msgstr "交信したグリッドスクエア数"
 
+#: application/controllers/Awards.php:1598
 #: application/controllers/Awards.php:1712
 msgid "Fred Fish Memorial Award (FFMA)"
 msgstr "Fred Fish Memorial アワード (FFMA)"
 
-#: application/controllers/Awards.php:1919
-#: application/views/interface_assets/header.php:214
+#: application/controllers/Awards.php:1805
+#: application/views/interface_assets/header.php:212
 #: application/views/logbookadvanced/edit.php:257
 #: application/views/logbookadvanced/useroptions.php:250
 #: application/views/qso/edit_ajax.php:377 application/views/qso/index.php:349
@@ -862,86 +937,110 @@ msgstr "Fred Fish Memorial アワード (FFMA)"
 #: application/views/stationsetup/locationlist.php:26
 #: application/views/user/edit.php:936 application/views/view_log/qso.php:380
 #: application/views/view_log/qso.php:700
+#: application/controllers/Awards.php:1919
+#: application/views/interface_assets/header.php:214
 msgid "SIG"
 msgstr "SIG"
 
+#: application/controllers/Awards.php:1824
 #: application/controllers/Awards.php:1938
 msgid "Awards - SIG - "
 msgstr "アワード - SIG - "
 
-#: application/controllers/Awards.php:2070 application/views/bands/index.php:62
+#: application/controllers/Awards.php:1956 application/views/bands/index.php:62
+#: application/controllers/Awards.php:2070
 msgid "WAP"
 msgstr "WAP"
 
+#: application/controllers/Awards.php:2007
+#: application/views/interface_assets/header.php:271
 #: application/controllers/Awards.php:2121
 #: application/views/interface_assets/header.php:273
 msgid "WAIP"
 msgstr "WAIP"
 
+#: application/controllers/Awards.php:2688
 #: application/controllers/Awards.php:2802
 msgid "England"
 msgstr "イングランド"
 
+#: application/controllers/Awards.php:2689
 #: application/controllers/Awards.php:2803
 msgid "Isle of Man"
 msgstr "マン島"
 
+#: application/controllers/Awards.php:2690
 #: application/controllers/Awards.php:2804
 msgid "Northern Ireland"
 msgstr "北アイルランド"
 
+#: application/controllers/Awards.php:2691
 #: application/controllers/Awards.php:2805
 msgid "Jersey"
 msgstr "ジャージー"
 
+#: application/controllers/Awards.php:2692
 #: application/controllers/Awards.php:2806
 msgid "Scotland"
 msgstr "スコットランド"
 
+#: application/controllers/Awards.php:2693
 #: application/controllers/Awards.php:2807
 msgid "Guernsey"
 msgstr "ガーンジー"
 
+#: application/controllers/Awards.php:2694
 #: application/controllers/Awards.php:2808
 msgid "Wales"
 msgstr "ウェールズ"
 
-#: application/controllers/Awards.php:3024
+#: application/controllers/Awards.php:2910
 #: application/views/awards/wac/index.php:7
+#: application/views/interface_assets/header.php:218
+#: application/controllers/Awards.php:3024
 #: application/views/interface_assets/header.php:220
 msgid "Worked All Continents (WAC)"
 msgstr "全大陸交信アワード (WAC)"
 
+#: application/controllers/Awards.php:2984
 #: application/controllers/Awards.php:3098
 msgid "WAE"
 msgstr "WAE"
 
+#: application/controllers/Awards.php:2997
+#: application/views/interface_assets/header.php:228
 #: application/controllers/Awards.php:3111
 #: application/views/interface_assets/header.php:230
 msgid "73 on 73"
 msgstr "73 on 73"
 
-#: application/controllers/Awards.php:3186
+#: application/controllers/Awards.php:3072
 #: application/views/awards/wpx/wpx_details.php:19
+#: application/controllers/Awards.php:3186
 msgid "WPX"
 msgstr "WPX"
 
-#: application/controllers/Awards.php:3328
+#: application/controllers/Awards.php:3214
 #: application/views/awards/pl_polska/index.php:41
+#: application/views/interface_assets/header.php:295
+#: application/controllers/Awards.php:3328
 #: application/views/interface_assets/header.php:297
 msgid "\"Polska\" Award"
 msgstr "「ポーランド」アワード"
 
+#: application/controllers/Awards.php:3258
 #: application/controllers/Awards.php:3372
 msgid "Awards - AMSAT Rover"
 msgstr "アワード - AMSAT Rover"
 
 #: application/controllers/Azimuthal.php:14
+#: application/views/interface_assets/header.php:344
 #: application/views/interface_assets/header.php:346
 msgid "Azimuthal Map"
 msgstr "正距方位図法"
 
 #: application/controllers/Backup.php:14 application/views/backup/main.php:14
+#: application/views/interface_assets/header.php:369
 #: application/views/interface_assets/header.php:371
 msgid "Backup"
 msgstr "バックアップ"
@@ -953,10 +1052,11 @@ msgstr "メモ - バックアップ"
 #: application/controllers/Band.php:25 application/controllers/Band.php:40
 #: application/models/Achievements_model.php:322
 #: application/views/bands/index.php:31 application/views/bands/index.php:35
-#: application/views/interface_assets/header.php:512
+#: application/views/interface_assets/header.php:510
 #: application/views/statistics/index.php:17
 #: application/views/statistics/index.php:110
 #: application/views/statistics/qsltable.php:115
+#: application/views/interface_assets/header.php:512
 msgid "Bands"
 msgstr "バンド"
 
@@ -1023,62 +1123,74 @@ msgstr "CSV コールテスター"
 msgid "Callsign Tester"
 msgstr "コールサインテスター"
 
+#: application/controllers/Club.php:46 application/models/Club_model.php:139
+#: application/models/Club_model.php:230 application/models/Club_model.php:272
 #: application/controllers/Club.php:48 application/models/Club_model.php:140
 #: application/models/Club_model.php:231 application/models/Club_model.php:273
 msgid "Invalid User ID!"
 msgstr "無効なユーザーIDです！"
 
-#: application/controllers/Club.php:52
+#: application/controllers/Club.php:50 application/controllers/Club.php:52
 msgid "This user is not a club station."
 msgstr "このユーザーはクラブ局ではありません。"
 
-#: application/controllers/Club.php:56
+#: application/controllers/Club.php:54
 #: application/views/club/permissions.php:10
-#: application/views/user/index.php:215
+#: application/views/user/index.php:215 application/controllers/Club.php:56
 msgid "Club Permissions"
 msgstr "クラブ権限"
 
-#: application/controllers/Club.php:75 application/controllers/Club.php:170
-#: application/controllers/Club.php:240
+#: application/controllers/Club.php:73 application/controllers/Club.php:168
+#: application/controllers/Club.php:238
 #: application/controllers/Contesting.php:650
 #: application/controllers/Contesting.php:718
 #: application/controllers/Contesting.php:765
 #: application/controllers/Contesting.php:777
+#: application/controllers/Club.php:75 application/controllers/Club.php:170
+#: application/controllers/Club.php:240
 msgid "Invalid request method."
 msgstr "無効なリクエストメソッドです。"
 
-#: application/controllers/Club.php:124 application/controllers/Club.php:150
-#: application/controllers/Club.php:183 application/controllers/Club.php:252
-#: application/controllers/Club.php:304 application/models/Club_model.php:56
-#: application/models/Club_model.php:135 application/models/Club_model.php:226
-#: application/models/Club_model.php:268
+#: application/controllers/Club.php:122 application/controllers/Club.php:148
+#: application/controllers/Club.php:181 application/controllers/Club.php:250
+#: application/controllers/Club.php:302 application/models/Club_model.php:55
+#: application/models/Club_model.php:134 application/models/Club_model.php:225
+#: application/models/Club_model.php:267 application/controllers/Club.php:124
+#: application/controllers/Club.php:150 application/controllers/Club.php:183
+#: application/controllers/Club.php:252 application/controllers/Club.php:304
+#: application/models/Club_model.php:56 application/models/Club_model.php:135
+#: application/models/Club_model.php:226 application/models/Club_model.php:268
 msgid "Invalid Club ID!"
 msgstr "無効なクラブIDです！"
 
+#: application/controllers/Club.php:130 application/controllers/Club.php:221
 #: application/controllers/Club.php:132 application/controllers/Club.php:223
 msgid "User could not be notified. Please check your email settings."
 msgstr "ユーザーに通知できませんでした。メール設定を確認してください。"
 
-#: application/controllers/Club.php:136
+#: application/controllers/Club.php:134 application/controllers/Club.php:136
 msgid "Club member permissions have been updated."
 msgstr "クラブ メンバーの権限が更新されました。"
 
-#: application/controllers/Club.php:155
+#: application/controllers/Club.php:153 application/controllers/Club.php:155
 msgid "User removed from club."
 msgstr "ユーザーはクラブから削除されました。"
 
-#: application/controllers/Club.php:157
+#: application/controllers/Club.php:155 application/controllers/Club.php:157
 msgid "User could not be removed from club."
 msgstr "ユーザーをクラブから削除できませんでした。"
 
+#: application/controllers/Club.php:187 application/controllers/Club.php:256
 #: application/controllers/Club.php:189 application/controllers/Club.php:258
 msgid "No members selected."
 msgstr "メンバーは選出されていません。"
 
+#: application/controllers/Club.php:194 application/controllers/Club.php:263
 #: application/controllers/Club.php:196 application/controllers/Club.php:265
 msgid "None of the selected users are members of this club."
 msgstr "選ばれたユーザーはいずれもこのクラブの会員ではありません。"
 
+#: application/controllers/Club.php:203 application/controllers/Club.php:271
 #: application/controllers/Club.php:205 application/controllers/Club.php:273
 msgid ""
 "Cannot proceed: this would remove the last Club Officer. An instance "
@@ -1087,29 +1199,29 @@ msgstr ""
 "処理を続行できません。この操作を行うと、最後のクラブ役員が削除されてしまいま"
 "す。インスタンス管理者がこの操作を実行する必要があります。"
 
-#: application/controllers/Club.php:211
+#: application/controllers/Club.php:209 application/controllers/Club.php:211
 msgid "Club member permissions could not be updated."
 msgstr "クラブ会員の権限を更新できませんでした。"
 
-#: application/controllers/Club.php:215
+#: application/controllers/Club.php:213 application/controllers/Club.php:215
 msgid "No members were updated."
 msgstr "メンバーへの更新情報は送信されませんでした。"
 
-#: application/controllers/Club.php:228
+#: application/controllers/Club.php:226 application/controllers/Club.php:228
 #, php-format
 msgid "%d member updated."
 msgid_plural "%d members updated."
 msgstr[0] "%d 人のメンバーが更新されました。"
 
-#: application/controllers/Club.php:279
+#: application/controllers/Club.php:277 application/controllers/Club.php:279
 msgid "Users could not be removed from club."
 msgstr "クラブからユーザーを削除できませんでした。"
 
-#: application/controllers/Club.php:283
+#: application/controllers/Club.php:281 application/controllers/Club.php:283
 msgid "No members were removed."
 msgstr "除名されたメンバーはいませんでした。"
 
-#: application/controllers/Club.php:287
+#: application/controllers/Club.php:285 application/controllers/Club.php:287
 #, php-format
 msgid "%d member removed."
 msgid_plural "%d members removed."
@@ -1186,6 +1298,7 @@ msgid "Contest %s updated"
 msgstr "コンテスト %s が 更新されました"
 
 #: application/controllers/Contestcalendar.php:11
+#: application/views/interface_assets/header.php:332
 #: application/views/interface_assets/header.php:334
 msgid "Contest Calendar"
 msgstr "コンテストカレンダー"
@@ -1372,7 +1485,7 @@ msgstr "交信数をカウントする..."
 #: application/views/logbookadvanced/edit.php:34
 #: application/views/logbookadvanced/index.php:12
 #: application/views/logbookadvanced/index.php:405
-#: application/views/logbookadvanced/index.php:964
+#: application/views/logbookadvanced/index.php:963
 #: application/views/logbookadvanced/qslcarousel.php:39
 #: application/views/logbookadvanced/useroptions.php:85
 #: application/views/lookup/index.php:6 application/views/map/qso_map.php:34
@@ -1403,6 +1516,7 @@ msgstr "交信数をカウントする..."
 #: application/views/view_log/qso.php:630
 #: application/views/visitor/index.php:28
 #: application/views/zonechecker/result.php:54
+#: application/views/logbookadvanced/index.php:964
 msgid "Gridsquare"
 msgstr "グリッドスクエア"
 
@@ -1417,7 +1531,7 @@ msgstr "グリッドスクエア"
 #: application/views/logbookadvanced/edit.php:36
 #: application/views/logbookadvanced/index.php:21
 #: application/views/logbookadvanced/index.php:473
-#: application/views/logbookadvanced/index.php:1012
+#: application/views/logbookadvanced/index.php:1011
 #: application/views/logbookadvanced/useroptions.php:199
 #: application/views/lookup/index.php:8 application/views/map/qso_map.php:115
 #: application/views/qso/edit_ajax.php:301 application/views/qso/index.php:529
@@ -1426,6 +1540,7 @@ msgstr "グリッドスクエア"
 #: application/views/stationsetup/locationlist.php:22
 #: application/views/user/modals/first_login_wizard.php:86
 #: application/views/zonechecker/index.php:24
+#: application/views/logbookadvanced/index.php:1012
 msgid "ITU Zone"
 msgstr "ITU ゾーン"
 
@@ -1433,7 +1548,6 @@ msgstr "ITU ゾーン"
 #: application/views/activationplanner/index.php:126
 #: application/views/awards/cq/index.php:3
 #: application/views/awards/cq/index.php:215
-#: application/views/awards/dxmarathon/index.php:125
 #: application/views/bandmap/list.php:569
 #: application/views/bandmap/list.php:607
 #: application/views/countqsoby/index.php:15
@@ -1444,7 +1558,7 @@ msgstr "ITU ゾーン"
 #: application/views/logbookadvanced/edit.php:31
 #: application/views/logbookadvanced/index.php:22
 #: application/views/logbookadvanced/index.php:459
-#: application/views/logbookadvanced/index.php:1009
+#: application/views/logbookadvanced/index.php:1008
 #: application/views/logbookadvanced/qslcarousel.php:37
 #: application/views/logbookadvanced/useroptions.php:193
 #: application/views/lookup/index.php:3 application/views/map/qso_map.php:114
@@ -1456,6 +1570,8 @@ msgstr "ITU ゾーン"
 #: application/views/timeplotter/index.php:39
 #: application/views/user/modals/first_login_wizard.php:75
 #: application/views/zonechecker/index.php:23
+#: application/views/awards/dxmarathon/index.php:125
+#: application/views/logbookadvanced/index.php:1009
 msgid "CQ Zone"
 msgstr "CQゾーン"
 
@@ -1536,6 +1652,7 @@ msgid "Invalid gridsquare"
 msgstr "無効なグリッドマス"
 
 #: application/controllers/Cron.php:37
+#: application/views/interface_assets/header.php:373
 #: application/views/interface_assets/header.php:375
 msgid "Cron Manager"
 msgstr "Cronマネージャー"
@@ -1635,6 +1752,7 @@ msgid "Not running"
 msgstr "実行されていません"
 
 #: application/controllers/Csv.php:19 application/views/csv/index.php:3
+#: application/views/interface_assets/header.php:564
 #: application/views/interface_assets/header.php:566
 msgid "SOTA CSV Export"
 msgstr "SOTA CSVエクスポート"
@@ -1672,6 +1790,7 @@ msgid "Days with QSOs"
 msgstr "QSOした日数"
 
 #: application/controllers/Dbtools.php:22
+#: application/views/interface_assets/header.php:347
 #: application/views/interface_assets/header.php:349
 msgid "Database Tools"
 msgstr "データベースツール"
@@ -1692,7 +1811,7 @@ msgid "DCL Key Import"
 msgstr "DCLキーのインポート"
 
 #: application/controllers/Dcl.php:61 application/views/dcl_views/index.php:3
-#: application/views/logbookadvanced/index.php:991
+#: application/views/logbookadvanced/index.php:990
 #: application/views/logbookadvanced/useroptions.php:148
 #: application/views/qso/edit_ajax.php:419
 #: application/views/search/search_result_ajax.php:129
@@ -1700,6 +1819,7 @@ msgstr "DCLキーのインポート"
 #: application/views/view_log/partial/log_ajax.php:165
 #: application/views/view_log/qso.php:530
 #: application/views/view_log/qso.php:535
+#: application/views/logbookadvanced/index.php:991
 msgid "DCL"
 msgstr "DCL"
 
@@ -1801,11 +1921,13 @@ msgid "and propagation"
 msgstr "および伝播"
 
 #: application/controllers/Dxatlas.php:18
+#: application/views/interface_assets/header.php:560
 #: application/views/interface_assets/header.php:562
 msgid "DX Atlas Gridsquare Export"
 msgstr "DX アトラス グリッドスクエア エクスポート"
 
 #: application/controllers/Dxcalendar.php:8
+#: application/views/interface_assets/header.php:330
 #: application/views/interface_assets/header.php:332
 msgid "DX Calendar"
 msgstr "DXカレンダー"
@@ -2014,8 +2136,9 @@ msgid "No QSOs found to upload."
 msgstr "アップロードする QSO が見つかりません。"
 
 #: application/controllers/Kmlexport.php:24
-#: application/views/interface_assets/header.php:560
+#: application/views/interface_assets/header.php:558
 #: application/views/kml/index.php:3
+#: application/views/interface_assets/header.php:560
 msgid "KML Export"
 msgstr "KMLエクスポート"
 
@@ -2269,7 +2392,7 @@ msgstr "ログブック"
 #: application/views/dxcalendar/index.php:123
 #: application/views/gridmap/index.php:174
 #: application/views/interface_assets/footer.php:119
-#: application/views/logbookadvanced/index.php:979
+#: application/views/logbookadvanced/index.php:978
 #: application/views/logbookadvanced/useroptions.php:124
 #: application/views/oqrs/qsolist.php:12
 #: application/views/qslprint/qslprint.php:42
@@ -2278,6 +2401,7 @@ msgstr "ログブック"
 #: application/views/qso/edit_ajax.php:39 application/views/qso/index.php:117
 #: application/views/timeline/index.php:65 application/views/user/edit.php:779
 #: application/views/user/edit.php:1068 application/views/visitor/mini.php:187
+#: application/views/logbookadvanced/index.php:979
 msgid "QSL"
 msgstr "QSL"
 
@@ -2399,7 +2523,6 @@ msgstr "すべてのコールブック検索が失敗したか、結果が提供
 #: application/views/awards/dok/index.php:132
 #: application/views/awards/dxcc/index.php:188
 #: application/views/awards/dxcc/progress.php:5
-#: application/views/awards/dxmarathon/index.php:56
 #: application/views/awards/helvetia/index.php:124
 #: application/views/awards/iota/index.php:164
 #: application/views/awards/itu/index.php:157
@@ -2456,7 +2579,7 @@ msgstr "すべてのコールブック検索が失敗したか、結果が提供
 #: application/views/logbookadvanced/edit.php:17
 #: application/views/logbookadvanced/index.php:409
 #: application/views/logbookadvanced/index.php:562
-#: application/views/logbookadvanced/index.php:949
+#: application/views/logbookadvanced/index.php:948
 #: application/views/logbookadvanced/mergedialog.php:29
 #: application/views/logbookadvanced/mergedialog.php:52
 #: application/views/logbookadvanced/qslcarousel.php:32
@@ -2497,6 +2620,8 @@ msgstr "すべてのコールブック検索が失敗したか、結果が提供
 #: application/views/view_log/partial/log_ajax.php:5
 #: application/views/view_log/qso.php:115 application/views/visitor/index.php:6
 #: application/views/visitor/mini.php:185 application/views/widgets/qsos.php:18
+#: application/views/awards/dxmarathon/index.php:56
+#: application/views/logbookadvanced/index.php:949
 msgid "Mode"
 msgstr "モード"
 
@@ -2506,7 +2631,7 @@ msgstr "モード"
 #: application/views/awards/sota/index.php:183
 #: application/views/awards/wwff/index.php:181
 #: application/views/logbookadvanced/edit.php:23
-#: application/views/logbookadvanced/index.php:952
+#: application/views/logbookadvanced/index.php:951
 #: application/views/logbookadvanced/useroptions.php:52
 #: application/views/qslcard/searchresult.php:13
 #: application/views/qslcard/searchresult.php:30
@@ -2524,6 +2649,7 @@ msgstr "モード"
 #: application/views/user/edit.php:395
 #: application/views/view_log/partial/log_ajax.php:6
 #: application/views/view_log/qso.php:120 application/views/visitor/index.php:9
+#: application/views/logbookadvanced/index.php:952
 msgid "RST (S)"
 msgstr "RST (S)"
 
@@ -2533,7 +2659,7 @@ msgstr "RST (S)"
 #: application/views/awards/sota/index.php:184
 #: application/views/awards/wwff/index.php:182
 #: application/views/logbookadvanced/edit.php:22
-#: application/views/logbookadvanced/index.php:955
+#: application/views/logbookadvanced/index.php:954
 #: application/views/logbookadvanced/useroptions.php:58
 #: application/views/qslcard/searchresult.php:14
 #: application/views/qslcard/searchresult.php:31
@@ -2552,6 +2678,7 @@ msgstr "RST (S)"
 #: application/views/view_log/partial/log_ajax.php:7
 #: application/views/view_log/qso.php:125
 #: application/views/visitor/index.php:12
+#: application/views/logbookadvanced/index.php:955
 msgid "RST (R)"
 msgstr "RST (R)"
 
@@ -2582,10 +2709,10 @@ msgstr "国"
 #: application/views/bandmap/list.php:338 application/views/bands/index.php:53
 #: application/views/dashboard/index.php:9
 #: application/views/dbtools/checkresult.php:384
-#: application/views/interface_assets/header.php:239
+#: application/views/interface_assets/header.php:237
 #: application/views/logbookadvanced/edit.php:35
 #: application/views/logbookadvanced/index.php:503
-#: application/views/logbookadvanced/index.php:1015
+#: application/views/logbookadvanced/index.php:1014
 #: application/views/logbookadvanced/qslcarousel.php:38
 #: application/views/logbookadvanced/useroptions.php:220
 #: application/views/lookup/index.php:7
@@ -2606,6 +2733,8 @@ msgstr "国"
 #: application/views/user/edit.php:373 application/views/user/edit.php:398
 #: application/views/view_log/partial/log_ajax.php:9
 #: application/views/visitor/index.php:18
+#: application/views/interface_assets/header.php:239
+#: application/views/logbookadvanced/index.php:1015
 msgid "IOTA"
 msgstr "IOTA"
 
@@ -2620,7 +2749,7 @@ msgstr "IOTA"
 #: application/views/logbookadvanced/edit.php:40
 #: application/views/logbookadvanced/edit.php:106
 #: application/views/logbookadvanced/index.php:399
-#: application/views/logbookadvanced/index.php:1003
+#: application/views/logbookadvanced/index.php:1002
 #: application/views/logbookadvanced/qslcarousel.php:36
 #: application/views/logbookadvanced/useroptions.php:181
 #: application/views/qslcard/searchresult.php:19
@@ -2637,6 +2766,7 @@ msgstr "IOTA"
 #: application/views/user/edit.php:378 application/views/user/edit.php:403
 #: application/views/view_log/partial/log_ajax.php:14
 #: application/views/visitor/index.php:25
+#: application/views/logbookadvanced/index.php:1003
 msgid "State"
 msgstr "州"
 
@@ -2654,7 +2784,7 @@ msgstr "州"
 #: application/views/logbookadvanced/edit.php:16
 #: application/views/logbookadvanced/index.php:14
 #: application/views/logbookadvanced/index.php:548
-#: application/views/logbookadvanced/index.php:1057
+#: application/views/logbookadvanced/index.php:1056
 #: application/views/logbookadvanced/useroptions.php:318
 #: application/views/map/qso_map.php:112
 #: application/views/qslcard/searchresult.php:21
@@ -2670,6 +2800,7 @@ msgstr "州"
 #: application/views/user/edit.php:405
 #: application/views/view_log/partial/log_ajax.php:16
 #: application/views/visitor/index.php:31
+#: application/views/logbookadvanced/index.php:1057
 msgid "Distance"
 msgstr "距離"
 
@@ -2744,7 +2875,7 @@ msgstr "距離"
 #: application/views/logbookadvanced/help.php:58
 #: application/views/logbookadvanced/index.php:420
 #: application/views/logbookadvanced/index.php:561
-#: application/views/logbookadvanced/index.php:958
+#: application/views/logbookadvanced/index.php:957
 #: application/views/logbookadvanced/mergedialog.php:30
 #: application/views/logbookadvanced/mergedialog.php:53
 #: application/views/logbookadvanced/qslcarousel.php:33
@@ -2787,6 +2918,7 @@ msgstr "距離"
 #: application/views/visitor/mini.php:184
 #: application/views/wabtool/table.php:19 application/views/widgets/qsos.php:21
 #: application/views/zonechecker/result.php:55
+#: application/views/logbookadvanced/index.php:958
 msgid "Band"
 msgstr "バンド"
 
@@ -2798,7 +2930,7 @@ msgstr "バンド"
 #: application/views/contesting/logger/components/radio.php:65
 #: application/views/dashboard/index.php:18
 #: application/views/logbookadvanced/edit.php:11
-#: application/views/logbookadvanced/index.php:961
+#: application/views/logbookadvanced/index.php:960
 #: application/views/logbookadvanced/useroptions.php:70
 #: application/views/qslcard/searchresult.php:23
 #: application/views/qslcard/searchresult.php:40
@@ -2818,6 +2950,7 @@ msgstr "バンド"
 #: application/views/view_log/partial/log_ajax.php:18
 #: application/views/view_log/qso.php:102
 #: application/views/visitor/index.php:37
+#: application/views/logbookadvanced/index.php:961
 msgid "Frequency"
 msgstr "周波数"
 
@@ -2828,7 +2961,7 @@ msgstr "周波数"
 #: application/views/dashboard/index.php:19
 #: application/views/logbookadvanced/edit.php:19
 #: application/views/logbookadvanced/index.php:519
-#: application/views/logbookadvanced/index.php:1039
+#: application/views/logbookadvanced/index.php:1038
 #: application/views/logbookadvanced/useroptions.php:278
 #: application/views/qslcard/searchresult.php:24
 #: application/views/qslcard/searchresult.php:58
@@ -2844,6 +2977,7 @@ msgstr "周波数"
 #: application/views/view_log/partial/log_ajax.php:19
 #: application/views/view_log/qso.php:651
 #: application/views/visitor/index.php:40
+#: application/views/logbookadvanced/index.php:1039
 msgid "Operator"
 msgstr "オペレーター"
 
@@ -2886,11 +3020,13 @@ msgid "Quick Lookup"
 msgstr "クイック検索"
 
 #: application/controllers/Lotw.php:68 application/controllers/Lotw.php:99
-#: application/views/interface_assets/header.php:605
+#: application/views/interface_assets/header.php:600
 #: application/views/lotw/import.php:3
 #: application/views/lotw_views/index.php:19
 #: application/views/lotw_views/upload_cert.php:3
 #: application/views/user/edit.php:1132 application/views/visitor/index.php:328
+#: application/views/interface_assets/header.php:602
+#: application/views/interface_assets/header.php:605
 msgid "Logbook of the World"
 msgstr "Logbook of the World"
 
@@ -3050,11 +3186,13 @@ msgstr "QSOマップ"
 
 #: application/controllers/Mode.php:24 application/controllers/Usermode.php:22
 #: application/models/Achievements_model.php:321
-#: application/views/interface_assets/header.php:363
-#: application/views/interface_assets/header.php:514
+#: application/views/interface_assets/header.php:361
+#: application/views/interface_assets/header.php:512
 #: application/views/mode/index.php:27
 #: application/views/statistics/qsltable.php:111
 #: application/views/usermode/index.php:25
+#: application/views/interface_assets/header.php:363
+#: application/views/interface_assets/header.php:514
 msgid "Modes"
 msgstr "モード"
 
@@ -3068,6 +3206,7 @@ msgid "Mode %s updated"
 msgstr "モード %s が 更新されました"
 
 #: application/controllers/Most_wanted_squares.php:22
+#: application/views/interface_assets/header.php:562
 #: application/views/interface_assets/header.php:564
 msgid "Most Wanted Squares"
 msgstr "Most Wanted Squares"
@@ -3197,9 +3336,9 @@ msgstr ""
 
 #: application/controllers/Operator.php:30
 #: application/models/Logbook_model.php:163
-#: application/models/Logbook_model.php:1710
+#: application/models/Logbook_model.php:1698
 #: application/views/contesting/logger/components/qso-form.php:44
-#: application/views/qso/index.php:40
+#: application/views/qso/index.php:40 application/models/Logbook_model.php:1710
 msgid "Invalid callsign"
 msgstr "無効なコールサイン"
 
@@ -3366,6 +3505,8 @@ msgid "Invalid station slug"
 msgstr "無線局名に無効な文字が有る"
 
 #: application/controllers/Oqrs.php:180
+#: application/views/interface_assets/header.php:585
+#: application/views/interface_assets/header.php:587
 #: application/views/interface_assets/header.php:588
 msgid "OQRS Requests"
 msgstr "OQRSリクエスト"
@@ -3430,6 +3571,8 @@ msgid ""
 msgstr "負の緯度は赤道の南側、負の経度はグリニッジの西側です。"
 
 #: application/controllers/Qrz.php:300
+#: application/views/interface_assets/header.php:603
+#: application/views/interface_assets/header.php:605
 #: application/views/interface_assets/header.php:608
 msgid "QRZ Logbook"
 msgstr "QRZログブック"
@@ -3484,6 +3627,8 @@ msgstr ""
 "ください。"
 
 #: application/controllers/Qslpostcard.php:34
+#: application/views/interface_assets/header.php:594
+#: application/views/interface_assets/header.php:596
 #: application/views/interface_assets/header.php:598
 msgid "QSL Postcard Designer"
 msgstr "QSLポストカードデザイナー"
@@ -3554,6 +3699,8 @@ msgid "Call Transfer"
 msgstr "通話転送"
 
 #: application/controllers/Radio.php:16
+#: application/views/interface_assets/header.php:617
+#: application/views/interface_assets/header.php:619
 #: application/views/interface_assets/header.php:622
 msgid "Hardware Interfaces"
 msgstr "ハードウェアインターフェース"
@@ -3570,11 +3717,12 @@ msgid "Timestamp"
 msgstr "タイムスタンプ"
 
 #: application/controllers/Radio.php:59
-#: application/views/logbookadvanced/index.php:908
+#: application/views/logbookadvanced/index.php:907
 #: application/views/lotw_views/index.php:50
 #: application/views/simplefle/index.php:20
 #: application/views/simplefle/index.php:185
 #: application/views/stationsetup/exportmapoptions.php:5
+#: application/views/logbookadvanced/index.php:908
 msgid "Options"
 msgstr "オプション"
 
@@ -3610,7 +3758,7 @@ msgstr "最終更新日"
 #: application/controllers/Radio.php:138
 #: application/controllers/Stationsetup.php:427
 #: application/views/api/index.php:74 application/views/bands/bandedges.php:32
-#: application/views/club/permissions.php:317
+#: application/views/club/permissions.php:313
 #: application/views/contest_admin/add.php:69
 #: application/views/contesting/logger/components/qso-form.php:39
 #: application/views/contesting/manager/index.php:72
@@ -3618,7 +3766,7 @@ msgstr "最終更新日"
 #: application/views/interface_assets/footer.php:706
 #: application/views/interface_assets/footer.php:715
 #: application/views/labels/index.php:49 application/views/labels/index.php:85
-#: application/views/logbookadvanced/index.php:895
+#: application/views/logbookadvanced/index.php:894
 #: application/views/mode/index.php:64 application/views/satellite/edit.php:56
 #: application/views/satellite/index.php:58
 #: application/views/search/stored_queries.php:21
@@ -3626,6 +3774,8 @@ msgstr "最終更新日"
 #: application/views/stationsetup/stationsetup.php:201
 #: application/views/themes/index.php:104 application/views/user/index.php:97
 #: application/views/user/index.php:203
+#: application/views/club/permissions.php:317
+#: application/views/logbookadvanced/index.php:895
 msgid "Edit"
 msgstr "編集"
 
@@ -3633,21 +3783,21 @@ msgstr "編集"
 #: application/controllers/Stationsetup.php:440
 #: application/views/api/index.php:84 application/views/api/index.php:174
 #: application/views/bands/bandedges.php:33
-#: application/views/club/permissions.php:375
-#: application/views/club/permissions.php:397
-#: application/views/club/permissions.php:459
+#: application/views/club/permissions.php:370
+#: application/views/club/permissions.php:392
+#: application/views/club/permissions.php:453
 #: application/views/contest_admin/add.php:73
 #: application/views/contesting/logger/components/qso-form.php:40
 #: application/views/contesting/manager/index.php:79
 #: application/views/interface_assets/footer.php:77
-#: application/views/interface_assets/footer.php:2751
-#: application/views/interface_assets/footer.php:2769
-#: application/views/interface_assets/footer.php:2788
-#: application/views/interface_assets/footer.php:2806
+#: application/views/interface_assets/footer.php:2699
+#: application/views/interface_assets/footer.php:2717
+#: application/views/interface_assets/footer.php:2736
+#: application/views/interface_assets/footer.php:2754
 #: application/views/labeldesigner/designer.php:413
 #: application/views/labeldesigner/designer.php:452
 #: application/views/labels/index.php:50 application/views/labels/index.php:86
-#: application/views/logbookadvanced/index.php:913
+#: application/views/logbookadvanced/index.php:912
 #: application/views/lotw_views/index.php:143
 #: application/views/mode/index.php:67
 #: application/views/oqrs/showrequests.php:80
@@ -3663,6 +3813,14 @@ msgstr "編集"
 #: application/views/themes/index.php:107 application/views/user/index.php:119
 #: application/views/user/index.php:228 application/views/view_log/qso.php:728
 #: application/views/view_log/qso.php:736
+#: application/views/interface_assets/footer.php:2751
+#: application/views/interface_assets/footer.php:2769
+#: application/views/interface_assets/footer.php:2788
+#: application/views/interface_assets/footer.php:2806
+#: application/views/club/permissions.php:375
+#: application/views/club/permissions.php:397
+#: application/views/club/permissions.php:459
+#: application/views/logbookadvanced/index.php:913
 msgid "Delete"
 msgstr "削除"
 
@@ -3692,11 +3850,12 @@ msgstr "ラジオが正常に削除されました"
 
 #: application/controllers/Satellite.php:40 application/models/Note.php:10
 #: application/views/amsatstatus/index.php:74
-#: application/views/interface_assets/header.php:367
+#: application/views/interface_assets/header.php:365
 #: application/views/satellite/index.php:40
 #: application/views/statistics/index.php:90
 #: application/views/statistics/index.php:158
 #: application/views/statistics/qsltable.php:120
+#: application/views/interface_assets/header.php:367
 msgid "Satellites"
 msgstr "衛星"
 
@@ -3709,6 +3868,7 @@ msgid "Edit Satellite"
 msgstr "衛星を編集"
 
 #: application/controllers/Satellite.php:201
+#: application/views/interface_assets/header.php:338
 #: application/views/interface_assets/header.php:340
 msgid "Satellite Flightpath"
 msgstr "衛星フライトパス"
@@ -3763,10 +3923,10 @@ msgstr ""
 #: application/controllers/Search.php:13 application/views/bandmap/list.php:579
 #: application/views/continents/index.php:54
 #: application/views/interface_assets/footer.php:46
-#: application/views/interface_assets/header.php:427
-#: application/views/interface_assets/header.php:434
+#: application/views/interface_assets/header.php:425
+#: application/views/interface_assets/header.php:432
 #: application/views/logbookadvanced/index.php:76
-#: application/views/logbookadvanced/index.php:884
+#: application/views/logbookadvanced/index.php:883
 #: application/views/oqrs/index.php:30
 #: application/views/oqrs/showrequests.php:74
 #: application/views/qslcard/searchform.php:8
@@ -3780,6 +3940,9 @@ msgstr ""
 #: application/views/visitor/layout/footer.php:14
 #: application/views/visitor/layout/header.php:97
 #: application/views/visitor/layout/header.php:98
+#: application/views/interface_assets/header.php:427
+#: application/views/interface_assets/header.php:434
+#: application/views/logbookadvanced/index.php:884
 msgid "Search"
 msgstr "検索"
 
@@ -3843,10 +4006,14 @@ msgstr "グリッドロケータの値を確認してください（ %s )"
 
 #: application/controllers/Stationsetup.php:66
 #: application/views/azimuthal/index.php:17
+#: application/views/interface_assets/header.php:509
+#: application/views/interface_assets/header.php:551
+#: application/views/interface_assets/header.php:701
+#: application/views/most_wanted_squares/index.php:9
 #: application/views/interface_assets/header.php:511
 #: application/views/interface_assets/header.php:553
+#: application/views/interface_assets/header.php:703
 #: application/views/interface_assets/header.php:706
-#: application/views/most_wanted_squares/index.php:9
 msgid "Station Setup"
 msgstr "無線局の設定"
 
@@ -3923,9 +4090,11 @@ msgid "Set as Active Logbook"
 msgstr "現在のログブックとして設定"
 
 #: application/controllers/Stationsetup.php:314
-#: application/views/interface_assets/header.php:704
+#: application/views/interface_assets/header.php:699
 #: application/views/stationsetup/stationsetup.php:61
 #: application/views/view_log/index.php:6
+#: application/views/interface_assets/header.php:701
+#: application/views/interface_assets/header.php:704
 msgid "Active Logbook"
 msgstr "現在のログブック"
 
@@ -4074,8 +4243,10 @@ msgid "EME Initials"
 msgstr "EMEイニシャル"
 
 #: application/controllers/Themes.php:26
-#: application/views/interface_assets/header.php:369
+#: application/views/interface_assets/header.php:367
+#: application/views/interface_assets/header.php:463
 #: application/views/interface_assets/header.php:465
+#: application/views/interface_assets/header.php:369
 #: application/views/interface_assets/header.php:467
 msgid "Themes"
 msgstr "テーマ"
@@ -4237,6 +4408,7 @@ msgid "VUCC Grid file update failed. Result: "
 msgstr "VUCC グリッドファイルの更新に失敗しました。結果: "
 
 #: application/controllers/User.php:51
+#: application/views/interface_assets/header.php:357
 #: application/views/interface_assets/header.php:359
 msgid "User Accounts"
 msgstr "ユーザーアカウント"
@@ -4262,6 +4434,7 @@ msgid "Invalid Parameter!"
 msgstr "無効なパラメータです!"
 
 #: application/controllers/User.php:215
+#: application/views/club/permissions.php:207
 #: application/views/club/permissions.php:208
 msgid "Add User"
 msgstr "ユーザーを追加"
@@ -4294,6 +4467,7 @@ msgid "Can't be changed. Manage this through your Identity Provider."
 msgstr "変更できません。IDプロバイダーを通じて管理してください。"
 
 #: application/controllers/User.php:491
+#: application/views/club/permissions.php:318
 #: application/views/club/permissions.php:322
 msgid "Edit User"
 msgstr "ユーザーを編集"
@@ -4308,6 +4482,7 @@ msgid "Profile"
 msgstr "プロフィール"
 
 #: application/controllers/User.php:1269
+#: application/views/club/permissions.php:375
 #: application/views/club/permissions.php:380
 msgid "Delete User"
 msgstr "ユーザーを削除"
@@ -4341,9 +4516,10 @@ msgid "Login failed. Try again."
 msgstr "ログインに失敗しました。もう一度お試しください。"
 
 #: application/controllers/User.php:1458
-#: application/views/interface_assets/header.php:447
+#: application/views/interface_assets/header.php:445
 #: application/views/user/login.php:84
 #: application/views/visitor/layout/header.php:87
+#: application/views/interface_assets/header.php:447
 msgid "Login"
 msgstr "ログイン"
 
@@ -4571,6 +4747,8 @@ msgstr "交信は選択されていません"
 
 #: application/controllers/Webadif.php:108
 #: application/controllers/Webadif.php:189
+#: application/views/interface_assets/header.php:604
+#: application/views/interface_assets/header.php:606
 #: application/views/interface_assets/header.php:609
 msgid "QO-100 Dx Club Upload"
 msgstr "QO-100 Dxクラブアップロード"
@@ -5139,28 +5317,24 @@ msgstr "クラブ役員"
 msgid "Club Member ADIF"
 msgstr "クラブ会員 ADIF"
 
-#: application/models/Club_model.php:14
-msgid "Club QSL Manager"
-msgstr ""
-
-#: application/models/Club_model.php:15
+#: application/models/Club_model.php:14 application/models/Club_model.php:15
 msgid "Club Member"
 msgstr "クラブ会員"
 
-#: application/models/Club_model.php:236
+#: application/models/Club_model.php:235 application/models/Club_model.php:236
 msgid "Invalid Permission Level!"
 msgstr "権限レベルが無効です!"
 
-#: application/models/Club_model.php:251
+#: application/models/Club_model.php:250 application/models/Club_model.php:251
 msgid "Error adding Club Member!"
 msgstr "クラブメンバーの追加中にエラーが発生しました!"
 
-#: application/models/Club_model.php:339 application/views/api/index.php:68
+#: application/models/Club_model.php:338 application/views/api/index.php:68
 #: application/views/contesting/logger/components/qso-form.php:35
 #: application/views/lookup/lotwuser.php:14
 #: application/views/satellite/index.php:94
 #: application/views/satellite/satinfo.php:51
-#: application/views/search/result.php:84
+#: application/views/search/result.php:84 application/models/Club_model.php:339
 msgid "Unknown"
 msgstr "不明"
 
@@ -5399,23 +5573,29 @@ msgstr "無効なグリッドロケーター"
 msgid "Station not accessible"
 msgstr "利用できない無線局"
 
+#: application/models/Logbook_model.php:1094
 #: application/models/Logbook_model.php:1106
 msgid "Realtime upload disabled"
 msgstr "リアルタイムアップロードが無効になっています"
 
+#: application/models/Logbook_model.php:1688
 #: application/models/Logbook_model.php:1700
 msgid "Station ID not allowed"
 msgstr "許可されてない無線局ID"
 
+#: application/models/Logbook_model.php:1693
 #: application/models/Logbook_model.php:1705
 msgid "No Call given"
 msgstr "コールなし"
 
+#: application/models/Logbook_model.php:1769
+#: application/models/Logbook_model.php:1968
 #: application/models/Logbook_model.php:1781
 #: application/models/Logbook_model.php:1980
 msgid "DXCC has to be Numeric"
 msgstr "DXCCは数値でなければなりません"
 
+#: application/models/Logbook_model.php:5381
 #: application/models/Logbook_model.php:5393
 #, php-format
 msgid ""
@@ -5424,6 +5604,7 @@ msgstr ""
 "%s との QSO をインポート中に、%s のコールサインが %s と異なるため：スキップさ"
 "れました"
 
+#: application/models/Logbook_model.php:5389
 #: application/models/Logbook_model.php:5401
 #, php-format
 msgid ""
@@ -5433,6 +5614,7 @@ msgstr ""
 "無線局位置 %s を持つ %s の QSO をインポート中に、異なる無線局位置 %s が検出さ"
 "れました：スキップしました"
 
+#: application/models/Logbook_model.php:5405
 #: application/models/Logbook_model.php:5417
 msgid ""
 "You tried to import a QSO without valid date. This QSO wasn't imported. It's "
@@ -5441,6 +5623,7 @@ msgstr ""
 "有効な日付のないQSOをインポートしようとしました。このQSOはインポートされませ"
 "んでした。無効です"
 
+#: application/models/Logbook_model.php:5415
 #: application/models/Logbook_model.php:5427
 #, php-format
 msgid ""
@@ -5450,6 +5633,7 @@ msgstr ""
 "交信は %s : コールサインを指定せずにQSOをインポートしようとしました。このQSO"
 "はインポートされませんでした。無効です。"
 
+#: application/models/Logbook_model.php:5422
 #: application/models/Logbook_model.php:5434
 #, php-format
 msgid ""
@@ -5459,6 +5643,7 @@ msgstr ""
 "交信は %s : 無効なコールサインで QSO をインポートしようとしました。この QSO "
 "はインポートされませんでした。無効な入力は '%s '。"
 
+#: application/models/Logbook_model.php:5428
 #: application/models/Logbook_model.php:5440
 #, php-format
 msgid ""
@@ -5468,6 +5653,7 @@ msgstr ""
 "%sのQSO：PROP_MODEが無効です。このQSOはインポートされませんでした。無効な入力"
 "は「%s」です。"
 
+#: application/models/Logbook_model.php:5434
 #: application/models/Logbook_model.php:5446
 #, php-format
 msgid ""
@@ -5477,6 +5663,7 @@ msgstr ""
 "%sのQSO：SAT_MODEが無効です。このQSOはインポートされませんでした。無効な入力"
 "は「%s」です。"
 
+#: application/models/Logbook_model.php:5440
 #: application/models/Logbook_model.php:5452
 #, php-format
 msgid ""
@@ -5486,6 +5673,7 @@ msgstr ""
 "%sのQSO：MY_GRIDSQUAREが無効です。このQSOはインポートされませんでした。無効な"
 "入力は「%s」です。"
 
+#: application/models/Logbook_model.php:5446
 #: application/models/Logbook_model.php:5458
 #, php-format
 msgid ""
@@ -5495,6 +5683,7 @@ msgstr ""
 "%sのQSO：MY_VUCC_GRIDSが無効です。このQSOはインポートされませんでした。無効な"
 "入力は「%s」です。"
 
+#: application/models/Logbook_model.php:5516
 #: application/models/Logbook_model.php:5528
 #, php-format
 msgid ""
@@ -5504,6 +5693,7 @@ msgstr ""
 "交信は %s : バンド '%s ' はバンド構成に含まれていません。この交信はインポート"
 "されませんでした。"
 
+#: application/models/Logbook_model.php:5523
 #: application/models/Logbook_model.php:5535
 #, php-format
 msgid ""
@@ -5513,63 +5703,77 @@ msgstr ""
 "%s でのQSO: バンドが指定されていないQSOをインポートしようとしました。このQSO"
 "はインポートされませんでした。無効です"
 
+#: application/models/Logbook_model.php:5781
 #: application/models/Logbook_model.php:5793
 msgid "the qslrdate is invalid (YYYYMMDD)"
 msgstr "qslrdate が無効です (YYYYMMDD)"
 
+#: application/models/Logbook_model.php:5792
 #: application/models/Logbook_model.php:5804
 msgid "the qslsdate is invalid (YYYYMMDD)"
 msgstr "qslsdate が無効です (YYYYMMDD)"
 
+#: application/models/Logbook_model.php:5855
 #: application/models/Logbook_model.php:5867
 msgid "the clublog_qso_upload_date is invalid (YYYYMMDD)"
 msgstr "clublog_qso_upload_date が無効です (YYYYMMDD)"
 
-#: application/models/Logbook_model.php:6213
+#: application/models/Logbook_model.php:6201
 #: application/views/simplefle/index.php:41
+#: application/models/Logbook_model.php:6213
 msgid "Duplicate for"
 msgstr "複製用"
 
+#: application/models/Logbook_model.php:6268
+#: application/models/Logbook_model.php:6368
 #: application/models/Logbook_model.php:6280
 #: application/models/Logbook_model.php:6380
 msgid "QSO could not be matched"
 msgstr "QSOが一致しませんでした"
 
+#: application/models/Logbook_model.php:6276
 #: application/models/Logbook_model.php:6288
 msgid "confirmed by LoTW/Clublog/eQSL/Contest"
 msgstr "LoTW/Clublog/eQSL/コンテストで確認済み"
 
+#: application/models/Logbook_model.php:6282
 #: application/models/Logbook_model.php:6294
 msgid "confirmed by award manager"
 msgstr "アワードの管理者によって確認された"
 
+#: application/models/Logbook_model.php:6286
 #: application/models/Logbook_model.php:6298
 msgid "confirmed by cross-check of DCL data"
 msgstr "DCLデータのクロスチェックによって確認された"
 
+#: application/models/Logbook_model.php:6290
 #: application/models/Logbook_model.php:6302
 msgid "confirmation pending"
 msgstr "確認中"
 
+#: application/models/Logbook_model.php:6293
 #: application/models/Logbook_model.php:6305
 msgid "unconfirmed"
 msgstr "未確認"
 
-#: application/models/Logbook_model.php:6308
+#: application/models/Logbook_model.php:6296
 #: application/views/satellite/index.php:82
 #: application/views/satellite/satinfo.php:41
+#: application/models/Logbook_model.php:6308
 msgid "unknown"
 msgstr "不明"
 
+#: application/models/Logbook_model.php:6371
 #: application/models/Logbook_model.php:6383
 msgid "POTA reference already in log"
 msgstr "POTA 参照。既にログに存在します"
 
+#: application/models/Logbook_model.php:6374
 #: application/models/Logbook_model.php:6386
 msgid "QSO updated"
 msgstr "QSOが更新されました"
 
-#: application/models/Logbook_model.php:6812
+#: application/models/Logbook_model.php:6800
 #: application/views/activated_gridmap/index.php:109
 #: application/views/activationplanner/index.php:9
 #: application/views/awards/ffma/index.php:42
@@ -5583,6 +5787,7 @@ msgstr "QSOが更新されました"
 #: application/views/user/edit.php:335 application/views/user/edit.php:359
 #: application/views/user/edit.php:383 application/views/user/edit.php:409
 #: application/views/view_log/partial/log_ajax.php:22
+#: application/models/Logbook_model.php:6812
 msgid "Bearing"
 msgstr "方位"
 
@@ -5702,7 +5907,6 @@ msgid "Accumulated number of WAJA worked"
 msgstr "WAJAの累計交信数"
 
 #: application/views/accumulate/index.php:8
-#: application/views/awards/dxmarathon/index.php:27
 #: application/views/contesting/manager/import_legacy.php:38
 #: application/views/dayswithqso/index.php:47
 #: application/views/dayswithqso/index.php:87
@@ -5710,6 +5914,7 @@ msgstr "WAJAの累計交信数"
 #: application/views/statistics/qsltable.php:77
 #: application/views/timeline/index.php:99
 #: application/views/visitor/index.php:252
+#: application/views/awards/dxmarathon/index.php:27
 msgid "Year"
 msgstr "年"
 
@@ -5720,9 +5925,9 @@ msgid "Yearly"
 msgstr "年間"
 
 #: application/views/accumulate/index.php:10
-#: application/views/awards/dxmarathon/index.php:37
 #: application/views/statistics/index.php:22
 #: application/views/visitor/index.php:257
+#: application/views/awards/dxmarathon/index.php:37
 msgid "Month"
 msgstr "月"
 
@@ -5751,8 +5956,6 @@ msgstr "違い"
 #: application/views/awards/dxcc/index.php:212
 #: application/views/awards/dxcc/index.php:226
 #: application/views/awards/dxcc/index.php:241
-#: application/views/awards/dxmarathon/index.php:39
-#: application/views/awards/dxmarathon/index.php:58
 #: application/views/awards/helvetia/index.php:126
 #: application/views/awards/iota/index.php:166
 #: application/views/awards/itu/index.php:159
@@ -5876,6 +6079,8 @@ msgstr "違い"
 #: application/views/user/edit.php:1052
 #: application/views/visitor/layout/footer.php:170
 #: application/views/wabtool/index.php:20
+#: application/views/awards/dxmarathon/index.php:39
+#: application/views/awards/dxmarathon/index.php:58
 msgid "All"
 msgstr "全て"
 
@@ -5921,11 +6126,12 @@ msgstr "期間"
 #: application/views/gridmap/index.php:91
 #: application/views/logbookadvanced/edit.php:20
 #: application/views/logbookadvanced/index.php:449
-#: application/views/logbookadvanced/index.php:1045
+#: application/views/logbookadvanced/index.php:1044
 #: application/views/logbookadvanced/useroptions.php:290
 #: application/views/timeline/index.php:86 application/views/user/edit.php:410
 #: application/views/view_log/partial/log_ajax.php:23
 #: application/views/view_log/qso.php:236
+#: application/views/logbookadvanced/index.php:1045
 msgid "Propagation"
 msgstr "伝搬"
 
@@ -5953,7 +6159,6 @@ msgstr "なし/空"
 #: application/views/awards/cq/index.php:51
 #: application/views/awards/dok/index.php:43
 #: application/views/awards/dxcc/index.php:45
-#: application/views/awards/dxmarathon/index.php:75
 #: application/views/awards/helvetia/index.php:52
 #: application/views/awards/iota/index.php:48
 #: application/views/awards/itu/index.php:53
@@ -5985,6 +6190,7 @@ msgstr "なし/空"
 #: application/views/timeline/index.php:413
 #: application/views/timeline/index.php:448
 #: application/views/timeplotter/index.php:75
+#: application/views/awards/dxmarathon/index.php:75
 msgid "Show"
 msgstr "表示"
 
@@ -6037,7 +6243,7 @@ msgstr "トロフィー"
 #: application/views/api/components/new_token_modal.php:7
 #: application/views/api/components/new_token_modal.php:23
 #: application/views/bands/index.php:164
-#: application/views/club/permissions.php:192
+#: application/views/club/permissions.php:191
 #: application/views/contesting/logger/components/winkeyer.php:22
 #: application/views/contesting/logger/index.php:67
 #: application/views/contesting/logger/index.php:93
@@ -6053,6 +6259,7 @@ msgstr "トロフィー"
 #: application/views/user/modals/more_actions_modal.php:117
 #: application/views/user/modals/more_actions_modal.php:166
 #: application/views/version_dialog/index.php:79
+#: application/views/club/permissions.php:192
 msgid "Close"
 msgstr "閉じる"
 
@@ -6079,7 +6286,7 @@ msgstr "アクティブ化されたグリッドスクエア"
 #: application/views/distances/index.php:38
 #: application/views/gridmap/index.php:107
 #: application/views/hamsat/index.php:43
-#: application/views/interface_assets/header.php:228
+#: application/views/interface_assets/header.php:226
 #: application/views/logbookadvanced/dupesearchdialog.php:64
 #: application/views/logbookadvanced/edit.php:24
 #: application/views/logbookadvanced/help.php:59
@@ -6098,6 +6305,7 @@ msgstr "アクティブ化されたグリッドスクエア"
 #: application/views/timeline/index.php:358
 #: application/views/timeline/index.php:395
 #: application/views/timeline/index.php:430
+#: application/views/interface_assets/header.php:228
 msgid "Satellite"
 msgstr "衛星"
 
@@ -6264,7 +6472,7 @@ msgstr "参照"
 #: application/views/dashboard/index.php:20
 #: application/views/labels/index.php:43 application/views/labels/index.php:77
 #: application/views/logbookadvanced/edit.php:18
-#: application/views/logbookadvanced/index.php:967
+#: application/views/logbookadvanced/index.php:966
 #: application/views/logbookadvanced/qslcarousel.php:34
 #: application/views/logbookadvanced/useroptions.php:91
 #: application/views/lotw/satupdate.php:7
@@ -6284,6 +6492,7 @@ msgstr "参照"
 #: application/views/view_log/partial/log_ajax.php:21
 #: application/views/view_log/qso.php:220
 #: application/views/view_log/qso.php:625
+#: application/views/logbookadvanced/index.php:967
 msgid "Name"
 msgstr "名前"
 
@@ -6535,7 +6744,7 @@ msgstr "何も見つかりません!"
 #: application/views/calltester/comparison_result.php:112
 #: application/views/calltester/comparison_result.php:161
 #: application/views/calltester/result.php:36
-#: application/views/club/permissions.php:286
+#: application/views/club/permissions.php:284
 #: application/views/contesting/logger/components/qso-form.php:67
 #: application/views/contesting/logger/components/qso-form.php:148
 #: application/views/countychecker/result.php:30
@@ -6584,6 +6793,7 @@ msgstr "何も見つかりません!"
 #: application/views/wabtool/table.php:18
 #: application/views/widgets/lotw_upload.php:97
 #: application/views/zonechecker/result.php:50
+#: application/views/club/permissions.php:286
 msgid "Callsign"
 msgstr "コールサイン"
 
@@ -6893,6 +7103,7 @@ msgstr ""
 #: application/views/adif/import.php:166 application/views/adif/import.php:173
 #: application/views/interface_assets/footer.php:34
 #: application/views/interface_assets/footer.php:666
+#: application/views/interface_assets/footer.php:2466
 #: application/views/interface_assets/footer.php:2518
 msgid "DANGER"
 msgstr "危険"
@@ -7333,8 +7544,6 @@ msgstr "ADIFにおけるPOTA参照"
 #: application/views/awards/cq/index.php:94
 #: application/views/awards/dok/index.php:75
 #: application/views/awards/dxcc/index.php:87
-#: application/views/awards/dxmarathon/index.php:126
-#: application/views/awards/dxmarathon/index.php:165
 #: application/views/awards/helvetia/index.php:67
 #: application/views/awards/iota/index.php:63
 #: application/views/awards/itu/index.php:96
@@ -7369,6 +7578,8 @@ msgstr "ADIFにおけるPOTA参照"
 #: application/views/stationsetup/stationsetup.php:45
 #: application/views/timeline/index.php:242
 #: application/views/usermode/index.php:41
+#: application/views/awards/dxmarathon/index.php:126
+#: application/views/awards/dxmarathon/index.php:165
 msgid "Status"
 msgstr "状態"
 
@@ -7538,11 +7749,12 @@ msgstr ""
 #: application/views/api/components/create_token_modal.php:78
 #: application/views/awards/wpx/index.php:146
 #: application/views/continents/index.php:55
+#: application/views/logbookadvanced/index.php:916
 #: application/views/logbookadvanced/index.php:917
-#: application/views/logbookadvanced/index.php:918
 #: application/views/oqrs/showrequests.php:75
 #: application/views/qrbcalc/index.php:13
 #: application/views/search/filter.php:37 application/views/user/edit.php:948
+#: application/views/logbookadvanced/index.php:918
 msgid "Reset"
 msgstr "リセット"
 
@@ -7555,11 +7767,11 @@ msgstr ""
 
 #: application/views/api/components/create_token_modal.php:87
 #: application/views/club/clubswitch_modal.php:15
-#: application/views/club/permissions.php:260
-#: application/views/club/permissions.php:369
-#: application/views/club/permissions.php:398
-#: application/views/club/permissions.php:438
-#: application/views/club/permissions.php:460
+#: application/views/club/permissions.php:258
+#: application/views/club/permissions.php:364
+#: application/views/club/permissions.php:393
+#: application/views/club/permissions.php:432
+#: application/views/club/permissions.php:454
 #: application/views/contesting/logger/components/qso-form.php:41
 #: application/views/contesting/logger/index.php:196
 #: application/views/contesting/manager/components/confirm_delete.php:24
@@ -7574,6 +7786,11 @@ msgstr ""
 #: application/views/satellite/pass.php:187
 #: application/views/user/modals/admin_impersonate_modal.php:45
 #: application/views/user/modals/stop_impersonate_modal.php:14
+#: application/views/club/permissions.php:260
+#: application/views/club/permissions.php:369
+#: application/views/club/permissions.php:398
+#: application/views/club/permissions.php:438
+#: application/views/club/permissions.php:460
 msgid "Cancel"
 msgstr "キャンセル"
 
@@ -7591,9 +7808,9 @@ msgstr "この API の用途を説明する簡単な名前。"
 
 #: application/views/api/components/edit_legacy.php:33
 #: application/views/bands/create.php:49 application/views/bands/edit.php:32
-#: application/views/club/permissions.php:259
-#: application/views/club/permissions.php:368
-#: application/views/club/permissions.php:437
+#: application/views/club/permissions.php:257
+#: application/views/club/permissions.php:363
+#: application/views/club/permissions.php:431
 #: application/views/contest_admin/edit.php:55
 #: application/views/contesting/logger/components/qso-form.php:38
 #: application/views/cron/edit.php:73
@@ -7613,6 +7830,9 @@ msgstr "この API の用途を説明する簡単な名前。"
 #: application/views/satellite/create.php:82
 #: application/views/satellite/pass.php:188
 #: application/views/simplefle/index.php:22
+#: application/views/club/permissions.php:259
+#: application/views/club/permissions.php:368
+#: application/views/club/permissions.php:437
 msgid "Save"
 msgstr "保存"
 
@@ -7734,7 +7954,7 @@ msgstr "権限"
 
 #: application/views/api/index.php:38 application/views/api/index.php:142
 #: application/views/awards/pl_polska/index.php:381
-#: application/views/club/permissions.php:290
+#: application/views/club/permissions.php:288
 #: application/views/clublog/export.php:39
 #: application/views/contesting/manager/index.php:38
 #: application/views/hrdlog/export.php:39
@@ -7745,6 +7965,7 @@ msgstr "権限"
 #: application/views/view_log/partial/log_ajax.php:170
 #: application/views/view_log/partial/log_ajax.php:604
 #: application/views/webadif/export.php:45
+#: application/views/club/permissions.php:290
 msgid "Actions"
 msgstr "アクション"
 
@@ -7841,8 +8062,6 @@ msgstr ""
 #: application/views/awards/dok/index.php:20
 #: application/views/awards/dxcc/index.php:14
 #: application/views/awards/dxcc/index.php:23
-#: application/views/awards/dxmarathon/index.php:2
-#: application/views/awards/dxmarathon/index.php:15
 #: application/views/awards/ffma/index.php:10
 #: application/views/awards/ffma/index.php:18
 #: application/views/awards/gridmaster/index.php:9
@@ -7885,6 +8104,8 @@ msgstr ""
 #: application/views/awards/was/index.php:34
 #: application/views/awards/wwff/index.php:19
 #: application/views/awards/wwff/index.php:27
+#: application/views/awards/dxmarathon/index.php:2
+#: application/views/awards/dxmarathon/index.php:15
 msgid "Award Info"
 msgstr "アワードの情報"
 
@@ -7977,7 +8198,6 @@ msgstr "無線局プロフィールへ"
 #: application/views/awards/dok/index.php:50
 #: application/views/awards/dxcc/index.php:44
 #: application/views/awards/dxcc/index.php:54
-#: application/views/awards/dxmarathon/index.php:21
 #: application/views/awards/helvetia/index.php:51
 #: application/views/awards/helvetia/index.php:61
 #: application/views/awards/iota/index.php:47
@@ -8015,6 +8235,7 @@ msgstr "無線局プロフィールへ"
 #: application/views/gridmap/index.php:35
 #: application/views/logbookadvanced/index.php:344
 #: application/views/mode/index.php:80 application/views/usermode/index.php:68
+#: application/views/awards/dxmarathon/index.php:21
 msgid "Filters"
 msgstr "フィルター"
 
@@ -8189,9 +8410,10 @@ msgstr "CSVファイルをダウンロード"
 #: application/views/awards/counties/state_ajax.php:7
 #: application/views/calltester/call_info.php:46
 #: application/views/logbookadvanced/index.php:485
-#: application/views/logbookadvanced/index.php:1006
+#: application/views/logbookadvanced/index.php:1005
 #: application/views/logbookadvanced/useroptions.php:187
 #: application/views/stationsetup/locationlist.php:20
+#: application/views/logbookadvanced/index.php:1006
 msgid "County"
 msgstr "郡"
 
@@ -8296,9 +8518,10 @@ msgstr "テーブル"
 #: application/views/dashboard/index.php:325
 #: application/views/dashboard/index.php:395
 #: application/views/dbtools/checkresult.php:158
-#: application/views/logbookadvanced/index.php:900
+#: application/views/logbookadvanced/index.php:899
 #: application/views/logbookadvanced/useroptions.php:7
 #: application/views/statistics/antennaanalytics.php:86
+#: application/views/logbookadvanced/index.php:900
 msgid "Map"
 msgstr "地図"
 
@@ -8774,87 +8997,87 @@ msgstr "未交信を表示"
 #: application/views/awards/iota/index.php:91
 #: application/views/awards/itu/index.php:120
 #: application/views/awards/wac/index.php:31
-#: application/views/interface_assets/footer.php:2497
+#: application/views/interface_assets/footer.php:2445
 #: application/views/logbookadvanced/index.php:54
 #: application/views/qso/edit_ajax.php:404
 #: application/views/view_log/qso.php:25
+#: application/views/interface_assets/footer.php:2497
 msgid "QSL Card"
 msgstr "QSLカード"
 
 #: application/views/awards/cq/index.php:203
 #: application/views/awards/dxcc/index.php:438
-#: application/views/awards/dxmarathon/index.php:112
 #: application/views/awards/itu/index.php:205
 #: application/views/awards/wac/index.php:134
 #: application/views/awards/wae/index.php:210
 #: application/views/lookup/result.php:37
+#: application/views/awards/dxmarathon/index.php:112
 msgid "Legend:"
 msgstr "凡例："
 
 #: application/views/awards/cq/index.php:204
 #: application/views/awards/dxcc/index.php:439
-#: application/views/awards/dxmarathon/index.php:113
 #: application/views/awards/itu/index.php:206
 #: application/views/awards/wac/index.php:135
 #: application/views/awards/wae/index.php:211
 #: application/views/lookup/result.php:29
+#: application/views/awards/dxmarathon/index.php:113
 msgid "(Q)SL-Paper-Card"
 msgstr "(Q)SL-紙カード"
 
 #: application/views/awards/cq/index.php:205
 #: application/views/awards/dxcc/index.php:440
-#: application/views/awards/dxmarathon/index.php:114
 #: application/views/awards/itu/index.php:207
 #: application/views/awards/wac/index.php:136
 #: application/views/awards/wae/index.php:212
 #: application/views/lookup/result.php:30
+#: application/views/awards/dxmarathon/index.php:114
 msgid "(L)oTW"
 msgstr "(L)oTW"
 
 #: application/views/awards/cq/index.php:206
 #: application/views/awards/dxcc/index.php:441
-#: application/views/awards/dxmarathon/index.php:115
 #: application/views/awards/itu/index.php:208
 #: application/views/awards/wac/index.php:137
 #: application/views/awards/wae/index.php:213
 #: application/views/lookup/result.php:31
+#: application/views/awards/dxmarathon/index.php:115
 msgid "(e)QSL"
 msgstr "(e)QSL"
 
 #: application/views/awards/cq/index.php:207
 #: application/views/awards/dxcc/index.php:442
-#: application/views/awards/dxmarathon/index.php:116
 #: application/views/awards/itu/index.php:209
 #: application/views/awards/wac/index.php:138
 #: application/views/awards/wae/index.php:214
 #: application/views/lookup/result.php:32
+#: application/views/awards/dxmarathon/index.php:116
 msgid "QR(Z)-\"confirmation\""
 msgstr "QR(Z)-「確認」"
 
 #: application/views/awards/cq/index.php:208
 #: application/views/awards/dxcc/index.php:443
-#: application/views/awards/dxmarathon/index.php:117
 #: application/views/awards/itu/index.php:210
 #: application/views/awards/wac/index.php:139
 #: application/views/awards/wae/index.php:215
 #: application/views/lookup/result.php:33
+#: application/views/awards/dxmarathon/index.php:117
 msgid "(C)lublog"
 msgstr "(C)lublog"
 
 #: application/views/awards/cq/index.php:209
 #: application/views/awards/dxcc/index.php:444
-#: application/views/awards/dxmarathon/index.php:118
 #: application/views/awards/itu/index.php:211
 #: application/views/awards/wac/index.php:140
 #: application/views/awards/wae/index.php:216
 #: application/views/lookup/result.php:34
+#: application/views/awards/dxmarathon/index.php:118
 msgid "(W)orked"
 msgstr "(W)作業した"
 
 #: application/views/awards/cq/index.php:235
 #: application/views/awards/dok/index.php:189
 #: application/views/awards/dxcc/index.php:478
-#: application/views/awards/dxmarathon/index.php:88
 #: application/views/awards/helvetia/index.php:188
 #: application/views/awards/iota/index.php:248
 #: application/views/awards/itu/index.php:237
@@ -8866,6 +9089,7 @@ msgstr "(W)作業した"
 #: application/views/awards/wapc/index.php:198
 #: application/views/awards/was/index.php:190
 #: application/views/awards/wpx/index.php:156
+#: application/views/awards/dxmarathon/index.php:88
 msgid "Summary"
 msgstr "サマリー"
 
@@ -9166,11 +9390,12 @@ msgstr "モード別"
 #: application/views/continents/index.php:67
 #: application/views/logbookadvanced/edit.php:30
 #: application/views/logbookadvanced/index.php:527
-#: application/views/logbookadvanced/index.php:1054
+#: application/views/logbookadvanced/index.php:1053
 #: application/views/logbookadvanced/useroptions.php:205
 #: application/views/lookup/index.php:4 application/views/qso/award_tabs.php:37
 #: application/views/qso/edit_ajax.php:246 application/views/qso/index.php:490
 #: application/views/view_log/qso.php:297
+#: application/views/logbookadvanced/index.php:1054
 msgid "Continent"
 msgstr "大陸"
 
@@ -9193,12 +9418,12 @@ msgid "DXCC Name"
 msgstr "DXCC 名称"
 
 #: application/views/awards/dxcc/index.php:451
-#: application/views/awards/dxmarathon/index.php:164
 #: application/views/awards/iota/index.php:219
 #: application/views/awards/wae/index.php:224
 #: application/views/dbtools/statecheckresult.php:14
 #: application/views/timeline/index.php:237
 #: application/views/timeline/index.php:356
+#: application/views/awards/dxmarathon/index.php:164
 msgid "Prefix"
 msgstr "Prefix"
 
@@ -9215,129 +9440,8 @@ msgstr "検索条件に一致する結果は見つかりませんでした。も
 msgid "No mode data available."
 msgstr "モードデータがありません。"
 
-#: application/views/awards/dxmarathon/index.php:3
-msgid "CQ DX Marathon"
-msgstr ""
-
-#: application/views/awards/dxmarathon/index.php:4
-msgid ""
-"The CQ DX Marathon is a yearlong activity beginning at 00:00 UTC January 1 "
-"and ending at 23:59 UTC December 31."
-msgstr ""
-
-#: application/views/awards/dxmarathon/index.php:5
-msgid ""
-"Score one point for each country and one point for each CQ zone worked "
-"during the year. The country list follows the CQ DX Countries List: the DXCC "
-"entities plus the WAE regions UN Vienna, European Turkey, Sicily, African "
-"Italy Islands, Bear Island and Shetland Islands, which are identified by the "
-"REGION tag, otherwise by callsign, prefix or IOTA reference."
-msgstr ""
-
-#: application/views/awards/dxmarathon/index.php:6
-msgid ""
-"Only contacts on the 160m - 6m bands (including 60m and the WARC bands) are "
-"eligible, satellite contacts do not count. QSL confirmation is not required."
-msgstr ""
-
-#: application/views/awards/dxmarathon/index.php:7
-#, php-format
-msgid "For more information, please visit: %s"
-msgstr ""
-
-#: application/views/awards/dxmarathon/index.php:42
-#: application/views/statistics/index.php:32
-msgid "February"
-msgstr "2月"
-
-#: application/views/awards/dxmarathon/index.php:42
-#: application/views/statistics/index.php:31
-msgid "January"
-msgstr "1月"
-
-#: application/views/awards/dxmarathon/index.php:42
-#: application/views/statistics/index.php:33
-msgid "March"
-msgstr "3月"
-
-#: application/views/awards/dxmarathon/index.php:43
-#: application/views/statistics/index.php:34
-msgid "April"
-msgstr "4月"
-
-#: application/views/awards/dxmarathon/index.php:43
-#: application/views/statistics/index.php:36
-msgid "June"
-msgstr "6月"
-
-#: application/views/awards/dxmarathon/index.php:43
-#: application/views/statistics/index.php:35
-msgid "May"
-msgstr "5月"
-
-#: application/views/awards/dxmarathon/index.php:44
-#: application/views/statistics/index.php:38
-msgid "August"
-msgstr "8月"
-
-#: application/views/awards/dxmarathon/index.php:44
-#: application/views/statistics/index.php:37
-msgid "July"
-msgstr "7月"
-
-#: application/views/awards/dxmarathon/index.php:44
-#: application/views/statistics/index.php:39
-msgid "September"
-msgstr "9月"
-
-#: application/views/awards/dxmarathon/index.php:45
-#: application/views/statistics/index.php:42
-msgid "December"
-msgstr "12月"
-
-#: application/views/awards/dxmarathon/index.php:45
-#: application/views/statistics/index.php:41
-msgid "November"
-msgstr "11月"
-
-#: application/views/awards/dxmarathon/index.php:45
-#: application/views/statistics/index.php:40
-msgid "October"
-msgstr "10月"
-
-#: application/views/awards/dxmarathon/index.php:76
-#: application/views/contesting/manager/index.php:95
-msgid "Export ADIF"
-msgstr "ADIFをエクスポート"
-
-#: application/views/awards/dxmarathon/index.php:92
-msgid "Countries"
-msgstr ""
-
-#: application/views/awards/dxmarathon/index.php:93
-#: application/views/azimuthal/index.php:48
-msgid "CQ zones"
-msgstr "CQゾーン"
-
-#: application/views/awards/dxmarathon/index.php:94
-msgid "Score"
-msgstr ""
-
-#: application/views/awards/dxmarathon/index.php:108
-msgid "CQ zones worked"
-msgstr ""
-
-#: application/views/awards/dxmarathon/index.php:158
-msgid "Countries worked"
-msgstr ""
-
-#: application/views/awards/dxmarathon/index.php:163
-#: application/views/bandmap/list.php:570
-#: application/views/bandmap/list.php:609
-msgid "Entity"
-msgstr "エンティティ"
-
 #: application/views/awards/ffma/index.php:11
+#: application/views/interface_assets/header.php:319
 #: application/views/interface_assets/header.php:321
 msgid "Fred Fish Memorial Award"
 msgstr "Fred Fish Memorial Award"
@@ -9936,6 +10040,7 @@ msgstr "バンドカテゴリー"
 
 #: application/views/awards/pl_polska/index.php:381
 #: application/views/dbtools/index.php:88
+#: application/views/logbookadvanced/index.php:856
 #: application/views/logbookadvanced/index.php:857
 msgid "Fix State"
 msgstr "州を修正"
@@ -10159,7 +10264,7 @@ msgstr "QSOリスト"
 #: application/views/awards/sig/qso_list.php:14
 #: application/views/dbtools/missinggridlist.php:45
 #: application/views/dbtools/showStateQsos.php:22
-#: application/views/logbookadvanced/index.php:934
+#: application/views/logbookadvanced/index.php:933
 #: application/views/logbookadvanced/mergedialog.php:27
 #: application/views/logbookadvanced/mergedialog.php:50
 #: application/views/logbookadvanced/qslcarousel.php:31
@@ -10168,6 +10273,7 @@ msgstr "QSOリスト"
 #: application/views/qso/components/previous_contacts.php:6
 #: application/views/search/lotw_unconfirmed_result.php:7
 #: application/views/view_log/qso.php:72 application/views/wabtool/table.php:17
+#: application/views/logbookadvanced/index.php:934
 msgid "Date/Time"
 msgstr "日付/時刻"
 
@@ -10868,6 +10974,11 @@ msgstr "距離リング"
 msgid "Maidenhead fields"
 msgstr "グリッド・ロケーター"
 
+#: application/views/azimuthal/index.php:48
+#: application/views/awards/dxmarathon/index.php:93
+msgid "CQ zones"
+msgstr "CQゾーン"
+
 #: application/views/azimuthal/index.php:53
 msgid "ITU zones"
 msgstr "ITUゾーン"
@@ -11252,10 +11363,11 @@ msgstr "新しいスポット（5分未満）"
 #: application/views/logbookadvanced/attachContest.php:14
 #: application/views/logbookadvanced/edit.php:13
 #: application/views/logbookadvanced/index.php:523
-#: application/views/logbookadvanced/index.php:1048
+#: application/views/logbookadvanced/index.php:1047
 #: application/views/logbookadvanced/useroptions.php:296
 #: application/views/qso/edit_ajax.php:42
 #: application/views/simplefle/index.php:84
+#: application/views/logbookadvanced/index.php:1048
 msgid "Contest"
 msgstr "コンテスト"
 
@@ -11368,11 +11480,12 @@ msgstr "スポッター"
 #: application/views/logbookadvanced/attachContest.php:16
 #: application/views/logbookadvanced/edit.php:12
 #: application/views/logbookadvanced/index.php:544
-#: application/views/logbookadvanced/index.php:1042
+#: application/views/logbookadvanced/index.php:1041
 #: application/views/logbookadvanced/useroptions.php:284
 #: application/views/qso/edit_ajax.php:182 application/views/qso/index.php:390
 #: application/views/satellite/hamsatpost.php:113
 #: application/views/view_log/qso.php:228
+#: application/views/logbookadvanced/index.php:1042
 msgid "Comment"
 msgstr "コメント"
 
@@ -11462,6 +11575,7 @@ msgid "Return to Home"
 msgstr "ホームに戻る"
 
 #: application/views/bandmap/list.php:212
+#: application/views/interface_assets/header.php:328
 #: application/views/interface_assets/header.php:330
 msgid "DX Cluster"
 msgstr "DXクラスター"
@@ -11745,6 +11859,12 @@ msgstr "サブモード"
 msgid "DX Station"
 msgstr "DX無線局"
 
+#: application/views/bandmap/list.php:570
+#: application/views/bandmap/list.php:609
+#: application/views/awards/dxmarathon/index.php:163
+msgid "Entity"
+msgstr "エンティティ"
+
 #: application/views/bandmap/list.php:571
 #: application/views/bandmap/list.php:615
 #: application/views/oqrs/notinlogform.php:30
@@ -11927,16 +12047,19 @@ msgid "USA County"
 msgstr "米国の郡"
 
 #: application/views/bands/index.php:63
+#: application/views/interface_assets/header.php:251
 #: application/views/interface_assets/header.php:253
 msgid "WAPC"
 msgstr "WAPC"
 
 #: application/views/bands/index.php:64
+#: application/views/interface_assets/header.php:277
 #: application/views/interface_assets/header.php:279
 msgid "WAJA"
 msgstr "WAJA"
 
 #: application/views/bands/index.php:65
+#: application/views/interface_assets/header.php:315
 #: application/views/interface_assets/header.php:317
 msgid "WAS"
 msgstr "WAS"
@@ -12057,11 +12180,12 @@ msgstr "RST R"
 
 #: application/views/calltester/call_info.php:53
 #: application/views/contesting/manager/export_cbr.php:194
-#: application/views/logbookadvanced/index.php:874
+#: application/views/logbookadvanced/index.php:873
 #: application/views/oqrs/showrequests.php:36
 #: application/views/qso/index.php:373
 #: application/views/station_profile/create.php:78
 #: application/views/station_profile/edit.php:95
+#: application/views/logbookadvanced/index.php:874
 msgid "Location"
 msgstr "位置"
 
@@ -12203,9 +12327,10 @@ msgstr "コールサインDXCC識別"
 #: application/views/countychecker/index.php:32
 #: application/views/dbtools/index.php:33
 #: application/views/interface_assets/footer.php:902
-#: application/views/logbookadvanced/index.php:879
+#: application/views/logbookadvanced/index.php:878
 #: application/views/wabtool/index.php:23
 #: application/views/zonechecker/index.php:16
+#: application/views/logbookadvanced/index.php:879
 msgid "Callsign: "
 msgstr "コールサイン: "
 
@@ -12290,104 +12415,122 @@ msgstr ""
 "表にユーザーを追加し、適切な権限を設定してください。"
 
 #: application/views/club/permissions.php:24
-#, php-format
-msgid ""
-"%s has the same rights as %s, and may additionally set QSL Sent / Received "
-"on all QSOs of this clubstation and manage its OQRS requests."
-msgstr ""
-
 #: application/views/club/permissions.php:25
 msgid "See available Permissions"
 msgstr "利用可能な権限を確認する"
 
+#: application/views/club/permissions.php:29
 #: application/views/club/permissions.php:30
 msgid "Available Permissions"
 msgstr "利用可能な権限"
 
-#: application/views/club/permissions.php:37
+#: application/views/club/permissions.php:36
 #: application/views/dbtools/statecheckresult.php:17
 #: application/views/eqsl/download.php:45
+#: application/views/club/permissions.php:37
 msgid "Action"
 msgstr "アクション"
 
+#: application/views/club/permissions.php:44
 #: application/views/club/permissions.php:45
 msgid "Log QSOs via Web GUI (live and post)"
 msgstr "Web GUI 経由で QSO を記録 (交信中および投稿)"
 
+#: application/views/club/permissions.php:53
 #: application/views/club/permissions.php:54
 msgid "Log QSOs via API"
 msgstr "API経由でQSOを記録する"
 
+#: application/views/club/permissions.php:62
 #: application/views/club/permissions.php:63
 msgid "Edit a QSO"
 msgstr "QSOを編集する"
 
+#: application/views/club/permissions.php:68
+#: application/views/club/permissions.php:89
 #: application/views/club/permissions.php:69
 #: application/views/club/permissions.php:90
 msgid "QSO was done by the operator"
 msgstr "QSOはオペレーターによって行われた"
 
+#: application/views/club/permissions.php:74
+#: application/views/club/permissions.php:95
 #: application/views/club/permissions.php:75
 #: application/views/club/permissions.php:96
 msgid "QSO was done by another operator"
 msgstr "QSOは別のオペレータによって行われた"
 
+#: application/views/club/permissions.php:83
 #: application/views/club/permissions.php:84
 msgid "Delete a QSO"
 msgstr "QSOを削除する"
 
+#: application/views/club/permissions.php:104
 #: application/views/club/permissions.php:105
 msgid "Manage Stationsetup (edit/create logbooks and locations)"
 msgstr "設定の管理（ログブックと運用場所の編集/作成）"
 
+#: application/views/club/permissions.php:113
 #: application/views/club/permissions.php:114
 msgid "Manage Third-Party services"
 msgstr "サードパーティのサービスを管理する"
 
+#: application/views/club/permissions.php:122
 #: application/views/club/permissions.php:123
 msgid "Import QSO per ADIF"
 msgstr "ADIFのQSO数"
 
+#: application/views/club/permissions.php:132
 #: application/views/club/permissions.php:133
 msgid "Export QSO per ADIF"
 msgstr "ADIF 向け QSO エクスポート"
 
+#: application/views/club/permissions.php:138
 #: application/views/club/permissions.php:139
 msgid "Export own QSO per ADIF"
 msgstr "ADIFごとに自身のQSOをエクスポート"
 
+#: application/views/club/permissions.php:147
 #: application/views/club/permissions.php:148
 msgid "Start or Create a Contest"
 msgstr "コンテストを開始または作成する"
 
+#: application/views/club/permissions.php:153
 #: application/views/club/permissions.php:154
 msgid "Edit a Contest"
 msgstr "コンテストを編集する"
 
+#: application/views/club/permissions.php:163
 #: application/views/club/permissions.php:164
 msgid "User Management"
 msgstr "ユーザー管理"
 
+#: application/views/club/permissions.php:169
 #: application/views/club/permissions.php:170
 msgid "Can create new users in Wavelog"
 msgstr "Wavelogで新しいユーザーを作成できます"
 
+#: application/views/club/permissions.php:175
 #: application/views/club/permissions.php:176
 msgid "Can edit other users in Wavelog"
 msgstr "Wavelogで他のユーザーを編集できます"
 
+#: application/views/club/permissions.php:181
 #: application/views/club/permissions.php:182
 msgid "Can edit Club permissions and add/remove users"
 msgstr "クラブの権限を編集し、ユーザーを追加/削除できます"
 
+#: application/views/club/permissions.php:200
 #: application/views/club/permissions.php:201
 msgid "Users with Permissions"
 msgstr "権限を持つユーザー"
 
+#: application/views/club/permissions.php:213
 #: application/views/club/permissions.php:214
 msgid "Add new User to Club"
 msgstr "クラブに新しいユーザーを追加する"
 
+#: application/views/club/permissions.php:219
 #: application/views/club/permissions.php:220
 #, php-format
 msgid ""
@@ -12397,120 +12540,148 @@ msgstr ""
 "%s クラブ局にユーザーを追加するには、そのユーザーが既にこの Wavelog サーバー"
 "に存在している必要があります。"
 
+#: application/views/club/permissions.php:220
 #: application/views/club/permissions.php:221
 msgid ""
 "If they don't exist, please ask your Wavelog Administrator to create an "
 "account for them."
 msgstr "存在しない場合は、Wavelog 管理者にアカウントの作成を依頼してください。"
 
+#: application/views/club/permissions.php:221
 #: application/views/club/permissions.php:222
 msgid ""
 "Search for the user by their callsign or first/lastname and select the "
 "permission level."
 msgstr "コールサインまたは名/姓でユーザーを検索し、権限レベルを選択します。"
 
+#: application/views/club/permissions.php:227
 #: application/views/club/permissions.php:228
 msgid "User (Callsign or Name)"
 msgstr "ユーザー（コールサインまたは名前）"
 
+#: application/views/club/permissions.php:228
+#: application/views/club/permissions.php:287
+#: application/views/club/permissions.php:334
 #: application/views/club/permissions.php:229
 #: application/views/club/permissions.php:289
 #: application/views/club/permissions.php:338
 msgid "Permission"
 msgstr "許可"
 
+#: application/views/club/permissions.php:235
 #: application/views/club/permissions.php:236
 msgid "Type at least 2 characters."
 msgstr "少なくとも 2 文字を入力してください。"
 
+#: application/views/club/permissions.php:247
 #: application/views/club/permissions.php:249
 msgid "Notify the user via email"
 msgstr "ユーザーにメールで通知する"
 
+#: application/views/club/permissions.php:266
 #: application/views/club/permissions.php:268
 msgid "No users currently have access to this club station."
 msgstr "現在、このクラブ局にアクセスできるユーザーはいません。"
 
+#: application/views/club/permissions.php:271
 #: application/views/club/permissions.php:273
 msgid "Edit Selected"
 msgstr "選択した項目を編集"
 
-#: application/views/club/permissions.php:276
+#: application/views/club/permissions.php:274
 #: application/views/contesting/manager/index.php:23
+#: application/views/club/permissions.php:276
 msgid "Delete Selected"
 msgstr "選択した項目を削除"
 
+#: application/views/club/permissions.php:282
 #: application/views/club/permissions.php:284
 msgid "Firstname"
 msgstr "氏名"
 
+#: application/views/club/permissions.php:283
 #: application/views/club/permissions.php:285
 msgid "Lastname"
 msgstr "姓"
 
-#: application/views/club/permissions.php:287
+#: application/views/club/permissions.php:285
 #: application/views/contesting/logger/index.php:180
 #: application/views/user/edit.php:70 application/views/user/index.php:152
 #: application/views/user/login.php:51 application/views/user/login.php:63
 #: application/views/user/login.php:64 application/views/user/profile.php:14
+#: application/views/club/permissions.php:287
 msgid "Username"
 msgstr "ユーザー名"
 
-#: application/views/club/permissions.php:288
+#: application/views/club/permissions.php:286
 #: application/views/contesting/manager/export_cbr.php:257
+#: application/views/club/permissions.php:288
 msgid "E-Mail"
 msgstr "Eメール"
 
+#: application/views/club/permissions.php:309
 #: application/views/club/permissions.php:313
 msgid "Wavelog Administrator"
 msgstr "Wavelog管理者"
 
+#: application/views/club/permissions.php:326
 #: application/views/club/permissions.php:330
 msgid "You can modify the users permission level for this Clubstation."
 msgstr "このクラブ局のユーザーの権限レベルを変更できます。"
 
+#: application/views/club/permissions.php:333
 #: application/views/club/permissions.php:337
 msgid "User Callsign"
 msgstr "ユーザーのコールサイン"
 
+#: application/views/club/permissions.php:352
 #: application/views/club/permissions.php:357
 msgid "Notify the user via email about the change"
 msgstr "変更についてユーザーにメールで通知する"
 
+#: application/views/club/permissions.php:382
 #: application/views/club/permissions.php:387
 msgid "Are you sure you want to delete this user from the club?"
 msgstr "このユーザーをクラブから削除してもよろしいですか?"
 
+#: application/views/club/permissions.php:386
 #: application/views/club/permissions.php:391
 #, php-format
 msgid "Callsign: %s"
 msgstr "コールサイン: %s"
 
+#: application/views/club/permissions.php:387
 #: application/views/club/permissions.php:392
 #, php-format
 msgid "Role: %s"
 msgstr "役割： %s"
 
+#: application/views/club/permissions.php:409
 #: application/views/club/permissions.php:414
 msgid "Edit Selected Members"
 msgstr "選択したメンバーを編集"
 
+#: application/views/club/permissions.php:415
 #: application/views/club/permissions.php:420
 msgid "Set the permission level for all selected members:"
 msgstr "選択したすべてのメンバーの権限レベルを設定します。"
 
+#: application/views/club/permissions.php:426
 #: application/views/club/permissions.php:432
 msgid "Notify the users via email about the change"
 msgstr "変更内容をメールでユーザーに通知する"
 
+#: application/views/club/permissions.php:443
 #: application/views/club/permissions.php:449
 msgid "Delete Selected Members"
 msgstr "選択したメンバーを削除"
 
+#: application/views/club/permissions.php:449
 #: application/views/club/permissions.php:455
 msgid "Are you sure you want to delete the selected users from the club?"
 msgstr "選択したユーザーをクラブから削除してもよろしいですか？"
 
+#: application/views/club/permissions.php:450
 #: application/views/club/permissions.php:456
 msgid "user(s) will be removed."
 msgstr "該当ユーザーは削除されます。"
@@ -12551,12 +12722,13 @@ msgstr ""
 
 #: application/views/clublog/export.php:34
 #: application/views/hrdlog/export.php:34
-#: application/views/logbookadvanced/index.php:1066
+#: application/views/logbookadvanced/index.php:1065
 #: application/views/logbookadvanced/useroptions.php:336
 #: application/views/qrz/export.php:39
 #: application/views/qslprint/qslprint.php:44
 #: application/views/qslprint/qsolist.php:15
 #: application/views/webadif/export.php:41
+#: application/views/logbookadvanced/index.php:1066
 msgid "Profile name"
 msgstr "プロフィール名"
 
@@ -12806,13 +12978,15 @@ msgstr "ADIF名"
 #: application/views/contest_admin/edit.php:43
 #: application/views/contest_admin/edit.php:46
 #: application/views/debug/index.php:515 application/views/debug/index.php:526
-#: application/views/interface_assets/header.php:683
+#: application/views/interface_assets/header.php:678
 #: application/views/mode/create.php:46 application/views/mode/create.php:48
 #: application/views/mode/edit.php:57 application/views/mode/edit.php:60
 #: application/views/mode/index.php:8 application/views/mode/index.php:55
 #: application/views/stationsetup/locationlist.php:10
 #: application/views/usermode/index.php:6
 #: application/views/usermode/index.php:51
+#: application/views/interface_assets/header.php:680
+#: application/views/interface_assets/header.php:683
 msgid "Active"
 msgstr "アクティブ"
 
@@ -13406,6 +13580,8 @@ msgstr "今すぐ再読み込み"
 #: application/views/contesting/logger/index.php:104
 #: application/views/contesting/logger/index.php:171
 #: application/views/contesting/logger/index.php:198
+#: application/views/interface_assets/header.php:643
+#: application/views/interface_assets/header.php:645
 #: application/views/interface_assets/header.php:648
 msgid "Switch Operator"
 msgstr "スイッチオペレーター"
@@ -13671,9 +13847,10 @@ msgstr "グリッドスクエア"
 
 #: application/views/contesting/manager/components/session_modal.php:121
 #: application/views/logbookadvanced/edit.php:21
-#: application/views/logbookadvanced/index.php:970
+#: application/views/logbookadvanced/index.php:969
 #: application/views/logbookadvanced/useroptions.php:97
 #: application/views/qso/edit_ajax.php:176
+#: application/views/logbookadvanced/index.php:970
 msgid "QTH"
 msgstr "QTH"
 
@@ -13779,6 +13956,7 @@ msgid ""
 msgstr "ファイルのエクスポート権限がありません。無線局担当に連絡してください。"
 
 #: application/views/contesting/manager/export_cbr.php:46
+#: application/views/interface_assets/header.php:566
 #: application/views/interface_assets/header.php:568
 msgid "Cabrillo Export"
 msgstr "Cabrillo・エクスポート"
@@ -13970,6 +14148,7 @@ msgid "Download Cabrillo"
 msgstr "Cabrilloをダウンロード"
 
 #: application/views/contesting/manager/export_edi.php:46
+#: application/views/interface_assets/header.php:568
 #: application/views/interface_assets/header.php:570
 msgid "EDI Export"
 msgstr "EDIエクスポート"
@@ -14177,6 +14356,7 @@ msgid "Are you sure you want to import the selected contest sessions?"
 msgstr "選択したコンテストセッションをインポートしてもよろしいですか？"
 
 #: application/views/contesting/manager/index.php:17
+#: application/views/interface_assets/header.php:363
 #: application/views/interface_assets/header.php:365
 msgid "Contests"
 msgstr "コンテスト名"
@@ -14220,6 +14400,11 @@ msgstr "完了"
 #: application/views/contesting/manager/index.php:60
 msgid "START"
 msgstr "スタート"
+
+#: application/views/contesting/manager/index.php:95
+#: application/views/awards/dxmarathon/index.php:76
+msgid "Export ADIF"
+msgstr "ADIFをエクスポート"
 
 #: application/views/contesting/manager/index.php:98
 msgid "Export CBR"
@@ -14351,6 +14536,7 @@ msgid "GeoJSON"
 msgstr "GeoJSON"
 
 #: application/views/countychecker/index.php:13
+#: application/views/interface_assets/header.php:424
 #: application/views/interface_assets/header.php:426
 msgid "Log"
 msgstr "ログ"
@@ -16456,101 +16642,101 @@ msgstr "グリッドスクエアが定義された QSO のみがエクスポー�
 
 #: application/views/dxcalendar/index.php:9
 msgid "No DXpeditions found"
-msgstr ""
+msgstr "DXペディションは見つかりませんでした"
 
 #: application/views/dxcalendar/index.php:43
 #: application/views/dxcalendar/index.php:90
 #: application/views/dxcalendar/index.php:141
 msgid "On air now"
-msgstr ""
+msgstr "現在運用中です"
 
 #: application/views/dxcalendar/index.php:47
 msgid "Active DXpeditions today"
-msgstr ""
+msgstr "現在進行中のDXペディション"
 
 #: application/views/dxcalendar/index.php:54
 #: application/views/dxcalendar/index.php:91
 msgid "Needed DXCC"
-msgstr ""
+msgstr "必要なDXCC"
 
 #: application/views/dxcalendar/index.php:58
 msgid "Not worked in active logbook"
-msgstr ""
+msgstr "ログブックに交信記録が無い"
 
 #: application/views/dxcalendar/index.php:65
 msgid "Worked, unconfirmed"
-msgstr ""
+msgstr "交信済み（未照合）"
 
 #: application/views/dxcalendar/index.php:69
 msgid "Entities needing confirmation"
-msgstr ""
+msgstr "確認が必要なエンティティ"
 
 #: application/views/dxcalendar/index.php:76
 msgid "Total upcoming"
-msgstr ""
+msgstr "今後の合計"
 
 #: application/views/dxcalendar/index.php:80
 #, php-format
 msgid "%d needed IOTA refs"
-msgstr ""
+msgstr "：%d 必要なIOTA参照数"
 
 #: application/views/dxcalendar/index.php:92
 #: application/views/dxcalendar/index.php:182
 msgid "Unconfirmed"
-msgstr ""
+msgstr "未確認"
 
 #: application/views/dxcalendar/index.php:93
 msgid "Needed IOTA"
-msgstr ""
+msgstr "IOTAが必要"
 
 #: application/views/dxcalendar/index.php:99
 msgid "Search callsign, DXCC, IOTA …"
-msgstr ""
+msgstr "コールサイン、DXCC、IOTAなどを検索…"
 
 #: application/views/dxcalendar/index.php:103
 #, php-format
 msgid "%d shown"
-msgstr ""
+msgstr "%d 表示"
 
 #: application/views/dxcalendar/index.php:141
 msgid "Ended"
-msgstr ""
+msgstr "終了しました"
 
 #: application/views/dxcalendar/index.php:141
 msgid "Upcoming"
-msgstr ""
+msgstr "近日公開"
 
 #: application/views/dxcalendar/index.php:167
 msgid "Callsign worked"
-msgstr ""
+msgstr "交信済みのコールサイン"
 
 #: application/views/dxcalendar/index.php:167
 msgid "Callsign worked and confirmed"
-msgstr ""
+msgstr "コンファーム済みのコールサイン"
 
 #: application/views/dxcalendar/index.php:168
 msgid "Search in logbook"
-msgstr ""
+msgstr "ログブック検索"
 
 #: application/views/dxcalendar/index.php:169
 msgid "External info"
-msgstr ""
+msgstr "外部情報"
 
 #: application/views/dxcalendar/index.php:178
 msgid "DXCC confirmed"
-msgstr ""
+msgstr "DXCCコンファーム済み"
 
 #: application/views/dxcalendar/index.php:182
 msgid "DXCC worked, not confirmed"
-msgstr ""
+msgstr "DXCCは 交信は完了した が、未コンファーム"
 
 #: application/views/dxcalendar/index.php:186
 msgid "DXCC not worked in active logbook"
-msgstr ""
+msgstr "DXCC 未交信 （ログが無い）"
 
 #: application/views/dxcalendar/index.php:205
 msgid "Island reference not worked in active logbook"
-msgstr ""
+msgstr "アイランド番号とは未交信（ログに無い）"
 
 #: application/views/dxcalendar/index.php:209
 #: application/views/station_profile/create.php:201
@@ -16560,7 +16746,7 @@ msgstr "IOTAワールドウェブサイト"
 
 #: application/views/dxcalendar/index.php:235
 msgid "No matching DXpeditions"
-msgstr ""
+msgstr "一致するDXペディションが無い"
 
 #: application/views/email/admin_reset_password.php:3
 #: application/views/email/forgot_password.php:3
@@ -16778,6 +16964,7 @@ msgstr "QSOをアップロードする"
 #: application/views/eqsl/download.php:17 application/views/eqsl/export.php:16
 #: application/views/eqsl/import.php:15 application/views/eqsl/result.php:17
 #: application/views/eqsl/tools.php:15
+#: application/views/interface_assets/header.php:326
 #: application/views/interface_assets/header.php:328
 msgid "Tools"
 msgstr "ツール"
@@ -16959,14 +17146,18 @@ msgid "QSL Date"
 msgstr "QSL日付"
 
 #: application/views/eqslcard/index.php:68
-#: application/views/interface_assets/footer.php:2752
-#: application/views/interface_assets/footer.php:2770
-#: application/views/interface_assets/footer.php:2789
-#: application/views/interface_assets/footer.php:2807
+#: application/views/interface_assets/footer.php:2700
+#: application/views/interface_assets/footer.php:2718
+#: application/views/interface_assets/footer.php:2737
+#: application/views/interface_assets/footer.php:2755
 #: application/views/qslcard/index.php:73
 #: application/views/statistics/antennaanalytics.php:85
 #: application/views/view_log/qso.php:729
 #: application/views/view_log/qso.php:737
+#: application/views/interface_assets/footer.php:2752
+#: application/views/interface_assets/footer.php:2770
+#: application/views/interface_assets/footer.php:2789
+#: application/views/interface_assets/footer.php:2807
 msgid "View"
 msgstr "ビュー"
 
@@ -17542,8 +17733,10 @@ msgstr ""
 "ださい。"
 
 #: application/views/interface_assets/footer.php:231
-#: application/views/interface_assets/header.php:636
+#: application/views/interface_assets/header.php:631
 #: application/views/options/tabs.php:37
+#: application/views/interface_assets/header.php:633
+#: application/views/interface_assets/header.php:636
 msgid "Version Info"
 msgstr "バージョン情報"
 
@@ -17665,71 +17858,89 @@ msgstr "グリッドスクエア"
 msgid "Total count"
 msgstr "合計数"
 
+#: application/views/interface_assets/footer.php:2447
 #: application/views/interface_assets/footer.php:2499
 msgid "QSL Card for "
 msgstr "QSLカード "
 
+#: application/views/interface_assets/footer.php:2467
 #: application/views/interface_assets/footer.php:2519
 msgid "Warning! Are you sure you want to delete this QSL card?"
 msgstr "警告! このQSLカードを削除してもよろしいですか?"
 
-#: application/views/interface_assets/footer.php:2559
+#: application/views/interface_assets/footer.php:2507
 #: application/views/view_log/qso.php:43
+#: application/views/interface_assets/footer.php:2559
 msgid "eQSL Card"
 msgstr "eQSLカード"
 
+#: application/views/interface_assets/footer.php:2509
 #: application/views/interface_assets/footer.php:2561
 msgid "eQSL Card for "
 msgstr "eQSLカード "
 
+#: application/views/interface_assets/footer.php:2711
+#: application/views/interface_assets/footer.php:2748
+#: application/views/view_log/qso.php:727
 #: application/views/interface_assets/footer.php:2763
 #: application/views/interface_assets/footer.php:2800
-#: application/views/view_log/qso.php:727
 msgid "QSL image file"
 msgstr "QSL画像ファイル"
 
+#: application/views/interface_assets/footer.php:2730
 #: application/views/interface_assets/footer.php:2782
 msgid "Front QSL Card"
 msgstr "QSLカード（表側）"
 
+#: application/views/interface_assets/footer.php:2766
 #: application/views/interface_assets/footer.php:2818
 msgid "Back QSL Card"
 msgstr "裏面QSLカード"
 
+#: application/views/interface_assets/footer.php:2770
 #: application/views/interface_assets/footer.php:2822
 msgid "The QSL card upload could not be completed."
 msgstr "QSLカードのアップロードを完了できませんでした。"
 
-#: application/views/interface_assets/footer.php:2822
+#: application/views/interface_assets/footer.php:2770
 #: application/views/qslpostcard/designer.php:31
+#: application/views/interface_assets/footer.php:2822
 msgid "Upload failed"
 msgstr "アップロードに失敗しました"
 
+#: application/views/interface_assets/footer.php:2778
+#: application/views/interface_assets/footer.php:2803
 #: application/views/interface_assets/footer.php:2830
 #: application/views/interface_assets/footer.php:2855
 msgid "Add additional QSOs to a QSL Card"
 msgstr "QSLカードにQSOを追加する"
 
+#: application/views/interface_assets/footer.php:2814
 #: application/views/interface_assets/footer.php:2866
 msgid "Something went wrong. Please try again!"
 msgstr "問題が発生しました。もう一度お試しください!"
 
+#: application/views/interface_assets/footer.php:2900
 #: application/views/interface_assets/footer.php:2952
 msgid "US Counties for state"
 msgstr "米国の州別郡"
 
+#: application/views/interface_assets/footer.php:2948
 #: application/views/interface_assets/footer.php:3000
 msgid "Worked counties for state:"
 msgstr "州のために郡レベルで働いた経験："
 
+#: application/views/interface_assets/footer.php:2949
 #: application/views/interface_assets/footer.php:3001
 msgid "Confirmed counties for state:"
 msgstr "州として確認された郡："
 
+#: application/views/interface_assets/footer.php:2950
 #: application/views/interface_assets/footer.php:3002
 msgid "Counties in state:"
 msgstr "州内の郡："
 
+#: application/views/interface_assets/footer.php:2951
 #: application/views/interface_assets/footer.php:3003
 msgid "Needed counties for state:"
 msgstr "州に必要な郡数："
@@ -17800,255 +18011,336 @@ msgstr "国際"
 msgid "CQ WAZ"
 msgstr "CQ WAZ"
 
+#: application/views/interface_assets/header.php:210
 #: application/views/interface_assets/header.php:212
 msgid "ITU"
 msgstr "ITU"
 
+#: application/views/interface_assets/header.php:216
 #: application/views/interface_assets/header.php:218
 msgid "Worked All Europe (WAE)"
 msgstr "全ヨーロッパ交信アワード（WAE）"
 
+#: application/views/interface_assets/header.php:220
 #: application/views/interface_assets/header.php:222
 msgid "Worked All Prefixes (WPX)"
 msgstr "全プレフィックス交信アワード (WPX)"
 
+#: application/views/interface_assets/header.php:222
 #: application/views/interface_assets/header.php:224
 msgid "World Wide Flora Fauna (WWFF)"
 msgstr "世界的な動植物保護地域プログラム (WWFF)"
 
+#: application/views/interface_assets/header.php:229
 #: application/views/interface_assets/header.php:231
 msgid "AMSAT Rover"
 msgstr "AMSATローバー"
 
+#: application/views/interface_assets/header.php:243
 #: application/views/interface_assets/header.php:245
 msgid "Canada"
 msgstr "カナダ"
 
+#: application/views/interface_assets/header.php:249
 #: application/views/interface_assets/header.php:251
 msgid "China"
 msgstr "中国"
 
+#: application/views/interface_assets/header.php:255
 #: application/views/interface_assets/header.php:257
 msgid "Germany"
 msgstr "ドイツ"
 
+#: application/views/interface_assets/header.php:259
 #: application/views/interface_assets/header.php:261
 msgid "DL Gridmaster"
 msgstr "DLグリッドマスター"
 
+#: application/views/interface_assets/header.php:263
 #: application/views/interface_assets/header.php:265
 msgid "Great Britain"
 msgstr "イギリス"
 
+#: application/views/interface_assets/header.php:265
 #: application/views/interface_assets/header.php:267
 msgid "WAB"
 msgstr "WAB"
 
+#: application/views/interface_assets/header.php:269
 #: application/views/interface_assets/header.php:271
 msgid "Italy"
 msgstr "イタリア"
 
+#: application/views/interface_assets/header.php:275
 #: application/views/interface_assets/header.php:277
 msgid "Japan"
 msgstr "日本"
 
+#: application/views/interface_assets/header.php:283
 #: application/views/interface_assets/header.php:285
 msgid "JA Gridmaster"
 msgstr "JA グリッドマスター"
 
+#: application/views/interface_assets/header.php:287
 #: application/views/interface_assets/header.php:289
 msgid "Luxemburg"
 msgstr "ルクセンブルク"
 
+#: application/views/interface_assets/header.php:289
 #: application/views/interface_assets/header.php:291
 msgid "LX Gridmaster"
 msgstr "LXグリッドマスター"
 
+#: application/views/interface_assets/header.php:293
 #: application/views/interface_assets/header.php:295
 msgid "Poland"
 msgstr "ポーランド"
 
+#: application/views/interface_assets/header.php:299
 #: application/views/interface_assets/header.php:301
 msgid "Switzerland"
 msgstr "スイス"
 
+#: application/views/interface_assets/header.php:305
 #: application/views/interface_assets/header.php:307
 msgid "The Netherlands"
 msgstr "オランダ"
 
+#: application/views/interface_assets/header.php:307
 #: application/views/interface_assets/header.php:309
 msgid "WAP Worked All Provinces"
 msgstr "WAP　全州交信アワード"
 
+#: application/views/interface_assets/header.php:311
 #: application/views/interface_assets/header.php:313
 msgid "USA"
 msgstr "USA"
 
+#: application/views/interface_assets/header.php:317
 #: application/views/interface_assets/header.php:319
 msgid "US Gridmaster"
 msgstr "USグリッドマスター"
 
+#: application/views/interface_assets/header.php:340
 #: application/views/interface_assets/header.php:342
 msgid "Satellite Pass"
 msgstr "衛星軌道予測"
 
-#: application/views/interface_assets/header.php:356
+#: application/views/interface_assets/header.php:354
 #: application/views/stationsetup/stationsetup.php:147
+#: application/views/interface_assets/header.php:356
 msgid "Admin"
 msgstr "管理者"
 
+#: application/views/interface_assets/header.php:359
 #: application/views/interface_assets/header.php:361
 msgid "Global Options"
 msgstr "グローバルオプション"
 
+#: application/views/interface_assets/header.php:371
 #: application/views/interface_assets/header.php:373
 msgid "Update Country Files"
 msgstr "国別ファイルの更新"
 
+#: application/views/interface_assets/header.php:375
 #: application/views/interface_assets/header.php:377
 msgid "Debug Information"
 msgstr "デバッグ情報"
 
+#: application/views/interface_assets/header.php:422
 #: application/views/interface_assets/header.php:424
 msgid "Add/Search Callsign"
 msgstr "コールサインの追加/検索"
 
-#: application/views/interface_assets/header.php:433
+#: application/views/interface_assets/header.php:431
 #: application/views/logbookadvanced/index.php:779
 #: application/views/oqrs/index.php:28 application/views/user/edit.php:615
 #: application/views/visitor/layout/header.php:95
+#: application/views/interface_assets/header.php:433
 msgid "Search Callsign"
 msgstr "コールサインを検索"
 
+#: application/views/interface_assets/header.php:495
 #: application/views/interface_assets/header.php:497
 #, php-format
 msgctxt "Operator: Callsign"
 msgid "Op: %s"
 msgstr "オペレーター: %s"
 
-#: application/views/interface_assets/header.php:507
+#: application/views/interface_assets/header.php:505
 #: application/views/user/edit.php:58
+#: application/views/interface_assets/header.php:507
 msgid "Account"
 msgstr "アカウント"
 
+#: application/views/interface_assets/header.php:511
 #: application/views/interface_assets/header.php:513
 msgid "Band Edges"
 msgstr "バンドエッジ"
 
+#: application/views/interface_assets/header.php:519
 #: application/views/interface_assets/header.php:521
 msgid "Switch to Clubstation"
 msgstr "クラブステーションに切り替える"
 
+#: application/views/interface_assets/header.php:522
 #: application/views/interface_assets/header.php:524
 msgid "Switch to Clubstation:"
 msgstr "クラブ局に切り替える:"
 
-#: application/views/interface_assets/header.php:529
+#: application/views/interface_assets/header.php:527
 #: application/views/user/modals/first_login_wizard.php:119
 #: application/views/user/modals/first_login_wizard.php:133
+#: application/views/interface_assets/header.php:529
 #, php-format
 msgid "Switch to %s"
 msgstr "%s に切り替える"
 
+#: application/views/interface_assets/header.php:531
 #: application/views/interface_assets/header.php:533
 #, php-format
 msgctxt "Managing a Club Callsign"
 msgid "Manage %s"
 msgstr "%s を管理する"
 
+#: application/views/interface_assets/header.php:544
 #: application/views/interface_assets/header.php:546
 msgid "No Clubstations available"
 msgstr "利用できるクラブ局はありません"
 
+#: application/views/interface_assets/header.php:556
 #: application/views/interface_assets/header.php:558
 msgid "Other Export Options"
 msgstr "その他のエクスポートオプション"
 
+#: application/views/interface_assets/header.php:590
+#: application/views/interface_assets/header.php:592
 #: application/views/interface_assets/header.php:594
 msgid "QSL Queue"
 msgstr "QSLキュー"
 
+#: application/views/interface_assets/header.php:591
+#: application/views/interface_assets/header.php:593
 #: application/views/interface_assets/header.php:595
 msgid "Labels"
 msgstr "ラベル"
 
+#: application/views/interface_assets/header.php:598
+#: application/views/interface_assets/header.php:600
 #: application/views/interface_assets/header.php:603
 msgid "Third-Party Services"
 msgstr "サードパーティのサービス"
 
+#: application/views/interface_assets/header.php:601
+#: application/views/interface_assets/header.php:603
 #: application/views/interface_assets/header.php:606
 msgid "eQSL Import / Export"
 msgstr "eQSLインポート/エクスポート"
 
+#: application/views/interface_assets/header.php:602
+#: application/views/interface_assets/header.php:604
 #: application/views/interface_assets/header.php:607
 msgid "HRDLog Logbook"
 msgstr "HRDLog ログブック"
 
+#: application/views/interface_assets/header.php:605
+#: application/views/interface_assets/header.php:607
 #: application/views/interface_assets/header.php:610
 msgid "Clublog Import / Export"
 msgstr "Clublogのインポート/エクスポート"
 
+#: application/views/interface_assets/header.php:608
+#: application/views/interface_assets/header.php:610
 #: application/views/interface_assets/header.php:613
 msgid "DCL Export"
 msgstr "DCLエクスポート"
 
+#: application/views/interface_assets/header.php:616
+#: application/views/interface_assets/header.php:618
 #: application/views/interface_assets/header.php:621
 msgid "API Keys"
 msgstr "APIキー"
 
+#: application/views/interface_assets/header.php:621
+#: application/views/interface_assets/header.php:623
 #: application/views/interface_assets/header.php:626
 msgid "Internal tools"
 msgstr "内部ツール"
 
+#: application/views/interface_assets/header.php:623
+#: application/views/interface_assets/header.php:625
 #: application/views/interface_assets/header.php:628
 msgid "Callsign DXCC checker"
 msgstr "コールサインDXCCチェッカー"
 
+#: application/views/interface_assets/header.php:624
+#: application/views/interface_assets/header.php:626
 #: application/views/interface_assets/header.php:629
 msgid "GeoJSON QSO Map"
 msgstr "GeoJSON QSO マップ"
 
+#: application/views/interface_assets/header.php:625
+#: application/views/interface_assets/header.php:627
 #: application/views/interface_assets/header.php:630
 msgid "Gridsquare Zone checker"
 msgstr "グリッドスクエアゾーンチェッカー"
 
+#: application/views/interface_assets/header.php:632
+#: application/views/logbookadvanced/index.php:919
+#: application/views/interface_assets/header.php:634
 #: application/views/interface_assets/header.php:637
 #: application/views/logbookadvanced/index.php:920
 msgid "Help"
 msgstr "ヘルプ"
 
+#: application/views/interface_assets/header.php:633
+#: application/views/interface_assets/header.php:635
 #: application/views/interface_assets/header.php:638
 msgid "Forum"
 msgstr "フォーラム"
 
+#: application/views/interface_assets/header.php:637
+#: application/views/interface_assets/header.php:639
 #: application/views/interface_assets/header.php:642
 #, php-format
 msgid "Stop impersonate and switch back to %s"
 msgstr "%s へのなりすましを停止し、元に戻る"
 
+#: application/views/interface_assets/header.php:638
+#: application/views/interface_assets/header.php:640
 #: application/views/interface_assets/header.php:643
 #, php-format
 msgid "Switch back to %s"
 msgstr "%sに戻る"
 
+#: application/views/interface_assets/header.php:645
+#: application/views/interface_assets/header.php:647
 #: application/views/interface_assets/header.php:650
 msgid "Logout"
 msgstr "ログアウト"
 
+#: application/views/interface_assets/header.php:651
+#: application/views/interface_assets/header.php:653
 #: application/views/interface_assets/header.php:656
 msgid "Station locations and logbooks"
 msgstr "運用場所とログブック"
 
+#: application/views/interface_assets/header.php:653
+#: application/views/interface_assets/header.php:655
 #: application/views/interface_assets/header.php:658
 msgid "Select a Location"
 msgstr "運用場所を選択"
 
+#: application/views/interface_assets/header.php:701
+#: application/views/interface_assets/header.php:703
 #: application/views/interface_assets/header.php:706
 msgid "You miss station-locations here? Go to stationsetup and fav them"
 msgstr ""
 "運用場所が表示されていない場合は、無線局の設定画面に移動して、お気に入り登録"
 "してください"
 
+#: application/views/interface_assets/header.php:738
+#: application/views/interface_assets/header.php:740
 #: application/views/interface_assets/header.php:743
 msgid "Extras"
 msgstr "特典"
@@ -18976,10 +19268,11 @@ msgid "DARC DOK"
 msgstr "ダーク・ドック"
 
 #: application/views/logbookadvanced/edit.php:38
-#: application/views/logbookadvanced/index.php:1036
+#: application/views/logbookadvanced/index.php:1035
 #: application/views/logbookadvanced/useroptions.php:263
 #: application/views/map/qso_map.php:22 application/views/qso/edit_ajax.php:312
 #: application/views/qso/index.php:503 application/views/view_log/qso.php:430
+#: application/views/logbookadvanced/index.php:1036
 msgid "Region"
 msgstr "地域"
 
@@ -19053,8 +19346,9 @@ msgstr "QSL送付方法"
 
 #: application/views/logbookadvanced/edit.php:61
 #: application/views/logbookadvanced/index.php:727
-#: application/views/logbookadvanced/index.php:973
+#: application/views/logbookadvanced/index.php:972
 #: application/views/logbookadvanced/useroptions.php:103
+#: application/views/logbookadvanced/index.php:973
 msgid "QSL via"
 msgstr "QSL経由"
 
@@ -19681,6 +19975,7 @@ msgid "You need to select exactly 2 QSOs to merge!"
 msgstr "マージするには、正確に2つの交信を選択する必要があります！"
 
 #: application/views/logbookadvanced/index.php:86
+#: application/views/logbookadvanced/index.php:857
 #: application/views/logbookadvanced/index.php:858
 msgid "Merge QSOs"
 msgstr "交信を統合する"
@@ -19781,8 +20076,9 @@ msgid "To"
 msgstr "To"
 
 #: application/views/logbookadvanced/index.php:374
-#: application/views/logbookadvanced/index.php:946
+#: application/views/logbookadvanced/index.php:945
 #: application/views/logbookadvanced/useroptions.php:40
+#: application/views/logbookadvanced/index.php:946
 msgid "Dx"
 msgstr "Dx"
 
@@ -19792,6 +20088,7 @@ msgid "None/Empty"
 msgstr "なし/空"
 
 #: application/views/logbookadvanced/index.php:538
+#: application/views/logbookadvanced/index.php:890
 #: application/views/logbookadvanced/index.php:891
 msgid "Invalid"
 msgstr "無効"
@@ -19803,11 +20100,12 @@ msgid ""
 msgstr "距離（キロメートル単位）。この値以上の距離を検索します。"
 
 #: application/views/logbookadvanced/index.php:552
-#: application/views/logbookadvanced/index.php:937
+#: application/views/logbookadvanced/index.php:936
 #: application/views/logbookadvanced/useroptions.php:28
 #: application/views/satellite/passtable.php:10
 #: application/views/satellite/skedtable.php:9
 #: application/views/satellite/skedtable.php:43
+#: application/views/logbookadvanced/index.php:937
 msgid "Duration"
 msgstr "間隔"
 
@@ -20058,94 +20356,112 @@ msgstr "QSLスライドショー"
 msgid "Print QSL Card"
 msgstr "QSLカード印刷"
 
+#: application/views/logbookadvanced/index.php:860
 #: application/views/logbookadvanced/index.php:861
 msgid "Attach to Contest"
 msgstr "コンテストに利用"
 
+#: application/views/logbookadvanced/index.php:861
 #: application/views/logbookadvanced/index.php:862
 msgid "Detach from Contest"
 msgstr "コンテストから分離"
 
+#: application/views/logbookadvanced/index.php:862
 #: application/views/logbookadvanced/index.php:863
 msgid "Export to CSV"
 msgstr "CSV形式でエクスポート"
 
-#: application/views/logbookadvanced/index.php:867
+#: application/views/logbookadvanced/index.php:866
 #: application/views/oqrs/showrequests.php:63
+#: application/views/logbookadvanced/index.php:867
 msgid "# Results"
 msgstr "＃ 結果"
 
+#: application/views/logbookadvanced/index.php:887
 #: application/views/logbookadvanced/index.php:888
 msgid "Dupes"
 msgstr "複製"
 
+#: application/views/logbookadvanced/index.php:903
 #: application/views/logbookadvanced/index.php:904
 msgid "Globe map"
 msgstr "地球地図"
 
-#: application/views/logbookadvanced/index.php:940
+#: application/views/logbookadvanced/index.php:939
 #: application/views/logbookadvanced/useroptions.php:349
+#: application/views/logbookadvanced/index.php:940
 msgid "Last modified"
 msgstr "最終更新日"
 
-#: application/views/logbookadvanced/index.php:943
+#: application/views/logbookadvanced/index.php:942
 #: application/views/logbookadvanced/useroptions.php:34
+#: application/views/logbookadvanced/index.php:943
 msgid "De"
 msgstr "De"
 
-#: application/views/logbookadvanced/index.php:988
+#: application/views/logbookadvanced/index.php:987
 #: application/views/logbookadvanced/useroptions.php:142
 #: application/views/qso/edit_ajax.php:413
 #: application/views/timeline/index.php:81 application/views/user/edit.php:782
+#: application/views/logbookadvanced/index.php:988
 msgid "QRZ"
 msgstr "QRZ"
 
-#: application/views/logbookadvanced/index.php:994
+#: application/views/logbookadvanced/index.php:993
 #: application/views/logbookadvanced/useroptions.php:154
 #: application/views/qso/edit_ajax.php:510
+#: application/views/logbookadvanced/index.php:994
 msgid "QSL Msg (S)"
 msgstr "QSLメッセージ（S）"
 
-#: application/views/logbookadvanced/index.php:997
+#: application/views/logbookadvanced/index.php:996
 #: application/views/logbookadvanced/useroptions.php:160
 #: application/views/qso/edit_ajax.php:519
+#: application/views/logbookadvanced/index.php:997
 msgid "QSL Msg (R)"
 msgstr "QSLメッセージ（R）"
 
-#: application/views/logbookadvanced/index.php:1033
+#: application/views/logbookadvanced/index.php:1032
 #: application/views/qso/edit_ajax.php:381 application/views/qso/index.php:356
 #: application/views/qso/index.php:639
 #: application/views/stationsetup/locationlist.php:27
 #: application/views/user/edit.php:936 application/views/view_log/qso.php:396
 #: application/views/view_log/qso.php:705
+#: application/views/logbookadvanced/index.php:1033
 msgid "SIG Info"
 msgstr "SIG情報"
 
-#: application/views/logbookadvanced/index.php:1051
+#: application/views/logbookadvanced/index.php:1050
 #: application/views/logbookadvanced/useroptions.php:302
+#: application/views/logbookadvanced/index.php:1051
 msgid "My Refs"
 msgstr "私の参照先"
 
+#: application/views/logbookadvanced/index.php:1059
 #: application/views/logbookadvanced/index.php:1060
 msgid "Ant az"
 msgstr "Ant az"
 
-#: application/views/logbookadvanced/index.php:1060
+#: application/views/logbookadvanced/index.php:1059
 #: application/views/logbookadvanced/useroptions.php:324
+#: application/views/logbookadvanced/index.php:1060
 msgid "Antenna azimuth"
 msgstr "アンテナ方位角"
 
+#: application/views/logbookadvanced/index.php:1062
 #: application/views/logbookadvanced/index.php:1063
 msgid "Ant el"
 msgstr "Ant el"
 
-#: application/views/logbookadvanced/index.php:1063
+#: application/views/logbookadvanced/index.php:1062
 #: application/views/logbookadvanced/useroptions.php:330
+#: application/views/logbookadvanced/index.php:1063
 msgid "Antenna elevation"
 msgstr "アンテナの仰角"
 
-#: application/views/logbookadvanced/index.php:1069
+#: application/views/logbookadvanced/index.php:1068
 #: application/views/logbookadvanced/useroptions.php:342
+#: application/views/logbookadvanced/index.php:1069
 msgid "Station power"
 msgstr "送信電力"
 
@@ -23894,6 +24210,66 @@ msgstr "年間QSO数"
 msgid "Number of QSOs worked each month"
 msgstr "月間QSO数"
 
+#: application/views/statistics/index.php:31
+#: application/views/awards/dxmarathon/index.php:42
+msgid "January"
+msgstr "1月"
+
+#: application/views/statistics/index.php:32
+#: application/views/awards/dxmarathon/index.php:42
+msgid "February"
+msgstr "2月"
+
+#: application/views/statistics/index.php:33
+#: application/views/awards/dxmarathon/index.php:42
+msgid "March"
+msgstr "3月"
+
+#: application/views/statistics/index.php:34
+#: application/views/awards/dxmarathon/index.php:43
+msgid "April"
+msgstr "4月"
+
+#: application/views/statistics/index.php:35
+#: application/views/awards/dxmarathon/index.php:43
+msgid "May"
+msgstr "5月"
+
+#: application/views/statistics/index.php:36
+#: application/views/awards/dxmarathon/index.php:43
+msgid "June"
+msgstr "6月"
+
+#: application/views/statistics/index.php:37
+#: application/views/awards/dxmarathon/index.php:44
+msgid "July"
+msgstr "7月"
+
+#: application/views/statistics/index.php:38
+#: application/views/awards/dxmarathon/index.php:44
+msgid "August"
+msgstr "8月"
+
+#: application/views/statistics/index.php:39
+#: application/views/awards/dxmarathon/index.php:44
+msgid "September"
+msgstr "9月"
+
+#: application/views/statistics/index.php:40
+#: application/views/awards/dxmarathon/index.php:45
+msgid "October"
+msgstr "10月"
+
+#: application/views/statistics/index.php:41
+#: application/views/awards/dxmarathon/index.php:45
+msgid "November"
+msgstr "11月"
+
+#: application/views/statistics/index.php:42
+#: application/views/awards/dxmarathon/index.php:45
+msgid "December"
+msgstr "12月"
+
 #: application/views/statistics/index.php:50
 #: application/views/statistics/index.php:55
 msgid "Explore the logbook."
@@ -25839,6 +26215,79 @@ msgstr "Clublog Log を検索"
 #: src/QSLManager/QSO.php:921
 msgid "LoTW User. Last upload was "
 msgstr "LoTWユーザー。最後のアップロードは "
+
+#: application/controllers/Awards.php:363
+#: application/views/interface_assets/header.php:208
+msgid "DX Marathon"
+msgstr "DXマラソン"
+
+#: application/views/awards/dxmarathon/index.php:3
+msgid "CQ DX Marathon"
+msgstr "CQ DXマラソン"
+
+#: application/views/awards/dxmarathon/index.php:4
+msgid ""
+"The CQ DX Marathon is a yearlong activity beginning at 00:00 UTC January 1 "
+"and ending at 23:59 UTC December 31."
+msgstr ""
+"CQ DXマラソンは、1月1日00:00 UTCに開始し、12月31日23:59 UTCに終了する、1年間"
+"にわたるイベントです。"
+
+#: application/views/awards/dxmarathon/index.php:5
+msgid ""
+"Score one point for each country and one point for each CQ zone worked "
+"during the year. The country list follows the CQ DX Countries List: the DXCC "
+"entities plus the WAE regions UN Vienna, European Turkey, Sicily, African "
+"Italy Islands, Bear Island and Shetland Islands, which are identified by the "
+"REGION tag, otherwise by callsign, prefix or IOTA reference."
+msgstr ""
+"国ごとに1ポイント、交信したCQゾーンごとに1ポイントが加算されます 年間を通して"
+"交信した 。国リストはCQ DX国リストに準拠しており、DXCCエンティティに加え、WAE"
+"地域である国連ウィーン、ヨーロッパ・トルコ、シチリア、アフリカ・イタリア諸島"
+"、ベア島、シェトランド諸島が含まれます。これらの地域はREGIONタグで識別され、"
+"それ以外の場合はコールサイン、プレフィックス、またはIOTA参照で識別されます。"
+
+#: application/views/awards/dxmarathon/index.php:6
+msgid ""
+"Only contacts on the 160m - 6m bands (including 60m and the WARC bands) are "
+"eligible, satellite contacts do not count. QSL confirmation is not required."
+msgstr ""
+"160m～6mバンド（60mバンドおよびWARCバンドを含む）での交信のみが対象となり、衛"
+"星通信は対象外です。QSLカードの確認は不要です。"
+
+#: application/views/awards/dxmarathon/index.php:7
+#, php-format
+msgid "For more information, please visit: %s"
+msgstr "詳細については、以下をご覧ください。 %s"
+
+#: application/views/awards/dxmarathon/index.php:92
+msgid "Countries"
+msgstr "国々"
+
+#: application/views/awards/dxmarathon/index.php:94
+msgid "Score"
+msgstr "スコア"
+
+#: application/views/awards/dxmarathon/index.php:108
+msgid "CQ zones worked"
+msgstr "CQゾーン 交信済み"
+
+#: application/views/awards/dxmarathon/index.php:158
+msgid "Countries worked"
+msgstr "交信済(国・地域)数"
+
+#: application/models/Club_model.php:14
+msgid "Club QSL Manager"
+msgstr "クラブQSLマネージャー"
+
+#: application/views/club/permissions.php:24
+#, php-format
+msgid ""
+"%s has the same rights as %s, and may additionally set QSL Sent / Received "
+"on all QSOs of this clubstation and manage its OQRS requests."
+msgstr ""
+"%s は %s と同じ権限を持ち、さらにこのクラブ局のすべてのQSOについて「QSL送信済"
+"み／受信済み」を設定したり、OQRSのリクエストを管理したりすることができます。"
 
 #~ msgid "Search spots..."
 #~ msgstr "スポットを検索..."

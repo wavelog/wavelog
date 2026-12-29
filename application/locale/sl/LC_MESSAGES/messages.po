@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
 "POT-Creation-Date: 2026-12-28 12:34+0000\n"
-"PO-Revision-Date: 2026-12-14 07:47+0000\n"
+"PO-Revision-Date: 2026-12-29 09:17+0000\n"
 "Last-Translator: Anton Tomanič <s57xz.toni@gmail.com>\n"
 "Language-Team: Slovenian <https://translate.wavelog.org/projects/wavelog/"
 "main-translation/sl/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || "
 "n%100==4 ? 2 : 3;\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: application/config/adif_propmodes.php:7
 msgctxt "Propagation Mode"
@@ -609,7 +609,7 @@ msgstr "DXCC"
 #: application/controllers/Awards.php:363
 #: application/views/interface_assets/header.php:208
 msgid "DX Marathon"
-msgstr ""
+msgstr "DX Maraton"
 
 #: application/controllers/Awards.php:507
 msgid "Awards - WAPC"
@@ -4384,7 +4384,7 @@ msgstr ""
 
 #: application/controllers/User.php:1511
 msgid "Direct login is disabled. Please use the SSO option to log in."
-msgstr ""
+msgstr "Neposredna prijava je onemogočena. Za prijavo uporabite možnost SSO."
 
 #: application/controllers/User.php:1515
 msgid ""
@@ -5189,7 +5189,7 @@ msgstr "Club Member ADIF"
 
 #: application/models/Club_model.php:14
 msgid "Club QSL Manager"
-msgstr ""
+msgstr "Club QSL Manager"
 
 #: application/models/Club_model.php:15
 msgid "Club Member"
@@ -9276,13 +9276,15 @@ msgstr "Podatki o načinu dela niso na voljo."
 
 #: application/views/awards/dxmarathon/index.php:3
 msgid "CQ DX Marathon"
-msgstr ""
+msgstr "CQ DX Maraton"
 
 #: application/views/awards/dxmarathon/index.php:4
 msgid ""
 "The CQ DX Marathon is a yearlong activity beginning at 00:00 UTC January 1 "
 "and ending at 23:59 UTC December 31."
 msgstr ""
+"CQ DX Maraton je celoletna dejavnost, ki se začne 1. januarja ob 00:00 UTC "
+"in konča 31. decembra ob 23:59 UTC."
 
 #: application/views/awards/dxmarathon/index.php:5
 msgid ""
@@ -9292,17 +9294,26 @@ msgid ""
 "Italy Islands, Bear Island and Shetland Islands, which are identified by the "
 "REGION tag, otherwise by callsign, prefix or IOTA reference."
 msgstr ""
+"Za vsako državo in vsako CQ-cono, s katero ste v teku leta vzpostavili "
+"zvezo, prejmete po eno točko. Seznam držav temelji na seznamu »CQ DX "
+"Countries List«: vključuje entitete DXCC ter regije WAE (UN Dunaj, evropski "
+"del Turčije, Sicilija, italijanski otoki v Afriki, Medvedji otok in "
+"Shetlandski otoki), ki so določene z oznako REGION, sicer pa se "
+"identificirajo na podlagi klicnega znaka, predpone ali reference IOTA."
 
 #: application/views/awards/dxmarathon/index.php:6
 msgid ""
 "Only contacts on the 160m - 6m bands (including 60m and the WARC bands) are "
 "eligible, satellite contacts do not count. QSL confirmation is not required."
 msgstr ""
+"Upoštevajo se le zveze na frekvenčnih pasovih od 160 m do 6 m (vključno s "
+"pasom 60 m in pasovi WARC); zveze prek satelitov se ne štejejo. Potrditev "
+"QSL ni potrebna."
 
 #: application/views/awards/dxmarathon/index.php:7
 #, php-format
 msgid "For more information, please visit: %s"
-msgstr ""
+msgstr "Za več informacij obiščite: %s"
 
 #: application/views/awards/dxmarathon/index.php:42
 #: application/views/statistics/index.php:32
@@ -9371,7 +9382,7 @@ msgstr "Izvozi ADIF"
 
 #: application/views/awards/dxmarathon/index.php:92
 msgid "Countries"
-msgstr ""
+msgstr "Države"
 
 #: application/views/awards/dxmarathon/index.php:93
 #: application/views/azimuthal/index.php:48
@@ -9380,15 +9391,15 @@ msgstr "Cone CQ"
 
 #: application/views/awards/dxmarathon/index.php:94
 msgid "Score"
-msgstr ""
+msgstr "Rezultat"
 
 #: application/views/awards/dxmarathon/index.php:108
 msgid "CQ zones worked"
-msgstr ""
+msgstr "Delane CQ-cone"
 
 #: application/views/awards/dxmarathon/index.php:158
 msgid "Countries worked"
-msgstr ""
+msgstr "Delane države"
 
 #: application/views/awards/dxmarathon/index.php:163
 #: application/views/bandmap/list.php:570
@@ -12376,6 +12387,9 @@ msgid ""
 "%s has the same rights as %s, and may additionally set QSL Sent / Received "
 "on all QSOs of this clubstation and manage its OQRS requests."
 msgstr ""
+"%s ima enake pravice kot %s; poleg tega lahko za vse zveze (QSO-je) te "
+"klubske postaje označi status poslanih/prejetih QSL-kartic ter upravlja "
+"zahtevke OQRS."
 
 #: application/views/club/permissions.php:25
 msgid "See available Permissions"
@@ -16550,34 +16564,34 @@ msgstr "Izvoženi bodo samo QSO-ji z definiranimi UL polji!"
 
 #: application/views/dxcalendar/index.php:9
 msgid "No DXpeditions found"
-msgstr ""
+msgstr "Ni najdenih DX-ekspedicij"
 
 #: application/views/dxcalendar/index.php:43
 #: application/views/dxcalendar/index.php:90
 #: application/views/dxcalendar/index.php:141
 msgid "On air now"
-msgstr ""
+msgstr "Trenutno v etru"
 
 #: application/views/dxcalendar/index.php:47
 msgid "Active DXpeditions today"
-msgstr ""
+msgstr "Aktivne DX-odprave danes"
 
 #: application/views/dxcalendar/index.php:54
 #: application/views/dxcalendar/index.php:91
 msgid "Needed DXCC"
-msgstr ""
+msgstr "Manjkajoči DXCC"
 
 #: application/views/dxcalendar/index.php:58
 msgid "Not worked in active logbook"
-msgstr ""
+msgstr "Ni delano v aktivnem dnevniku"
 
 #: application/views/dxcalendar/index.php:65
 msgid "Worked, unconfirmed"
-msgstr ""
+msgstr "Delano, nepotrjeno"
 
 #: application/views/dxcalendar/index.php:69
 msgid "Entities needing confirmation"
-msgstr ""
+msgstr "Entitete, ki potrebujejo potrditev"
 
 #: application/views/dxcalendar/index.php:76
 msgid "Total upcoming"
