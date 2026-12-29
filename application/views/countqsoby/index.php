@@ -35,7 +35,7 @@
             <div class="card-body">
 
                 <div class="row mb-3">
-                    <div class="col-md-2 control-label" for="datepresets"><?= __("Date presets"); ?></div>
+                    <label class="col-md-2 control-label"><?= __("Date presets"); ?></label>
                     <div class="col-md-10 d-flex flex-wrap gap-1">
                         <button type="button" class="btn btn-primary btn-sm flex-shrink-0" onclick="distinctApplyPreset('today')"><?= __("Today") ?></button>
                         <button type="button" class="btn btn-primary btn-sm flex-shrink-0" onclick="distinctApplyPreset('yesterday')"><?= __("Yesterday") ?></button>
@@ -50,13 +50,13 @@
                 </div>
 
                 <div class="mb-3 row justify-content-center">
-                    <div class="col-md-2 control-label" for="distinctdateFrom"><?= __("Date from"); ?></div>
+                    <label class="col-md-2 control-label" for="distinctdateFrom"><?= __("Date from"); ?></label>
                     <div class="col-md-4">
                         <div class="form-check-inline">
                             <input id="distinctdateFrom" type="date" class="form-control form-control-sm w-auto border border-secondary">
                         </div>
                     </div>
-                    <div class="col-md-2 control-label" for="distinctdateTo"><?= __("Date to"); ?></div>
+                    <label class="col-md-2 control-label" for="distinctdateTo"><?= __("Date to"); ?></label>
                     <div class="col-md-4">
                         <div class="form-check-inline">
                             <input id="distinctdateTo" type="date" class="form-control form-control-sm w-auto border border-secondary">
@@ -166,7 +166,7 @@
                 </div>
 
                 <div class="mb-3 row">
-                    <div class="col-md-2 control-label" for="distinctqsl"><?= __("Confirmation"); ?></div>
+                    <label class="col-md-2 control-label"><?= __("Confirmation"); ?></label>
                     <div class="col-md-10">
                         <div class="form-check-inline">
                             <?php echo '<input class="form-check-input" type="checkbox" id="distinctqsl"';
