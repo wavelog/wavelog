@@ -115,6 +115,7 @@ function distinctPlot() {
 			'mode': $("#distinctplot_mode").val(),
 			'dateFrom': $("#distinctdateFrom").val(),
 			'dateTo': $("#distinctdateTo").val(),
+			'mincount': $("#distinctmincount").val(),
 			'qsl': $("#distinctqsl").is(":checked"),
 			'lotw': $("#distinctlotw").is(":checked"),
 			'eqsl': $("#distincteqsl").is(":checked"),
@@ -149,8 +150,12 @@ function distinctBadgeStyle(color) {
 	return 'background: ' + color + '; color: ' + textColor + ';';
 }
 
+function dcLink(group, confirmed, content) {
+	return '<a href="#" class="dc-link" data-group="' + group + '" data-confirmed="' + confirmed + '">' + content + '</a>';
+}
+
 function renderDistinctTable(tmp) {
-	var typeLabels = { dxcc: lang_distinct_counts_type_dxcc, grid: lang_distinct_counts_type_grid, itu: lang_distinct_counts_type_itu, cq: lang_distinct_counts_type_cq, station_profile: lang_distinct_counts_type_station_profile };
+	var typeLabels = { dxcc: lang_distinct_counts_type_dxcc, callsign: lang_distinct_counts_type_callsign, grid: lang_distinct_counts_type_grid, itu: lang_distinct_counts_type_itu, cq: lang_distinct_counts_type_cq, station_profile: lang_distinct_counts_type_station_profile };
 	var typeLabel = typeLabels[tmp.type] || lang_distinct_counts_type_ref;
 
 	var workedColor = (typeof user_map_custom !== 'undefined' && user_map_custom.qso && user_map_custom.qso.color) ? user_map_custom.qso.color : '#0d6efd';
@@ -168,10 +173,15 @@ function renderDistinctTable(tmp) {
 	destroyDistinctTable();
 
 	var useClusters = tmp.type === 'station_profile';
+	var isCallsign = tmp.type === 'callsign';
+	$('#distincttable').toggleClass('table-bordered text-center', isCallsign);
 
 	var columns = [];
 	if (useClusters) {
 		columns.push({ title: '', data: 'cluster', visible: false });
+	}
+	if (isCallsign) {
+		columns.push({ title: '#', data: 'rank' });
 	}
 	columns.push(
 		{ title: decodeHtml(typeLabel), data: 'display_key', className: 'dt-body-left', render: function(data, type, row) {
@@ -182,20 +192,30 @@ function renderDistinctTable(tmp) {
 		} },
 		{ title: decodeHtml(lang_gen_hamradio_qso_short), data: 'qso_count', type: 'num', className: 'dt-body-right', render: function(data, type, row) {
 			if (type === 'display') {
-				return '<a href="#" class="dc-link" data-group="' + row.group_key + '" data-confirmed="false">' + data + '</a>';
+				return dcLink(row.group_key, false, data);
 			}
 			return data;
 		} },
 		{ title: decodeHtml(lang_distinct_counts_confirmed), data: 'confirmed_count', type: 'num', className: 'dt-body-right', render: function(data, type, row) {
 			if (type === 'display') {
-				return '<a href="#" class="dc-link" data-group="' + row.group_key + '" data-confirmed="true">' + data + '</a>';
+				return dcLink(row.group_key, true, data);
 			}
 			return data;
 		} }
 	);
 
+	if (isCallsign) {
+		columns.push(
+			{ title: decodeHtml(lang_distinct_counts_first_qso), data: 'first_qso' },
+			{ title: decodeHtml(lang_distinct_counts_last_qso), data: 'last_qso' },
+			{ title: decodeHtml(lang_distinct_counts_show_qsos), data: 'group_key', render: function(data, type) {
+				return type === 'display' ? dcLink(data, false, '<i class="fas fa-list"></i>') : data;
+			} }
+		);
+	}
+
 	var rows = [];
-	$.each(tmp.groups, function() {
+	$.each(tmp.groups, function(i) {
 		var row = {
 			group_key: escapeHtml(String(this.group_key)),
 			display_key: escapeHtml(this.group_name != null ? String(this.group_name) : String(this.group_key)),
@@ -206,6 +226,11 @@ function renderDistinctTable(tmp) {
 		if (useClusters) {
 			row.cluster = escapeHtml(String(this.cluster ?? ''));
 		}
+		if (isCallsign) {
+			row.rank = i + 1;
+			row.first_qso = escapeHtml(String(this.first_qso));
+			row.last_qso = escapeHtml(String(this.last_qso));
+		}
 		rows.push(row);
 	});
 
@@ -213,7 +238,7 @@ function renderDistinctTable(tmp) {
 		data: rows,
 		columns: columns,
 		pageLength: 25,
-		order: useClusters ? [[0, 'asc'], [2, 'desc']] : [[1, 'desc']],
+		order: useClusters ? [[0, 'asc'], [2, 'desc']] : [[isCallsign ? 2 : 1, 'desc']],
 		language: {
 			url: getDataTablesLanguageUrl(),
 		},

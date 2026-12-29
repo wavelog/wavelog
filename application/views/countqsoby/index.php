@@ -13,13 +13,17 @@
         var lang_distinct_counts_type_ref = '<?= __("Reference"); ?>';
         var lang_distinct_counts_type_itu = '<?= __("ITU Zone"); ?>';
         var lang_distinct_counts_type_cq = '<?= __("CQ Zone"); ?>';
+        var lang_distinct_counts_type_callsign = '<?= __("Callsign"); ?>';
         var lang_distinct_counts_type_station_profile = '<?= __("Station Location"); ?>';
         var lang_distinct_counts_deleted_dxcc = '<?= __("Deleted DXCC"); ?>';
+        var lang_distinct_counts_first_qso = '<?= __("First QSO"); ?>';
+        var lang_distinct_counts_last_qso = '<?= __("Last QSO"); ?>';
+        var lang_distinct_counts_show_qsos = '<?= __("Show QSOs"); ?>';
     </script>
 
     <style>
-        #distincttable th:nth-child(1) { text-align: left !important; }
-        #distincttable th:nth-child(2), #distincttable th:nth-child(3) { text-align: right !important; }
+        #distincttable:not(.text-center) th:nth-child(1) { text-align: left !important; }
+        #distincttable:not(.text-center) th:nth-child(2), #distincttable:not(.text-center) th:nth-child(3) { text-align: right !important; }
     </style>
 
     <div id="countqsoby_div">
@@ -31,7 +35,7 @@
             <div class="card-body">
 
                 <div class="row mb-3">
-                    <div class="col-md-2 control-label" for="datepresets"><?= __("Date presets"); ?></div>
+                    <label class="col-md-2 control-label"><?= __("Date presets"); ?></label>
                     <div class="col-md-10 d-flex flex-wrap gap-1">
                         <button type="button" class="btn btn-primary btn-sm flex-shrink-0" onclick="distinctApplyPreset('today')"><?= __("Today") ?></button>
                         <button type="button" class="btn btn-primary btn-sm flex-shrink-0" onclick="distinctApplyPreset('yesterday')"><?= __("Yesterday") ?></button>
@@ -46,13 +50,13 @@
                 </div>
 
                 <div class="mb-3 row justify-content-center">
-                    <div class="col-md-2 control-label" for="distinctdateFrom"><?= __("Date from"); ?></div>
+                    <label class="col-md-2 control-label" for="distinctdateFrom"><?= __("Date from"); ?></label>
                     <div class="col-md-4">
                         <div class="form-check-inline">
                             <input id="distinctdateFrom" type="date" class="form-control form-control-sm w-auto border border-secondary">
                         </div>
                     </div>
-                    <div class="col-md-2 control-label" for="distinctdateTo"><?= __("Date to"); ?></div>
+                    <label class="col-md-2 control-label" for="distinctdateTo"><?= __("Date to"); ?></label>
                     <div class="col-md-4">
                         <div class="form-check-inline">
                             <input id="distinctdateTo" type="date" class="form-control form-control-sm w-auto border border-secondary">
@@ -65,6 +69,7 @@
                     <div class="col-md-4">
                         <select class="form-select form-select-sm" id="distincttype">
                             <option value="dxcc" selected="selected"><?= __("DXCC"); ?></option>
+                            <option value="callsign"><?= __("Callsign"); ?></option>
                             <option value="grid"><?= __("Gridsquare"); ?></option>
                             <option value="itu"><?= __("ITU Zone"); ?></option>
                             <option value="cq"><?= __("CQ Zone"); ?></option>
@@ -79,6 +84,7 @@
                     <div class="col-md-4">
                         <select class="form-select form-select-sm" id="distinctplot_bands">
                             <option value="All"><?= __("Every band (w/o SAT)"); ?></option>
+                            <option value=""><?= __("All Bands (incl. SAT)"); ?></option>
                             <?php foreach($user_bands as $band) {
                                 echo '<option value="' . html_escape($band) . '"';
                                 if ($user_default_band == $band) {
@@ -153,7 +159,14 @@
                 </div>
 
                 <div class="mb-3 row">
-                    <div class="col-md-2 control-label" for="distinctqsl"><?= __("Confirmation"); ?></div>
+                    <label class="col-md-2 control-label" for="distinctmincount"><?= __("Minimum Count"); ?></label>
+                    <div class="col-md-4">
+                        <input id="distinctmincount" type="number" min="1" value="1" class="form-control form-control-sm w-auto">
+                    </div>
+                </div>
+
+                <div class="mb-3 row">
+                    <label class="col-md-2 control-label"><?= __("Confirmation"); ?></label>
                     <div class="col-md-10">
                         <div class="form-check-inline">
                             <?php echo '<input class="form-check-input" type="checkbox" id="distinctqsl"';

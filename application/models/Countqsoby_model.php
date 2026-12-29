@@ -4,10 +4,16 @@ if (!defined('BASEPATH')) exit('No direct script access allowed');
 class Countqsoby_model extends CI_Model
 {
 	/*
-	 * Returns distinct QSO counts grouped by grid, dxcc or an award reference,
-	 * honouring band/sat/orbit/propagation/mode filters.
+	 * Returns distinct QSO counts grouped by callsign, grid, dxcc, zone or an
+	 * award reference, honouring band/sat/orbit/propagation/mode/date filters.
 	 * QSL checkboxes (qsl/lotw/eqsl/qrz/clublog) select the confirmation sources that
 	 * count towards the "confirmed" number; they never hide unconfirmed QSOs.
+	 *
+	 * @param array $postdata filters: type, band, sat, orbit, propagation, mode,
+	 *                        dateFrom, dateTo, mincount (groups with fewer QSOs
+	 *                        are dropped), qsl/lotw/eqsl/qrz/clublog
+	 * @return array 'summary' counts + 'groups' rows (with first_qso/last_qso,
+	 *               date-formatted for type callsign), or array('Error' => ...)
 	 */
 	public function get_counts($postdata) {
 		$clean = $this->security->xss_clean($postdata);
@@ -61,6 +67,11 @@ class Countqsoby_model extends CI_Model
 					$where = 'LENGTH(col_cqz) > 0';
 					$name_select = $name_group = $join = '';
 					break;
+				case 'callsign':
+					$group = 'col_call';
+					$where = 'LENGTH(col_call) > 0';
+					$name_select = $name_group = $join = '';
+					break;
 				default:
 					$type = 'grid';
 					$group = 'UPPER(SUBSTRING(col_gridsquare,1,4))';
@@ -70,7 +81,7 @@ class Countqsoby_model extends CI_Model
 
 			$params = array();
 			$sql = "SELECT $group AS group_key" . $name_select . ',
-					COUNT(*) AS qso_count,
+					COUNT(*) AS qso_count, MIN(col_time_on) AS first_qso, MAX(col_time_on) AS last_qso,
 					SUM(CASE WHEN ' . $conf . ' THEN 1 ELSE 0 END) AS confirmed_count
 				FROM ' . $table . $join . '
 				LEFT OUTER JOIN satellite
@@ -106,6 +117,16 @@ class Countqsoby_model extends CI_Model
 
 		// A station location linked to several logbooks yields one row per
 		// logbook, so the summary must count each location only once.
+		$rows = array_values(array_filter($rows, fn($r) => $r['qso_count'] >= max(1, (int) ($clean['mincount'] ?? 1))));
+
+		if ($type == 'callsign') {
+			$date_format = $this->session->userdata('user_date_format') ?: $this->config->item('qso_date_format');
+			foreach ($rows as $i => $row) {
+				$rows[$i]['first_qso'] = date($date_format, strtotime($row['first_qso']));
+				$rows[$i]['last_qso'] = date($date_format, strtotime($row['last_qso']));
+			}
+		}
+
 		$unique_rows = array();
 		foreach ($rows as $row) {
 			$unique_rows[$row['group_key']] = $row;
@@ -295,7 +316,13 @@ class Countqsoby_model extends CI_Model
 	 * Appends band/sat/orbit/propagation/mode/date filters with bound
 	 * parameters, using the same band semantics as the DXCC award:
 	 * band=SAT -> satellite segment (col_prop_mode='SAT', optional sat/orbit),
-	 * band=All -> everything except SAT, regular band -> non-SAT + col_band.
+	 * band=All -> everything except SAT, regular band -> non-SAT + col_band,
+	 * band=''  -> no band filter (includes SAT).
+	 *
+	 * @param string $sql    SQL fragment, extended by reference
+	 * @param array  $params bind values, extended by reference
+	 * @param array  $clean  filter values (band, sat, orbit, propagation, mode, dateFrom, dateTo)
+	 * @return void
 	 */
 	private function add_filters(&$sql, &$params, $clean) {
 		$band = strtoupper($clean['band'] ?? 'All');
@@ -306,11 +333,11 @@ class Countqsoby_model extends CI_Model
 				$sql .= ' AND col_sat_name = ?';
 				$params[] = $clean['sat'];
 			}
-		} elseif ($band != 'ALL') {
+		} elseif ($band != 'ALL' && $band != '') {
 			$sql .= " AND (col_prop_mode != 'SAT' OR col_prop_mode IS NULL)";
 			$sql .= ' AND col_band = ?';
 			$params[] = $clean['band'];
-		} else {
+		} elseif ($band == 'ALL') {
 			$sql .= " AND (col_prop_mode != 'SAT' OR col_prop_mode IS NULL)";
 		}
 
@@ -471,6 +498,10 @@ class Countqsoby_model extends CI_Model
 				break;
 			case 'cq':
 				$sql .= ' AND col_cqz = ?';
+				$params[] = $group;
+				break;
+			case 'callsign':
+				$sql .= ' AND col_call = ?';
 				$params[] = $group;
 				break;
 			case 'pota':
