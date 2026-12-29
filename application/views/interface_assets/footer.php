@@ -1059,7 +1059,7 @@ function searchButtonPress(searchDxcc) {
 
 $(document).ready(function(){
     <?php if($this->input->post('callsign') != "") { ?>
-        $('#callsign').val('<?php echo $this->input->post('callsign'); ?>');
+        $('#callsign').val(<?php echo js_escape($this->input->post('callsign')); ?>);
         searchButtonPress();
     <?php } ?>
     <?php if($this->input->post('dxcc') !== null && is_numeric($this->input->post('dxcc'))) { ?>
@@ -2145,6 +2145,58 @@ $('#sats').change(function(){
             "language": {
                 url: getDataTablesLanguageUrl(),
             },
+            buttons: [
+                {
+				extend: 'csv',
+				className: 'mb-1 btn btn-primary', // Bootstrap classes
+					init: function(api, node, config) {
+						$(node).removeClass('dt-button').addClass('btn btn-primary'); // Ensure Bootstrap class applies
+					},
+			}
+            ]
+        });
+
+        // change color of csv-button if dark mode is chosen
+        if (isDarkModeTheme()) {
+            $(".buttons-csv").css("color", "white");
+        }
+    </script>
+<?php } ?>
+
+<?php if ($this->uri->segment(2) == "dxmarathon") { ?>
+    <script>
+        $('.tabledxmarathon').DataTable({
+            "pageLength": 25,
+            responsive: false,
+            ordering: false,
+            "scrollY":        "400px",
+            "scrollCollapse": true,
+            "paging":         false,
+            "scrollX": true,
+            "language": {
+                url: getDataTablesLanguageUrl(),
+            },
+            dom: 'Bfrtip',
+            buttons: [
+                {
+				extend: 'csv',
+				className: 'mb-1 btn btn-primary', // Bootstrap classes
+					init: function(api, node, config) {
+						$(node).removeClass('dt-button').addClass('btn btn-primary'); // Ensure Bootstrap class applies
+					},
+			}
+            ]
+        });
+
+        $('.tablesummary').DataTable({
+            info: false,
+            searching: false,
+            ordering: false,
+            "paging":         false,
+            "language": {
+                url: getDataTablesLanguageUrl(),
+            },
+            dom: 'Bfrtip',
             buttons: [
                 {
 				extend: 'csv',

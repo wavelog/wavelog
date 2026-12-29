@@ -55,6 +55,11 @@ class User extends CI_Controller {
 		$this->load->view('interface_assets/footer', $footerData);
 	}
 
+	/**
+	 * Render an admin actions modal for a given user.
+	 *
+	 * @return void
+	 */
 	public function actions_modal() {
 
 		$this->load->library('encryption');
@@ -84,11 +89,12 @@ class User extends CI_Controller {
 				$this->config->load('sso', true, true);
 			}
 
-			$data['user_name'] = $user->user_name;
-			$data['user_callsign'] = $user->user_callsign;
-			$data['user_email'] = $user->user_email;
-			$data['user_firstname'] = $user->user_firstname;
-			$data['user_lastname'] = $user->user_lastname;
+			$data['user_id'] = (int) $user->user_id;
+			$data['user_name'] = html_escape($user->user_name);
+			$data['user_callsign'] = html_escape($user->user_callsign);
+			$data['user_email'] = html_escape($user->user_email);
+			$data['user_firstname'] = html_escape($user->user_firstname);
+			$data['user_lastname'] = html_escape($user->user_lastname);
 			$data['user_language'] = $gettext->find_by('folder', $user->user_language)['name_en'];
 			$data['is_clubstation'] = $user->clubstation == 1 ? true : false;
 			$data['is_locked'] = $user->login_attempts > $maxattempts ? true : false;
@@ -144,6 +150,11 @@ class User extends CI_Controller {
 		}
 	}
 
+	/**
+	 * Show and process the create user / clubstation form.
+	 *
+	 * @return void
+	 */
 	function add() {
 		if(!$this->user_model->authorize(99)) { $this->session->set_flashdata('error', __("You're not allowed to do that!")); redirect('dashboard'); }
 
@@ -343,17 +354,17 @@ class User extends CI_Controller {
 			) {
 				// Check for errors
 				case EUSERNAMEEXISTS:
-					$data['username_error'] = sprintf(__("Username %s already in use!"), '<b>' . $this->input->post('user_name') . '</b>');
+					$data['username_error'] = sprintf(__("Username %s already in use!"), '<b>' . html_escape($this->input->post('user_name')) . '</b>');
 					break;
 				case EEMAILEXISTS:
-					$data['email_error'] = sprintf(__("E-mail %s already in use!"), '<b>' . $this->input->post('user_email') . '</b>');
+					$data['email_error'] = sprintf(__("E-mail %s already in use!"), '<b>' . html_escape($this->input->post('user_email')) . '</b>');
 					break;
 				case EPASSWORDINVALID:
 					$data['password_error'] = __("Invalid Password!");
 					break;
 				// All okay, return to user screen
 				case OK:
-					$this->session->set_flashdata('notice', sprintf(__("User %s added!"), '<b>' . $this->input->post('user_name') . '</b>'));
+					$this->session->set_flashdata('notice', sprintf(__("User %s added!"), '<b>' . html_escape($this->input->post('user_name')) . '</b>'));
 					redirect('user');
 					return;
 			}
@@ -725,6 +736,8 @@ class User extends CI_Controller {
 
 			$data['user_callbook_prefill'] = $this->input->post('user_callbook_prefill', true)
 				?? $this->user_options_model->get_options('qso', array('option_name' => 'callbook_prefill', 'option_key' => 'setting'), $this->uri->segment(3))->row()->option_value ?? 'default';
+			$data['user_prefill_lookback'] = $this->input->post('user_prefill_lookback', true)
+				?? $this->user_options_model->get_options('qso', array('option_name' => 'prefill_lookback', 'option_key' => 'count'), $this->uri->segment(3))->row()->option_value ?? 10;
 
 			if($this->input->post('user_amsat_status_upload')) {
 				$data['user_amsat_status_upload'] = $this->input->post('user_amsat_status_upload', false);
@@ -1062,10 +1075,10 @@ class User extends CI_Controller {
 			switch($this->user_model->edit($post_data)) {
 				// Check for errors
 				case EUSERNAMEEXISTS:
-					$data['username_error'] = 'Username <b>'.$this->input->post('user_name', true).'</b> already in use!';
+					$data['username_error'] = 'Username <b>'.html_escape($this->input->post('user_name', true)).'</b> already in use!';
 					break;
 				case EEMAILEXISTS:
-					$data['email_error'] = 'E-mail address <b>'.$this->input->post('user_email', true).'</b> already in use!';
+					$data['email_error'] = 'E-mail address <b>'.html_escape($this->input->post('user_email', true)).'</b> already in use!';
 					break;
 				case EPASSWORDINVALID:
 					$data['password_error'] = 'Invalid password!';
@@ -1145,6 +1158,7 @@ class User extends CI_Controller {
 					$this->user_options_model->set_option('oqrs', 'oqrs_direct_auto_matching', array('boolean'=>$this->input->post('oqrs_direct_auto_matching', true)), $user_id);
 					$this->user_options_model->set_option('oqrs', 'oqrs_delivery_method', array('setting'=>$this->input->post('oqrs_delivery_method', true) ?? 'both'), $user_id);
 					$this->user_options_model->set_option('qso', 'callbook_prefill', array('setting' => in_array($p = $this->input->post('user_callbook_prefill', true), array('default', 'logbook', 'none'), true) ? $p : 'default'), $user_id);
+					$this->user_options_model->set_option('qso', 'prefill_lookback', array('count' => max(0, min(10, (int) $this->input->post('user_prefill_lookback', true)))), $user_id);
 					$this->user_options_model->set_option('dashboard', 'show_dxpeditions', array('boolean'=>($this->input->post('user_dashboard_show_dxpeditions') == '1' ? '1' : '0')), $user_id);
 					$this->user_options_model->set_option('dashboard', 'show_contests', array('boolean'=>($this->input->post('user_dashboard_show_contests') == '1' ? '1' : '0')), $user_id);
 					$this->user_options_model->set_option('dashboard', 'show_kpi_stats', array('boolean'=>($this->input->post('user_dashboard_show_kpi_stats') == '1' ? '1' : '0')), $user_id);
@@ -1154,10 +1168,10 @@ class User extends CI_Controller {
 					$this->user_options_model->set_option('stations', 'active_log_only', array('boolean'=>($this->input->post('user_stations_active_log_only') == '1' ? '1' : '0')), $user_id);
 
 					if($this->session->userdata('user_id') == $user_id) {
-						$this->session->set_flashdata('success', sprintf(__("User %s edited"), $this->input->post('user_name', true)));
+						$this->session->set_flashdata('success', sprintf(__("User %s edited"), html_escape($this->input->post('user_name', true))));
 						redirect('user/edit/'.$this->uri->segment(3));
 					} else {
-						$this->session->set_flashdata('success', sprintf(__("User %s edited"), $this->input->post('user_name', true)));
+						$this->session->set_flashdata('success', sprintf(__("User %s edited"), html_escape($this->input->post('user_name', true))));
 						redirect('user');
 					}
 					return;
@@ -1217,6 +1231,7 @@ class User extends CI_Controller {
 			$data['oqrs_delivery_method'] = $this->input->post('oqrs_delivery_method', true);
 			$data['user_qso_db_search_priority'] = $this->input->post('user_qso_db_search_priority', true);
 			$data['user_callbook_prefill'] = $this->input->post('user_callbook_prefill', true) ?? 'default';
+			$data['user_prefill_lookback'] = $this->input->post('user_prefill_lookback', true) ?? 10;
 			$data['last_lotw_upload_widget_enabled'] = $this->input->post('last_lotw_upload_widget_enabled', true);
 
 			$this->load->view('user/edit', $data);
@@ -1491,6 +1506,9 @@ class User extends CI_Controller {
 				redirect('user/login');
 			} else if ($login_attempt === 3) {
 				$this->session->set_flashdata('warning', __("Your account is locked, due to too many failed login-attempts. Please reset your password."));
+				redirect('user/login');
+			} else if ($login_attempt === 4) {
+				$this->session->set_flashdata('error', __("Direct login is disabled. Please use the SSO option to log in."));
 				redirect('user/login');
 			} else {
 				if(MAINTENANCE_MODE) {
@@ -1787,24 +1805,42 @@ class User extends CI_Controller {
 		}
 	}
 
+	/**
+	 * Form validation callback checking whether a username is available.
+	 *
+	 * @param string $username Candidate username.
+	 * @return bool
+	 */
 	function check_username($username) {
 		if (!($this->user_model->authorize(99)) &&  ($this->session->userdata('user_name') != $username) && ($this->user_model->exists($username) > 0)) {
-			$this->form_validation->set_message('check_username', sprintf(__("Couldn't set account to this username. Please try another one than \"%s\"."), $username));
+			$this->form_validation->set_message('check_username', sprintf(__("Couldn't set account to this username. Please try another one than \"%s\"."), html_escape($username)));
 			return FALSE;
 		} else {
 			return TRUE;
 		}
 	}
 
+	/**
+	 * Form validation callback checking whether an email address is available.
+	 *
+	 * @param string $mail Candidate email address.
+	 * @return bool
+	 */
 	function check_email($mail) {
 		if (($this->session->userdata('user_email') != $mail) && ($this->user_model->exists_by_email($mail) > 0)) {
-			$this->form_validation->set_message('check_email', sprintf(__("Couldn't set account to this email. Please try another address than \"%s\"."), $mail));
+			$this->form_validation->set_message('check_email', sprintf(__("Couldn't set account to this email. Please try another address than \"%s\"."), html_escape($mail)));
 			return FALSE;
 		} else {
 			return TRUE;
 		}
 	}
 
+	/**
+	 * Form validation callback validating a Maidenhead grid locator.
+	 *
+	 * @param string $grid Candidate grid locator (optional, falls back to POST).
+	 * @return bool
+	 */
 	function check_locator($grid = '') {
 		if (empty($grid)) {
 			$grid = $this->input->post('locator', TRUE);
@@ -1815,7 +1851,7 @@ class User extends CI_Controller {
 		if ($this->qra->validate_grid($grid)) {
 			return true;
 		} else {
-			$this->form_validation->set_message('check_locator', sprintf(__("Please check value for grid locator (%s)"), strtoupper($grid)));
+			$this->form_validation->set_message('check_locator', sprintf(__("Please check value for grid locator (%s)"), html_escape(strtoupper($grid))));
 			return false;
 		}
 	}

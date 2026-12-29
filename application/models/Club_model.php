@@ -11,6 +11,7 @@ class Club_model extends CI_Model {
         return [
             9 => __("Club Officer"),
             6 => __("Club Member ADIF"),
+            5 => __("Club QSL Manager"),
             3 => __("Club Member"),
         ];
     }
@@ -424,7 +425,7 @@ class Club_model extends CI_Model {
      *
      * @param int   $club_id
      * @param array $ids     raw user ids (string/int mix)
-     * @param int   $p_level 3|6|9
+     * @param int   $p_level 3|5|6|9
      *
      * @return int|false number of members updated, or false on error/invalid input
      */
@@ -433,7 +434,7 @@ class Club_model extends CI_Model {
         if ($club_id == 0 || !is_numeric($club_id)) {
             return false;
         }
-        if (!in_array((int) $p_level, [3, 6, 9], true)) {
+        if (!in_array((int) $p_level, array_keys($this->permission_levels()), true)) {
             return false;
         }
 

@@ -28,7 +28,7 @@
             foreach ($vucc_array as $vucc => $value) {      // Fills the table with the data
                 echo '<tr>
                     <td>'. $i++ .'</td>
-                    <td><a href=\'javascript:displayContacts("'. $vucc .'","'. $band . '","All","All","All","VUCC")\'>'. $vucc .'</a></td>';
+                    <td><a href=\'javascript:displayContacts("'. $vucc .'",' . js_escape($band) . ',"All","All","All","VUCC")\'>'. $vucc .'</a></td>';
 
                 if ($type != 'worked') {
                     echo '<td>'. $value['qsl'] . '</td>

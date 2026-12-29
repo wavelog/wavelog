@@ -123,3 +123,34 @@ if (!function_exists('clubaccess_filter_qso_ids')) {
 		return $allowed;
 	}
 }
+
+/**
+ * Whether the user may set QSL_SENT / QSL_RCVD on every QSO of the
+ * impersonated clubstation and manage its OQRS requests
+ *
+ * True for normal users, Club QSL Managers (5) and Club Officers (9).
+ * Club Members (3) and Club Members ADIF (6) stay limited to their own QSOs
+ * (see clubaccess_check() with a qso_id)
+ *
+ * @return bool
+ */
+if (!function_exists('clubaccess_qsl')) {
+	function clubaccess_qsl() {
+
+		$CI =& get_instance();
+		if (!$CI->load->is_loaded('session')) {
+			$CI->load->library('session');
+		}
+
+		$clubmode = $CI->config->item('special_callsign') ?? false;
+		$clubstation = $CI->session->userdata('clubstation') ?? 0;
+
+		if (!$clubmode || $clubstation != 1) {
+			return true;
+		}
+
+		$user_level = (int) $CI->session->userdata('cd_p_level');
+
+		return $user_level == 5 || $user_level >= 9;
+	}
+}

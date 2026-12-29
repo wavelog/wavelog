@@ -286,7 +286,7 @@ class Contesting_model extends CI_Model {
 	 * @param int $contest_session_id The ID of the contest session to delete.
 	 * @param bool $delete_qsos Also delete the linked QSOs from the logbook, otherwise only unlink them.
 	 * @param int|null $user_id Owner to authorise against, defaults to the session user.
-	 * @return bool True on success, false on failure.
+	 * @return bool True on success, false if the session is not owned by the user.
 	 */
 	function delete_contest_session($contest_session_id, $delete_qsos = false, $user_id = null) {
 		if (!clubaccess_check(9)) {
@@ -294,6 +294,11 @@ class Contesting_model extends CI_Model {
 			redirect('contesting');
 		}
 		$user_id = $user_id ?? $this->session->userdata('user_id');
+
+		// Verify ownership before any QSO links are touched
+		if ($this->db->query("SELECT 1 FROM contest_session WHERE id = ? AND user_id = ?", [$contest_session_id, $user_id])->num_rows() === 0) {
+			return false;
+		}
 
 		$qsos = [];
 		if ($delete_qsos) {
@@ -420,6 +425,7 @@ class Contesting_model extends CI_Model {
 				FROM contest_qsos cq
 				JOIN contest_session cs ON cs.id = cq.contest_session_id
 				JOIN " . $this->config->item('table_name') . " lb ON lb.COL_PRIMARY_KEY = cq.qso_id
+				JOIN station_profile sp ON sp.station_id = lb.station_id AND sp.user_id = cs.user_id
 				WHERE cq.contest_session_id = ? {$band_constraint}
 				ORDER BY lb.COL_TIME_ON ASC, cq.id ASC";
 
@@ -479,6 +485,7 @@ class Contesting_model extends CI_Model {
 				FROM contest_qsos cq
 				JOIN contest_session cs ON cs.id = cq.contest_session_id
 				JOIN " . $this->config->item('table_name') . " lb ON lb.COL_PRIMARY_KEY = cq.qso_id
+				JOIN station_profile sp ON sp.station_id = lb.station_id AND sp.user_id = cs.user_id
 				LEFT JOIN dxcc_entities de ON de.adif = lb.COL_DXCC
 				WHERE cq.contest_session_id = ?
 				  AND (
@@ -807,7 +814,7 @@ class Contesting_model extends CI_Model {
 				JOIN {$table} ON {$table}.COL_PRIMARY_KEY = cq.qso_id
 				JOIN station_profile ON station_profile.station_id = {$table}.station_id
 				LEFT JOIN dxcc_entities ON dxcc_entities.adif = station_profile.station_dxcc
-				WHERE cq.contest_session_id = ? AND cs.user_id = ?
+				WHERE cq.contest_session_id = ? AND cs.user_id = ? AND station_profile.user_id = cs.user_id
 				ORDER BY {$table}.COL_TIME_ON ASC";
 
 		return $this->db->query($sql, [$contest_session_id, $user_id]);
@@ -828,6 +835,7 @@ class Contesting_model extends CI_Model {
 				FROM contest_qsos cq
 				JOIN contest_session cs ON cs.id = cq.contest_session_id
 				JOIN {$table} ON {$table}.COL_PRIMARY_KEY = cq.qso_id
+				JOIN station_profile sp ON sp.station_id = {$table}.station_id AND sp.user_id = cs.user_id
 				WHERE cq.contest_session_id = ? AND cs.user_id = ?
 				ORDER BY operator ASC";
 
@@ -891,7 +899,7 @@ class Contesting_model extends CI_Model {
 				JOIN contest_session cs ON cs.id = cq.contest_session_id
 				JOIN {$table} ON {$table}.COL_PRIMARY_KEY = cq.qso_id
 				JOIN station_profile ON station_profile.station_id = {$table}.station_id
-				WHERE cq.contest_session_id = ? AND cs.user_id = ? {$band_constraint}
+				WHERE cq.contest_session_id = ? AND cs.user_id = ? AND station_profile.user_id = cs.user_id {$band_constraint}
 				ORDER BY {$table}.COL_TIME_ON ASC, cq.id ASC";
 
 		return $this->db->query($sql, $bindings);

@@ -1445,12 +1445,30 @@ protected function _parsejpg($file)
 	return array('w'=>$a[0], 'h'=>$a[1], 'cs'=>$colspace, 'bpc'=>$bpc, 'f'=>'DCTDecode', 'data'=>$data);
 }
 
+/**
+ * Extract info from a PNG file, re-encoding interlaced or >8-bit PNGs via GD.
+ *
+ * @param string $file Path to the PNG file
+ * @return array Parsed PNG metadata and image stream data
+ */
 protected function _parsepng($file)
 {
-	// Extract info from a PNG file
 	$f = fopen($file,'rb');
 	if(!$f)
 		$this->Error('Can\'t open image file: '.$file);
+	$hdr = fread($f, 29);
+	if(strlen($hdr) === 29 && substr($hdr, 0, 8) === "\x89PNG\r\n\x1a\n" && substr($hdr, 12, 4) === 'IHDR' && (ord($hdr[24]) > 8 || ord($hdr[28]) !== 0) && function_exists('imagecreatefrompng') && ($im = @imagecreatefrompng($file)))
+	{
+		fclose($f);
+		imagealphablending($im, false);
+		imagesavealpha($im, true);
+		imageinterlace($im, 0);
+		$f = fopen('php://temp', 'rb+');
+		if(!$f)
+			$this->Error('Unable to create memory stream');
+		imagepng($im, $f);
+	}
+	rewind($f);
 	$info = $this->_parsepngstream($f,$file);
 	fclose($f);
 	return $info;

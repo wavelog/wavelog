@@ -637,6 +637,18 @@ class Logbook_model extends CI_Model {
 				$binding[] = $searchphrase;
 				$binding[] = $searchphrase;
 				break;
+			case 'DXMarathon':
+				// DX Marathon country: 'D<dxcc>' for a DXCC entity, or the
+				// WAE region code for the special DX Marathon countries.
+				// The matching (REGION tag, callsigns, prefix, IOTA) is
+				// shared with the Dxmarathon award model.
+				$this->load->model('dxmarathon');
+				$sql .= ' WHERE (' . $this->dxmarathon->entity_key_sql() . ') = ?';
+				$binding[] = $searchphrase;
+				// Only marathon-eligible contacts (160m - 6m, w/o SAT) score
+				$sql .= $this->dxmarathon->marathon_bands_sql($binding, '');
+				$sql .= ' AND (`COL_PROP_MODE` != "SAT" OR `COL_PROP_MODE` IS NULL)';
+				break;
 			case 'DXCC':
 				$sql .= ' WHERE `COL_COUNTRY` = ?';
 				$binding[] = $searchphrase;
@@ -2239,9 +2251,38 @@ class Logbook_model extends CI_Model {
 	}
 
 
+	/**
+	 * Collect callbook-like fields (name, QTH, grid, ...) from previous QSOs with this call.
+	 * Scans the newest N QSOs across all station profiles of the logged-in user; N is the
+	 * user setting qso/prefill_lookback (0-10, default 10). 0 skips the logbook scan
+	 * entirely, so only the callbook is used for prefill.
+	 *
+	 * @param string $callsign Callsign to look up (exact match on COL_CALL)
+	 * @return array Keys name, qra, qth, iota, email, qslvia, state, us_county, ituz, cqz; '' when unknown
+	 */
 	public function get_callsign_all_info($callsign) {
 		$table_name = $this->config->item('table_name');
 		$user_id = $this->session->userdata('user_id');
+
+		$result = array(
+			'name' => '',
+			'qra' => '',
+			'qth' => '',
+			'iota' => '',
+			'email' => '',
+			'qslvia' => '',
+			'state' => '',
+			'us_county' => '',
+			'ituz' => '',
+			'cqz' => ''
+		);
+
+		$this->load->model('user_options_model');
+		$lookback = (int) ($this->user_options_model->get_options('qso', array('option_name' => 'prefill_lookback', 'option_key' => 'count'))->row()->option_value ?? 10);
+		$lookback = max(0, min(10, $lookback));
+		if ($lookback === 0) {
+			return $result;
+		}
 
 		$sql = "
 			SELECT
@@ -2260,23 +2301,10 @@ class Logbook_model extends CI_Model {
 			WHERE COL_CALL = ?
 			AND station_profile.user_id = ?
 			ORDER BY COL_TIME_ON DESC
-			LIMIT 10
+			LIMIT ?
 		";
 
-		$query = $this->db->query($sql, array($callsign, $user_id));
-
-		$result = array(
-			'name' => '',
-			'qra' => '',
-			'qth' => '',
-			'iota' => '',
-			'email' => '',
-			'qslvia' => '',
-			'state' => '',
-			'us_county' => '',
-			'ituz' => '',
-			'cqz' => ''
-		);
+		$query = $this->db->query($sql, array($callsign, $user_id, $lookback));
 
 		if ($query->num_rows() > 0) {
 			// Iterate through results to find first non-empty value for each field
@@ -3602,8 +3630,8 @@ class Logbook_model extends CI_Model {
 	 *               'dxcc' => [adif => ['wked' => bool, 'cnfmd' => bool]]]
 	 *               Absent key means not worked (wked/cnfmd both false).
 	 */
-	function get_status_batch($callsigns, $dxccs) {
-		$result = ['call' => [], 'dxcc' => []];
+	function get_status_batch($callsigns, $dxccs, $iotas = array()) {
+		$result = ['call' => [], 'dxcc' => [], 'iota' => []];
 
 		$this->load->model('logbooks_model');
 		$logbooks_locations_array = $this->logbooks_model->list_logbook_relationships($this->session->userdata('active_station_logbook'));
@@ -3636,6 +3664,18 @@ class Logbook_model extends CI_Model {
 				. " GROUP BY COL_DXCC";
 			foreach ($this->db->query($sql, array_merge($logbooks_locations_array, $dxccs))->result() as $row) {
 				$result['dxcc'][$row->k] = ['wked' => true, 'cnfmd' => $row->cnf == 1];
+			}
+		}
+
+		if (!empty($iotas)) {
+			$iotas = array_map('strtoupper', $iotas);
+			$iota_marks = implode(',', array_fill(0, count($iotas), '?'));
+			$sql = "SELECT UPPER(COL_IOTA) AS k, MAX(CASE WHEN (" . $extrawhere . ") THEN 1 ELSE 0 END) AS cnf"
+				. " FROM " . $table
+				. " WHERE station_id IN (" . $loc_marks . ") AND UPPER(COL_IOTA) IN (" . $iota_marks . ")"
+				. " GROUP BY UPPER(COL_IOTA)";
+			foreach ($this->db->query($sql, array_merge($logbooks_locations_array, $iotas))->result() as $row) {
+				$result['iota'][$row->k] = ['wked' => true, 'cnfmd' => $row->cnf == 1];
 			}
 		}
 
@@ -5145,11 +5185,19 @@ class Logbook_model extends CI_Model {
 		}
 	}
 
+	/**
+	 * Get the date to start LoTW QSL downloads from for a user.
+	 * Returns the skip date when no QSOs exist, the latest COL_LOTW_QSLRDATE when confirmed QSOs exist,
+	 * or one day before the earliest COL_TIME_ON (clamped to NOW()) when only unconfirmed QSOs exist.
+	 *
+	 * @param int|string $user_id User ID
+	 * @return string MySQL datetime string
+	 */
 	function lotw_last_qsl_date($user_id) {
-		$sql = "SELECT MAX(COALESCE(COL_LOTW_QSLRDATE, '1900-01-01 00:00:00')) MAXDATE, COUNT(1) as QSOS
+		$sql = "SELECT COALESCE(MAX(COL_LOTW_QSLRDATE), LEAST(DATE_SUB(MIN(COL_TIME_ON), INTERVAL 1 DAY), NOW())) AS MAXDATE, COUNT(1) AS QSOS
 		    FROM " . $this->config->item('table_name') . " INNER JOIN station_profile ON (" . $this->config->item('table_name') . ".station_id = station_profile.station_id)
-		    WHERE station_profile.user_id=" . $user_id;
-		$query = $this->db->query($sql);
+		    WHERE station_profile.user_id = ?";
+		$query = $this->db->query($sql, array($user_id));
 		$row = $query->row();
 
 		if ($row->QSOS == 0) {

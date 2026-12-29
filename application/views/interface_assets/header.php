@@ -205,6 +205,8 @@
 									<ul class="submenu dropdown-menu">
 										<li><a class="dropdown-item" href="<?php echo site_url('awards/cq'); ?>"><i class="fas fa-trophy"></i> <?= __("CQ WAZ"); ?></a></li>
 										<li><hr class="dropdown-divider"></li>
+										<li><a class="dropdown-item" href="<?php echo site_url('awards/dxmarathon'); ?>"><i class="fas fa-trophy"></i> <?= __("DX Marathon"); ?></a></li>
+										<li><hr class="dropdown-divider"></li>
 										<li><a class="dropdown-item" href="<?php echo site_url('awards/dxcc'); ?>"><i class="fas fa-trophy"></i> <?= __("DXCC"); ?></a></li>
 										<li><hr class="dropdown-divider"></li>
 										<li><a class="dropdown-item" href="<?php echo site_url('awards/itu'); ?>"><i class="fas fa-trophy"></i> <?= __("ITU"); ?></a></li>
@@ -572,6 +574,7 @@
 								<li><hr class="dropdown-divider"></li>
 
 								<?php
+								} if (clubaccess_qsl()) {
 								$logbooks_locations_array = $this->logbooks_model->list_logbook_relationships($this->session->userdata('active_station_logbook'));
 								if ($logbooks_locations_array[0] !== -1) {
 									$location_list = "'" . implode("','", $logbooks_locations_array) . "'";
@@ -587,6 +590,7 @@
 									echo "<span id=\"oqrs_requests\" class=\"badge text-bg-light\">" . $oqrs_requests . "</span>";
 									} ?></a></li>
 								<?php } ?>
+								<?php } if(clubaccess_qsl()) { ?>
 								<li><a class="dropdown-item" href="<?php echo site_url('qslprint'); ?>" title="<?= __("QSL Queue"); ?>"><i class="fas fa-print"></i> <?= __("QSL Queue"); ?></a></li>
 								<li><a class="dropdown-item" href="<?php echo site_url('labels'); ?>" title="Label setup"><i class="fas fa-print"></i> <?= __("Labels"); ?></a></li>
 								<li>
@@ -594,6 +598,7 @@
 										<i class="fas fa-id-card"></i> <?= __("QSL Postcard Designer"); ?>
 									</a>
 								</li>
+								<?php } if(clubaccess_check(9)) { ?>
 								<li><hr class="dropdown-divider"></li>
 								<li><a class="dropdown-item dropdown-toggle dropdown-toggle-submenu" data-bs-toggle="dropdown"><i class="fas fa-sync"></i> <?= __("Third-Party Services"); ?></a>
 									<ul class="submenu submenu-left dropdown-menu">

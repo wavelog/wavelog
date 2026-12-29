@@ -193,8 +193,40 @@ class Station extends CI_Controller
 		redirect('stationsetup');
 	}
 
-	public function delete($id) {
-		$id = $this->security->xss_clean($id);
+	/**
+	 * Validate a destructive station POST request (method, CSRF token, and station ID).
+	 * Redirects to stationsetup on failure.
+	 *
+	 * @return string|null Sanitized station ID on success, null on failure
+	 */
+	private function validate_station_post_id() {
+		if ($this->input->method() !== 'post') {
+			$this->session->set_flashdata('error', __("Invalid request method"));
+			redirect('stationsetup');
+			return null;
+		}
+		if (!$this->paths->csrf_verify('station_delete')) {
+			$this->session->set_flashdata('error', __("Invalid security token"));
+			redirect('stationsetup');
+			return null;
+		}
+		$id = $this->input->post('id', TRUE);
+		if (empty($id)) {
+			redirect('stationsetup');
+			return null;
+		}
+		return $id;
+	}
+
+	/**
+	 * Delete a station profile and its QSOs (POST-only, CSRF-protected).
+	 *
+	 * @return void
+	 */
+	public function delete() {
+		if (($id = $this->validate_station_post_id()) === null) {
+			return;
+		}
 		$this->load->model('stations');
 		if ($this->stations->check_station_is_accessible($id)) {
 			$this->stations->delete($id);
@@ -202,8 +234,15 @@ class Station extends CI_Controller
 		redirect('stationsetup');
 	}
 
-	public function deletelog($id) {
-		$id = $this->security->xss_clean($id);
+	/**
+	 * Delete all QSOs and stored QSL/eQSL images for a station profile (POST-only, CSRF-protected).
+	 *
+	 * @return void
+	 */
+	public function deletelog() {
+		if (($id = $this->validate_station_post_id()) === null) {
+			return;
+		}
 		$this->load->model('stations');
 		if ($this->stations->check_station_is_accessible($id)) {
 			$this->stations->deletelog($id);

@@ -1946,7 +1946,7 @@ $("#callsign").on("focusout", function () {
 				let resultCallsign = result.callsign.toUpperCase();
 
 				if (currentCallsign === resultCallsign) {
-					$('#email_info').html('<a href="mailto:' + result.callsign_email + '" style="color: inherit; text-decoration: none;"><i class="fas fa-envelope" style="font-size: 20px;"></i></a>');
+					$('#email_info').html('<a href="mailto:' + escapeHtml(result.callsign_email) + '" style="color: inherit; text-decoration: none;"><i class="fas fa-envelope" style="font-size: 20px;"></i></a>');
 					$('#email_info').attr('title', lang_qso_send_email_to.replace('%s', result.callsign_email)).removeClass('d-none');
 					$('#email_info').show();
 				}
@@ -2020,7 +2020,7 @@ $("#callsign").on("focusout", function () {
 				}
 				// Email information
 				if (result.callsign_email) {
-					profileInfo += '<p class="mb-1" style="font-size: 0.875rem;"><i class="fas fa-envelope me-1"></i><a href="mailto:'+result.callsign_email+'">' + result.callsign_email + '</a></p>';
+					profileInfo += '<p class="mb-1" style="font-size: 0.875rem;"><i class="fas fa-envelope me-1"></i><a href="mailto:' + escapeHtml(result.callsign_email) + '">' + escapeHtml(result.callsign_email) + '</a></p>';
 				}
 
 				// Born (with age calculation)
@@ -2975,7 +2975,7 @@ $("#locator").on("focusout", function () {
 $("#email").on("input focusout", function () {
 	var emailValue = $(this).val().trim();
 	if (emailValue !== "") {
-		$('#email_info').html('<a href="mailto:' + emailValue + '" style="color: inherit; text-decoration: none;"><i class="fas fa-envelope" style="font-size: 20px;"></i></a>');
+		$('#email_info').html('<a href="mailto:' + escapeHtml(emailValue) + '" style="color: inherit; text-decoration: none;"><i class="fas fa-envelope" style="font-size: 20px;"></i></a>');
 		$('#email_info').attr('title', lang_qso_send_email_to.replace('%s', emailValue)).removeClass('d-none');
 		$('#email_info').show();
 	} else {

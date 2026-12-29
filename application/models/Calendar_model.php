@@ -311,7 +311,7 @@ class Calendar_model extends CI_Model {
 	 * Parse DXpedition XML and return all DXpeditions with worked/confirmed status.
 	 * Used by the DX Calendar page and the Dashboard card.
 	 *
-	 * Worked/confirmed statuses are fetched in two batched queries
+	 * Worked/confirmed statuses are fetched in batched queries
 	 * (Logbook_model::get_status_batch()) instead of one query per item.
 	 */
 	public function get_all_dxpeditions() {
@@ -339,6 +339,7 @@ class Calendar_model extends CI_Model {
 		$dxpeds = array();
 		$calls_to_check = array();
 		$dxccs_to_check = array();
+		$iotas_to_check = array();
 
 		foreach ($rssdata->channel->item as $item) {
 			$dxped = (object)[];
@@ -352,11 +353,13 @@ class Calendar_model extends CI_Model {
 				continue;
 			}
 
-			$dxped->description = $item->description;
+			// Flags for the DX Calendar page: is the DXpedition on air right now / already ended?
+			$dxped->onair = ($dxped->dates[2]->format('Y-m-d') <= $this->today && $dxped->dates[3]->format('Y-m-d') >= $this->today);
+			$dxped->ended = ($dxped->dates[3]->format('Y-m-d') < $this->today);
+
 			$descsplit = explode("\n", $item->description);
 
-			$call = (string) $descsplit[3];
-			$dxped->call = trim(str_replace('--', '', $call));
+			$dxped->call = preg_replace('/[^A-Za-z0-9\/]/', '', $descsplit[3] ?? '');
 
 			$chk_dxcc = $dxccobj->dxcc_lookup($dxped->call . "X", $dxped->dates[2]->format('Y-m-d'));
 			if (($chk_dxcc['adif'] ?? '') != '') {
@@ -368,10 +371,6 @@ class Calendar_model extends CI_Model {
 				$dxped->no_dxcc = true;
 			}
 
-			$dxped->call_wked = false;
-			$dxped->call_cnfmd = false;
-			$dxped->dxcc_wked = false;
-			$dxped->dxcc_cnfmd = false;
 			$dxped->dxcc_adif = $chk_dxcc_val;
 
 			$qslinfo = (string) $descsplit[4];
@@ -383,14 +382,19 @@ class Calendar_model extends CI_Model {
 			$dxped->source = str_replace('Source: ', '', $source);
 
 			$dxped->info = (string) ($descsplit[6] ?? '');
-			$dxped->link = (string) $item->link;
+			$dxped->link = preg_match('#^https?://#i', (string) $item->link) ? (string) $item->link : '#';
+
+			// Extract IOTA reference (e.g. "AF-090") from the description text, if present.
+			// Restricted to the IOTA continent prefixes so that e.g. "QO-100" (satellite) is not matched.
+			$dxped->iota_ref = preg_match('/\b((?:AF|AN|AS|EU|NA|OC|SA)-[0-9]{3})\b/', (string) $item->description, $iota_match) ? $iota_match[1] : null;
+			if ($dxped->iota_ref !== null) { $iotas_to_check[$dxped->iota_ref] = true; }
 
 			$calls_to_check[$dxped->call] = true;
 
 			$dxpeds[] = $dxped;
 		}
 
-		$statuses = $this->logbook_model->get_status_batch(array_keys($calls_to_check), array_keys($dxccs_to_check));
+		$statuses = $this->logbook_model->get_status_batch(array_keys($calls_to_check), array_keys($dxccs_to_check), array_keys($iotas_to_check));
 		foreach ($dxpeds as $dxped) {
 			$call_status = $statuses['call'][$dxped->call] ?? [];
 			$dxcc_status = $statuses['dxcc'][$dxped->dxcc_adif] ?? [];
@@ -398,6 +402,9 @@ class Calendar_model extends CI_Model {
 			$dxped->call_cnfmd = $call_status['cnfmd'] ?? false;
 			$dxped->dxcc_wked = $dxcc_status['wked'] ?? false;
 			$dxped->dxcc_cnfmd = $dxcc_status['cnfmd'] ?? false;
+			$iota_status = $statuses['iota'][$dxped->iota_ref ?? ''] ?? [];
+			$dxped->iota_wked = $iota_status['wked'] ?? false;
+			$dxped->iota_cnfmd = $iota_status['cnfmd'] ?? false;
 		}
 
 		return $dxpeds;
@@ -406,22 +413,10 @@ class Calendar_model extends CI_Model {
 	/**
 	 * Get DXpeditions active on today's date with worked/confirmed status.
 	 * Used by the Dashboard card.
+	 *
+	 * @return array<object> DXpeditions currently on air (onair flag set)
 	 */
 	public function get_active_dxpeditions() {
-		$all = $this->get_all_dxpeditions();
-
-		$active = array();
-		foreach ($all as $dxped) {
-			if ($dxped->dates === false) {
-				continue;
-			}
-			$startDate = $dxped->dates[2]->format('Y-m-d');
-			$endDate = $dxped->dates[3]->format('Y-m-d');
-			if ($startDate <= $this->today && $endDate >= $this->today) {
-				$active[] = $dxped;
-			}
-		}
-
-		return $active;
+		return array_filter($this->get_all_dxpeditions(), fn($dxped) => $dxped->onair);
 	}
 }

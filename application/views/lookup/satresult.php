@@ -21,7 +21,7 @@ foreach ($result as $key => $val) {
 	$tdClass = '';
 	$content = $val;
 	$qslParam = ($val == 'W' || $val == '-') ? '' : ",\"$val\"";
-	$linkinfo = "<a href='javascript:displayContacts(\"".strtoupper($callsign)."\",\"SAT\",\"$key\",\"All\",\"All\",\"SAT\"$qslParam)'>$val</a>";
+	$linkinfo = "<a href='javascript:displayContacts(".js_escape(strtoupper($callsign)).",\"SAT\",\"$key\",\"All\",\"All\",\"SAT\"$qslParam)'>$val</a>";
 	if ($val == 'W') {
 		$content = "<div class='bg-danger awardsBgDanger'>$linkinfo</div>";
 	} elseif ($val != '-') {

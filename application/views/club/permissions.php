@@ -21,6 +21,7 @@
             <?php } else { ?>
                 <p><?= __("In order for users to log QSOs with this club/special callsign, they need appropriate authorizations. Add users to the table below and set the appropriate permission."); ?></p>
             <?php } ?>
+            <p><?= sprintf(__("%s has the same rights as %s, and may additionally set QSL Sent / Received on all QSOs of this clubstation and manage its OQRS requests."), '<b>' . $permissions[5] . '</b>', $permissions[3]); ?></p>
             <button class="btn btn-info" data-bs-toggle="modal" data-bs-target="#permissionsModal"><i class="fas fa-info-circle"></i> <?= __("See available Permissions"); ?></button>
             <div class="modal fade bg-black bg-opacity-50" id="permissionsModal" aria-labelledby="permissionsLabel" aria-hidden="true" data-bs-backdrop="static" data-bs-keyboard="false">
                 <div class="modal-dialog modal-dialog-centered modal-lg">
@@ -237,6 +238,7 @@
                                                 <td>
                                                     <select class="form-select" id="permission" name="permission" required>
                                                         <option value="3"><?php echo $permissions[3]; ?></option>
+                                                        <option value="5"><?php echo $permissions[5]; ?></option>
                                                         <option value="6"><?php echo $permissions[6]; ?></option>
                                                         <option value="9"><?php echo $permissions[9]; ?></option>
                                                     </select>
@@ -292,16 +294,18 @@
                             <?php foreach ($club_members as $member) { ?>
                                 <tr>
                                     <td style="text-align: center; vertical-align: middle;"><input type="checkbox" class="row-check" value="<?php echo $member->user_id; ?>"></td>
-                                    <td style="text-align: center; vertical-align: middle;"><?php echo $member->user_firstname; ?></td>
-                                    <td style="text-align: center; vertical-align: middle;"><?php echo $member->user_lastname; ?></td>
-                                    <td class="callsign" style="text-align: center; vertical-align: middle;"><?php echo $member->user_callsign; ?></td>
-                                    <td style="text-align: center; vertical-align: middle;"><?php echo $member->user_name; ?></td>
-                                    <td style="text-align: center; vertical-align: middle;"><?php echo '<a href="mailto:' . $member->user_email . '">' . $member->user_email . '</a>'; ?></td>
+                                    <td style="text-align: center; vertical-align: middle;"><?php echo html_escape($member->user_firstname); ?></td>
+                                    <td style="text-align: center; vertical-align: middle;"><?php echo html_escape($member->user_lastname); ?></td>
+                                    <td class="callsign" style="text-align: center; vertical-align: middle;"><?php echo html_escape($member->user_callsign); ?></td>
+                                    <td style="text-align: center; vertical-align: middle;"><?php echo html_escape($member->user_name); ?></td>
+                                    <td style="text-align: center; vertical-align: middle;"><?php $member_email = html_escape($member->user_email); echo '<a href="mailto:' . $member_email . '">' . $member_email . '</a>'; ?></td>
                                     <td style="text-align: center; vertical-align: middle;">
                                         <?php if ($member->p_level == 3) { ?>
                                             <span class="badge bg-info"><?php echo $permissions[3]; ?></span>
                                         <?php } else if ($member->p_level == 6) { ?>
                                             <span class="badge bg-success"><?php echo $permissions[6]; ?></span>
+                                        <?php } else if ($member->p_level == 5) { ?>
+                                            <span class="badge bg-primary"><?php echo $permissions[5]; ?></span>
                                         <?php } else if ($member->p_level == 9) { ?>
                                             <span class="badge bg-warning"><?php echo $permissions[9]; ?></span>
                                         <?php } ?>
@@ -337,11 +341,12 @@
                                                                     <tbody>
                                                                         <tr>
                                                                             <td class="text-center pt-3">
-                                                                                <p><b><span class="callsign"><?php echo $member->user_callsign; ?></span> - <?php echo $member->user_firstname . ' ' . $member->user_lastname; ?></b></p>
+                                                                                <p><b><span class="callsign"><?php echo html_escape($member->user_callsign); ?></span> - <?php echo html_escape($member->user_firstname) . ' ' . html_escape($member->user_lastname); ?></b></p>
                                                                             </td>
                                                                             <td>
                                                                                 <select class="form-select" id="permission" name="permission" required>
                                                                                     <option value="3" <?php if ($member->p_level == 3) { echo 'selected'; } ?>><?php echo $permissions[3]; ?></option>
+                                                                                    <option value="5" <?php if ($member->p_level == 5) { echo 'selected'; } ?>><?php echo $permissions[5]; ?></option>
                                                                                     <option value="6" <?php if ($member->p_level == 6) { echo 'selected'; } ?>><?php echo $permissions[6]; ?></option>
                                                                                     <option value="9" <?php if ($member->p_level == 9) { echo 'selected'; } ?>><?php echo $permissions[9]; ?></option>
                                                                                 </select>
@@ -416,6 +421,7 @@
                                         <div class="mb-3">
                                             <select class="form-select" name="permission" required>
                                                 <option value="3"><?php echo $permissions[3]; ?></option>
+                                                <option value="5"><?php echo $permissions[5]; ?></option>
                                                 <option value="6"><?php echo $permissions[6]; ?></option>
                                                 <option value="9"><?php echo $permissions[9]; ?></option>
                                             </select>

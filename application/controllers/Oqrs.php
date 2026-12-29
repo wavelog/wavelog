@@ -455,7 +455,7 @@ class Oqrs extends CI_Controller {
 	}
 
 	private function _check_auth() {
-		if(!$this->user_model->authorize(2) || !clubaccess_check(9)) { 
+		if(!$this->user_model->authorize(2) || !clubaccess_qsl()) { 
 			$this->session->set_flashdata('error', __("You're not allowed to do that!")); 
 			redirect('dashboard');
 			die;

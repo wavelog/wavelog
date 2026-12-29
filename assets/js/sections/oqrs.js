@@ -472,15 +472,15 @@ function loadOqrsTable(rows) {
 
 		var data = [
 			'<div class="form-check"><input class="form-check-input" type="checkbox" /></div>',
-			qso.requesttime,
-			qso.date,
-			qso.time,
-			qso.band,
-			qso.mode,
-			'<span class="callsign">' + qso.requestcallsign + '</span>',
-			'<span class="callsign">' + qso.station_callsign + '</span>',
-			qso.email,
-			qso.note,
+			escapeHtml(qso.requesttime),
+			escapeHtml(qso.date),
+			escapeHtml(qso.time),
+			escapeHtml(qso.band),
+			escapeHtml(qso.mode),
+			'<span class="callsign">' + escapeHtml(qso.requestcallsign) + '</span>',
+			'<span class="callsign">' + escapeHtml(qso.station_callsign) + '</span>',
+			escapeHtml(qso.email),
+			escapeHtml(qso.note),
 			echo_qsl_method(qso.qslroute),
 			echo_searchlog_button(qso.requestcallsign, qso.id, qso.qsoid),
 			echo_matched_qso(qso.qsoid, qso.id),
@@ -522,7 +522,7 @@ function echo_qsl_method(method) {
 }
 
 function echo_searchlog_button(callsign, id, qsoid) {
-    return '<button class="btn btn-primary btn-sm" type="button" onclick="searchLog(\'' + callsign + '\', ' + qsoid + ', ' + id + ');"><i class="fas fa-search"></i> Call</button> ' +
+    return '<button class="btn btn-primary btn-sm" type="button" data-callsign="' + escapeHtml(callsign) + '" onclick="searchLog(this.dataset.callsign, ' + qsoid + ', ' + id + ');"><i class="fas fa-search"></i> Call</button> ' +
     '<button class="btn btn-primary btn-sm" type="button" onclick="searchLogTimeDate(' + id + ', ' + qsoid + ');"><i class="fas fa-search"></i> Date/Time</button>';
 }
 

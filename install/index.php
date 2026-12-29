@@ -398,17 +398,18 @@ if (!file_exists('.lock') && !file_exists($db_config_path . 'config.php') && !fi
 												<input type="hidden" id="websiteurl" name="websiteurl" value="<?php echo $base_url; ?>" />
 											</div>
 											<div class="mb-3">
-												<label for="global_call_lookup" class="form-label"><?= __("Optional: Global Callbook Lookup"); ?><i id="callbook_tooltip" data-bs-toggle="tooltip" data-bs-placement="top" class="fas fa-question-circle text-muted ms-2" data-bs-custom-class="custom-tooltip" data-bs-html="true" data-bs-title="<?= sprintf(__("This configuration is optional. The callsign lookup will be available for all users of this installation. You can choose between QRZ.com, HamQTH, QRZCQ, QRZ.ru and QRZCALL.EU. While HamQTH also works without username and password, you will need credentials for the other providers. QRZ.com needs an XML subscription for the Call Locator; QRZCALL.EU needs a Data or Extra subscription on %s. HamQTH does not always provide the locator information."), "https://qrzcall.eu/"); ?>"></i></label>
+												<label for="global_call_lookup" class="form-label"><?= __("Optional: Global Callbook Lookup"); ?><i id="callbook_tooltip" data-bs-toggle="tooltip" data-bs-placement="top" class="fas fa-question-circle text-muted ms-2" data-bs-custom-class="custom-tooltip" data-bs-html="true" data-bs-title="<?= sprintf(__("This configuration is optional. The callsign lookup will be available for all users of this installation. You can choose between QRZ.com, HamQTH, QRZCQ, QRZ.ru, QRZCALL.EU and HamDB. HamDB requires no account or API key. While HamQTH also works without username and password, you will need credentials for the other providers. QRZ.com needs an XML subscription for the Call Locator; QRZCALL.EU needs a Data or Extra subscription on %s. HamQTH does not always provide the locator information."), "https://qrzcall.eu/"); ?>"></i></label>
 												<select id="global_call_lookup" class="form-select" name="global_call_lookup">
 													<option value="hamqth" selected>HamQTH</option>
 													<option value="qrz">QRZ.com</option>
 													<option value="qrzcq">QRZCQ.com</option>
 													<option value="qrzru">QRZ.ru</option>
 													<option value="qrzcall">QRZCALL.EU</option>
+													<option value="hamdb">HamDB.org</option>
 												</select>
 											</div>
 
-											<!-- Username/Password row: hidden when QRZCALL.EU is selected -->
+											<!-- Username/Password row: hidden for token-based or unauthenticated providers -->
 											<div class="row" id="callbook_userpass_row">
 												<div class="col-md-3">
 													<div class="mb-3">
@@ -1283,9 +1284,11 @@ if (!file_exists('.lock') && !file_exists($db_config_path . 'config.php') && !fi
 						if (!callbook_combination()) {
 							return;
 						}
-						stringForbiddenChars($('#callbook_password'));
-						if ($('#callbook_password').hasClass('is-invalid') && $('#callbook_password').val() != '') {
-							return;
+						if (callbook_type.val() !== 'hamdb') {
+							stringForbiddenChars($('#callbook_password'));
+							if ($('#callbook_password').hasClass('is-invalid') && $('#callbook_password').val() != '') {
+								return;
+							}
 						}
 					}
 
@@ -1463,12 +1466,15 @@ if (!file_exists('.lock') && !file_exists($db_config_path . 'config.php') && !fi
 				let callbook_password = $('#callbook_password');
 				let callbook_token = $('#callbook_token');
 
-				// Show username+password row for traditional providers; show the
-				// single token row when QRZCALL.EU is selected.
+				// Show only the credentials required by the selected provider.
 				function applyCallbookRowVisibility() {
 					if (callbook_type.val() === 'qrzcall') {
 						$('#callbook_userpass_row').hide();
 						$('#callbook_token_row').show();
+						$('#qrz_hint').hide();
+					} else if (callbook_type.val() === 'hamdb') {
+						$('#callbook_userpass_row').hide();
+						$('#callbook_token_row').hide();
 						$('#qrz_hint').hide();
 					} else {
 						$('#callbook_userpass_row').show();
@@ -1516,6 +1522,10 @@ if (!file_exists('.lock') && !file_exists($db_config_path . 'config.php') && !fi
 
 				function callbook_combination() {
 					let check = true;
+
+					if (callbook_type.val() === 'hamdb') {
+						return check;
+					}
 
 					// QRZCALL.EU uses a single token field — username/password are not used.
 					if (callbook_type.val() === 'qrzcall') {
@@ -1931,7 +1941,7 @@ if (!file_exists('.lock') && !file_exists($db_config_path . 'config.php') && !fi
 				function checklist_configuration() {
 					var checklist_configuration = true;
 
-					if ($('#callbook_password').hasClass('is-invalid')) {
+					if (callbook_type.val() !== 'hamdb' && $('#callbook_password').hasClass('is-invalid')) {
 						checklist_configuration = false;
 					}
 

@@ -11,7 +11,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-06 14:06+0000\n"
+"POT-Creation-Date: 2026-12-29 09:55+0000\n"
 "PO-Revision-Date: 2026-11-30 16:26+0000\n"
 "Last-Translator: Ondřej Koloničný <ondra@ok1cdj.com>\n"
 "Language-Team: Czech <https://translate.wavelog.org/projects/wavelog/main-"
@@ -134,7 +134,7 @@ msgstr "Troposférické vedení"
 #: application/controllers/Api.php:82 application/controllers/Api.php:121
 #: application/controllers/Api.php:155 application/controllers/Api_token.php:32
 #: application/controllers/Api_token.php:85
-#: application/controllers/Awards.php:19
+#: application/controllers/Awards.php:19 application/controllers/Awards.php:412
 #: application/controllers/Azimuthal.php:8
 #: application/controllers/Backup.php:12 application/controllers/Backup.php:24
 #: application/controllers/Backup.php:68 application/controllers/Band.php:14
@@ -142,10 +142,10 @@ msgstr "Troposférické vedení"
 #: application/controllers/Cabrillo.php:10
 #: application/controllers/Callstats.php:12
 #: application/controllers/Calltester.php:13
-#: application/controllers/Club.php:42 application/controllers/Club.php:80
-#: application/controllers/Club.php:118 application/controllers/Club.php:144
-#: application/controllers/Club.php:177 application/controllers/Club.php:246
-#: application/controllers/Club.php:298 application/controllers/Clublog.php:102
+#: application/controllers/Club.php:44 application/controllers/Club.php:82
+#: application/controllers/Club.php:120 application/controllers/Club.php:146
+#: application/controllers/Club.php:179 application/controllers/Club.php:248
+#: application/controllers/Club.php:300 application/controllers/Clublog.php:102
 #: application/controllers/Clublog.php:135
 #: application/controllers/Clublog.php:167
 #: application/controllers/Clublog.php:213
@@ -234,13 +234,13 @@ msgstr "Troposférické vedení"
 #: application/controllers/Themes.php:16 application/controllers/Timeline.php:9
 #: application/controllers/Timeplotter.php:10
 #: application/controllers/Update.php:28 application/controllers/User.php:15
-#: application/controllers/User.php:61 application/controllers/User.php:108
-#: application/controllers/User.php:125 application/controllers/User.php:148
-#: application/controllers/User.php:419 application/controllers/User.php:420
-#: application/controllers/User.php:1228 application/controllers/User.php:1246
-#: application/controllers/User.php:1292 application/controllers/User.php:1544
-#: application/controllers/User.php:1682 application/controllers/User.php:1902
-#: application/controllers/User.php:1918 application/controllers/User.php:1942
+#: application/controllers/User.php:66 application/controllers/User.php:114
+#: application/controllers/User.php:131 application/controllers/User.php:159
+#: application/controllers/User.php:430 application/controllers/User.php:431
+#: application/controllers/User.php:1243 application/controllers/User.php:1261
+#: application/controllers/User.php:1307 application/controllers/User.php:1562
+#: application/controllers/User.php:1700 application/controllers/User.php:1938
+#: application/controllers/User.php:1954 application/controllers/User.php:1978
 #: application/controllers/User_options.php:8
 #: application/controllers/Usermode.php:14
 #: application/controllers/Version_Dialog.php:15
@@ -248,7 +248,7 @@ msgstr "Troposférické vedení"
 #: application/controllers/Webadif.php:10
 #: application/controllers/Webadif.php:103
 #: application/controllers/Zonechecker.php:16
-#: application/models/Club_model.php:84
+#: application/models/Club_model.php:85
 msgid "You're not allowed to do that!"
 msgstr "Přístup odepřen!"
 
@@ -271,8 +271,8 @@ msgid "Activated Gridsquare Map"
 msgstr "Mapa aktivovaných lokátorů"
 
 #: application/controllers/Activated_gridmap.php:33
-#: application/controllers/Awards.php:1576
-#: application/controllers/Awards.php:1613
+#: application/controllers/Awards.php:1690
+#: application/controllers/Awards.php:1727
 #: application/controllers/Gridmap.php:34
 #: application/controllers/Visitor.php:532
 #: application/views/activators/index.php:107
@@ -337,7 +337,7 @@ msgid "Zones"
 msgstr "Zóny"
 
 #: application/controllers/Activationplanner.php:33
-#: application/controllers/Awards.php:2780
+#: application/controllers/Awards.php:2894
 #: application/views/awards/itu/index.php:27
 msgid "ITU Zones"
 msgstr "ITU zóny"
@@ -347,7 +347,7 @@ msgid "States / Provinces"
 msgstr "Státy / provincie"
 
 #: application/controllers/Activationplanner.php:75
-#: application/views/interface_assets/header.php:342
+#: application/views/interface_assets/header.php:344
 msgid "Activation Planner"
 msgstr "Plánovač aktivací"
 
@@ -376,7 +376,7 @@ msgid "date incorrect"
 msgstr "špatné datum"
 
 #: application/controllers/Adif.php:264
-#: application/views/interface_assets/header.php:553
+#: application/views/interface_assets/header.php:555
 msgid "ADIF Import / Export"
 msgstr "ADIF import / export"
 
@@ -427,7 +427,7 @@ msgstr "Služba stavu AMSAT je momentálně nedostupná. Zkuste to prosím pozd�
 #: application/controllers/Amsatstatus.php:37
 #: application/controllers/Amsatstatus.php:195
 #: application/views/amsatstatus/index.php:10
-#: application/views/interface_assets/header.php:336
+#: application/views/interface_assets/header.php:338
 msgid "AMSAT Satellite Status"
 msgstr "Stav satelitů AMSAT"
 
@@ -456,6 +456,7 @@ msgstr "Popis %s API klíče byl aktualizován."
 #: application/controllers/Api.php:116 application/controllers/Api.php:150
 #: application/controllers/Api_token.php:27
 #: application/controllers/Api_token.php:80 application/controllers/Qso.php:631
+#: application/controllers/Station.php:204
 msgid "Invalid request method"
 msgstr "Neplatná metoda požadavku"
 
@@ -513,29 +514,30 @@ msgstr "Diplomy"
 
 #: application/controllers/Awards.php:100
 #: application/controllers/Awards.php:211
-#: application/controllers/Awards.php:526
-#: application/controllers/Awards.php:614
-#: application/controllers/Awards.php:664
-#: application/controllers/Awards.php:786
-#: application/controllers/Awards.php:884
-#: application/controllers/Awards.php:984
-#: application/controllers/Awards.php:1154
-#: application/controllers/Awards.php:1216
-#: application/controllers/Awards.php:1278
-#: application/controllers/Awards.php:1340
-#: application/controllers/Awards.php:1425
-#: application/controllers/Awards.php:1458
-#: application/controllers/Awards.php:1598
-#: application/controllers/Awards.php:1805
-#: application/controllers/Awards.php:1956
-#: application/controllers/Awards.php:2007
-#: application/controllers/Awards.php:2588
-#: application/controllers/Awards.php:2780
-#: application/controllers/Awards.php:2910
-#: application/controllers/Awards.php:2984
-#: application/controllers/Awards.php:2997
-#: application/controllers/Awards.php:3072
-#: application/controllers/Awards.php:3214
+#: application/controllers/Awards.php:363
+#: application/controllers/Awards.php:640
+#: application/controllers/Awards.php:728
+#: application/controllers/Awards.php:778
+#: application/controllers/Awards.php:900
+#: application/controllers/Awards.php:998
+#: application/controllers/Awards.php:1098
+#: application/controllers/Awards.php:1268
+#: application/controllers/Awards.php:1330
+#: application/controllers/Awards.php:1392
+#: application/controllers/Awards.php:1454
+#: application/controllers/Awards.php:1539
+#: application/controllers/Awards.php:1572
+#: application/controllers/Awards.php:1712
+#: application/controllers/Awards.php:1919
+#: application/controllers/Awards.php:2070
+#: application/controllers/Awards.php:2121
+#: application/controllers/Awards.php:2702
+#: application/controllers/Awards.php:2894
+#: application/controllers/Awards.php:3024
+#: application/controllers/Awards.php:3098
+#: application/controllers/Awards.php:3111
+#: application/controllers/Awards.php:3186
+#: application/controllers/Awards.php:3328
 #, php-format
 msgid "Awards - %s"
 msgstr "Diplomy - %s"
@@ -546,9 +548,9 @@ msgstr "Diplomy - %s"
 #: application/views/bands/index.php:50
 #: application/views/contesting/manager/components/session_modal.php:119
 #: application/views/dashboard/index.php:13
-#: application/views/interface_assets/header.php:257
+#: application/views/interface_assets/header.php:259
 #: application/views/logbookadvanced/index.php:489
-#: application/views/logbookadvanced/index.php:1023
+#: application/views/logbookadvanced/index.php:1024
 #: application/views/logbookadvanced/useroptions.php:238
 #: application/views/lookup/index.php:14
 #: application/views/qslcard/searchresult.php:18
@@ -563,7 +565,7 @@ msgstr "Diplomy - %s"
 #: application/views/search/search_result_ajax.php:12
 #: application/views/user/edit.php:305 application/views/user/edit.php:329
 #: application/views/user/edit.php:353 application/views/user/edit.php:377
-#: application/views/user/edit.php:402 application/views/user/edit.php:927
+#: application/views/user/edit.php:402 application/views/user/edit.php:940
 #: application/views/view_log/partial/log_ajax.php:13
 #: application/views/view_log/qso.php:415
 #: application/views/visitor/index.php:23
@@ -586,12 +588,12 @@ msgstr "DOK"
 #: application/views/dbtools/showUpdateResult.php:84
 #: application/views/dbtools/statecheckresult.php:15
 #: application/views/dxatlas/index.php:58
-#: application/views/dxcalendar/index.php:16
-#: application/views/interface_assets/header.php:208
+#: application/views/dxcalendar/index.php:120
+#: application/views/interface_assets/header.php:210
 #: application/views/kml/index.php:47
 #: application/views/logbookadvanced/edit.php:33
 #: application/views/logbookadvanced/index.php:378
-#: application/views/logbookadvanced/index.php:999
+#: application/views/logbookadvanced/index.php:1000
 #: application/views/logbookadvanced/qslcarousel.php:35
 #: application/views/logbookadvanced/useroptions.php:175
 #: application/views/lookup/index.php:5
@@ -606,34 +608,39 @@ msgstr "DOK"
 msgid "DXCC"
 msgstr "DXCC"
 
-#: application/controllers/Awards.php:393
+#: application/controllers/Awards.php:363
+#: application/views/interface_assets/header.php:208
+msgid "DX Marathon"
+msgstr ""
+
+#: application/controllers/Awards.php:507
 msgid "Awards - WAPC"
 msgstr "Diplomy - WAPC"
 
-#: application/controllers/Awards.php:473
+#: application/controllers/Awards.php:587
 msgid "Awards - WAJA"
 msgstr "Diplomy - WAJA"
 
-#: application/controllers/Awards.php:526 application/views/bands/index.php:54
-#: application/views/interface_assets/header.php:279
+#: application/controllers/Awards.php:640 application/views/bands/index.php:54
+#: application/views/interface_assets/header.php:281
 msgid "JCC"
 msgstr "JCC"
 
-#: application/controllers/Awards.php:614 application/views/bands/index.php:55
-#: application/views/interface_assets/header.php:281
+#: application/controllers/Awards.php:728 application/views/bands/index.php:55
+#: application/views/interface_assets/header.php:283
 msgid "JCG"
 msgstr "JCG"
 
-#: application/controllers/Awards.php:664 application/views/bands/index.php:61
-#: application/views/interface_assets/header.php:214
+#: application/controllers/Awards.php:778 application/views/bands/index.php:61
+#: application/views/interface_assets/header.php:216
 msgid "VUCC"
 msgstr "VUCC"
 
-#: application/controllers/Awards.php:695
+#: application/controllers/Awards.php:809
 msgid "Log View - VUCC"
 msgstr "Zobrazení logu - VUCC"
 
-#: application/controllers/Awards.php:746
+#: application/controllers/Awards.php:860
 #: application/controllers/Callstats.php:101
 #: application/controllers/Distancerecords.php:87
 #: application/controllers/Statistics.php:399
@@ -646,12 +653,12 @@ msgstr "Zobrazení logu - VUCC"
 msgid "Log View"
 msgstr "Zobrazení deníku"
 
-#: application/controllers/Awards.php:747
+#: application/controllers/Awards.php:861
 #: application/controllers/Countqsoby.php:102
 msgid "and"
 msgstr "a"
 
-#: application/controllers/Awards.php:748
+#: application/controllers/Awards.php:862
 #: application/controllers/Countqsoby.php:103
 #: application/views/awards/cq/index.php:146
 #: application/views/awards/dxcc/index.php:20
@@ -671,46 +678,46 @@ msgstr "a"
 msgid "Every band (w/o SAT)"
 msgstr "Všechna pásma (bez SAT)"
 
-#: application/controllers/Awards.php:748
+#: application/controllers/Awards.php:862
 #: application/controllers/Countqsoby.php:103
 msgid "band"
 msgstr "pásmo"
 
-#: application/controllers/Awards.php:751
+#: application/controllers/Awards.php:865
 #: application/controllers/Countqsoby.php:106
 msgid " and satellite "
 msgstr " a satelit "
 
-#: application/controllers/Awards.php:754
+#: application/controllers/Awards.php:868
 #: application/controllers/Callstats.php:108
 #: application/controllers/Countqsoby.php:109
 msgid " and orbit type "
 msgstr " a typ oběhu "
 
-#: application/controllers/Awards.php:758
+#: application/controllers/Awards.php:872
 #: application/controllers/Callstats.php:112
 #: application/controllers/Countqsoby.php:113
 msgid " and propagation "
 msgstr " a šíření "
 
-#: application/controllers/Awards.php:761
+#: application/controllers/Awards.php:875
 #: application/controllers/Callstats.php:115
 #: application/controllers/Countqsoby.php:116
 msgid " and mode "
 msgstr " a mód "
 
-#: application/controllers/Awards.php:764
+#: application/controllers/Awards.php:878
 #: application/controllers/Countqsoby.php:125
 msgid " and "
 msgstr " a "
 
-#: application/controllers/Awards.php:786
+#: application/controllers/Awards.php:900
 #: application/controllers/Logbook.php:1540
 #: application/views/activationplanner/index.php:102
 #: application/views/awards/index.php:8 application/views/bandmap/list.php:335
 #: application/views/bands/index.php:59
 #: application/views/dashboard/index.php:10
-#: application/views/interface_assets/header.php:235
+#: application/views/interface_assets/header.php:237
 #: application/views/logbookadvanced/edit.php:39
 #: application/views/logbookadvanced/index.php:493
 #: application/views/logbookadvanced/useroptions.php:232
@@ -735,7 +742,7 @@ msgstr " a "
 msgid "SOTA"
 msgstr "SOTA"
 
-#: application/controllers/Awards.php:884
+#: application/controllers/Awards.php:998
 #: application/controllers/Logbook.php:1541
 #: application/views/activationplanner/index.php:100
 #: application/views/bandmap/list.php:337 application/views/bands/index.php:66
@@ -758,16 +765,16 @@ msgstr "SOTA"
 msgid "WWFF"
 msgstr "WWFF"
 
-#: application/controllers/Awards.php:984
+#: application/controllers/Awards.php:1098
 #: application/controllers/Logbook.php:1542
 #: application/views/activationplanner/index.php:101
 #: application/views/adif/import.php:65 application/views/bandmap/list.php:336
 #: application/views/bands/index.php:56
 #: application/views/dashboard/index.php:12
-#: application/views/interface_assets/header.php:239
+#: application/views/interface_assets/header.php:241
 #: application/views/logbookadvanced/edit.php:37
 #: application/views/logbookadvanced/index.php:497
-#: application/views/logbookadvanced/index.php:1017
+#: application/views/logbookadvanced/index.php:1018
 #: application/views/logbookadvanced/useroptions.php:226
 #: application/views/lookup/index.php:9 application/views/qso/award_tabs.php:57
 #: application/views/qso/components/previous_contacts.php:85
@@ -783,156 +790,156 @@ msgstr "WWFF"
 msgid "POTA"
 msgstr "POTA"
 
-#: application/controllers/Awards.php:1154
+#: application/controllers/Awards.php:1268
 msgid "CQ WAZ (Worked All Zones)"
 msgstr "CQ WAZ (Worked All Zones)"
 
-#: application/controllers/Awards.php:1216
+#: application/controllers/Awards.php:1330
 #: application/views/accumulate/index.php:60
 #: application/views/timeline/index.php:52
 msgid "Worked All States (WAS)"
 msgstr "Worked All States (WAS)"
 
-#: application/controllers/Awards.php:1278 application/views/bands/index.php:57
-#: application/views/interface_assets/header.php:245
+#: application/controllers/Awards.php:1392 application/views/bands/index.php:57
+#: application/views/interface_assets/header.php:247
 msgid "RAC"
 msgstr "RAC"
 
-#: application/controllers/Awards.php:1340 application/views/bands/index.php:52
+#: application/controllers/Awards.php:1454 application/views/bands/index.php:52
 msgid "H26"
 msgstr "H26"
 
-#: application/controllers/Awards.php:1425
+#: application/controllers/Awards.php:1539
 msgid "IOTA (Island On The Air)"
 msgstr "IOTA (Island On The Air)"
 
-#: application/controllers/Awards.php:1458
-#: application/views/interface_assets/header.php:313
+#: application/controllers/Awards.php:1572
+#: application/views/interface_assets/header.php:315
 msgid "US Counties"
 msgstr "US Okresy"
 
-#: application/controllers/Awards.php:1542
+#: application/controllers/Awards.php:1656
 msgid "Log View - Counties"
 msgstr "Zobrazení logu - Counties"
 
-#: application/controllers/Awards.php:1558
+#: application/controllers/Awards.php:1672
 msgid "Awards - "
 msgstr "Diplomy - "
 
-#: application/controllers/Awards.php:1577
-#: application/controllers/Awards.php:1614
+#: application/controllers/Awards.php:1691
+#: application/controllers/Awards.php:1728
 msgid "Gridsquares worked"
 msgstr "Pracováno lokátorů"
 
-#: application/controllers/Awards.php:1578
-#: application/controllers/Awards.php:1615
+#: application/controllers/Awards.php:1692
+#: application/controllers/Awards.php:1729
 msgid "Gridsquares confirmed on LoTW"
 msgstr "Lokátory potvrzené LoTW"
 
-#: application/controllers/Awards.php:1579
-#: application/controllers/Awards.php:1616
+#: application/controllers/Awards.php:1693
+#: application/controllers/Awards.php:1730
 msgid "Gridsquares confirmed by paper QSL"
 msgstr "Lokátory potvrzené papírovým QSL"
 
-#: application/controllers/Awards.php:1580
-#: application/controllers/Awards.php:1617
+#: application/controllers/Awards.php:1694
+#: application/controllers/Awards.php:1731
 msgid "Total Gridsquares worked"
 msgstr "Celkem pracováno lokátorů"
 
-#: application/controllers/Awards.php:1598
+#: application/controllers/Awards.php:1712
 msgid "Fred Fish Memorial Award (FFMA)"
 msgstr "Fred Fish Memorial Award (FFMA)"
 
-#: application/controllers/Awards.php:1805
-#: application/views/interface_assets/header.php:212
+#: application/controllers/Awards.php:1919
+#: application/views/interface_assets/header.php:214
 #: application/views/logbookadvanced/edit.php:257
 #: application/views/logbookadvanced/useroptions.php:250
 #: application/views/qso/edit_ajax.php:377 application/views/qso/index.php:349
 #: application/views/qso/index.php:633
 #: application/views/stationsetup/locationlist.php:26
-#: application/views/user/edit.php:923 application/views/view_log/qso.php:380
+#: application/views/user/edit.php:936 application/views/view_log/qso.php:380
 #: application/views/view_log/qso.php:700
 msgid "SIG"
 msgstr "SIG"
 
-#: application/controllers/Awards.php:1824
+#: application/controllers/Awards.php:1938
 msgid "Awards - SIG - "
 msgstr "Diplomy- SIG - "
 
-#: application/controllers/Awards.php:1956 application/views/bands/index.php:62
+#: application/controllers/Awards.php:2070 application/views/bands/index.php:62
 msgid "WAP"
 msgstr "WAP"
 
-#: application/controllers/Awards.php:2007
-#: application/views/interface_assets/header.php:271
+#: application/controllers/Awards.php:2121
+#: application/views/interface_assets/header.php:273
 msgid "WAIP"
 msgstr "WAIP"
 
-#: application/controllers/Awards.php:2688
+#: application/controllers/Awards.php:2802
 msgid "England"
 msgstr "Anglie"
 
-#: application/controllers/Awards.php:2689
+#: application/controllers/Awards.php:2803
 msgid "Isle of Man"
 msgstr "Ostrov Man"
 
-#: application/controllers/Awards.php:2690
+#: application/controllers/Awards.php:2804
 msgid "Northern Ireland"
 msgstr "Severní Irsko"
 
-#: application/controllers/Awards.php:2691
+#: application/controllers/Awards.php:2805
 msgid "Jersey"
 msgstr "Jersey"
 
-#: application/controllers/Awards.php:2692
+#: application/controllers/Awards.php:2806
 msgid "Scotland"
 msgstr "Skotsko"
 
-#: application/controllers/Awards.php:2693
+#: application/controllers/Awards.php:2807
 msgid "Guernsey"
 msgstr "Guernsey"
 
-#: application/controllers/Awards.php:2694
+#: application/controllers/Awards.php:2808
 msgid "Wales"
 msgstr "Wales"
 
-#: application/controllers/Awards.php:2910
+#: application/controllers/Awards.php:3024
 #: application/views/awards/wac/index.php:7
-#: application/views/interface_assets/header.php:218
+#: application/views/interface_assets/header.php:220
 msgid "Worked All Continents (WAC)"
 msgstr "Worked All Continents (WAC)"
 
-#: application/controllers/Awards.php:2984
+#: application/controllers/Awards.php:3098
 msgid "WAE"
 msgstr "WAE"
 
-#: application/controllers/Awards.php:2997
-#: application/views/interface_assets/header.php:228
+#: application/controllers/Awards.php:3111
+#: application/views/interface_assets/header.php:230
 msgid "73 on 73"
 msgstr "73 na 73"
 
-#: application/controllers/Awards.php:3072
+#: application/controllers/Awards.php:3186
 #: application/views/awards/wpx/wpx_details.php:19
 msgid "WPX"
 msgstr "WPX"
 
-#: application/controllers/Awards.php:3214
+#: application/controllers/Awards.php:3328
 #: application/views/awards/pl_polska/index.php:41
-#: application/views/interface_assets/header.php:295
+#: application/views/interface_assets/header.php:297
 msgid "\"Polska\" Award"
 msgstr "Diplom Polska"
 
-#: application/controllers/Awards.php:3258
+#: application/controllers/Awards.php:3372
 msgid "Awards - AMSAT Rover"
 msgstr "Diplomy - AMSAT Rover"
 
 #: application/controllers/Azimuthal.php:14
-#: application/views/interface_assets/header.php:344
+#: application/views/interface_assets/header.php:346
 msgid "Azimuthal Map"
 msgstr "Azimutální mapa"
 
 #: application/controllers/Backup.php:14 application/views/backup/main.php:14
-#: application/views/interface_assets/header.php:369
+#: application/views/interface_assets/header.php:371
 msgid "Backup"
 msgstr "Zálohování"
 
@@ -943,7 +950,7 @@ msgstr "Poznámky - Záloha"
 #: application/controllers/Band.php:25 application/controllers/Band.php:40
 #: application/models/Achievements_model.php:322
 #: application/views/bands/index.php:31 application/views/bands/index.php:35
-#: application/views/interface_assets/header.php:510
+#: application/views/interface_assets/header.php:512
 #: application/views/statistics/index.php:17
 #: application/views/statistics/index.php:110
 #: application/views/statistics/qsltable.php:115
@@ -1013,23 +1020,23 @@ msgstr "CSV test značek"
 msgid "Callsign Tester"
 msgstr "Test volacích značek"
 
-#: application/controllers/Club.php:46 application/models/Club_model.php:139
-#: application/models/Club_model.php:230 application/models/Club_model.php:272
+#: application/controllers/Club.php:48 application/models/Club_model.php:140
+#: application/models/Club_model.php:231 application/models/Club_model.php:273
 msgid "Invalid User ID!"
 msgstr "Neplatné ID uživatele!"
 
-#: application/controllers/Club.php:50
+#: application/controllers/Club.php:52
 msgid "This user is not a club station."
 msgstr "Tento uživatel není klubovou stanicí."
 
-#: application/controllers/Club.php:54
+#: application/controllers/Club.php:56
 #: application/views/club/permissions.php:10
 #: application/views/user/index.php:215
 msgid "Club Permissions"
 msgstr "Oprávnění klubu"
 
-#: application/controllers/Club.php:73 application/controllers/Club.php:168
-#: application/controllers/Club.php:238
+#: application/controllers/Club.php:75 application/controllers/Club.php:170
+#: application/controllers/Club.php:240
 #: application/controllers/Contesting.php:650
 #: application/controllers/Contesting.php:718
 #: application/controllers/Contesting.php:765
@@ -1037,39 +1044,39 @@ msgstr "Oprávnění klubu"
 msgid "Invalid request method."
 msgstr "Neplatná metoda požadavku."
 
-#: application/controllers/Club.php:122 application/controllers/Club.php:148
-#: application/controllers/Club.php:181 application/controllers/Club.php:250
-#: application/controllers/Club.php:302 application/models/Club_model.php:55
-#: application/models/Club_model.php:134 application/models/Club_model.php:225
-#: application/models/Club_model.php:267
+#: application/controllers/Club.php:124 application/controllers/Club.php:150
+#: application/controllers/Club.php:183 application/controllers/Club.php:252
+#: application/controllers/Club.php:304 application/models/Club_model.php:56
+#: application/models/Club_model.php:135 application/models/Club_model.php:226
+#: application/models/Club_model.php:268
 msgid "Invalid Club ID!"
 msgstr "Neplatné ID klubu!"
 
-#: application/controllers/Club.php:130 application/controllers/Club.php:221
+#: application/controllers/Club.php:132 application/controllers/Club.php:223
 msgid "User could not be notified. Please check your email settings."
 msgstr "Uživatele se nepodařilo upozornit. Zkontrolujte nastavení e-mailu."
 
-#: application/controllers/Club.php:134
+#: application/controllers/Club.php:136
 msgid "Club member permissions have been updated."
 msgstr "Oprávnění člena klubu byla aktualizována."
 
-#: application/controllers/Club.php:153
+#: application/controllers/Club.php:155
 msgid "User removed from club."
 msgstr "Uživatel byl odstraněn z klubu."
 
-#: application/controllers/Club.php:155
+#: application/controllers/Club.php:157
 msgid "User could not be removed from club."
 msgstr "Uživatele se nepodařilo odstranit z klubu."
 
-#: application/controllers/Club.php:187 application/controllers/Club.php:256
+#: application/controllers/Club.php:189 application/controllers/Club.php:258
 msgid "No members selected."
 msgstr "Nejsou vybráni žádní členové."
 
-#: application/controllers/Club.php:194 application/controllers/Club.php:263
+#: application/controllers/Club.php:196 application/controllers/Club.php:265
 msgid "None of the selected users are members of this club."
 msgstr "Žádný z vybraných uživatelů není členem tohoto klubu."
 
-#: application/controllers/Club.php:203 application/controllers/Club.php:271
+#: application/controllers/Club.php:205 application/controllers/Club.php:273
 msgid ""
 "Cannot proceed: this would remove the last Club Officer. An instance "
 "administrator must perform this action."
@@ -1077,15 +1084,15 @@ msgstr ""
 "Nelze pokračovat: tímto by byl odebrán poslední funkcionář klubu. Tuto akci "
 "musí provést administrátor instance."
 
-#: application/controllers/Club.php:209
+#: application/controllers/Club.php:211
 msgid "Club member permissions could not be updated."
 msgstr "Oprávnění členů klubu se nepodařilo aktualizovat."
 
-#: application/controllers/Club.php:213
+#: application/controllers/Club.php:215
 msgid "No members were updated."
 msgstr "Nebyli aktualizováni žádní členové."
 
-#: application/controllers/Club.php:226
+#: application/controllers/Club.php:228
 #, php-format
 msgid "%d member updated."
 msgid_plural "%d members updated."
@@ -1093,15 +1100,15 @@ msgstr[0] "%d člen byl aktualizován."
 msgstr[1] "%d členové byli aktualizováni."
 msgstr[2] "%d členů bylo aktualizováno."
 
-#: application/controllers/Club.php:277
+#: application/controllers/Club.php:279
 msgid "Users could not be removed from club."
 msgstr "Uživatele se nepodařilo odebrat z klubu."
 
-#: application/controllers/Club.php:281
+#: application/controllers/Club.php:283
 msgid "No members were removed."
 msgstr "Nebyli odebráni žádní členové."
 
-#: application/controllers/Club.php:285
+#: application/controllers/Club.php:287
 #, php-format
 msgid "%d member removed."
 msgid_plural "%d members removed."
@@ -1150,8 +1157,8 @@ msgstr "Žádný uživatel nenakonfiguroval Clublog."
 #: application/views/station_profile/create.php:325
 #: application/views/station_profile/edit.php:348
 #: application/views/timeline/index.php:77
-#: application/views/update/index.php:16 application/views/user/edit.php:770
-#: application/views/user/edit.php:1089
+#: application/views/update/index.php:16 application/views/user/edit.php:783
+#: application/views/user/edit.php:1102
 #: application/views/view_log/partial/log_ajax.php:162
 #: application/views/view_log/qso.php:520
 #: application/views/view_log/qso.php:525
@@ -1180,7 +1187,7 @@ msgid "Contest %s updated"
 msgstr "Závod %s byl aktualizován"
 
 #: application/controllers/Contestcalendar.php:11
-#: application/views/interface_assets/header.php:332
+#: application/views/interface_assets/header.php:334
 msgid "Contest Calendar"
 msgstr "Kalendář závodů"
 
@@ -1284,7 +1291,7 @@ msgid "Access denied"
 msgstr "Přístup odepřen"
 
 #: application/controllers/Contesting.php:1058
-#: application/controllers/User.php:1500
+#: application/controllers/User.php:1518
 msgid "Incorrect username or password!"
 msgstr "Nesprávné uživatelské jméno nebo heslo!"
 
@@ -1363,7 +1370,7 @@ msgstr "Počet QSO podle..."
 #: application/views/logbookadvanced/edit.php:34
 #: application/views/logbookadvanced/index.php:12
 #: application/views/logbookadvanced/index.php:405
-#: application/views/logbookadvanced/index.php:963
+#: application/views/logbookadvanced/index.php:964
 #: application/views/logbookadvanced/qslcarousel.php:39
 #: application/views/logbookadvanced/useroptions.php:85
 #: application/views/lookup/index.php:6 application/views/map/qso_map.php:34
@@ -1382,7 +1389,7 @@ msgstr "Počet QSO podle..."
 #: application/views/search/result.php:49
 #: application/views/search/search_result_ajax.php:14
 #: application/views/simplefle/index.php:161
-#: application/views/stationsetup/stationsetup.php:158
+#: application/views/stationsetup/stationsetup.php:159
 #: application/views/statistics/initialresult.php:20
 #: application/views/timeline/index.php:428 application/views/user/edit.php:192
 #: application/views/user/edit.php:307 application/views/user/edit.php:331
@@ -1408,7 +1415,7 @@ msgstr "Lokátor"
 #: application/views/logbookadvanced/edit.php:36
 #: application/views/logbookadvanced/index.php:21
 #: application/views/logbookadvanced/index.php:473
-#: application/views/logbookadvanced/index.php:1011
+#: application/views/logbookadvanced/index.php:1012
 #: application/views/logbookadvanced/useroptions.php:199
 #: application/views/lookup/index.php:8 application/views/map/qso_map.php:115
 #: application/views/qso/edit_ajax.php:301 application/views/qso/index.php:529
@@ -1424,6 +1431,7 @@ msgstr "ITU zóna"
 #: application/views/activationplanner/index.php:126
 #: application/views/awards/cq/index.php:3
 #: application/views/awards/cq/index.php:215
+#: application/views/awards/dxmarathon/index.php:125
 #: application/views/bandmap/list.php:569
 #: application/views/bandmap/list.php:607
 #: application/views/countqsoby/index.php:15
@@ -1434,7 +1442,7 @@ msgstr "ITU zóna"
 #: application/views/logbookadvanced/edit.php:31
 #: application/views/logbookadvanced/index.php:22
 #: application/views/logbookadvanced/index.php:459
-#: application/views/logbookadvanced/index.php:1008
+#: application/views/logbookadvanced/index.php:1009
 #: application/views/logbookadvanced/qslcarousel.php:37
 #: application/views/logbookadvanced/useroptions.php:193
 #: application/views/lookup/index.php:3 application/views/map/qso_map.php:114
@@ -1460,7 +1468,7 @@ msgstr "POTA reference"
 #: application/views/qso/index.php:313 application/views/qso/index.php:595
 #: application/views/station_profile/create.php:215
 #: application/views/station_profile/edit.php:237
-#: application/views/user/edit.php:911 application/views/view_log/qso.php:344
+#: application/views/user/edit.php:924 application/views/view_log/qso.php:344
 #: application/views/view_log/qso.php:679
 msgid "SOTA Reference"
 msgstr "SOTA označení"
@@ -1470,7 +1478,7 @@ msgstr "SOTA označení"
 #: application/views/qso/index.php:297 application/views/qso/index.php:578
 #: application/views/station_profile/create.php:189
 #: application/views/station_profile/edit.php:211
-#: application/views/user/edit.php:907 application/views/view_log/qso.php:337
+#: application/views/user/edit.php:920 application/views/view_log/qso.php:337
 #: application/views/view_log/qso.php:672
 msgid "IOTA Reference"
 msgstr "IOTA označení"
@@ -1481,7 +1489,7 @@ msgstr "IOTA označení"
 #: application/views/qso/index.php:325 application/views/qso/index.php:608
 #: application/views/station_profile/create.php:229
 #: application/views/station_profile/edit.php:251
-#: application/views/user/edit.php:915 application/views/view_log/qso.php:351
+#: application/views/user/edit.php:928 application/views/view_log/qso.php:351
 #: application/views/view_log/qso.php:686
 msgid "WWFF Reference"
 msgstr "WWFF označení"
@@ -1501,7 +1509,7 @@ msgstr "WWFF označení"
 #: application/views/search/search_result_ajax.php:19
 #: application/views/station_profile/create.php:451
 #: application/views/station_profile/edit.php:480
-#: application/views/user/edit.php:408 application/views/user/edit.php:931
+#: application/views/user/edit.php:408 application/views/user/edit.php:944
 #: application/views/view_log/partial/log_ajax.php:20
 #: application/views/view_log/qso.php:9 application/views/wabtool/index.php:18
 #: application/views/webadif/export.php:75
@@ -1526,7 +1534,7 @@ msgid "Invalid gridsquare"
 msgstr "Neplatný lokátor"
 
 #: application/controllers/Cron.php:37
-#: application/views/interface_assets/header.php:373
+#: application/views/interface_assets/header.php:375
 msgid "Cron Manager"
 msgstr "Správce Cronu"
 
@@ -1625,7 +1633,7 @@ msgid "Not running"
 msgstr "Není spuštěno"
 
 #: application/controllers/Csv.php:19 application/views/csv/index.php:3
-#: application/views/interface_assets/header.php:564
+#: application/views/interface_assets/header.php:566
 msgid "SOTA CSV Export"
 msgstr "Export SOTA CSV"
 
@@ -1662,7 +1670,7 @@ msgid "Days with QSOs"
 msgstr "Dny s QSO"
 
 #: application/controllers/Dbtools.php:22
-#: application/views/interface_assets/header.php:347
+#: application/views/interface_assets/header.php:349
 msgid "Database Tools"
 msgstr "Nástroje databáze"
 
@@ -1682,11 +1690,11 @@ msgid "DCL Key Import"
 msgstr "Import klíče DCL"
 
 #: application/controllers/Dcl.php:61 application/views/dcl_views/index.php:3
-#: application/views/logbookadvanced/index.php:990
+#: application/views/logbookadvanced/index.php:991
 #: application/views/logbookadvanced/useroptions.php:148
 #: application/views/qso/edit_ajax.php:419
 #: application/views/search/search_result_ajax.php:129
-#: application/views/user/edit.php:771 application/views/user/edit.php:1097
+#: application/views/user/edit.php:784 application/views/user/edit.php:1110
 #: application/views/view_log/partial/log_ajax.php:165
 #: application/views/view_log/qso.php:530
 #: application/views/view_log/qso.php:535
@@ -1792,13 +1800,12 @@ msgid "and propagation"
 msgstr "a šíření"
 
 #: application/controllers/Dxatlas.php:18
-#: application/views/interface_assets/header.php:560
+#: application/views/interface_assets/header.php:562
 msgid "DX Atlas Gridsquare Export"
 msgstr "DX Atlas export lokátorů"
 
 #: application/controllers/Dxcalendar.php:8
-#: application/views/dxcalendar/index.php:7
-#: application/views/interface_assets/header.php:330
+#: application/views/interface_assets/header.php:332
 msgid "DX Calendar"
 msgstr "DX kalendář"
 
@@ -1806,7 +1813,7 @@ msgstr "DX kalendář"
 #: application/views/dashboard/_options_menu.php:20
 #: application/views/dashboard/index.php:603
 #: application/views/dashboard/index.php:606
-#: application/views/eqslcard/index.php:3 application/views/user/edit.php:868
+#: application/views/eqslcard/index.php:3 application/views/user/edit.php:881
 #: application/views/visitor/index.php:310
 msgid "eQSL Cards"
 msgstr "eQSL karty"
@@ -1964,7 +1971,7 @@ msgid "User not found."
 msgstr "Uživatel nenalezen."
 
 #: application/controllers/Header_auth.php:114
-#: application/controllers/User.php:1490
+#: application/controllers/User.php:1505
 msgid ""
 "You can't login to a clubstation directly. Use your personal account instead."
 msgstr ""
@@ -2005,7 +2012,7 @@ msgid "No QSOs found to upload."
 msgstr "Nebyla nalezena žádná QSO k nahrání."
 
 #: application/controllers/Kmlexport.php:24
-#: application/views/interface_assets/header.php:558
+#: application/views/interface_assets/header.php:560
 #: application/views/kml/index.php:3
 msgid "KML Export"
 msgstr "Export KML"
@@ -2218,7 +2225,7 @@ msgstr ""
 "Můžete to udělat zde:"
 
 #: application/controllers/Logbook.php:38
-#: application/views/stationsetup/stationsetup.php:30
+#: application/views/stationsetup/stationsetup.php:31
 msgid "Station Logbooks"
 msgstr "Staniční deníky"
 
@@ -2256,17 +2263,18 @@ msgstr "Deník"
 #: application/views/countqsoby/index.php:164
 #: application/views/countychecker/result.php:84
 #: application/views/dashboard/index.php:420
+#: application/views/dxcalendar/index.php:123
 #: application/views/gridmap/index.php:174
 #: application/views/interface_assets/footer.php:119
-#: application/views/logbookadvanced/index.php:978
+#: application/views/logbookadvanced/index.php:979
 #: application/views/logbookadvanced/useroptions.php:124
 #: application/views/oqrs/qsolist.php:12
 #: application/views/qslprint/qslprint.php:42
 #: application/views/qslprint/qsolist.php:16
 #: application/views/qslprint/qsolist.php:19
 #: application/views/qso/edit_ajax.php:39 application/views/qso/index.php:117
-#: application/views/timeline/index.php:65 application/views/user/edit.php:766
-#: application/views/user/edit.php:1055 application/views/visitor/mini.php:187
+#: application/views/timeline/index.php:65 application/views/user/edit.php:779
+#: application/views/user/edit.php:1068 application/views/visitor/mini.php:187
 msgid "QSL"
 msgstr "QSL"
 
@@ -2318,8 +2326,8 @@ msgstr "QSL"
 #: application/views/satellite/satinfo.php:13
 #: application/views/search/search_result_ajax.php:303
 #: application/views/search/search_result_ajax.php:318
-#: application/views/timeline/index.php:69 application/views/user/edit.php:767
-#: application/views/user/edit.php:867 application/views/user/edit.php:1065
+#: application/views/timeline/index.php:69 application/views/user/edit.php:780
+#: application/views/user/edit.php:880 application/views/user/edit.php:1078
 #: application/views/view_log/qso.php:486
 #: application/views/view_log/qso.php:491
 #: application/views/visitor/index.php:275
@@ -2366,8 +2374,8 @@ msgstr "LoTW"
 #: application/views/search/search_result_ajax.php:278
 #: application/views/station_profile/create.php:277
 #: application/views/station_profile/edit.php:299
-#: application/views/timeline/index.php:73 application/views/user/edit.php:768
-#: application/views/user/edit.php:1073 application/views/user/edit.php:1147
+#: application/views/timeline/index.php:73 application/views/user/edit.php:781
+#: application/views/user/edit.php:1086 application/views/user/edit.php:1160
 msgid "eQSL"
 msgstr "eQSL"
 
@@ -2389,6 +2397,7 @@ msgstr ""
 #: application/views/awards/dok/index.php:132
 #: application/views/awards/dxcc/index.php:188
 #: application/views/awards/dxcc/progress.php:5
+#: application/views/awards/dxmarathon/index.php:56
 #: application/views/awards/helvetia/index.php:124
 #: application/views/awards/iota/index.php:164
 #: application/views/awards/itu/index.php:157
@@ -2445,7 +2454,7 @@ msgstr ""
 #: application/views/logbookadvanced/edit.php:17
 #: application/views/logbookadvanced/index.php:409
 #: application/views/logbookadvanced/index.php:562
-#: application/views/logbookadvanced/index.php:948
+#: application/views/logbookadvanced/index.php:949
 #: application/views/logbookadvanced/mergedialog.php:29
 #: application/views/logbookadvanced/mergedialog.php:52
 #: application/views/logbookadvanced/qslcarousel.php:32
@@ -2495,7 +2504,7 @@ msgstr "Mód"
 #: application/views/awards/sota/index.php:183
 #: application/views/awards/wwff/index.php:181
 #: application/views/logbookadvanced/edit.php:23
-#: application/views/logbookadvanced/index.php:951
+#: application/views/logbookadvanced/index.php:952
 #: application/views/logbookadvanced/useroptions.php:52
 #: application/views/qslcard/searchresult.php:13
 #: application/views/qslcard/searchresult.php:30
@@ -2522,7 +2531,7 @@ msgstr "RST (S)"
 #: application/views/awards/sota/index.php:184
 #: application/views/awards/wwff/index.php:182
 #: application/views/logbookadvanced/edit.php:22
-#: application/views/logbookadvanced/index.php:954
+#: application/views/logbookadvanced/index.php:955
 #: application/views/logbookadvanced/useroptions.php:58
 #: application/views/qslcard/searchresult.php:14
 #: application/views/qslcard/searchresult.php:31
@@ -2554,7 +2563,7 @@ msgstr "RST (R)"
 #: application/views/qslcard/searchresult.php:83
 #: application/views/qso/components/previous_contacts.php:81
 #: application/views/search/search_result_ajax.php:7
-#: application/views/stationsetup/stationsetup.php:157
+#: application/views/stationsetup/stationsetup.php:158
 #: application/views/timeline/index.php:238 application/views/user/edit.php:300
 #: application/views/user/edit.php:324 application/views/user/edit.php:348
 #: application/views/user/edit.php:372 application/views/user/edit.php:397
@@ -2571,10 +2580,10 @@ msgstr "Země"
 #: application/views/bandmap/list.php:338 application/views/bands/index.php:53
 #: application/views/dashboard/index.php:9
 #: application/views/dbtools/checkresult.php:384
-#: application/views/interface_assets/header.php:237
+#: application/views/interface_assets/header.php:239
 #: application/views/logbookadvanced/edit.php:35
 #: application/views/logbookadvanced/index.php:503
-#: application/views/logbookadvanced/index.php:1014
+#: application/views/logbookadvanced/index.php:1015
 #: application/views/logbookadvanced/qslcarousel.php:38
 #: application/views/logbookadvanced/useroptions.php:220
 #: application/views/lookup/index.php:7
@@ -2609,7 +2618,7 @@ msgstr "IOTA"
 #: application/views/logbookadvanced/edit.php:40
 #: application/views/logbookadvanced/edit.php:106
 #: application/views/logbookadvanced/index.php:399
-#: application/views/logbookadvanced/index.php:1002
+#: application/views/logbookadvanced/index.php:1003
 #: application/views/logbookadvanced/qslcarousel.php:36
 #: application/views/logbookadvanced/useroptions.php:181
 #: application/views/qslcard/searchresult.php:19
@@ -2643,7 +2652,7 @@ msgstr "Stát"
 #: application/views/logbookadvanced/edit.php:16
 #: application/views/logbookadvanced/index.php:14
 #: application/views/logbookadvanced/index.php:548
-#: application/views/logbookadvanced/index.php:1056
+#: application/views/logbookadvanced/index.php:1057
 #: application/views/logbookadvanced/useroptions.php:318
 #: application/views/map/qso_map.php:112
 #: application/views/qslcard/searchresult.php:21
@@ -2733,7 +2742,7 @@ msgstr "Vzdálenost"
 #: application/views/logbookadvanced/help.php:58
 #: application/views/logbookadvanced/index.php:420
 #: application/views/logbookadvanced/index.php:561
-#: application/views/logbookadvanced/index.php:957
+#: application/views/logbookadvanced/index.php:958
 #: application/views/logbookadvanced/mergedialog.php:30
 #: application/views/logbookadvanced/mergedialog.php:53
 #: application/views/logbookadvanced/qslcarousel.php:33
@@ -2787,7 +2796,7 @@ msgstr "Pásmo"
 #: application/views/contesting/logger/components/radio.php:65
 #: application/views/dashboard/index.php:18
 #: application/views/logbookadvanced/edit.php:11
-#: application/views/logbookadvanced/index.php:960
+#: application/views/logbookadvanced/index.php:961
 #: application/views/logbookadvanced/useroptions.php:70
 #: application/views/qslcard/searchresult.php:23
 #: application/views/qslcard/searchresult.php:40
@@ -2817,7 +2826,7 @@ msgstr "Frekvence"
 #: application/views/dashboard/index.php:19
 #: application/views/logbookadvanced/edit.php:19
 #: application/views/logbookadvanced/index.php:519
-#: application/views/logbookadvanced/index.php:1038
+#: application/views/logbookadvanced/index.php:1039
 #: application/views/logbookadvanced/useroptions.php:278
 #: application/views/qslcard/searchresult.php:24
 #: application/views/qslcard/searchresult.php:58
@@ -2837,7 +2846,7 @@ msgid "Operator"
 msgstr "Operátor"
 
 #: application/controllers/Logbook.php:1570
-#: application/controllers/Stationsetup.php:423
+#: application/controllers/Stationsetup.php:449
 #: application/views/awards/dxcc/index.php:466
 #: application/views/awards/wae/index.php:239
 #: application/views/countqsoby/index.php:17 application/views/csv/index.php:65
@@ -2855,7 +2864,7 @@ msgstr "Operátor"
 #: application/views/stationsetup/linkedlocations.php:17
 #: application/views/stationsetup/linkedlocations.php:45
 #: application/views/stationsetup/locationlist.php:76
-#: application/views/stationsetup/stationsetup.php:184
+#: application/views/stationsetup/stationsetup.php:185
 #: application/views/timeline/index.php:261
 #: application/views/timeplotter/index.php:29
 #: application/views/user/modals/first_login_wizard.php:52
@@ -2870,15 +2879,16 @@ msgid "Advanced logbook"
 msgstr "Rozšířený deník"
 
 #: application/controllers/Lookup.php:21
+#: application/views/dxcalendar/index.php:152
 msgid "Quick Lookup"
 msgstr "Rychlé vyhledání"
 
 #: application/controllers/Lotw.php:68 application/controllers/Lotw.php:99
-#: application/views/interface_assets/header.php:600
+#: application/views/interface_assets/header.php:605
 #: application/views/lotw/import.php:3
 #: application/views/lotw_views/index.php:19
 #: application/views/lotw_views/upload_cert.php:3
-#: application/views/user/edit.php:1119 application/views/visitor/index.php:328
+#: application/views/user/edit.php:1132 application/views/visitor/index.php:328
 msgid "Logbook of the World"
 msgstr "Logbook of the World"
 
@@ -3035,8 +3045,8 @@ msgstr "Mapa QSO"
 
 #: application/controllers/Mode.php:24 application/controllers/Usermode.php:22
 #: application/models/Achievements_model.php:321
-#: application/views/interface_assets/header.php:361
-#: application/views/interface_assets/header.php:512
+#: application/views/interface_assets/header.php:363
+#: application/views/interface_assets/header.php:514
 #: application/views/mode/index.php:27
 #: application/views/statistics/qsltable.php:111
 #: application/views/usermode/index.php:25
@@ -3053,7 +3063,7 @@ msgid "Mode %s updated"
 msgstr "Mód %s byl aktualizován"
 
 #: application/controllers/Most_wanted_squares.php:22
-#: application/views/interface_assets/header.php:562
+#: application/views/interface_assets/header.php:564
 msgid "Most Wanted Squares"
 msgstr "Nejžádanější lokátory"
 
@@ -3094,6 +3104,7 @@ msgid "Last Activations"
 msgstr "Poslední aktivace"
 
 #: application/controllers/Notes.php:31
+#: application/views/dxcalendar/index.php:124
 #: application/views/interface_assets/header.php:158
 #: application/views/notes/add.php:5 application/views/notes/edit.php:6
 #: application/views/notes/main.php:5 application/views/notes/view.php:6
@@ -3181,7 +3192,7 @@ msgstr ""
 
 #: application/controllers/Operator.php:30
 #: application/models/Logbook_model.php:163
-#: application/models/Logbook_model.php:1698
+#: application/models/Logbook_model.php:1710
 #: application/views/contesting/logger/components/qso-form.php:44
 #: application/views/qso/index.php:40
 msgid "Invalid callsign"
@@ -3350,7 +3361,7 @@ msgid "Invalid station slug"
 msgstr "Neplatný slug stanice"
 
 #: application/controllers/Oqrs.php:180
-#: application/views/interface_assets/header.php:585
+#: application/views/interface_assets/header.php:588
 msgid "OQRS Requests"
 msgstr "OQRS požadavky"
 
@@ -3422,7 +3433,7 @@ msgstr ""
 "západně od Greenwich."
 
 #: application/controllers/Qrz.php:300
-#: application/views/interface_assets/header.php:603
+#: application/views/interface_assets/header.php:608
 msgid "QRZ Logbook"
 msgstr "QRZ deník"
 
@@ -3440,7 +3451,7 @@ msgstr "Informace QRZ ADIF"
 #: application/views/dashboard/index.php:524
 #: application/views/dashboard/index.php:538
 #: application/views/dashboard/index.php:541
-#: application/views/qslcard/index.php:3 application/views/user/edit.php:866
+#: application/views/qslcard/index.php:3 application/views/user/edit.php:879
 #: application/views/visitor/index.php:274
 #: application/views/visitor/index.php:287
 msgid "QSL Cards"
@@ -3476,7 +3487,7 @@ msgstr ""
 "odpovídajícím způsobem jej aktualizujte."
 
 #: application/controllers/Qslpostcard.php:34
-#: application/views/interface_assets/header.php:594
+#: application/views/interface_assets/header.php:598
 msgid "QSL Postcard Designer"
 msgstr "Návrhář QSL pohlednic"
 
@@ -3546,7 +3557,7 @@ msgid "Call Transfer"
 msgstr "Přenos značky"
 
 #: application/controllers/Radio.php:16
-#: application/views/interface_assets/header.php:617
+#: application/views/interface_assets/header.php:622
 msgid "Hardware Interfaces"
 msgstr "Hardwarové rozhraní"
 
@@ -3562,7 +3573,7 @@ msgid "Timestamp"
 msgstr "Časové razítko"
 
 #: application/controllers/Radio.php:59
-#: application/views/logbookadvanced/index.php:907
+#: application/views/logbookadvanced/index.php:908
 #: application/views/lotw_views/index.php:50
 #: application/views/simplefle/index.php:20
 #: application/views/simplefle/index.php:185
@@ -3600,9 +3611,9 @@ msgid "last updated"
 msgstr "naposledy aktualizováno"
 
 #: application/controllers/Radio.php:138
-#: application/controllers/Stationsetup.php:401
+#: application/controllers/Stationsetup.php:427
 #: application/views/api/index.php:74 application/views/bands/bandedges.php:32
-#: application/views/club/permissions.php:313
+#: application/views/club/permissions.php:317
 #: application/views/contest_admin/add.php:69
 #: application/views/contesting/logger/components/qso-form.php:39
 #: application/views/contesting/manager/index.php:72
@@ -3610,48 +3621,48 @@ msgstr "naposledy aktualizováno"
 #: application/views/interface_assets/footer.php:706
 #: application/views/interface_assets/footer.php:715
 #: application/views/labels/index.php:49 application/views/labels/index.php:85
-#: application/views/logbookadvanced/index.php:894
+#: application/views/logbookadvanced/index.php:895
 #: application/views/mode/index.php:64 application/views/satellite/edit.php:56
 #: application/views/satellite/index.php:58
 #: application/views/search/stored_queries.php:21
-#: application/views/stationsetup/stationsetup.php:162
-#: application/views/stationsetup/stationsetup.php:200
+#: application/views/stationsetup/stationsetup.php:163
+#: application/views/stationsetup/stationsetup.php:201
 #: application/views/themes/index.php:104 application/views/user/index.php:97
 #: application/views/user/index.php:203
 msgid "Edit"
 msgstr "Upravit"
 
 #: application/controllers/Radio.php:139
-#: application/controllers/Stationsetup.php:414
+#: application/controllers/Stationsetup.php:440
 #: application/views/api/index.php:84 application/views/api/index.php:174
 #: application/views/bands/bandedges.php:33
-#: application/views/club/permissions.php:370
-#: application/views/club/permissions.php:392
-#: application/views/club/permissions.php:453
+#: application/views/club/permissions.php:375
+#: application/views/club/permissions.php:397
+#: application/views/club/permissions.php:459
 #: application/views/contest_admin/add.php:73
 #: application/views/contesting/logger/components/qso-form.php:40
 #: application/views/contesting/manager/index.php:79
 #: application/views/interface_assets/footer.php:77
-#: application/views/interface_assets/footer.php:2699
-#: application/views/interface_assets/footer.php:2717
-#: application/views/interface_assets/footer.php:2736
-#: application/views/interface_assets/footer.php:2754
+#: application/views/interface_assets/footer.php:2751
+#: application/views/interface_assets/footer.php:2769
+#: application/views/interface_assets/footer.php:2788
+#: application/views/interface_assets/footer.php:2806
 #: application/views/labeldesigner/designer.php:413
 #: application/views/labeldesigner/designer.php:452
 #: application/views/labels/index.php:50 application/views/labels/index.php:86
-#: application/views/logbookadvanced/index.php:912
+#: application/views/logbookadvanced/index.php:913
 #: application/views/lotw_views/index.php:143
 #: application/views/mode/index.php:67
 #: application/views/oqrs/showrequests.php:80
-#: application/views/qslcard/index.php:70
+#: application/views/qslcard/index.php:71
 #: application/views/qslpostcard/designer.php:321
 #: application/views/qslpostcard/designer.php:360
 #: application/views/satellite/edit.php:57
 #: application/views/satellite/index.php:59
 #: application/views/search/stored_queries.php:22
-#: application/views/stationsetup/stationsetup.php:46
-#: application/views/stationsetup/stationsetup.php:171
-#: application/views/stationsetup/stationsetup.php:227
+#: application/views/stationsetup/stationsetup.php:47
+#: application/views/stationsetup/stationsetup.php:172
+#: application/views/stationsetup/stationsetup.php:235
 #: application/views/themes/index.php:107 application/views/user/index.php:119
 #: application/views/user/index.php:228 application/views/view_log/qso.php:728
 #: application/views/view_log/qso.php:736
@@ -3684,7 +3695,7 @@ msgstr "Rádio úspěšně odstraněno"
 
 #: application/controllers/Satellite.php:40 application/models/Note.php:10
 #: application/views/amsatstatus/index.php:74
-#: application/views/interface_assets/header.php:365
+#: application/views/interface_assets/header.php:367
 #: application/views/satellite/index.php:40
 #: application/views/statistics/index.php:90
 #: application/views/statistics/index.php:158
@@ -3701,7 +3712,7 @@ msgid "Edit Satellite"
 msgstr "Upravit satelit"
 
 #: application/controllers/Satellite.php:201
-#: application/views/interface_assets/header.php:338
+#: application/views/interface_assets/header.php:340
 msgid "Satellite Flightpath"
 msgstr "Dráha satelitu"
 
@@ -3753,10 +3764,10 @@ msgstr "Obecná chyba při odesílání na hams.at. Zkuste to prosím později."
 #: application/controllers/Search.php:13 application/views/bandmap/list.php:579
 #: application/views/continents/index.php:54
 #: application/views/interface_assets/footer.php:46
-#: application/views/interface_assets/header.php:425
-#: application/views/interface_assets/header.php:432
+#: application/views/interface_assets/header.php:427
+#: application/views/interface_assets/header.php:434
 #: application/views/logbookadvanced/index.php:76
-#: application/views/logbookadvanced/index.php:883
+#: application/views/logbookadvanced/index.php:884
 #: application/views/oqrs/index.php:30
 #: application/views/oqrs/showrequests.php:74
 #: application/views/qslcard/searchform.php:8
@@ -3801,13 +3812,14 @@ msgid "Empty Logbook"
 msgstr "Prázdný deník"
 
 #: application/controllers/Station.php:35
-#: application/controllers/Stationsetup.php:251
+#: application/controllers/Stationsetup.php:277
 msgid "Create Station Location"
 msgstr "Vytvoření umístění stanice"
 
 #: application/controllers/Station.php:72
-#: application/controllers/Station.php:96 application/controllers/User.php:270
-#: application/controllers/User.php:1048 application/controllers/User.php:1264
+#: application/controllers/Station.php:96
+#: application/controllers/Station.php:209 application/controllers/User.php:281
+#: application/controllers/User.php:1061 application/controllers/User.php:1279
 msgid "Invalid security token"
 msgstr "Neplatný bezpečnostní token"
 
@@ -3824,35 +3836,35 @@ msgstr "Umístění stanice %s bylo aktualizováno"
 msgid "Duplicate Station Location:"
 msgstr "Duplikovat umístění stanice:"
 
-#: application/controllers/Station.php:266
-#: application/controllers/User.php:1565 application/controllers/User.php:1818
+#: application/controllers/Station.php:305
+#: application/controllers/User.php:1583 application/controllers/User.php:1854
 #, php-format
 msgid "Please check value for grid locator (%s)"
 msgstr "Zkontrolujte prosím hodnotu lokátoru (%s)"
 
-#: application/controllers/Stationsetup.php:60
+#: application/controllers/Stationsetup.php:66
 #: application/views/azimuthal/index.php:17
-#: application/views/interface_assets/header.php:509
-#: application/views/interface_assets/header.php:551
-#: application/views/interface_assets/header.php:701
+#: application/views/interface_assets/header.php:511
+#: application/views/interface_assets/header.php:553
+#: application/views/interface_assets/header.php:706
 #: application/views/most_wanted_squares/index.php:9
 msgid "Station Setup"
 msgstr "Nastavení stanoviště"
 
-#: application/controllers/Stationsetup.php:75
-#: application/controllers/Stationsetup.php:93
-#: application/controllers/Stationsetup.php:437
-#: application/controllers/Stationsetup.php:451
+#: application/controllers/Stationsetup.php:91
+#: application/controllers/Stationsetup.php:119
+#: application/controllers/Stationsetup.php:463
+#: application/controllers/Stationsetup.php:477
 msgid "Not allowed"
 msgstr "Není povoleno"
 
-#: application/controllers/Stationsetup.php:97
-#: application/controllers/Stationsetup.php:111
-#: application/controllers/Stationsetup.php:130
-#: application/controllers/Stationsetup.php:143
+#: application/controllers/Stationsetup.php:123
+#: application/controllers/Stationsetup.php:137
 #: application/controllers/Stationsetup.php:156
-#: application/controllers/Stationsetup.php:177
-#: application/controllers/Stationsetup.php:478
+#: application/controllers/Stationsetup.php:169
+#: application/controllers/Stationsetup.php:182
+#: application/controllers/Stationsetup.php:203
+#: application/controllers/Stationsetup.php:504
 #: application/views/activationplanner/index.php:36
 #: application/views/contesting/logger/components/qso-form.php:31
 #: application/views/contesting/logger/components/qso-form.php:34
@@ -3868,28 +3880,28 @@ msgstr "Není povoleno"
 msgid "Error"
 msgstr "Chyba"
 
-#: application/controllers/Stationsetup.php:184
-#: application/views/stationsetup/stationsetup.php:34
+#: application/controllers/Stationsetup.php:210
+#: application/views/stationsetup/stationsetup.php:35
 msgid "Create Station Logbook"
 msgstr "Vytvoření staničního deníku"
 
-#: application/controllers/Stationsetup.php:191
+#: application/controllers/Stationsetup.php:217
 msgid "Edit container name"
 msgstr "Upravit název kontejneru"
 
-#: application/controllers/Stationsetup.php:206
+#: application/controllers/Stationsetup.php:232
 msgid "Edit linked locations"
 msgstr "Upravit propojená stanoviště"
 
-#: application/controllers/Stationsetup.php:215
+#: application/controllers/Stationsetup.php:241
 msgid "Edit visitor site"
 msgstr "Upravit návštěvnický web"
 
-#: application/controllers/Stationsetup.php:237
+#: application/controllers/Stationsetup.php:263
 msgid "Error. Link is already in use!"
 msgstr "Chyba. Odkaz je již používán!"
 
-#: application/controllers/Stationsetup.php:278
+#: application/controllers/Stationsetup.php:304
 #: application/views/debug/index.php:920
 #: application/views/options/appearance.php:31
 #: application/views/options/appearance.php:40
@@ -3901,25 +3913,25 @@ msgstr "Chyba. Odkaz je již používán!"
 #: application/views/station_profile/edit.php:334
 #: application/views/station_profile/edit.php:393
 #: application/views/stationsetup/locationlist.php:55
-#: application/views/stationsetup/stationsetup.php:107
-#: application/views/user/edit.php:558
+#: application/views/stationsetup/stationsetup.php:108
+#: application/views/user/edit.php:571
 msgid "Disabled"
 msgstr "Zakázáno"
 
-#: application/controllers/Stationsetup.php:286
-#: application/views/stationsetup/stationsetup.php:58
+#: application/controllers/Stationsetup.php:312
+#: application/views/stationsetup/stationsetup.php:59
 msgid "Set as Active Logbook"
 msgstr "Nastavit jako aktivní deník"
 
-#: application/controllers/Stationsetup.php:288
-#: application/views/interface_assets/header.php:699
-#: application/views/stationsetup/stationsetup.php:60
+#: application/controllers/Stationsetup.php:314
+#: application/views/interface_assets/header.php:704
+#: application/views/stationsetup/stationsetup.php:61
 #: application/views/view_log/index.php:6
 msgid "Active Logbook"
 msgstr "Aktivní deník"
 
-#: application/controllers/Stationsetup.php:295
-#: application/views/stationsetup/stationsetup.php:69
+#: application/controllers/Stationsetup.php:321
+#: application/views/stationsetup/stationsetup.php:70
 #, php-format
 msgid ""
 "Are you sure you want to delete the station logbook %s? You must re-link any "
@@ -3928,51 +3940,51 @@ msgstr ""
 "Opravdu chcete smazat deník stanice %s? Musíte znovu propojit všechna "
 "umístění propojená zde do jiného deníku."
 
-#: application/controllers/Stationsetup.php:303
+#: application/controllers/Stationsetup.php:329
 #: application/views/stationsetup/stationsetup.php:8
-#: application/views/stationsetup/stationsetup.php:77
+#: application/views/stationsetup/stationsetup.php:78
 msgid "Edit Visitor Link"
 msgstr "Upravit odkaz pro návštěvníky"
 
-#: application/controllers/Stationsetup.php:305
-#: application/views/stationsetup/stationsetup.php:84
+#: application/controllers/Stationsetup.php:331
+#: application/views/stationsetup/stationsetup.php:85
 msgid "View Public Page for Logbook: "
 msgstr "Zobrazit veřejnou stránku deníku: "
 
-#: application/controllers/Stationsetup.php:306
-#: application/views/stationsetup/stationsetup.php:91
+#: application/controllers/Stationsetup.php:332
+#: application/views/stationsetup/stationsetup.php:92
 msgid "Are you sure you want to delete the public slug?"
 msgstr "Jste si jisti, že chcete smazat veřejný slug?"
 
-#: application/controllers/Stationsetup.php:306
-#: application/views/stationsetup/stationsetup.php:90
+#: application/controllers/Stationsetup.php:332
+#: application/views/stationsetup/stationsetup.php:91
 msgid "Delete Public Slug"
 msgstr "Smazat veřejný slug"
 
-#: application/controllers/Stationsetup.php:307
+#: application/controllers/Stationsetup.php:333
 #: application/views/stationsetup/stationsetup.php:5
-#: application/views/stationsetup/stationsetup.php:97
+#: application/views/stationsetup/stationsetup.php:98
 msgid "Edit Export Map Options"
 msgstr "Upravit možnosti exportu mapy"
 
-#: application/controllers/Stationsetup.php:391
-#: application/views/stationsetup/stationsetup.php:189
+#: application/controllers/Stationsetup.php:417
+#: application/views/stationsetup/stationsetup.php:190
 #, php-format
 msgid ""
 "Are you sure you want to make the station profile %s the active station?"
 msgstr "Opravdu chcete nastavit profil stanice %s jako aktivní stanici?"
 
-#: application/controllers/Stationsetup.php:391
-#: application/views/stationsetup/stationsetup.php:189
+#: application/controllers/Stationsetup.php:417
+#: application/views/stationsetup/stationsetup.php:190
 msgid "Set Active"
 msgstr "Nastavit aktivní"
 
-#: application/controllers/Stationsetup.php:393
-#: application/views/stationsetup/stationsetup.php:191
+#: application/controllers/Stationsetup.php:419
+#: application/views/stationsetup/stationsetup.php:192
 msgid "Active Station"
 msgstr "Aktivní stanice"
 
-#: application/controllers/Stationsetup.php:396
+#: application/controllers/Stationsetup.php:422
 #: application/views/interface_assets/header.php:138
 #: application/views/logbookadvanced/mergedialog.php:16
 #: application/views/logbookadvanced/mergedialog.php:39
@@ -3980,7 +3992,7 @@ msgstr "Aktivní stanice"
 #: application/views/logbookadvanced/mergedialog.php:73
 #: application/views/qso/edit_ajax.php:34 application/views/qso/index.php:95
 #: application/views/simplefle/index.php:28
-#: application/views/stationsetup/stationsetup.php:196
+#: application/views/stationsetup/stationsetup.php:197
 #: application/views/user/index.php:82 application/views/user/index.php:86
 #: application/views/user/index.php:193 application/views/user/index.php:195
 #: application/views/visitor/punchcard.php:107
@@ -3991,27 +4003,27 @@ msgstr[0] "QSO"
 msgstr[1] "QSO"
 msgstr[2] "QSO"
 
-#: application/controllers/Stationsetup.php:405
-#: application/views/stationsetup/stationsetup.php:220
+#: application/controllers/Stationsetup.php:431
+#: application/views/stationsetup/stationsetup.php:221
 msgid "Are you sure you want to delete all QSOs within this station profile?"
 msgstr "Opravdu chcete smazat všechna QSO v tomto profilu stanice?"
 
-#: application/controllers/Stationsetup.php:405
-#: application/views/stationsetup/stationsetup.php:170
-#: application/views/stationsetup/stationsetup.php:222
+#: application/controllers/Stationsetup.php:431
+#: application/views/stationsetup/stationsetup.php:171
+#: application/views/stationsetup/stationsetup.php:226
 msgid "Empty Log"
 msgstr "Vyprázdnit log"
 
-#: application/controllers/Stationsetup.php:409
+#: application/controllers/Stationsetup.php:435
 #: application/models/Labeldesigner_model.php:74
 #: application/models/Qslpostcard_model.php:78
-#: application/views/stationsetup/stationsetup.php:163
-#: application/views/stationsetup/stationsetup.php:203
+#: application/views/stationsetup/stationsetup.php:164
+#: application/views/stationsetup/stationsetup.php:204
 msgid "Copy"
 msgstr "Kopírovat"
 
-#: application/controllers/Stationsetup.php:414
-#: application/views/stationsetup/stationsetup.php:226
+#: application/controllers/Stationsetup.php:440
+#: application/views/stationsetup/stationsetup.php:231
 #, php-format
 msgid ""
 "Are you sure you want delete station profile '%s'? This will delete all QSOs "
@@ -4020,20 +4032,20 @@ msgstr ""
 "Opravdu chcete smazat profil stanice '%s'? Tím se smažou všechna QSO v tomto "
 "profilu stanice."
 
-#: application/controllers/Stationsetup.php:421
+#: application/controllers/Stationsetup.php:447
 #: application/views/qso/edit_ajax.php:220
 #: application/views/station_profile/create.php:85
 #: application/views/station_profile/edit.php:102
-#: application/views/stationsetup/stationsetup.php:184
+#: application/views/stationsetup/stationsetup.php:185
 #: application/views/user/modals/first_login_wizard.php:46
 msgid "Please select one"
 msgstr "Vyberte prosím jednu možnost"
 
-#: application/controllers/Stationsetup.php:504
+#: application/controllers/Stationsetup.php:530
 msgid "Edit Export Map options"
 msgstr "Úprava možností exportu mapy"
 
-#: application/controllers/Stationsetup.php:526
+#: application/controllers/Stationsetup.php:552
 msgid "Station location list"
 msgstr "Seznam umístění stanic"
 
@@ -4065,9 +4077,9 @@ msgid "EME Initials"
 msgstr "EME iniciály"
 
 #: application/controllers/Themes.php:26
-#: application/views/interface_assets/header.php:367
-#: application/views/interface_assets/header.php:463
+#: application/views/interface_assets/header.php:369
 #: application/views/interface_assets/header.php:465
+#: application/views/interface_assets/header.php:467
 msgid "Themes"
 msgstr "Témata"
 
@@ -4228,95 +4240,95 @@ msgid "VUCC Grid file update failed. Result: "
 msgstr "Aktualizace souboru VUCC Grid selhala. Výsledek: "
 
 #: application/controllers/User.php:51
-#: application/views/interface_assets/header.php:357
+#: application/views/interface_assets/header.php:359
 msgid "User Accounts"
 msgstr "Uživatelské účty"
 
-#: application/controllers/User.php:102
+#: application/controllers/User.php:108
 msgid "Invalid User ID or missing modal!"
 msgstr "Neplatné ID uživatele nebo chybějící modal!"
 
-#: application/controllers/User.php:112
+#: application/controllers/User.php:118
 msgid "User unlocked!"
 msgstr "Uživatel odemčen!"
 
-#: application/controllers/User.php:115
+#: application/controllers/User.php:121
 msgid "Failed to unlock user!"
 msgstr "Nepodařilo se odemknout uživatele!"
 
-#: application/controllers/User.php:119
+#: application/controllers/User.php:125
 msgid "User not found!"
 msgstr "Uživatel nenalezen!"
 
-#: application/controllers/User.php:131
+#: application/controllers/User.php:137
 msgid "Invalid Parameter!"
 msgstr "Neplatný parametr!"
 
-#: application/controllers/User.php:204
-#: application/views/club/permissions.php:207
+#: application/controllers/User.php:215
+#: application/views/club/permissions.php:208
 msgid "Add User"
 msgstr "Přidat uživatele"
 
-#: application/controllers/User.php:346
+#: application/controllers/User.php:357
 #, php-format
 msgid "Username %s already in use!"
 msgstr "Uživatelské jméno %s je již používáno!"
 
-#: application/controllers/User.php:349
+#: application/controllers/User.php:360
 #, php-format
 msgid "E-mail %s already in use!"
 msgstr "E-mail %s je již používán!"
 
-#: application/controllers/User.php:352
+#: application/controllers/User.php:363
 msgid "Invalid Password!"
 msgstr "Neplatné heslo!"
 
-#: application/controllers/User.php:356
+#: application/controllers/User.php:367
 #, php-format
 msgid "User %s added!"
 msgstr "Uživatel %s přidán!"
 
-#: application/controllers/User.php:360
+#: application/controllers/User.php:371
 msgid "Users"
 msgstr "Uživatelé"
 
-#: application/controllers/User.php:477
+#: application/controllers/User.php:488
 msgid "Can't be changed. Manage this through your Identity Provider."
 msgstr ""
 "Nelze změnit. Spravujte to prostřednictvím svého poskytovatele identity."
 
-#: application/controllers/User.php:480
-#: application/views/club/permissions.php:318
+#: application/controllers/User.php:491
+#: application/views/club/permissions.php:322
 msgid "Edit User"
 msgstr "Upravit uživatele"
 
-#: application/controllers/User.php:1157 application/controllers/User.php:1160
+#: application/controllers/User.php:1171 application/controllers/User.php:1174
 #, php-format
 msgid "User %s edited"
 msgstr "Uživatel %s upraven"
 
-#: application/controllers/User.php:1231
+#: application/controllers/User.php:1246
 msgid "Profile"
 msgstr "Profil"
 
-#: application/controllers/User.php:1254
-#: application/views/club/permissions.php:375
+#: application/controllers/User.php:1269
+#: application/views/club/permissions.php:380
 msgid "Delete User"
 msgstr "Smazat uživatele"
 
-#: application/controllers/User.php:1270
+#: application/controllers/User.php:1285
 msgid "User deleted"
 msgstr "Uživatel smazán"
 
-#: application/controllers/User.php:1273
+#: application/controllers/User.php:1288
 msgid "Could not delete user!"
 msgstr "Uživatele nelze smazat!"
 
-#: application/controllers/User.php:1273
+#: application/controllers/User.php:1288
 msgid "Database error:"
 msgstr "Chyba databáze:"
 
-#: application/controllers/User.php:1347
+#: application/controllers/User.php:1362
 msgid ""
 "Congrats! Wavelog was successfully installed. You can now login for the "
 "first time."
@@ -4324,22 +4336,22 @@ msgstr ""
 "Gratulujeme! Wavelog byl úspěšně nainstalován. Nyní se můžete poprvé "
 "přihlásit."
 
-#: application/controllers/User.php:1385
+#: application/controllers/User.php:1400
 msgid "This is not allowed!"
 msgstr "Toto není povoleno!"
 
-#: application/controllers/User.php:1422 application/controllers/User.php:1435
+#: application/controllers/User.php:1437 application/controllers/User.php:1450
 msgid "Login failed. Try again."
 msgstr "Přihlášení selhalo. Zkuste to znovu."
 
-#: application/controllers/User.php:1443
-#: application/views/interface_assets/header.php:445
+#: application/controllers/User.php:1458
+#: application/views/interface_assets/header.php:447
 #: application/views/user/login.php:84
 #: application/views/visitor/layout/header.php:87
 msgid "Login"
 msgstr "Přihlásit se"
 
-#: application/controllers/User.php:1493
+#: application/controllers/User.php:1508
 msgid ""
 "Your account is locked, due to too many failed login-attempts. Please reset "
 "your password."
@@ -4347,7 +4359,11 @@ msgstr ""
 "Váš účet je uzamčen z důvodu příliš mnoha neúspěšných pokusů o přihlášení. "
 "Obnovte prosím své heslo."
 
-#: application/controllers/User.php:1497
+#: application/controllers/User.php:1511
+msgid "Direct login is disabled. Please use the SSO option to log in."
+msgstr ""
+
+#: application/controllers/User.php:1515
 msgid ""
 "Sorry. This instance is currently in maintenance mode. If this message "
 "appears unexpectedly or keeps showing up, please contact an administrator. "
@@ -4357,48 +4373,48 @@ msgstr ""
 "zpráva zobrazuje neočekávaně nebo se stále opakuje, kontaktujte prosím "
 "administrátora. Momentálně se mohou přihlásit pouze administrátoři."
 
-#: application/controllers/User.php:1524
+#: application/controllers/User.php:1542
 #, php-format
 msgid "User %s logged out."
 msgstr "Uživatel %s odhlášen."
 
-#: application/controllers/User.php:1547
+#: application/controllers/User.php:1565
 #: application/views/oqrs/request_grouped.php:19
 #: application/views/user/modals/first_login_wizard.php:26
 msgid "Station Name"
 msgstr "Název stanice"
 
-#: application/controllers/User.php:1548 application/views/debug/index.php:848
+#: application/controllers/User.php:1566 application/views/debug/index.php:848
 #: application/views/public_search/result.php:17
 #: application/views/station_profile/create.php:60
 #: application/views/station_profile/edit.php:77
 #: application/views/stationsetup/linkedlocations.php:32
-#: application/views/stationsetup/stationsetup.php:156
+#: application/views/stationsetup/stationsetup.php:157
 #: application/views/user/modals/first_login_wizard.php:34
 msgid "Station Callsign"
 msgstr "Značka stanice"
 
-#: application/controllers/User.php:1549
+#: application/controllers/User.php:1567
 #: application/views/station_profile/create.php:82
 #: application/views/station_profile/edit.php:99
 #: application/views/user/modals/first_login_wizard.php:42
 msgid "Station DXCC"
 msgstr "Stanice DXCC"
 
-#: application/controllers/User.php:1550
+#: application/controllers/User.php:1568
 msgid "Station CQ Zone"
 msgstr "Zóna CQ stanice"
 
-#: application/controllers/User.php:1551
+#: application/controllers/User.php:1569
 msgid "Station ITU Zone"
 msgstr "Zóna ITU stanice"
 
-#: application/controllers/User.php:1552
+#: application/controllers/User.php:1570
 #: application/views/user/modals/first_login_wizard.php:93
 msgid "Station Locator"
 msgstr "Lokátor stanice"
 
-#: application/controllers/User.php:1573
+#: application/controllers/User.php:1591
 #, php-format
 msgid ""
 "Station created successfully! Welcome to Wavelog! To complete your station "
@@ -4407,49 +4423,49 @@ msgstr ""
 "Stanice úspěšně vytvořena! Vítejte ve Wavelogu! Pro dokončení nastavení "
 "stanice klikněte %szde%s."
 
-#: application/controllers/User.php:1576
+#: application/controllers/User.php:1594
 msgid "Station setup failed! Please set up your station manually."
 msgstr "Nastavení stanice selhalo! Nastavte stanici ručně."
 
-#: application/controllers/User.php:1593
+#: application/controllers/User.php:1611
 msgid "Password Reset is disabled on the Demo!"
 msgstr "Obnovení hesla je v ukázce zakázáno!"
 
-#: application/controllers/User.php:1607
+#: application/controllers/User.php:1625
 msgid "Forgot Password"
 msgstr "Zapomněli jste heslo"
 
-#: application/controllers/User.php:1657
+#: application/controllers/User.php:1675
 #: application/views/user/modals/more_actions_modal.php:88
 msgid "Email settings are incorrect."
 msgstr "Nastavení e-mailu je nesprávné."
 
-#: application/controllers/User.php:1661 application/controllers/User.php:1666
+#: application/controllers/User.php:1679 application/controllers/User.php:1684
 msgid "Password Reset Processed."
 msgstr "Obnovení hesla bylo zpracováno."
 
-#: application/controllers/User.php:1772
+#: application/controllers/User.php:1790
 #: application/views/user/forgot_password.php:51
 #: application/views/user/reset_password.php:8
 #: application/views/user/reset_password.php:35
 msgid "Reset Password"
 msgstr "Obnovit heslo"
 
-#: application/controllers/User.php:1792
+#: application/controllers/User.php:1816
 #, php-format
 msgid ""
 "Couldn't set account to this username. Please try another one than \"%s\"."
 msgstr ""
 "Nelze nastavit účet na toto uživatelské jméno. Zkuste prosím jiné než \"%s\"."
 
-#: application/controllers/User.php:1801
+#: application/controllers/User.php:1831
 #, php-format
 msgid ""
 "Couldn't set account to this email. Please try another address than \"%s\"."
 msgstr ""
 "Nelze nastavit účet na tento e-mail. Zkuste prosím jinou adresu než \"%s\"."
 
-#: application/controllers/User.php:1840
+#: application/controllers/User.php:1876
 #, php-format
 msgid ""
 "You currently can't impersonate another user. You need to set %s to %s in "
@@ -4458,7 +4474,7 @@ msgstr ""
 "Momentálně nemůžete přepnout identitu na jiného uživatele. Musíte nastavit "
 "%s na %s ve vašem souboru config.php!"
 
-#: application/controllers/User.php:1851
+#: application/controllers/User.php:1887
 #: application/views/user/modals/admin_impersonate_modal.php:36
 msgid ""
 "You currently can't impersonate another user. Please change the "
@@ -4467,15 +4483,15 @@ msgstr ""
 "Momentálně nemůžete přepnout identitu na jiného uživatele. Nejprve změňte "
 "encryption_key ve vašem souboru config.php!"
 
-#: application/controllers/User.php:1858
+#: application/controllers/User.php:1894
 msgid "Invalid Hash"
 msgstr "Neplatný hash"
 
-#: application/controllers/User.php:1871
+#: application/controllers/User.php:1907
 msgid "The impersonation hash is too old. Please try again."
 msgstr "Hash pro přepnutí identity je příliš starý. Zkuste to znovu."
 
-#: application/controllers/User.php:1878
+#: application/controllers/User.php:1914
 msgid ""
 "You can't impersonate another user while you're not logged in as the source "
 "user"
@@ -4483,15 +4499,15 @@ msgstr ""
 "Nemůžete přepnout identitu na jiného uživatele, pokud nejste přihlášeni jako "
 "zdrojový uživatel"
 
-#: application/controllers/User.php:1884
+#: application/controllers/User.php:1920
 msgid "There was a problem with your session. Please try again."
 msgstr "Vyskytl se problém s vaší relací. Zkuste to znovu."
 
-#: application/controllers/User.php:1891
+#: application/controllers/User.php:1927
 msgid "The requested user to impersonate does not exist"
 msgstr "Požadovaný uživatel pro přepnutí identity neexistuje"
 
-#: application/controllers/User.php:1912
+#: application/controllers/User.php:1948
 msgid ""
 "Could not determine the correct permission level for the clubstation. Try "
 "again after re-login."
@@ -4499,13 +4515,13 @@ msgstr ""
 "Nepodařilo se určit správnou úroveň oprávnění pro klubovou stanici. Zkuste "
 "to znovu po opětovném přihlášení."
 
-#: application/controllers/User.php:1953 application/controllers/User.php:1965
-#: application/controllers/User.php:1971 application/controllers/User.php:1980
-#: application/controllers/User.php:1988
+#: application/controllers/User.php:1989 application/controllers/User.php:2001
+#: application/controllers/User.php:2007 application/controllers/User.php:2016
+#: application/controllers/User.php:2024
 msgid "Ups.. Something went wrong. Try to log back in."
 msgstr "Ups... Něco se pokazilo. Zkuste se znovu přihlásit."
 
-#: application/controllers/User.php:1994
+#: application/controllers/User.php:2030
 msgid ""
 "The ability to return quickly has been disabled after the security hash "
 "expired. Please log in again."
@@ -4513,7 +4529,7 @@ msgstr ""
 "Možnost rychlého návratu byla zakázána po vypršení platnosti bezpečnostního "
 "hashe. Přihlaste se prosím znovu."
 
-#: application/controllers/User.php:2010
+#: application/controllers/User.php:2046
 #, php-format
 msgid ""
 "You have been logged out of the account %s. Welcome back, %s, to your "
@@ -4530,7 +4546,7 @@ msgid "Satellite Gridsquare Map"
 msgstr "Mapa satelitních lokátorů"
 
 #: application/controllers/Visitor.php:568
-#: application/views/stationsetup/stationsetup.php:48
+#: application/views/stationsetup/stationsetup.php:49
 msgid "Public Search"
 msgstr "Veřejné vyhledávání"
 
@@ -4554,7 +4570,7 @@ msgstr "Nejsou vybrána žádná QSO"
 
 #: application/controllers/Webadif.php:108
 #: application/controllers/Webadif.php:189
-#: application/views/interface_assets/header.php:604
+#: application/views/interface_assets/header.php:609
 msgid "QO-100 Dx Club Upload"
 msgstr "Nahrání do QO-100 DX Club"
 
@@ -4629,7 +4645,7 @@ msgstr "Obecná chyba při ukládání klíče relace callbooku do mezipaměti."
 msgid "Generic error reading the cached callbook session key."
 msgstr "Obecná chyba při čtení klíče relace callbooku z mezipaměti."
 
-#: application/libraries/Callbook.php:282
+#: application/libraries/Callbook.php:285
 msgid "QRZCQ Error"
 msgstr "Chyba QRZCQ"
 
@@ -5132,18 +5148,22 @@ msgid "Club Member ADIF"
 msgstr "ADIF člena klubu"
 
 #: application/models/Club_model.php:14
+msgid "Club QSL Manager"
+msgstr ""
+
+#: application/models/Club_model.php:15
 msgid "Club Member"
 msgstr "Člen klubu"
 
-#: application/models/Club_model.php:235
+#: application/models/Club_model.php:236
 msgid "Invalid Permission Level!"
 msgstr "Neplatná úroveň oprávnění!"
 
-#: application/models/Club_model.php:250
+#: application/models/Club_model.php:251
 msgid "Error adding Club Member!"
 msgstr "Chyba při přidávání člena klubu!"
 
-#: application/models/Club_model.php:338 application/views/api/index.php:68
+#: application/models/Club_model.php:339 application/views/api/index.php:68
 #: application/views/contesting/logger/components/qso-form.php:35
 #: application/views/lookup/lotwuser.php:14
 #: application/views/satellite/index.php:94
@@ -5370,30 +5390,30 @@ msgstr "Neplatný lokátor"
 msgid "Station not accessible"
 msgstr "Stanice je nedostupná"
 
-#: application/models/Logbook_model.php:1094
+#: application/models/Logbook_model.php:1106
 msgid "Realtime upload disabled"
 msgstr "Nahrávání v reálném čase je vypnuto"
 
-#: application/models/Logbook_model.php:1688
+#: application/models/Logbook_model.php:1700
 msgid "Station ID not allowed"
 msgstr "Identifikace stanice je nedostupná"
 
-#: application/models/Logbook_model.php:1693
+#: application/models/Logbook_model.php:1705
 msgid "No Call given"
 msgstr "Značka není zadána"
 
-#: application/models/Logbook_model.php:1769
-#: application/models/Logbook_model.php:1968
+#: application/models/Logbook_model.php:1781
+#: application/models/Logbook_model.php:1980
 msgid "DXCC has to be Numeric"
 msgstr "DXCC musí být číselné"
 
-#: application/models/Logbook_model.php:5345
+#: application/models/Logbook_model.php:5393
 #, php-format
 msgid ""
 "Differing station callsign %s while importing QSO with %s for %s: SKIPPED"
 msgstr "Odlišná značka stanice %s při importu QSO s %s pro %s: PŘESKOČENO"
 
-#: application/models/Logbook_model.php:5353
+#: application/models/Logbook_model.php:5401
 #, php-format
 msgid ""
 "Differing locator %s while importing QSO with %s for station locator %s: "
@@ -5401,7 +5421,7 @@ msgid ""
 msgstr ""
 "Odlišný lokátor %s při importu QSO s %s pro lokátor stanice %s: PŘESKOČENO"
 
-#: application/models/Logbook_model.php:5369
+#: application/models/Logbook_model.php:5417
 msgid ""
 "You tried to import a QSO without valid date. This QSO wasn't imported. It's "
 "invalid"
@@ -5409,7 +5429,7 @@ msgstr ""
 "Pokusili jste se importovat QSO bez platného data. Toto QSO nebylo "
 "importováno. Je neplatné"
 
-#: application/models/Logbook_model.php:5379
+#: application/models/Logbook_model.php:5427
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO without any given CALL. This QSO wasn't "
@@ -5418,7 +5438,7 @@ msgstr ""
 "QSO dne %s: Pokusili jste se importovat QSO bez uvedeného pole CALL. Toto "
 "QSO nebylo importováno. Je neplatné."
 
-#: application/models/Logbook_model.php:5386
+#: application/models/Logbook_model.php:5434
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid CALL. This QSO wasn't "
@@ -5427,7 +5447,7 @@ msgstr ""
 "QSO dne %s: Pokusili jste se importovat QSO s neplatným polem CALL. Toto QSO "
 "nebylo importováno. Neplatný vstup je '%s'."
 
-#: application/models/Logbook_model.php:5392
+#: application/models/Logbook_model.php:5440
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid PROP_MODE. This QSO "
@@ -5436,7 +5456,7 @@ msgstr ""
 "QSO z %s: Pokusili jste se importovat QSO s neplatným PROP_MODE. Toto QSO "
 "nebylo importováno. Neplatná hodnota je '%s'."
 
-#: application/models/Logbook_model.php:5398
+#: application/models/Logbook_model.php:5446
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid SAT_MODE. This QSO "
@@ -5445,7 +5465,7 @@ msgstr ""
 "QSO z %s: Pokusili jste se importovat QSO s neplatným SAT_MODE. Toto QSO "
 "nebylo importováno. Neplatná hodnota je '%s'."
 
-#: application/models/Logbook_model.php:5404
+#: application/models/Logbook_model.php:5452
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_GRIDSQUARE. This QSO "
@@ -5454,7 +5474,7 @@ msgstr ""
 "QSO z %s: Pokusili jste se importovat QSO s neplatným MY_GRIDSQUARE. Toto "
 "QSO nebylo importováno. Neplatná hodnota je '%s'."
 
-#: application/models/Logbook_model.php:5410
+#: application/models/Logbook_model.php:5458
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_VUCC_GRIDS. This QSO "
@@ -5463,7 +5483,7 @@ msgstr ""
 "QSO z %s: Pokusili jste se importovat QSO s neplatným MY_VUCC_GRIDS. Toto "
 "QSO nebylo importováno. Neplatná hodnota je '%s'."
 
-#: application/models/Logbook_model.php:5480
+#: application/models/Logbook_model.php:5528
 #, php-format
 msgid ""
 "QSO on %s: Band '%s' is not in the band configuration. This QSO wasn't "
@@ -5471,7 +5491,7 @@ msgid ""
 msgstr ""
 "QSO dne %s: Pásmo '%s' není v konfiguraci pásem. Toto QSO nebylo importováno."
 
-#: application/models/Logbook_model.php:5487
+#: application/models/Logbook_model.php:5535
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO without any given Band. This QSO wasn't "
@@ -5480,63 +5500,63 @@ msgstr ""
 "QSO na %s: Pokusili jste se importovat QSO bez zadaného pásma. Toto QSO "
 "nebylo importováno. Je neplatné"
 
-#: application/models/Logbook_model.php:5745
+#: application/models/Logbook_model.php:5793
 msgid "the qslrdate is invalid (YYYYMMDD)"
 msgstr "datum qslrdate je neplatné (RRRRMMDD)"
 
-#: application/models/Logbook_model.php:5756
+#: application/models/Logbook_model.php:5804
 msgid "the qslsdate is invalid (YYYYMMDD)"
 msgstr "datum qslsdate je neplatné (RRRRMMDD)"
 
-#: application/models/Logbook_model.php:5819
+#: application/models/Logbook_model.php:5867
 msgid "the clublog_qso_upload_date is invalid (YYYYMMDD)"
 msgstr "clublog_qso_upload_date je neplatné (RRRRMMDD)"
 
-#: application/models/Logbook_model.php:6165
+#: application/models/Logbook_model.php:6213
 #: application/views/simplefle/index.php:41
 msgid "Duplicate for"
 msgstr "Duplikát pro"
 
-#: application/models/Logbook_model.php:6232
-#: application/models/Logbook_model.php:6332
+#: application/models/Logbook_model.php:6280
+#: application/models/Logbook_model.php:6380
 msgid "QSO could not be matched"
 msgstr "QSO nelze spárovat"
 
-#: application/models/Logbook_model.php:6240
+#: application/models/Logbook_model.php:6288
 msgid "confirmed by LoTW/Clublog/eQSL/Contest"
 msgstr "potvrzeno přes LoTW/Clublog/eQSL/Contest"
 
-#: application/models/Logbook_model.php:6246
+#: application/models/Logbook_model.php:6294
 msgid "confirmed by award manager"
 msgstr "potvrzeno manažerem diplomů"
 
-#: application/models/Logbook_model.php:6250
+#: application/models/Logbook_model.php:6298
 msgid "confirmed by cross-check of DCL data"
 msgstr "potvrzeno kontrolou DCL dat"
 
-#: application/models/Logbook_model.php:6254
+#: application/models/Logbook_model.php:6302
 msgid "confirmation pending"
 msgstr "čeká na potvrzení"
 
-#: application/models/Logbook_model.php:6257
+#: application/models/Logbook_model.php:6305
 msgid "unconfirmed"
 msgstr "nepotvrzeno"
 
-#: application/models/Logbook_model.php:6260
+#: application/models/Logbook_model.php:6308
 #: application/views/satellite/index.php:82
 #: application/views/satellite/satinfo.php:41
 msgid "unknown"
 msgstr "neznámé"
 
-#: application/models/Logbook_model.php:6335
+#: application/models/Logbook_model.php:6383
 msgid "POTA reference already in log"
 msgstr "POTA reference již v logu"
 
-#: application/models/Logbook_model.php:6338
+#: application/models/Logbook_model.php:6386
 msgid "QSO updated"
 msgstr "QSO aktualizováno"
 
-#: application/models/Logbook_model.php:6764
+#: application/models/Logbook_model.php:6812
 #: application/views/activated_gridmap/index.php:109
 #: application/views/activationplanner/index.php:9
 #: application/views/awards/ffma/index.php:42
@@ -5673,6 +5693,7 @@ msgid "Accumulated number of WAJA worked"
 msgstr "Kumulativní počet pracovaných WAJA"
 
 #: application/views/accumulate/index.php:8
+#: application/views/awards/dxmarathon/index.php:27
 #: application/views/contesting/manager/import_legacy.php:38
 #: application/views/dayswithqso/index.php:47
 #: application/views/dayswithqso/index.php:87
@@ -5690,6 +5711,7 @@ msgid "Yearly"
 msgstr "Ročně"
 
 #: application/views/accumulate/index.php:10
+#: application/views/awards/dxmarathon/index.php:37
 #: application/views/statistics/index.php:22
 #: application/views/visitor/index.php:257
 msgid "Month"
@@ -5720,6 +5742,8 @@ msgstr "Rozdíl"
 #: application/views/awards/dxcc/index.php:212
 #: application/views/awards/dxcc/index.php:226
 #: application/views/awards/dxcc/index.php:241
+#: application/views/awards/dxmarathon/index.php:39
+#: application/views/awards/dxmarathon/index.php:58
 #: application/views/awards/helvetia/index.php:126
 #: application/views/awards/iota/index.php:166
 #: application/views/awards/itu/index.php:159
@@ -5783,6 +5807,7 @@ msgstr "Rozdíl"
 #: application/views/dxatlas/index.php:60
 #: application/views/dxatlas/index.php:82
 #: application/views/dxatlas/index.php:94
+#: application/views/dxcalendar/index.php:89
 #: application/views/gridmap/index.php:81
 #: application/views/gridmap/index.php:94
 #: application/views/gridmap/index.php:112
@@ -5839,7 +5864,7 @@ msgstr "Rozdíl"
 #: application/views/timeplotter/index.php:41
 #: application/views/timeplotter/index.php:53
 #: application/views/timeplotter/index.php:63
-#: application/views/user/edit.php:1039
+#: application/views/user/edit.php:1052
 #: application/views/visitor/layout/footer.php:170
 #: application/views/wabtool/index.php:20
 msgid "All"
@@ -5887,7 +5912,7 @@ msgstr "Období"
 #: application/views/gridmap/index.php:91
 #: application/views/logbookadvanced/edit.php:20
 #: application/views/logbookadvanced/index.php:449
-#: application/views/logbookadvanced/index.php:1044
+#: application/views/logbookadvanced/index.php:1045
 #: application/views/logbookadvanced/useroptions.php:290
 #: application/views/timeline/index.php:86 application/views/user/edit.php:410
 #: application/views/view_log/partial/log_ajax.php:23
@@ -5919,6 +5944,7 @@ msgstr "Žádné/Prázdné"
 #: application/views/awards/cq/index.php:51
 #: application/views/awards/dok/index.php:43
 #: application/views/awards/dxcc/index.php:45
+#: application/views/awards/dxmarathon/index.php:75
 #: application/views/awards/helvetia/index.php:52
 #: application/views/awards/iota/index.php:48
 #: application/views/awards/itu/index.php:53
@@ -6002,7 +6028,7 @@ msgstr "Trofej"
 #: application/views/api/components/new_token_modal.php:7
 #: application/views/api/components/new_token_modal.php:23
 #: application/views/bands/index.php:164
-#: application/views/club/permissions.php:191
+#: application/views/club/permissions.php:192
 #: application/views/contesting/logger/components/winkeyer.php:22
 #: application/views/contesting/logger/index.php:67
 #: application/views/contesting/logger/index.php:93
@@ -6044,7 +6070,7 @@ msgstr "Aktivované lokátory"
 #: application/views/distances/index.php:38
 #: application/views/gridmap/index.php:107
 #: application/views/hamsat/index.php:43
-#: application/views/interface_assets/header.php:226
+#: application/views/interface_assets/header.php:228
 #: application/views/logbookadvanced/dupesearchdialog.php:64
 #: application/views/logbookadvanced/edit.php:24
 #: application/views/logbookadvanced/help.php:59
@@ -6138,7 +6164,7 @@ msgstr "Potvrzení"
 #: application/views/awards/wpx/index.php:45
 #: application/views/awards/wwff/index.php:116
 #: application/views/countqsoby/index.php:188
-#: application/views/gridmap/index.php:198 application/views/user/edit.php:1081
+#: application/views/gridmap/index.php:198 application/views/user/edit.php:1094
 msgid "QRZ.com"
 msgstr "QRZ.com"
 
@@ -6229,7 +6255,7 @@ msgstr "Reference"
 #: application/views/dashboard/index.php:20
 #: application/views/labels/index.php:43 application/views/labels/index.php:77
 #: application/views/logbookadvanced/edit.php:18
-#: application/views/logbookadvanced/index.php:966
+#: application/views/logbookadvanced/index.php:967
 #: application/views/logbookadvanced/qslcarousel.php:34
 #: application/views/logbookadvanced/useroptions.php:91
 #: application/views/lotw/satupdate.php:7
@@ -6241,7 +6267,7 @@ msgstr "Reference"
 #: application/views/search/result.php:16
 #: application/views/search/search_result_ajax.php:20
 #: application/views/stationsetup/locationlist.php:12
-#: application/views/stationsetup/stationsetup.php:43
+#: application/views/stationsetup/stationsetup.php:44
 #: application/views/themes/index.php:82
 #: application/views/timeline/index.php:355 application/views/user/edit.php:310
 #: application/views/user/edit.php:334 application/views/user/edit.php:358
@@ -6394,10 +6420,11 @@ msgstr "Přejít"
 #: application/views/awards/wae/index.php:65
 #: application/views/awards/wwff/index.php:66
 #: application/views/countqsoby/index.php:44
+#: application/views/dxcalendar/index.php:100
 #: application/views/gridmap/index.php:54
 #: application/views/interface_assets/footer.php:58
 #: application/views/logbookadvanced/index.php:360
-#: application/views/qso/index.php:757 application/views/user/edit.php:1427
+#: application/views/qso/index.php:757 application/views/user/edit.php:1440
 msgid "Clear"
 msgstr "Vymazat"
 
@@ -6499,7 +6526,7 @@ msgstr "Nic nebylo nalezeno!"
 #: application/views/calltester/comparison_result.php:112
 #: application/views/calltester/comparison_result.php:161
 #: application/views/calltester/result.php:36
-#: application/views/club/permissions.php:284
+#: application/views/club/permissions.php:286
 #: application/views/contesting/logger/components/qso-form.php:67
 #: application/views/contesting/logger/components/qso-form.php:148
 #: application/views/countychecker/result.php:30
@@ -6514,6 +6541,7 @@ msgstr "Nic nebylo nalezeno!"
 #: application/views/dcl_views/index.php:27
 #: application/views/distancerecords/index.php:22
 #: application/views/dxatlas/index.php:23
+#: application/views/dxcalendar/index.php:121
 #: application/views/email/oqrs_request.php:56
 #: application/views/eqsl/import.php:42 application/views/eqslcard/index.php:32
 #: application/views/gridmap/index.php:71 application/views/hamsat/index.php:41
@@ -6712,7 +6740,6 @@ msgstr "Čas"
 #: application/views/dbtools/showStateQsos.php:21
 #: application/views/dcl_views/key_import.php:45
 #: application/views/debug/index.php:845 application/views/debug/index.php:880
-#: application/views/dxcalendar/index.php:17
 #: application/views/eqsl/analysis.php:38
 #: application/views/eqsl/download.php:38 application/views/eqsl/result.php:35
 #: application/views/logbookadvanced/mergedialog.php:28
@@ -6789,13 +6816,13 @@ msgstr "Maximální velikost nahrávaného souboru je "
 #: application/views/hrdlog/export.php:74
 #: application/views/interface_assets/footer.php:38
 #: application/views/notes/add.php:23 application/views/notes/edit.php:29
-#: application/views/qrz/export.php:75 application/views/qrz/export.php:96
-#: application/views/qslprint/index.php:10
+#: application/views/qrz/export.php:30 application/views/qrz/export.php:75
+#: application/views/qrz/export.php:96 application/views/qslprint/index.php:10
 #: application/views/satellite/flightpath.php:42
 #: application/views/satellite/pass.php:28
 #: application/views/station_profile/create.php:177
 #: application/views/station_profile/edit.php:199
-#: application/views/stationsetup/stationsetup.php:144
+#: application/views/stationsetup/stationsetup.php:145
 #: application/views/view_log/qso.php:745
 #: application/views/webadif/export.php:34
 #: application/views/webadif/export.php:104
@@ -6856,7 +6883,7 @@ msgstr ""
 #: application/views/adif/import.php:166 application/views/adif/import.php:173
 #: application/views/interface_assets/footer.php:34
 #: application/views/interface_assets/footer.php:666
-#: application/views/interface_assets/footer.php:2466
+#: application/views/interface_assets/footer.php:2518
 msgid "DANGER"
 msgstr "NEBEZPEČÍ"
 
@@ -7290,6 +7317,8 @@ msgstr "POTA REF v ADIF"
 #: application/views/awards/cq/index.php:94
 #: application/views/awards/dok/index.php:75
 #: application/views/awards/dxcc/index.php:87
+#: application/views/awards/dxmarathon/index.php:126
+#: application/views/awards/dxmarathon/index.php:165
 #: application/views/awards/helvetia/index.php:67
 #: application/views/awards/iota/index.php:63
 #: application/views/awards/itu/index.php:96
@@ -7314,13 +7343,14 @@ msgstr "POTA REF v ADIF"
 #: application/views/dashboard/index.php:639
 #: application/views/dashboard/index.php:669
 #: application/views/dashboard/index.php:699
+#: application/views/dxcalendar/index.php:122
 #: application/views/logbookadvanced/attachContest.php:11
 #: application/views/lotw/satupdate.php:7
 #: application/views/lotw_views/index.php:48
 #: application/views/mode/index.php:43
 #: application/views/oqrs/showrequests.php:102
 #: application/views/oqrs/status_info.php:4
-#: application/views/stationsetup/stationsetup.php:44
+#: application/views/stationsetup/stationsetup.php:45
 #: application/views/timeline/index.php:242
 #: application/views/usermode/index.php:41
 msgid "Status"
@@ -7497,11 +7527,11 @@ msgstr ""
 #: application/views/api/components/create_token_modal.php:78
 #: application/views/awards/wpx/index.php:146
 #: application/views/continents/index.php:55
-#: application/views/logbookadvanced/index.php:916
 #: application/views/logbookadvanced/index.php:917
+#: application/views/logbookadvanced/index.php:918
 #: application/views/oqrs/showrequests.php:75
 #: application/views/qrbcalc/index.php:13
-#: application/views/search/filter.php:37 application/views/user/edit.php:935
+#: application/views/search/filter.php:37 application/views/user/edit.php:948
 msgid "Reset"
 msgstr "Resetovat"
 
@@ -7515,11 +7545,11 @@ msgstr ""
 
 #: application/views/api/components/create_token_modal.php:87
 #: application/views/club/clubswitch_modal.php:15
-#: application/views/club/permissions.php:258
-#: application/views/club/permissions.php:364
-#: application/views/club/permissions.php:393
-#: application/views/club/permissions.php:432
-#: application/views/club/permissions.php:454
+#: application/views/club/permissions.php:260
+#: application/views/club/permissions.php:369
+#: application/views/club/permissions.php:398
+#: application/views/club/permissions.php:438
+#: application/views/club/permissions.php:460
 #: application/views/contesting/logger/components/qso-form.php:41
 #: application/views/contesting/logger/index.php:196
 #: application/views/contesting/manager/components/confirm_delete.php:24
@@ -7551,9 +7581,9 @@ msgstr "Jednoduchý název popisující, k čemu toto API používáte."
 
 #: application/views/api/components/edit_legacy.php:33
 #: application/views/bands/create.php:49 application/views/bands/edit.php:32
-#: application/views/club/permissions.php:257
-#: application/views/club/permissions.php:363
-#: application/views/club/permissions.php:431
+#: application/views/club/permissions.php:259
+#: application/views/club/permissions.php:368
+#: application/views/club/permissions.php:437
 #: application/views/contest_admin/edit.php:55
 #: application/views/contesting/logger/components/qso-form.php:38
 #: application/views/cron/edit.php:73
@@ -7648,8 +7678,7 @@ msgstr "API URL"
 msgid "The API URL for this Wavelog instance is"
 msgstr "API URL pro tuto instanci Wavelog je"
 
-#: application/views/api/index.php:20 application/views/dxcalendar/index.php:20
-#: application/views/eqsl/export.php:33
+#: application/views/api/index.php:20 application/views/eqsl/export.php:33
 #: application/views/interface_assets/footer.php:40
 #: application/views/qso/index.php:47 application/views/radio/index.php:32
 #: application/views/search/filter.php:66
@@ -7695,7 +7724,7 @@ msgstr "Oprávnění"
 
 #: application/views/api/index.php:38 application/views/api/index.php:142
 #: application/views/awards/pl_polska/index.php:381
-#: application/views/club/permissions.php:288
+#: application/views/club/permissions.php:290
 #: application/views/clublog/export.php:39
 #: application/views/contesting/manager/index.php:38
 #: application/views/hrdlog/export.php:39
@@ -7801,6 +7830,8 @@ msgstr ""
 #: application/views/awards/dok/index.php:20
 #: application/views/awards/dxcc/index.php:14
 #: application/views/awards/dxcc/index.php:23
+#: application/views/awards/dxmarathon/index.php:2
+#: application/views/awards/dxmarathon/index.php:15
 #: application/views/awards/ffma/index.php:10
 #: application/views/awards/ffma/index.php:18
 #: application/views/awards/gridmaster/index.php:9
@@ -7935,6 +7966,7 @@ msgstr "Přejít na profil stanice"
 #: application/views/awards/dok/index.php:50
 #: application/views/awards/dxcc/index.php:44
 #: application/views/awards/dxcc/index.php:54
+#: application/views/awards/dxmarathon/index.php:21
 #: application/views/awards/helvetia/index.php:51
 #: application/views/awards/helvetia/index.php:61
 #: application/views/awards/iota/index.php:47
@@ -8148,7 +8180,7 @@ msgstr "Stáhnout CSV"
 #: application/views/awards/counties/state_ajax.php:7
 #: application/views/calltester/call_info.php:46
 #: application/views/logbookadvanced/index.php:485
-#: application/views/logbookadvanced/index.php:1005
+#: application/views/logbookadvanced/index.php:1006
 #: application/views/logbookadvanced/useroptions.php:187
 #: application/views/stationsetup/locationlist.php:20
 msgid "County"
@@ -8257,7 +8289,7 @@ msgstr "Tabulka"
 #: application/views/dashboard/index.php:325
 #: application/views/dashboard/index.php:395
 #: application/views/dbtools/checkresult.php:158
-#: application/views/logbookadvanced/index.php:899
+#: application/views/logbookadvanced/index.php:900
 #: application/views/logbookadvanced/useroptions.php:7
 #: application/views/statistics/antennaanalytics.php:86
 msgid "Map"
@@ -8395,6 +8427,7 @@ msgstr "%s%% potvrzeno celkem"
 #: application/views/dashboard/index.php:507
 #: application/views/dashboard/index.php:710
 #: application/views/dbtools/missinggridlist.php:49
+#: application/views/dxcalendar/index.php:178
 #: application/views/hamsat/index.php:19
 #: application/views/interface_assets/footer.php:49
 #: application/views/map/qso_map.php:25 application/views/search/result.php:32
@@ -8659,7 +8692,6 @@ msgstr "Minulý rok"
 #: application/views/awards/wae/index.php:71
 #: application/views/awards/wwff/index.php:72
 #: application/views/countqsoby/index.php:49
-#: application/views/dxcalendar/index.php:14
 #: application/views/gridmap/index.php:60
 #: application/views/statistics/index.php:73
 msgid "Date from"
@@ -8673,7 +8705,6 @@ msgstr "Datum od"
 #: application/views/awards/wae/index.php:75
 #: application/views/awards/wwff/index.php:76
 #: application/views/countqsoby/index.php:55
-#: application/views/dxcalendar/index.php:15
 #: application/views/gridmap/index.php:64
 #: application/views/statistics/index.php:77
 msgid "Date to"
@@ -8736,7 +8767,7 @@ msgstr "Zobrazit nepracované"
 #: application/views/awards/iota/index.php:91
 #: application/views/awards/itu/index.php:120
 #: application/views/awards/wac/index.php:31
-#: application/views/interface_assets/footer.php:2445
+#: application/views/interface_assets/footer.php:2497
 #: application/views/logbookadvanced/index.php:54
 #: application/views/qso/edit_ajax.php:404
 #: application/views/view_log/qso.php:25
@@ -8745,6 +8776,7 @@ msgstr "QSL lístek"
 
 #: application/views/awards/cq/index.php:203
 #: application/views/awards/dxcc/index.php:438
+#: application/views/awards/dxmarathon/index.php:112
 #: application/views/awards/itu/index.php:205
 #: application/views/awards/wac/index.php:134
 #: application/views/awards/wae/index.php:210
@@ -8754,6 +8786,7 @@ msgstr "Legenda:"
 
 #: application/views/awards/cq/index.php:204
 #: application/views/awards/dxcc/index.php:439
+#: application/views/awards/dxmarathon/index.php:113
 #: application/views/awards/itu/index.php:206
 #: application/views/awards/wac/index.php:135
 #: application/views/awards/wae/index.php:211
@@ -8763,6 +8796,7 @@ msgstr "(Q)SL papírový lístek"
 
 #: application/views/awards/cq/index.php:205
 #: application/views/awards/dxcc/index.php:440
+#: application/views/awards/dxmarathon/index.php:114
 #: application/views/awards/itu/index.php:207
 #: application/views/awards/wac/index.php:136
 #: application/views/awards/wae/index.php:212
@@ -8772,6 +8806,7 @@ msgstr "(L)oTW"
 
 #: application/views/awards/cq/index.php:206
 #: application/views/awards/dxcc/index.php:441
+#: application/views/awards/dxmarathon/index.php:115
 #: application/views/awards/itu/index.php:208
 #: application/views/awards/wac/index.php:137
 #: application/views/awards/wae/index.php:213
@@ -8781,6 +8816,7 @@ msgstr "(e)QSL"
 
 #: application/views/awards/cq/index.php:207
 #: application/views/awards/dxcc/index.php:442
+#: application/views/awards/dxmarathon/index.php:116
 #: application/views/awards/itu/index.php:209
 #: application/views/awards/wac/index.php:138
 #: application/views/awards/wae/index.php:214
@@ -8790,6 +8826,7 @@ msgstr "QR(Z)-\"potvrzení\""
 
 #: application/views/awards/cq/index.php:208
 #: application/views/awards/dxcc/index.php:443
+#: application/views/awards/dxmarathon/index.php:117
 #: application/views/awards/itu/index.php:210
 #: application/views/awards/wac/index.php:139
 #: application/views/awards/wae/index.php:215
@@ -8799,6 +8836,7 @@ msgstr "(C)lublog"
 
 #: application/views/awards/cq/index.php:209
 #: application/views/awards/dxcc/index.php:444
+#: application/views/awards/dxmarathon/index.php:118
 #: application/views/awards/itu/index.php:211
 #: application/views/awards/wac/index.php:140
 #: application/views/awards/wae/index.php:216
@@ -8809,6 +8847,7 @@ msgstr "(W)orked"
 #: application/views/awards/cq/index.php:235
 #: application/views/awards/dok/index.php:189
 #: application/views/awards/dxcc/index.php:478
+#: application/views/awards/dxmarathon/index.php:88
 #: application/views/awards/helvetia/index.php:188
 #: application/views/awards/iota/index.php:248
 #: application/views/awards/itu/index.php:237
@@ -9122,7 +9161,7 @@ msgstr "Podle módu"
 #: application/views/continents/index.php:67
 #: application/views/logbookadvanced/edit.php:30
 #: application/views/logbookadvanced/index.php:527
-#: application/views/logbookadvanced/index.php:1053
+#: application/views/logbookadvanced/index.php:1054
 #: application/views/logbookadvanced/useroptions.php:205
 #: application/views/lookup/index.php:4 application/views/qso/award_tabs.php:37
 #: application/views/qso/edit_ajax.php:246 application/views/qso/index.php:490
@@ -9149,6 +9188,7 @@ msgid "DXCC Name"
 msgstr "Název DXCC"
 
 #: application/views/awards/dxcc/index.php:451
+#: application/views/awards/dxmarathon/index.php:164
 #: application/views/awards/iota/index.php:219
 #: application/views/awards/wae/index.php:224
 #: application/views/dbtools/statecheckresult.php:14
@@ -9162,6 +9202,7 @@ msgid "Slots"
 msgstr "Sloty"
 
 #: application/views/awards/dxcc/index.php:557
+#: application/views/awards/dxmarathon/index.php:84
 msgid "No results found for your search criteria. Please try again."
 msgstr ""
 "Pro vaše vyhledávací kritéria nebyly nalezeny žádné výsledky. Zkuste to "
@@ -9171,8 +9212,130 @@ msgstr ""
 msgid "No mode data available."
 msgstr "Nejsou k dispozici žádná data o módech."
 
+#: application/views/awards/dxmarathon/index.php:3
+msgid "CQ DX Marathon"
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:4
+msgid ""
+"The CQ DX Marathon is a yearlong activity beginning at 00:00 UTC January 1 "
+"and ending at 23:59 UTC December 31."
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:5
+msgid ""
+"Score one point for each country and one point for each CQ zone worked "
+"during the year. The country list follows the CQ DX Countries List: the DXCC "
+"entities plus the WAE regions UN Vienna, European Turkey, Sicily, African "
+"Italy Islands, Bear Island and Shetland Islands, which are identified by the "
+"REGION tag, otherwise by callsign, prefix or IOTA reference."
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:6
+msgid ""
+"Only contacts on the 160m - 6m bands (including 60m and the WARC bands) are "
+"eligible, satellite contacts do not count. QSL confirmation is not required."
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:7
+#, php-format
+msgid "For more information, please visit: %s"
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:42
+#: application/views/statistics/index.php:32
+msgid "February"
+msgstr "Únor"
+
+#: application/views/awards/dxmarathon/index.php:42
+#: application/views/statistics/index.php:31
+msgid "January"
+msgstr "Leden"
+
+#: application/views/awards/dxmarathon/index.php:42
+#: application/views/statistics/index.php:33
+msgid "March"
+msgstr "Březen"
+
+#: application/views/awards/dxmarathon/index.php:43
+#: application/views/statistics/index.php:34
+msgid "April"
+msgstr "Duben"
+
+#: application/views/awards/dxmarathon/index.php:43
+#: application/views/statistics/index.php:36
+msgid "June"
+msgstr "Červen"
+
+#: application/views/awards/dxmarathon/index.php:43
+#: application/views/statistics/index.php:35
+msgid "May"
+msgstr "Květen"
+
+#: application/views/awards/dxmarathon/index.php:44
+#: application/views/statistics/index.php:38
+msgid "August"
+msgstr "Srpen"
+
+#: application/views/awards/dxmarathon/index.php:44
+#: application/views/statistics/index.php:37
+msgid "July"
+msgstr "Červenec"
+
+#: application/views/awards/dxmarathon/index.php:44
+#: application/views/statistics/index.php:39
+msgid "September"
+msgstr "Září"
+
+#: application/views/awards/dxmarathon/index.php:45
+#: application/views/statistics/index.php:42
+msgid "December"
+msgstr "Prosinec"
+
+#: application/views/awards/dxmarathon/index.php:45
+#: application/views/statistics/index.php:41
+msgid "November"
+msgstr "Listopad"
+
+#: application/views/awards/dxmarathon/index.php:45
+#: application/views/statistics/index.php:40
+msgid "October"
+msgstr "Říjen"
+
+#: application/views/awards/dxmarathon/index.php:76
+#: application/views/contesting/manager/index.php:95
+msgid "Export ADIF"
+msgstr "Exportovat ADIF"
+
+#: application/views/awards/dxmarathon/index.php:92
+msgid "Countries"
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:93
+#: application/views/azimuthal/index.php:48
+msgid "CQ zones"
+msgstr "CQ zóny"
+
+#: application/views/awards/dxmarathon/index.php:94
+msgid "Score"
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:108
+msgid "CQ zones worked"
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:158
+msgid "Countries worked"
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:163
+#: application/views/bandmap/list.php:570
+#: application/views/bandmap/list.php:609
+msgid "Entity"
+msgstr "Entita"
+
 #: application/views/awards/ffma/index.php:11
-#: application/views/interface_assets/header.php:319
+#: application/views/interface_assets/header.php:321
 msgid "Fred Fish Memorial Award"
 msgstr "Fred Fish Memorial Award"
 
@@ -9506,6 +9669,7 @@ msgstr "Pracováno, nepotvrzeno"
 #: application/views/bandmap/list.php:90 application/views/bandmap/list.php:305
 #: application/views/dashboard/index.php:431
 #: application/views/dashboard/index.php:440
+#: application/views/dxcalendar/index.php:167
 #: application/views/hamsat/index.php:21
 #: application/views/interface_assets/footer.php:51
 #: application/views/map/qso_map.php:27
@@ -9764,7 +9928,7 @@ msgstr "Kategorie podle pásma"
 
 #: application/views/awards/pl_polska/index.php:381
 #: application/views/dbtools/index.php:88
-#: application/views/logbookadvanced/index.php:856
+#: application/views/logbookadvanced/index.php:857
 msgid "Fix State"
 msgstr "Upravit stát"
 
@@ -9898,7 +10062,7 @@ msgstr "Použít filtry"
 #: application/views/qso/index.php:337 application/views/qso/index.php:621
 #: application/views/station_profile/create.php:243
 #: application/views/station_profile/edit.php:265
-#: application/views/user/edit.php:919 application/views/view_log/qso.php:358
+#: application/views/user/edit.php:932 application/views/view_log/qso.php:358
 #: application/views/view_log/qso.php:693
 msgid "POTA Reference(s)"
 msgstr "POTA označení"
@@ -9983,7 +10147,7 @@ msgstr "Seznam spojení"
 #: application/views/awards/sig/qso_list.php:14
 #: application/views/dbtools/missinggridlist.php:45
 #: application/views/dbtools/showStateQsos.php:22
-#: application/views/logbookadvanced/index.php:933
+#: application/views/logbookadvanced/index.php:934
 #: application/views/logbookadvanced/mergedialog.php:27
 #: application/views/logbookadvanced/mergedialog.php:50
 #: application/views/logbookadvanced/qslcarousel.php:31
@@ -10225,8 +10389,8 @@ msgstr "Čtverec WAB"
 #: application/views/station_profile/edit.php:463
 #: application/views/stationsetup/locationlist.php:47
 #: application/views/stationsetup/locationlist.php:57
-#: application/views/user/edit.php:699 application/views/user/edit.php:703
-#: application/views/user/edit.php:801
+#: application/views/user/edit.php:712 application/views/user/edit.php:716
+#: application/views/user/edit.php:814
 msgid "No"
 msgstr "Ne"
 
@@ -10693,10 +10857,6 @@ msgstr "Kruhy vzdáleností"
 msgid "Maidenhead fields"
 msgstr "Pole lokátorů Maidenhead"
 
-#: application/views/azimuthal/index.php:48
-msgid "CQ zones"
-msgstr "CQ zóny"
-
 #: application/views/azimuthal/index.php:53
 msgid "ITU zones"
 msgstr "ITU zóny"
@@ -11082,7 +11242,7 @@ msgstr "Čerstvý spot (< 5 minut)"
 #: application/views/logbookadvanced/attachContest.php:14
 #: application/views/logbookadvanced/edit.php:13
 #: application/views/logbookadvanced/index.php:523
-#: application/views/logbookadvanced/index.php:1047
+#: application/views/logbookadvanced/index.php:1048
 #: application/views/logbookadvanced/useroptions.php:296
 #: application/views/qso/edit_ajax.php:42
 #: application/views/simplefle/index.php:84
@@ -11137,7 +11297,7 @@ msgstr "Klikněte pro zobrazení na IOTA-World.org"
 
 #: application/views/bandmap/list.php:125
 #: application/views/bandmap/list.php:413
-#: application/views/dxcalendar/index.php:19
+#: application/views/dxcalendar/index.php:219
 msgid "Source"
 msgstr "Zdroj"
 
@@ -11197,7 +11357,7 @@ msgstr "Spotter"
 #: application/views/logbookadvanced/attachContest.php:16
 #: application/views/logbookadvanced/edit.php:12
 #: application/views/logbookadvanced/index.php:544
-#: application/views/logbookadvanced/index.php:1041
+#: application/views/logbookadvanced/index.php:1042
 #: application/views/logbookadvanced/useroptions.php:284
 #: application/views/qso/edit_ajax.php:182 application/views/qso/index.php:390
 #: application/views/satellite/hamsatpost.php:113
@@ -11291,7 +11451,7 @@ msgid "Return to Home"
 msgstr "Návrat domů"
 
 #: application/views/bandmap/list.php:212
-#: application/views/interface_assets/header.php:328
+#: application/views/interface_assets/header.php:330
 msgid "DX Cluster"
 msgstr "DX Cluster"
 
@@ -11576,11 +11736,6 @@ msgstr "Podmód"
 msgid "DX Station"
 msgstr "DX stanice"
 
-#: application/views/bandmap/list.php:570
-#: application/views/bandmap/list.php:609
-msgid "Entity"
-msgstr "Entita"
-
 #: application/views/bandmap/list.php:571
 #: application/views/bandmap/list.php:615
 #: application/views/oqrs/notinlogform.php:30
@@ -11760,17 +11915,17 @@ msgid "USA County"
 msgstr "Označení okresu USA"
 
 #: application/views/bands/index.php:63
-#: application/views/interface_assets/header.php:251
+#: application/views/interface_assets/header.php:253
 msgid "WAPC"
 msgstr "WAPC"
 
 #: application/views/bands/index.php:64
-#: application/views/interface_assets/header.php:277
+#: application/views/interface_assets/header.php:279
 msgid "WAJA"
 msgstr "WAJA"
 
 #: application/views/bands/index.php:65
-#: application/views/interface_assets/header.php:315
+#: application/views/interface_assets/header.php:317
 msgid "WAS"
 msgstr "WAS"
 
@@ -11860,7 +12015,7 @@ msgstr "První QSO"
 
 #: application/views/callstats/index.php:142
 #: application/views/contesting/manager/import_legacy.php:41
-#: application/views/stationsetup/stationsetup.php:159
+#: application/views/stationsetup/stationsetup.php:160
 msgid "Last QSO"
 msgstr "Poslední QSO"
 
@@ -11891,7 +12046,7 @@ msgstr "RST R"
 
 #: application/views/calltester/call_info.php:53
 #: application/views/contesting/manager/export_cbr.php:194
-#: application/views/logbookadvanced/index.php:873
+#: application/views/logbookadvanced/index.php:874
 #: application/views/oqrs/showrequests.php:36
 #: application/views/qso/index.php:373
 #: application/views/station_profile/create.php:78
@@ -12037,7 +12192,7 @@ msgstr "Identifikace DXCC značky"
 #: application/views/countychecker/index.php:32
 #: application/views/dbtools/index.php:33
 #: application/views/interface_assets/footer.php:902
-#: application/views/logbookadvanced/index.php:878
+#: application/views/logbookadvanced/index.php:879
 #: application/views/wabtool/index.php:23
 #: application/views/zonechecker/index.php:16
 msgid "Callsign: "
@@ -12126,98 +12281,105 @@ msgstr ""
 "příslušné oprávnění."
 
 #: application/views/club/permissions.php:24
+#, php-format
+msgid ""
+"%s has the same rights as %s, and may additionally set QSL Sent / Received "
+"on all QSOs of this clubstation and manage its OQRS requests."
+msgstr ""
+
+#: application/views/club/permissions.php:25
 msgid "See available Permissions"
 msgstr "Zobrazit dostupná oprávnění"
 
-#: application/views/club/permissions.php:29
+#: application/views/club/permissions.php:30
 msgid "Available Permissions"
 msgstr "Dostupná oprávnění"
 
-#: application/views/club/permissions.php:36
+#: application/views/club/permissions.php:37
 #: application/views/dbtools/statecheckresult.php:17
 #: application/views/eqsl/download.php:45
 msgid "Action"
 msgstr "Akce"
 
-#: application/views/club/permissions.php:44
+#: application/views/club/permissions.php:45
 msgid "Log QSOs via Web GUI (live and post)"
 msgstr "Zapisovat QSO přes webové rozhraní (živě i dodatečně)"
 
-#: application/views/club/permissions.php:53
+#: application/views/club/permissions.php:54
 msgid "Log QSOs via API"
 msgstr "Zapisovat QSO přes API"
 
-#: application/views/club/permissions.php:62
+#: application/views/club/permissions.php:63
 msgid "Edit a QSO"
 msgstr "Upravit QSO"
 
-#: application/views/club/permissions.php:68
-#: application/views/club/permissions.php:89
+#: application/views/club/permissions.php:69
+#: application/views/club/permissions.php:90
 msgid "QSO was done by the operator"
 msgstr "QSO provedl operátor"
 
-#: application/views/club/permissions.php:74
-#: application/views/club/permissions.php:95
+#: application/views/club/permissions.php:75
+#: application/views/club/permissions.php:96
 msgid "QSO was done by another operator"
 msgstr "QSO provedl jiný operátor"
 
-#: application/views/club/permissions.php:83
+#: application/views/club/permissions.php:84
 msgid "Delete a QSO"
 msgstr "Smazat QSO"
 
-#: application/views/club/permissions.php:104
+#: application/views/club/permissions.php:105
 msgid "Manage Stationsetup (edit/create logbooks and locations)"
 msgstr "Spravovat Nastavení stanoviště (upravit/vytvořit deníky a umístění)"
 
-#: application/views/club/permissions.php:113
+#: application/views/club/permissions.php:114
 msgid "Manage Third-Party services"
 msgstr "Spravovat služby třetích stran"
 
-#: application/views/club/permissions.php:122
+#: application/views/club/permissions.php:123
 msgid "Import QSO per ADIF"
 msgstr "Importovat QSO pomocí ADIF"
 
-#: application/views/club/permissions.php:132
+#: application/views/club/permissions.php:133
 msgid "Export QSO per ADIF"
 msgstr "Exportovat QSO pomocí ADIF"
 
-#: application/views/club/permissions.php:138
+#: application/views/club/permissions.php:139
 msgid "Export own QSO per ADIF"
 msgstr "Exportovat vlastní QSO pomocí ADIF"
 
-#: application/views/club/permissions.php:147
+#: application/views/club/permissions.php:148
 msgid "Start or Create a Contest"
 msgstr "Spustit nebo vytvořit závod"
 
-#: application/views/club/permissions.php:153
+#: application/views/club/permissions.php:154
 msgid "Edit a Contest"
 msgstr "Upravit závod"
 
-#: application/views/club/permissions.php:163
+#: application/views/club/permissions.php:164
 msgid "User Management"
 msgstr "Správa uživatelů"
 
-#: application/views/club/permissions.php:169
+#: application/views/club/permissions.php:170
 msgid "Can create new users in Wavelog"
 msgstr "Může vytvářet nové uživatele ve Wavelogu"
 
-#: application/views/club/permissions.php:175
+#: application/views/club/permissions.php:176
 msgid "Can edit other users in Wavelog"
 msgstr "Může upravovat jiné uživatele ve Wavelogu"
 
-#: application/views/club/permissions.php:181
+#: application/views/club/permissions.php:182
 msgid "Can edit Club permissions and add/remove users"
 msgstr "Může upravovat oprávnění klubu a přidávat/odebírat uživatele"
 
-#: application/views/club/permissions.php:200
+#: application/views/club/permissions.php:201
 msgid "Users with Permissions"
 msgstr "Uživatelé s oprávněními"
 
-#: application/views/club/permissions.php:213
+#: application/views/club/permissions.php:214
 msgid "Add new User to Club"
 msgstr "Přidat nového uživatele do klubu"
 
-#: application/views/club/permissions.php:219
+#: application/views/club/permissions.php:220
 #, php-format
 msgid ""
 "You can only add users to the %s Clubstation if they already exist on this "
@@ -12226,7 +12388,7 @@ msgstr ""
 "Uživatele můžete přidat ke klubové stanici %s pouze pokud již existují na "
 "tomto Wavelog serveru."
 
-#: application/views/club/permissions.php:220
+#: application/views/club/permissions.php:221
 msgid ""
 "If they don't exist, please ask your Wavelog Administrator to create an "
 "account for them."
@@ -12234,7 +12396,7 @@ msgstr ""
 "Pokud neexistují, požádejte prosím správce Wavelogu, aby pro ně vytvořil "
 "účet."
 
-#: application/views/club/permissions.php:221
+#: application/views/club/permissions.php:222
 msgid ""
 "Search for the user by their callsign or first/lastname and select the "
 "permission level."
@@ -12242,46 +12404,46 @@ msgstr ""
 "Vyhledejte uživatele podle značky nebo jména/příjmení a vyberte úroveň "
 "oprávnění."
 
-#: application/views/club/permissions.php:227
+#: application/views/club/permissions.php:228
 msgid "User (Callsign or Name)"
 msgstr "Uživatel (Značka nebo Jméno)"
 
-#: application/views/club/permissions.php:228
-#: application/views/club/permissions.php:287
-#: application/views/club/permissions.php:334
+#: application/views/club/permissions.php:229
+#: application/views/club/permissions.php:289
+#: application/views/club/permissions.php:338
 msgid "Permission"
 msgstr "Oprávnění"
 
-#: application/views/club/permissions.php:235
+#: application/views/club/permissions.php:236
 msgid "Type at least 2 characters."
 msgstr "Zadejte alespoň 2 znaky."
 
-#: application/views/club/permissions.php:247
+#: application/views/club/permissions.php:249
 msgid "Notify the user via email"
 msgstr "Informovat uživatele e-mailem"
 
-#: application/views/club/permissions.php:266
+#: application/views/club/permissions.php:268
 msgid "No users currently have access to this club station."
 msgstr "Žádní uživatelé aktuálně nemají přístup k této klubové stanici."
 
-#: application/views/club/permissions.php:271
+#: application/views/club/permissions.php:273
 msgid "Edit Selected"
 msgstr "Upravit vybrané"
 
-#: application/views/club/permissions.php:274
+#: application/views/club/permissions.php:276
 #: application/views/contesting/manager/index.php:23
 msgid "Delete Selected"
 msgstr "Smazat vybrané"
 
-#: application/views/club/permissions.php:282
+#: application/views/club/permissions.php:284
 msgid "Firstname"
 msgstr "Jméno"
 
-#: application/views/club/permissions.php:283
+#: application/views/club/permissions.php:285
 msgid "Lastname"
 msgstr "Příjmení"
 
-#: application/views/club/permissions.php:285
+#: application/views/club/permissions.php:287
 #: application/views/contesting/logger/index.php:180
 #: application/views/user/edit.php:70 application/views/user/index.php:152
 #: application/views/user/login.php:51 application/views/user/login.php:63
@@ -12289,62 +12451,62 @@ msgstr "Příjmení"
 msgid "Username"
 msgstr "Uživatelské jméno"
 
-#: application/views/club/permissions.php:286
+#: application/views/club/permissions.php:288
 #: application/views/contesting/manager/export_cbr.php:257
 msgid "E-Mail"
 msgstr "E-mail"
 
-#: application/views/club/permissions.php:309
+#: application/views/club/permissions.php:313
 msgid "Wavelog Administrator"
 msgstr "Správce Wavelogu"
 
-#: application/views/club/permissions.php:326
+#: application/views/club/permissions.php:330
 msgid "You can modify the users permission level for this Clubstation."
 msgstr "Můžete upravit úroveň oprávnění uživatelů pro tuto klubovou stanici."
 
-#: application/views/club/permissions.php:333
+#: application/views/club/permissions.php:337
 msgid "User Callsign"
 msgstr "Značka uživatele"
 
-#: application/views/club/permissions.php:352
+#: application/views/club/permissions.php:357
 msgid "Notify the user via email about the change"
 msgstr "Informovat uživatele e-mailem o změně"
 
-#: application/views/club/permissions.php:382
+#: application/views/club/permissions.php:387
 msgid "Are you sure you want to delete this user from the club?"
 msgstr "Opravdu chcete tohoto uživatele odebrat z klubu?"
 
-#: application/views/club/permissions.php:386
+#: application/views/club/permissions.php:391
 #, php-format
 msgid "Callsign: %s"
 msgstr "Značka: %s"
 
-#: application/views/club/permissions.php:387
+#: application/views/club/permissions.php:392
 #, php-format
 msgid "Role: %s"
 msgstr "Role: %s"
 
-#: application/views/club/permissions.php:409
+#: application/views/club/permissions.php:414
 msgid "Edit Selected Members"
 msgstr "Upravit vybrané členy"
 
-#: application/views/club/permissions.php:415
+#: application/views/club/permissions.php:420
 msgid "Set the permission level for all selected members:"
 msgstr "Nastavit úroveň oprávnění pro všechny vybrané členy:"
 
-#: application/views/club/permissions.php:426
+#: application/views/club/permissions.php:432
 msgid "Notify the users via email about the change"
 msgstr "Informovat uživatele o změně e-mailem"
 
-#: application/views/club/permissions.php:443
+#: application/views/club/permissions.php:449
 msgid "Delete Selected Members"
 msgstr "Smazat vybrané členy"
 
-#: application/views/club/permissions.php:449
+#: application/views/club/permissions.php:455
 msgid "Are you sure you want to delete the selected users from the club?"
 msgstr "Opravdu chcete odebrat vybrané uživatele z klubu?"
 
-#: application/views/club/permissions.php:450
+#: application/views/club/permissions.php:456
 msgid "user(s) will be removed."
 msgstr "uživatel(ů) bude odebráno."
 
@@ -12383,7 +12545,7 @@ msgstr ""
 
 #: application/views/clublog/export.php:34
 #: application/views/hrdlog/export.php:34
-#: application/views/logbookadvanced/index.php:1065
+#: application/views/logbookadvanced/index.php:1066
 #: application/views/logbookadvanced/useroptions.php:336
 #: application/views/qrz/export.php:39
 #: application/views/qslprint/qslprint.php:44
@@ -12636,7 +12798,7 @@ msgstr "Název ADIF"
 #: application/views/contest_admin/edit.php:43
 #: application/views/contest_admin/edit.php:46
 #: application/views/debug/index.php:515 application/views/debug/index.php:526
-#: application/views/interface_assets/header.php:678
+#: application/views/interface_assets/header.php:683
 #: application/views/mode/create.php:46 application/views/mode/create.php:48
 #: application/views/mode/edit.php:57 application/views/mode/edit.php:60
 #: application/views/mode/index.php:8 application/views/mode/index.php:55
@@ -12716,7 +12878,7 @@ msgid "Set to active if to be listed in Contest-list"
 msgstr "Nastavit jako aktivní, aby byl uveden v seznamu závodů"
 
 #: application/views/contestcalendar/index.php:10
-#: application/views/dxcalendar/index.php:3
+#: application/views/dxcalendar/index.php:4
 #: application/views/hamsat/index.php:13
 msgid "This data comes from"
 msgstr "Tato data pocházejí z"
@@ -12986,7 +13148,7 @@ msgid "Time window"
 msgstr "Časové okno"
 
 #: application/views/contesting/logger/components/winkeyer.php:4
-#: application/views/user/edit.php:1370
+#: application/views/user/edit.php:1383
 msgid "Winkeyer"
 msgstr "Winkeyer"
 
@@ -13155,7 +13317,7 @@ msgstr "Cesta"
 #: application/views/qso/edit_ajax.php:41 application/views/qso/index.php:99
 #: application/views/search/lotw_unconfirmed_result.php:11
 #: application/views/search/search_result_ajax.php:132
-#: application/views/user/edit.php:655
+#: application/views/user/edit.php:668
 #: application/views/view_log/partial/log_ajax.php:168
 #: application/views/view_log/qso.php:617
 #: application/views/view_log/qso.php:619
@@ -13233,7 +13395,7 @@ msgstr "Načíst znovu"
 #: application/views/contesting/logger/index.php:104
 #: application/views/contesting/logger/index.php:171
 #: application/views/contesting/logger/index.php:198
-#: application/views/interface_assets/header.php:643
+#: application/views/interface_assets/header.php:648
 msgid "Switch Operator"
 msgstr "Přepnout operátora"
 
@@ -13295,13 +13457,13 @@ msgstr "Vpravo"
 
 #: application/views/contesting/logger/index.php:136
 #: application/views/dashboard/_options_menu.php:12
-#: application/views/user/edit.php:813
+#: application/views/user/edit.php:826
 msgid "Top"
 msgstr "Nahoře"
 
 #: application/views/contesting/logger/index.php:137
 #: application/views/dashboard/_options_menu.php:12
-#: application/views/user/edit.php:814
+#: application/views/user/edit.php:827
 msgid "Bottom"
 msgstr "Dole"
 
@@ -13494,7 +13656,7 @@ msgstr "Lokátor"
 
 #: application/views/contesting/manager/components/session_modal.php:121
 #: application/views/logbookadvanced/edit.php:21
-#: application/views/logbookadvanced/index.php:969
+#: application/views/logbookadvanced/index.php:970
 #: application/views/logbookadvanced/useroptions.php:97
 #: application/views/qso/edit_ajax.php:176
 msgid "QTH"
@@ -13600,7 +13762,7 @@ msgid ""
 msgstr "Nemáte oprávnění exportovat soubory. Kontaktujte funkcionáře stanice."
 
 #: application/views/contesting/manager/export_cbr.php:46
-#: application/views/interface_assets/header.php:566
+#: application/views/interface_assets/header.php:568
 msgid "Cabrillo Export"
 msgstr "Export Cabrillo"
 
@@ -13745,7 +13907,7 @@ msgstr ""
 #: application/views/station_profile/edit.php:464
 #: application/views/stationsetup/locationlist.php:49
 #: application/views/stationsetup/locationlist.php:59
-#: application/views/user/edit.php:1266
+#: application/views/user/edit.php:1279
 msgid "Yes"
 msgstr "Ano"
 
@@ -13789,7 +13951,7 @@ msgid "Download Cabrillo"
 msgstr "Stáhnout Cabrillo"
 
 #: application/views/contesting/manager/export_edi.php:46
-#: application/views/interface_assets/header.php:568
+#: application/views/interface_assets/header.php:570
 msgid "EDI Export"
 msgstr "Export EDI"
 
@@ -13992,7 +14154,7 @@ msgid "Are you sure you want to import the selected contest sessions?"
 msgstr "Opravdu chcete importovat vybrané relace závodů?"
 
 #: application/views/contesting/manager/index.php:17
-#: application/views/interface_assets/header.php:363
+#: application/views/interface_assets/header.php:365
 msgid "Contests"
 msgstr "Závody"
 
@@ -14035,10 +14197,6 @@ msgstr "Dokončeno"
 #: application/views/contesting/manager/index.php:60
 msgid "START"
 msgstr "START"
-
-#: application/views/contesting/manager/index.php:95
-msgid "Export ADIF"
-msgstr "Exportovat ADIF"
 
 #: application/views/contesting/manager/index.php:98
 msgid "Export CBR"
@@ -14171,7 +14329,7 @@ msgid "GeoJSON"
 msgstr "GeoJSON"
 
 #: application/views/countychecker/index.php:13
-#: application/views/interface_assets/header.php:424
+#: application/views/interface_assets/header.php:426
 msgid "Log"
 msgstr "Deník"
 
@@ -14290,9 +14448,9 @@ msgstr "Identifikátor"
 #: application/views/options/appearance.php:57
 #: application/views/station_profile/create.php:313
 #: application/views/station_profile/edit.php:336
-#: application/views/stationsetup/stationsetup.php:104
-#: application/views/user/edit.php:556 application/views/user/edit.php:557
-#: application/views/user/edit.php:1229 application/views/user/edit.php:1309
+#: application/views/stationsetup/stationsetup.php:105
+#: application/views/user/edit.php:569 application/views/user/edit.php:570
+#: application/views/user/edit.php:1242 application/views/user/edit.php:1322
 msgid "Enabled"
 msgstr "Povoleno"
 
@@ -14411,8 +14569,8 @@ msgstr ""
 
 #: application/views/cron/index.php:74
 #: application/views/stationsetup/locationlist.php:9
-#: application/views/stationsetup/stationsetup.php:42
-#: application/views/stationsetup/stationsetup.php:154
+#: application/views/stationsetup/stationsetup.php:43
+#: application/views/stationsetup/stationsetup.php:155
 msgid "ID"
 msgstr "ID"
 
@@ -14465,42 +14623,42 @@ msgstr "Exportovat"
 
 #: application/views/dashboard/_options_menu.php:12
 #: application/views/dashboard/_options_menu.php:15
-#: application/views/user/edit.php:815
+#: application/views/user/edit.php:828
 msgid "Off"
 msgstr "Vypnuto"
 
 #: application/views/dashboard/_options_menu.php:15
-#: application/views/user/edit.php:799
+#: application/views/user/edit.php:812
 msgid "Map at left"
 msgstr "Mapa vlevo"
 
 #: application/views/dashboard/_options_menu.php:15
-#: application/views/user/edit.php:800
+#: application/views/user/edit.php:813
 msgid "Map at right"
 msgstr "Mapa vpravo"
 
 #: application/views/dashboard/_options_menu.php:15
-#: application/views/user/edit.php:798
+#: application/views/user/edit.php:811
 msgid "Map on top"
 msgstr "Mapa nahoře"
 
 #: application/views/dashboard/_options_menu.php:17
 #: application/views/dashboard/index.php:487
 #: application/views/dashboard/index.php:490
-#: application/views/user/edit.php:865 application/views/visitor/index.php:264
+#: application/views/user/edit.php:878 application/views/visitor/index.php:264
 msgid "DXCCs Breakdown"
 msgstr "Rozpis DXCC"
 
 #: application/views/dashboard/_options_menu.php:18
 #: application/views/dashboard/index.php:693
 #: application/views/dashboard/index.php:696
-#: application/views/user/edit.php:871
+#: application/views/user/edit.php:884
 msgid "VUCC-Grids"
 msgstr "VUCC lokátory"
 
 #: application/views/dashboard/_options_menu.php:22
 #: application/views/dashboard/index.php:666
-#: application/views/user/edit.php:870 application/views/user/edit.php:1173
+#: application/views/user/edit.php:883 application/views/user/edit.php:1186
 msgid "Club Log"
 msgstr "Club Log"
 
@@ -14515,13 +14673,13 @@ msgstr "Statistiky KPI"
 #: application/views/dashboard/_options_menu.php:33
 #: application/views/dashboard/index.php:411
 #: application/views/dashboard/index.php:414
-#: application/views/user/edit.php:851
+#: application/views/user/edit.php:864
 msgid "Active Expeditions"
 msgstr "Aktivní expedice"
 
 #: application/views/dashboard/_options_menu.php:36
 #: application/views/dashboard/index.php:458
-#: application/views/user/edit.php:861
+#: application/views/user/edit.php:874
 msgid "Active Contests"
 msgstr "Aktivní závody"
 
@@ -14696,6 +14854,7 @@ msgstr[1] "Zobrazuje se max. %d předchozích kontaktů"
 msgstr[2] "Zobrazuje se max. %d předchozích kontaktů"
 
 #: application/views/dashboard/index.php:419
+#: application/views/dxcalendar/index.php:119
 msgid "Dates"
 msgstr "Termíny"
 
@@ -14715,6 +14874,7 @@ msgid "Deleted DXCCs"
 msgstr "Smazané DXCC"
 
 #: application/views/dashboard/index.php:515
+#: application/views/dxcalendar/index.php:186
 #: application/views/visitor/index.php:279
 msgid "Needed"
 msgstr "Zbývá"
@@ -16281,10 +16441,113 @@ msgstr ""
 msgid "Only QSOs with a gridsquare defined will be exported!"
 msgstr "Budou exportována pouze QSO s definovaným lokátorem!"
 
-#: application/views/dxcalendar/index.php:18
-#: application/views/view_log/qso.php:444
-msgid "QSL Info"
-msgstr "QSL Info"
+#: application/views/dxcalendar/index.php:9
+msgid "No DXpeditions found"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:43
+#: application/views/dxcalendar/index.php:90
+#: application/views/dxcalendar/index.php:141
+msgid "On air now"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:47
+msgid "Active DXpeditions today"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:54
+#: application/views/dxcalendar/index.php:91
+msgid "Needed DXCC"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:58
+msgid "Not worked in active logbook"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:65
+msgid "Worked, unconfirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:69
+msgid "Entities needing confirmation"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:76
+msgid "Total upcoming"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:80
+#, php-format
+msgid "%d needed IOTA refs"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:92
+#: application/views/dxcalendar/index.php:182
+msgid "Unconfirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:93
+msgid "Needed IOTA"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:99
+msgid "Search callsign, DXCC, IOTA …"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:103
+#, php-format
+msgid "%d shown"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:141
+msgid "Ended"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:141
+msgid "Upcoming"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:167
+msgid "Callsign worked"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:167
+msgid "Callsign worked and confirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:168
+msgid "Search in logbook"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:169
+msgid "External info"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:178
+msgid "DXCC confirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:182
+msgid "DXCC worked, not confirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:186
+msgid "DXCC not worked in active logbook"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:205
+msgid "Island reference not worked in active logbook"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:209
+#: application/views/station_profile/create.php:201
+#: application/views/station_profile/edit.php:223
+msgid "IOTA World website"
+msgstr "Webové stránky IOTA World"
+
+#: application/views/dxcalendar/index.php:235
+msgid "No matching DXpeditions"
+msgstr ""
 
 #: application/views/email/admin_reset_password.php:3
 #: application/views/email/forgot_password.php:3
@@ -16501,7 +16764,7 @@ msgstr "Nahrát QSO"
 #: application/views/eqsl/download.php:17 application/views/eqsl/export.php:16
 #: application/views/eqsl/import.php:15 application/views/eqsl/result.php:17
 #: application/views/eqsl/tools.php:15
-#: application/views/interface_assets/header.php:326
+#: application/views/interface_assets/header.php:328
 msgid "Tools"
 msgstr "Nástroje"
 
@@ -16679,11 +16942,11 @@ msgid "QSL Date"
 msgstr "Datum QSL"
 
 #: application/views/eqslcard/index.php:68
-#: application/views/interface_assets/footer.php:2700
-#: application/views/interface_assets/footer.php:2718
-#: application/views/interface_assets/footer.php:2737
-#: application/views/interface_assets/footer.php:2755
-#: application/views/qslcard/index.php:72
+#: application/views/interface_assets/footer.php:2752
+#: application/views/interface_assets/footer.php:2770
+#: application/views/interface_assets/footer.php:2789
+#: application/views/interface_assets/footer.php:2807
+#: application/views/qslcard/index.php:73
 #: application/views/statistics/antennaanalytics.php:85
 #: application/views/view_log/qso.php:729
 #: application/views/view_log/qso.php:737
@@ -16788,7 +17051,7 @@ msgstr ""
 msgid "The Code can be requested at %s"
 msgstr "Kód lze vyžádat na %s"
 
-#: application/views/hrdlog/export.php:25
+#: application/views/hrdlog/export.php:25 application/views/qrz/export.php:30
 #: application/views/webadif/export.php:34
 msgid "This might take a while as QSO uploads are processed sequentially."
 msgstr "Toto může chvíli trvat, protože nahrávání QSO se zpracovává sekvenčně."
@@ -16867,12 +17130,12 @@ msgid "Warning! Are you sure you want delete QSO with "
 msgstr "Varování! Jste si jisti, že chcete smazat QSO s "
 
 #: application/views/interface_assets/footer.php:48
-#: application/views/user/edit.php:670
+#: application/views/user/edit.php:683
 msgid "Colors"
 msgstr "Barvy"
 
 #: application/views/interface_assets/footer.php:55
-#: application/views/user/edit.php:736
+#: application/views/user/edit.php:749
 #: application/views/visitor/layout/footer.php:13
 msgid "Night Shadow"
 msgstr "Stín noci"
@@ -17264,7 +17527,7 @@ msgstr ""
 "nastavení."
 
 #: application/views/interface_assets/footer.php:231
-#: application/views/interface_assets/header.php:631
+#: application/views/interface_assets/header.php:636
 #: application/views/options/tabs.php:37
 msgid "Version Info"
 msgstr "Informace o verzi"
@@ -17387,72 +17650,72 @@ msgstr "lokátor"
 msgid "Total count"
 msgstr "Celkový počet"
 
-#: application/views/interface_assets/footer.php:2447
+#: application/views/interface_assets/footer.php:2499
 msgid "QSL Card for "
 msgstr "QSL lístek pro "
 
-#: application/views/interface_assets/footer.php:2467
+#: application/views/interface_assets/footer.php:2519
 msgid "Warning! Are you sure you want to delete this QSL card?"
 msgstr "Varování! Opravdu chcete smazat tento QSL lístek?"
 
-#: application/views/interface_assets/footer.php:2507
+#: application/views/interface_assets/footer.php:2559
 #: application/views/view_log/qso.php:43
 msgid "eQSL Card"
 msgstr "eQSL karta"
 
-#: application/views/interface_assets/footer.php:2509
+#: application/views/interface_assets/footer.php:2561
 msgid "eQSL Card for "
 msgstr "eQSL karta pro "
 
-#: application/views/interface_assets/footer.php:2711
-#: application/views/interface_assets/footer.php:2748
+#: application/views/interface_assets/footer.php:2763
+#: application/views/interface_assets/footer.php:2800
 #: application/views/view_log/qso.php:727
 msgid "QSL image file"
 msgstr "Soubor s obrázkem QSL"
 
-#: application/views/interface_assets/footer.php:2730
+#: application/views/interface_assets/footer.php:2782
 msgid "Front QSL Card"
 msgstr "Přední strana QSL lístku"
 
-#: application/views/interface_assets/footer.php:2766
+#: application/views/interface_assets/footer.php:2818
 msgid "Back QSL Card"
 msgstr "Zadní strana QSL lístku"
 
-#: application/views/interface_assets/footer.php:2770
+#: application/views/interface_assets/footer.php:2822
 msgid "The QSL card upload could not be completed."
 msgstr "Nahrání QSL lístku se nepodařilo dokončit."
 
-#: application/views/interface_assets/footer.php:2770
+#: application/views/interface_assets/footer.php:2822
 #: application/views/qslpostcard/designer.php:31
 msgid "Upload failed"
 msgstr "Nahrání selhalo"
 
-#: application/views/interface_assets/footer.php:2778
-#: application/views/interface_assets/footer.php:2803
+#: application/views/interface_assets/footer.php:2830
+#: application/views/interface_assets/footer.php:2855
 msgid "Add additional QSOs to a QSL Card"
 msgstr "Přidat další QSO na QSL lístek"
 
-#: application/views/interface_assets/footer.php:2814
+#: application/views/interface_assets/footer.php:2866
 msgid "Something went wrong. Please try again!"
 msgstr "Něco se pokazilo. Zkuste to znovu!"
 
-#: application/views/interface_assets/footer.php:2900
+#: application/views/interface_assets/footer.php:2952
 msgid "US Counties for state"
 msgstr "Okresy USA pro stát"
 
-#: application/views/interface_assets/footer.php:2948
+#: application/views/interface_assets/footer.php:3000
 msgid "Worked counties for state:"
 msgstr "Navázané okresy pro stát:"
 
-#: application/views/interface_assets/footer.php:2949
+#: application/views/interface_assets/footer.php:3001
 msgid "Confirmed counties for state:"
 msgstr "Potvrzené okresy pro stát:"
 
-#: application/views/interface_assets/footer.php:2950
+#: application/views/interface_assets/footer.php:3002
 msgid "Counties in state:"
 msgstr "Okresy ve státě:"
 
-#: application/views/interface_assets/footer.php:2951
+#: application/views/interface_assets/footer.php:3003
 msgid "Needed counties for state:"
 msgstr "Potřebné okresy pro stát:"
 
@@ -17522,256 +17785,256 @@ msgstr "Mezinárodní"
 msgid "CQ WAZ"
 msgstr "CQ WAZ"
 
-#: application/views/interface_assets/header.php:210
+#: application/views/interface_assets/header.php:212
 msgid "ITU"
 msgstr "ITU"
 
-#: application/views/interface_assets/header.php:216
+#: application/views/interface_assets/header.php:218
 msgid "Worked All Europe (WAE)"
 msgstr "Worked All Europe (WAE)"
 
-#: application/views/interface_assets/header.php:220
+#: application/views/interface_assets/header.php:222
 msgid "Worked All Prefixes (WPX)"
 msgstr "Worked All Prefixes (WPX)"
 
-#: application/views/interface_assets/header.php:222
+#: application/views/interface_assets/header.php:224
 msgid "World Wide Flora Fauna (WWFF)"
 msgstr "World Wide Flora Fauna (WWFF)"
 
-#: application/views/interface_assets/header.php:229
+#: application/views/interface_assets/header.php:231
 msgid "AMSAT Rover"
 msgstr "AMSAT Rover"
 
-#: application/views/interface_assets/header.php:243
+#: application/views/interface_assets/header.php:245
 msgid "Canada"
 msgstr "Kanada"
 
-#: application/views/interface_assets/header.php:249
+#: application/views/interface_assets/header.php:251
 msgid "China"
 msgstr "Čína"
 
-#: application/views/interface_assets/header.php:255
+#: application/views/interface_assets/header.php:257
 msgid "Germany"
 msgstr "Německo"
 
-#: application/views/interface_assets/header.php:259
+#: application/views/interface_assets/header.php:261
 msgid "DL Gridmaster"
 msgstr "DL Gridmaster"
 
-#: application/views/interface_assets/header.php:263
+#: application/views/interface_assets/header.php:265
 msgid "Great Britain"
 msgstr "Velká Británie"
 
-#: application/views/interface_assets/header.php:265
+#: application/views/interface_assets/header.php:267
 msgid "WAB"
 msgstr "WAB"
 
-#: application/views/interface_assets/header.php:269
+#: application/views/interface_assets/header.php:271
 msgid "Italy"
 msgstr "Itálie"
 
-#: application/views/interface_assets/header.php:275
+#: application/views/interface_assets/header.php:277
 msgid "Japan"
 msgstr "Japonsko"
 
-#: application/views/interface_assets/header.php:283
+#: application/views/interface_assets/header.php:285
 msgid "JA Gridmaster"
 msgstr "JA Gridmaster"
 
-#: application/views/interface_assets/header.php:287
+#: application/views/interface_assets/header.php:289
 msgid "Luxemburg"
 msgstr "Lucembursko"
 
-#: application/views/interface_assets/header.php:289
+#: application/views/interface_assets/header.php:291
 msgid "LX Gridmaster"
 msgstr "LX Gridmaster"
 
-#: application/views/interface_assets/header.php:293
+#: application/views/interface_assets/header.php:295
 msgid "Poland"
 msgstr "Polsko"
 
-#: application/views/interface_assets/header.php:299
+#: application/views/interface_assets/header.php:301
 msgid "Switzerland"
 msgstr "Švýcarsko"
 
-#: application/views/interface_assets/header.php:305
+#: application/views/interface_assets/header.php:307
 msgid "The Netherlands"
 msgstr "Nizozemsko"
 
-#: application/views/interface_assets/header.php:307
+#: application/views/interface_assets/header.php:309
 msgid "WAP Worked All Provinces"
 msgstr "WAP Worked All Provinces"
 
-#: application/views/interface_assets/header.php:311
+#: application/views/interface_assets/header.php:313
 msgid "USA"
 msgstr "USA"
 
-#: application/views/interface_assets/header.php:317
+#: application/views/interface_assets/header.php:319
 msgid "US Gridmaster"
 msgstr "US Gridmaster"
 
-#: application/views/interface_assets/header.php:340
+#: application/views/interface_assets/header.php:342
 msgid "Satellite Pass"
 msgstr "Přelet satelitu"
 
-#: application/views/interface_assets/header.php:354
-#: application/views/stationsetup/stationsetup.php:146
+#: application/views/interface_assets/header.php:356
+#: application/views/stationsetup/stationsetup.php:147
 msgid "Admin"
 msgstr "Správa"
 
-#: application/views/interface_assets/header.php:359
+#: application/views/interface_assets/header.php:361
 msgid "Global Options"
 msgstr "Globální nastavení"
 
-#: application/views/interface_assets/header.php:371
+#: application/views/interface_assets/header.php:373
 msgid "Update Country Files"
 msgstr "Aktualizace souborů"
 
-#: application/views/interface_assets/header.php:375
+#: application/views/interface_assets/header.php:377
 msgid "Debug Information"
 msgstr "Informace pro ladění"
 
-#: application/views/interface_assets/header.php:422
+#: application/views/interface_assets/header.php:424
 msgid "Add/Search Callsign"
 msgstr "Přidat/Vyhledat značku"
 
-#: application/views/interface_assets/header.php:431
+#: application/views/interface_assets/header.php:433
 #: application/views/logbookadvanced/index.php:779
-#: application/views/oqrs/index.php:28 application/views/user/edit.php:602
+#: application/views/oqrs/index.php:28 application/views/user/edit.php:615
 #: application/views/visitor/layout/header.php:95
 msgid "Search Callsign"
 msgstr "Hledat značku"
 
-#: application/views/interface_assets/header.php:495
+#: application/views/interface_assets/header.php:497
 #, php-format
 msgctxt "Operator: Callsign"
 msgid "Op: %s"
 msgstr "Operátor: %s"
 
-#: application/views/interface_assets/header.php:505
+#: application/views/interface_assets/header.php:507
 #: application/views/user/edit.php:58
 msgid "Account"
 msgstr "Informace o účtu"
 
-#: application/views/interface_assets/header.php:511
+#: application/views/interface_assets/header.php:513
 msgid "Band Edges"
 msgstr "Hranice pásem"
 
-#: application/views/interface_assets/header.php:519
+#: application/views/interface_assets/header.php:521
 msgid "Switch to Clubstation"
 msgstr "Přepnout na klubovou stanici"
 
-#: application/views/interface_assets/header.php:522
+#: application/views/interface_assets/header.php:524
 msgid "Switch to Clubstation:"
 msgstr "Přepnout na klubovou stanici:"
 
-#: application/views/interface_assets/header.php:527
+#: application/views/interface_assets/header.php:529
 #: application/views/user/modals/first_login_wizard.php:119
 #: application/views/user/modals/first_login_wizard.php:133
 #, php-format
 msgid "Switch to %s"
 msgstr "Přepnout na %s"
 
-#: application/views/interface_assets/header.php:531
+#: application/views/interface_assets/header.php:533
 #, php-format
 msgctxt "Managing a Club Callsign"
 msgid "Manage %s"
 msgstr "Spravovat %s"
 
-#: application/views/interface_assets/header.php:544
+#: application/views/interface_assets/header.php:546
 msgid "No Clubstations available"
 msgstr "Nejsou k dispozici žádné klubové stanice"
 
-#: application/views/interface_assets/header.php:556
+#: application/views/interface_assets/header.php:558
 msgid "Other Export Options"
 msgstr "Další možnosti exportu"
 
-#: application/views/interface_assets/header.php:590
+#: application/views/interface_assets/header.php:594
 msgid "QSL Queue"
 msgstr "Fronta QSL"
 
-#: application/views/interface_assets/header.php:591
+#: application/views/interface_assets/header.php:595
 msgid "Labels"
 msgstr "Štítky"
 
-#: application/views/interface_assets/header.php:598
+#: application/views/interface_assets/header.php:603
 msgid "Third-Party Services"
 msgstr "Služby třetích stran"
 
-#: application/views/interface_assets/header.php:601
+#: application/views/interface_assets/header.php:606
 msgid "eQSL Import / Export"
 msgstr "eQSL import / export"
 
-#: application/views/interface_assets/header.php:602
+#: application/views/interface_assets/header.php:607
 msgid "HRDLog Logbook"
 msgstr "Deník HRDLog"
 
-#: application/views/interface_assets/header.php:605
+#: application/views/interface_assets/header.php:610
 msgid "Clublog Import / Export"
 msgstr "Import / Export Clublog"
 
-#: application/views/interface_assets/header.php:608
+#: application/views/interface_assets/header.php:613
 msgid "DCL Export"
 msgstr "Export DCL"
 
-#: application/views/interface_assets/header.php:616
+#: application/views/interface_assets/header.php:621
 msgid "API Keys"
 msgstr "API klíče"
 
-#: application/views/interface_assets/header.php:621
+#: application/views/interface_assets/header.php:626
 msgid "Internal tools"
 msgstr "Interní nástroje"
 
-#: application/views/interface_assets/header.php:623
+#: application/views/interface_assets/header.php:628
 msgid "Callsign DXCC checker"
 msgstr "Kontrola DXCC značky"
 
-#: application/views/interface_assets/header.php:624
+#: application/views/interface_assets/header.php:629
 msgid "GeoJSON QSO Map"
 msgstr "Mapa QSO GeoJSON"
 
-#: application/views/interface_assets/header.php:625
+#: application/views/interface_assets/header.php:630
 msgid "Gridsquare Zone checker"
 msgstr "Kontrola zóny lokátoru"
 
-#: application/views/interface_assets/header.php:632
-#: application/views/logbookadvanced/index.php:919
+#: application/views/interface_assets/header.php:637
+#: application/views/logbookadvanced/index.php:920
 msgid "Help"
 msgstr "Nápověda"
 
-#: application/views/interface_assets/header.php:633
+#: application/views/interface_assets/header.php:638
 msgid "Forum"
 msgstr "Fórum"
 
-#: application/views/interface_assets/header.php:637
+#: application/views/interface_assets/header.php:642
 #, php-format
 msgid "Stop impersonate and switch back to %s"
 msgstr "Zastavit zastupování a přepnout zpět na %s"
 
-#: application/views/interface_assets/header.php:638
+#: application/views/interface_assets/header.php:643
 #, php-format
 msgid "Switch back to %s"
 msgstr "Přepnout zpět na %s"
 
-#: application/views/interface_assets/header.php:645
+#: application/views/interface_assets/header.php:650
 msgid "Logout"
 msgstr "Odhlásit se"
 
-#: application/views/interface_assets/header.php:651
+#: application/views/interface_assets/header.php:656
 msgid "Station locations and logbooks"
 msgstr "Umístění stanic a deníky"
 
-#: application/views/interface_assets/header.php:653
+#: application/views/interface_assets/header.php:658
 msgid "Select a Location"
 msgstr "Vybrat umístění"
 
-#: application/views/interface_assets/header.php:701
+#: application/views/interface_assets/header.php:706
 msgid "You miss station-locations here? Go to stationsetup and fav them"
 msgstr ""
 "Chybí vám zde umístění stanic? Přejděte do Nastavení stanoviště a označte je "
 "jako oblíbená"
 
-#: application/views/interface_assets/header.php:738
+#: application/views/interface_assets/header.php:743
 msgid "Extras"
 msgstr "Doplňky"
 
@@ -18698,7 +18961,7 @@ msgid "DARC DOK"
 msgstr "DARC DOK"
 
 #: application/views/logbookadvanced/edit.php:38
-#: application/views/logbookadvanced/index.php:1035
+#: application/views/logbookadvanced/index.php:1036
 #: application/views/logbookadvanced/useroptions.php:263
 #: application/views/map/qso_map.php:22 application/views/qso/edit_ajax.php:312
 #: application/views/qso/index.php:503 application/views/view_log/qso.php:430
@@ -18775,7 +19038,7 @@ msgstr "Metoda odeslání QSL"
 
 #: application/views/logbookadvanced/edit.php:61
 #: application/views/logbookadvanced/index.php:727
-#: application/views/logbookadvanced/index.php:972
+#: application/views/logbookadvanced/index.php:973
 #: application/views/logbookadvanced/useroptions.php:103
 msgid "QSL via"
 msgstr "QSL via"
@@ -19404,7 +19667,7 @@ msgid "You need to select exactly 2 QSOs to merge!"
 msgstr "Ke sloučení musíte vybrat přesně 2 QSO!"
 
 #: application/views/logbookadvanced/index.php:86
-#: application/views/logbookadvanced/index.php:857
+#: application/views/logbookadvanced/index.php:858
 msgid "Merge QSOs"
 msgstr "Sloučit QSO"
 
@@ -19504,7 +19767,7 @@ msgid "To"
 msgstr "do"
 
 #: application/views/logbookadvanced/index.php:374
-#: application/views/logbookadvanced/index.php:945
+#: application/views/logbookadvanced/index.php:946
 #: application/views/logbookadvanced/useroptions.php:40
 msgid "Dx"
 msgstr "Dx"
@@ -19515,7 +19778,7 @@ msgid "None/Empty"
 msgstr "Žádné/Prázdné"
 
 #: application/views/logbookadvanced/index.php:538
-#: application/views/logbookadvanced/index.php:890
+#: application/views/logbookadvanced/index.php:891
 msgid "Invalid"
 msgstr "Neplatné"
 
@@ -19528,7 +19791,7 @@ msgstr ""
 "rovné této hodnotě."
 
 #: application/views/logbookadvanced/index.php:552
-#: application/views/logbookadvanced/index.php:936
+#: application/views/logbookadvanced/index.php:937
 #: application/views/logbookadvanced/useroptions.php:28
 #: application/views/satellite/passtable.php:10
 #: application/views/satellite/skedtable.php:9
@@ -19785,93 +20048,93 @@ msgstr "QSL prezentace"
 msgid "Print QSL Card"
 msgstr "Vytisknout QSL lístek"
 
-#: application/views/logbookadvanced/index.php:860
+#: application/views/logbookadvanced/index.php:861
 msgid "Attach to Contest"
 msgstr "Připojit k závodu"
 
-#: application/views/logbookadvanced/index.php:861
+#: application/views/logbookadvanced/index.php:862
 msgid "Detach from Contest"
 msgstr "Odpojit od závodu"
 
-#: application/views/logbookadvanced/index.php:862
+#: application/views/logbookadvanced/index.php:863
 msgid "Export to CSV"
 msgstr "Exportovat do CSV"
 
-#: application/views/logbookadvanced/index.php:866
+#: application/views/logbookadvanced/index.php:867
 #: application/views/oqrs/showrequests.php:63
 msgid "# Results"
 msgstr "# Výsledky"
 
-#: application/views/logbookadvanced/index.php:887
+#: application/views/logbookadvanced/index.php:888
 msgid "Dupes"
 msgstr "Duplicity"
 
-#: application/views/logbookadvanced/index.php:903
+#: application/views/logbookadvanced/index.php:904
 msgid "Globe map"
 msgstr "Globální mapa"
 
-#: application/views/logbookadvanced/index.php:939
+#: application/views/logbookadvanced/index.php:940
 #: application/views/logbookadvanced/useroptions.php:349
 msgid "Last modified"
 msgstr "Naposledy upraveno"
 
-#: application/views/logbookadvanced/index.php:942
+#: application/views/logbookadvanced/index.php:943
 #: application/views/logbookadvanced/useroptions.php:34
 msgid "De"
 msgstr "De"
 
-#: application/views/logbookadvanced/index.php:987
+#: application/views/logbookadvanced/index.php:988
 #: application/views/logbookadvanced/useroptions.php:142
 #: application/views/qso/edit_ajax.php:413
-#: application/views/timeline/index.php:81 application/views/user/edit.php:769
+#: application/views/timeline/index.php:81 application/views/user/edit.php:782
 msgid "QRZ"
 msgstr "QRZ"
 
-#: application/views/logbookadvanced/index.php:993
+#: application/views/logbookadvanced/index.php:994
 #: application/views/logbookadvanced/useroptions.php:154
 #: application/views/qso/edit_ajax.php:510
 msgid "QSL Msg (S)"
 msgstr "QSL zpráva (O)"
 
-#: application/views/logbookadvanced/index.php:996
+#: application/views/logbookadvanced/index.php:997
 #: application/views/logbookadvanced/useroptions.php:160
 #: application/views/qso/edit_ajax.php:519
 msgid "QSL Msg (R)"
 msgstr "QSL zpráva (P)"
 
-#: application/views/logbookadvanced/index.php:1032
+#: application/views/logbookadvanced/index.php:1033
 #: application/views/qso/edit_ajax.php:381 application/views/qso/index.php:356
 #: application/views/qso/index.php:639
 #: application/views/stationsetup/locationlist.php:27
-#: application/views/user/edit.php:923 application/views/view_log/qso.php:396
+#: application/views/user/edit.php:936 application/views/view_log/qso.php:396
 #: application/views/view_log/qso.php:705
 msgid "SIG Info"
 msgstr "SIG info"
 
-#: application/views/logbookadvanced/index.php:1050
+#: application/views/logbookadvanced/index.php:1051
 #: application/views/logbookadvanced/useroptions.php:302
 msgid "My Refs"
 msgstr "Moje reference"
 
-#: application/views/logbookadvanced/index.php:1059
+#: application/views/logbookadvanced/index.php:1060
 msgid "Ant az"
 msgstr "Ant az"
 
-#: application/views/logbookadvanced/index.php:1059
+#: application/views/logbookadvanced/index.php:1060
 #: application/views/logbookadvanced/useroptions.php:324
 msgid "Antenna azimuth"
 msgstr "Azimut antény"
 
-#: application/views/logbookadvanced/index.php:1062
+#: application/views/logbookadvanced/index.php:1063
 msgid "Ant el"
 msgstr "Ant el"
 
-#: application/views/logbookadvanced/index.php:1062
+#: application/views/logbookadvanced/index.php:1063
 #: application/views/logbookadvanced/useroptions.php:330
 msgid "Antenna elevation"
 msgstr "Elevace antény"
 
-#: application/views/logbookadvanced/index.php:1068
+#: application/views/logbookadvanced/index.php:1069
 #: application/views/logbookadvanced/useroptions.php:342
 msgid "Station power"
 msgstr "Výkon stanice"
@@ -21314,7 +21577,7 @@ msgstr "Typ potvrzení"
 msgid "You are using %s of disk space to store QSL Card assets"
 msgstr "Používáte %s místa na disku pro ukládání QSL karet"
 
-#: application/views/qslcard/index.php:71
+#: application/views/qslcard/index.php:72
 msgid "Add Qsos"
 msgstr "Přidat spojení"
 
@@ -23072,11 +23335,6 @@ msgstr "IOTA reference stanice. Například: EU-005"
 
 #: application/views/station_profile/create.php:201
 #: application/views/station_profile/edit.php:223
-msgid "IOTA World website"
-msgstr "Webové stránky IOTA World"
-
-#: application/views/station_profile/create.php:201
-#: application/views/station_profile/edit.php:223
 #, php-format
 msgid "You can look up IOTA references at the %s."
 msgstr "IOTA reference můžete vyhledat na %s."
@@ -23140,7 +23398,7 @@ msgstr "Informace o skupině se speciálním zájmem stanice (např. DA/NW-357).
 
 #: application/views/station_profile/create.php:277
 #: application/views/station_profile/edit.php:299
-#: application/views/user/edit.php:1147
+#: application/views/user/edit.php:1160
 #, php-format
 msgid "Trouble? Check the %swiki%s."
 msgstr "Problémy? Podívejte se na %swiki%s."
@@ -23371,7 +23629,7 @@ msgid "Link Location"
 msgstr "Propojit umístění"
 
 #: application/views/stationsetup/linkedlocations.php:31
-#: application/views/stationsetup/stationsetup.php:155
+#: application/views/stationsetup/stationsetup.php:156
 msgid "Profile Name"
 msgstr "Název profilu"
 
@@ -23450,7 +23708,7 @@ msgid "Edit Container Name"
 msgstr "Upravit název kontejneru"
 
 #: application/views/stationsetup/stationsetup.php:7
-#: application/views/stationsetup/stationsetup.php:45
+#: application/views/stationsetup/stationsetup.php:46
 msgid "Edit Linked Locations"
 msgstr "Upravit propojená umístění"
 
@@ -23462,7 +23720,7 @@ msgstr "Vytvořit nový staniční deník"
 msgid "Create a New Station Location"
 msgstr "Vytvořit nové umístění stanice"
 
-#: application/views/stationsetup/stationsetup.php:33
+#: application/views/stationsetup/stationsetup.php:34
 msgid ""
 "Station Logbooks allow you to group Station Locations, this allows you to "
 "see all the locations across one session from the logbook areas to the "
@@ -23473,15 +23731,15 @@ msgstr ""
 "vidíte pohromadě, od deníku až po analýzy. Hodí se, když vysíláte z více "
 "míst, která ale patří do stejného DXCC nebo VUCC okruhu."
 
-#: application/views/stationsetup/stationsetup.php:47
+#: application/views/stationsetup/stationsetup.php:48
 msgid "Visitor Site"
 msgstr "Návštěvnická stránka"
 
-#: application/views/stationsetup/stationsetup.php:122
+#: application/views/stationsetup/stationsetup.php:123
 msgid "Station Locations"
 msgstr "Umístění stanic"
 
-#: application/views/stationsetup/stationsetup.php:126
+#: application/views/stationsetup/stationsetup.php:127
 msgid ""
 "Station Locations define operating locations, such as your QTH, a friends "
 "QTH, or a portable station."
@@ -23489,11 +23747,11 @@ msgstr ""
 "Umístění stanic definují místa, odkud vysíláte, např. vaše QTH, QTH přítele "
 "nebo přenosnou stanici."
 
-#: application/views/stationsetup/stationsetup.php:127
+#: application/views/stationsetup/stationsetup.php:128
 msgid "Similar to logbooks, a station profile keeps a set of QSOs together."
 msgstr "Podobně jako deníky, profil stanice uchovává sadu QSO pohromadě."
 
-#: application/views/stationsetup/stationsetup.php:128
+#: application/views/stationsetup/stationsetup.php:129
 msgid ""
 "Only one station may be active at a time. In the table below this is shown "
 "with the -Active Station- badge."
@@ -23501,7 +23759,7 @@ msgstr ""
 "V jednu chvíli může být aktivní pouze jedna stanice. V tabulce níže je toto "
 "zobrazeno odznakem -Aktivní stanice-."
 
-#: application/views/stationsetup/stationsetup.php:129
+#: application/views/stationsetup/stationsetup.php:130
 msgid ""
 "The 'Linked' column shows if the station location is linked with the Active "
 "Logbook selected above."
@@ -23509,23 +23767,23 @@ msgstr ""
 "Sloupec 'Propojeno' ukazuje, zda je umístění stanice propojeno s aktivním "
 "deníkem vybraným výše."
 
-#: application/views/stationsetup/stationsetup.php:132
+#: application/views/stationsetup/stationsetup.php:133
 msgid "Create a Station Location"
 msgstr "Vytvořit umístění stanice"
 
-#: application/views/stationsetup/stationsetup.php:132
+#: application/views/stationsetup/stationsetup.php:133
 msgid "Show only locations from the active logbook"
 msgstr "Zobrazit pouze umístění z aktivního deníku"
 
-#: application/views/stationsetup/stationsetup.php:133
+#: application/views/stationsetup/stationsetup.php:134
 msgid "Show all locations"
 msgstr "Zobrazit všechna umístění"
 
-#: application/views/stationsetup/stationsetup.php:134
+#: application/views/stationsetup/stationsetup.php:135
 msgid "Show a location list"
 msgstr "Zobrazit seznam umístění"
 
-#: application/views/stationsetup/stationsetup.php:138
+#: application/views/stationsetup/stationsetup.php:139
 msgid ""
 "Attention: You need to set an active station location. Go to Callsign-"
 ">Station Location to select one."
@@ -23533,7 +23791,7 @@ msgstr ""
 "Upozornění: Musíte nastavit aktivní umístění stanice. Vyberte ho v nabídce "
 "Značka->Umístění stanice."
 
-#: application/views/stationsetup/stationsetup.php:144
+#: application/views/stationsetup/stationsetup.php:145
 msgid ""
 "Due to recent changes within Wavelog you need to reassign QSOs to your "
 "station profiles."
@@ -23541,23 +23799,23 @@ msgstr ""
 "Vzhledem k nedávným změnám ve Wavelogu musíte znovu přiřadit QSO k profilům "
 "vaší stanice."
 
-#: application/views/stationsetup/stationsetup.php:146
+#: application/views/stationsetup/stationsetup.php:147
 msgid "Maintenance"
 msgstr "Údržba"
 
-#: application/views/stationsetup/stationsetup.php:146
+#: application/views/stationsetup/stationsetup.php:147
 msgid "Please reassign them at "
 msgstr "Přiřaďte je prosím na "
 
-#: application/views/stationsetup/stationsetup.php:161
+#: application/views/stationsetup/stationsetup.php:162
 msgid "Linked"
 msgstr "Propojeno"
 
-#: application/views/stationsetup/stationsetup.php:168
+#: application/views/stationsetup/stationsetup.php:169
 msgid "Favorite"
 msgstr "Oblíbené"
 
-#: application/views/stationsetup/stationsetup.php:215
+#: application/views/stationsetup/stationsetup.php:216
 msgid "mark/unmark as favorite"
 msgstr "označit/odznačit jako oblíbené"
 
@@ -23632,54 +23890,6 @@ msgstr "Počet QSO provedených každý rok"
 #: application/views/statistics/index.php:20
 msgid "Number of QSOs worked each month"
 msgstr "Počet QSO provedených každý měsíc"
-
-#: application/views/statistics/index.php:31
-msgid "January"
-msgstr "Leden"
-
-#: application/views/statistics/index.php:32
-msgid "February"
-msgstr "Únor"
-
-#: application/views/statistics/index.php:33
-msgid "March"
-msgstr "Březen"
-
-#: application/views/statistics/index.php:34
-msgid "April"
-msgstr "Duben"
-
-#: application/views/statistics/index.php:35
-msgid "May"
-msgstr "Květen"
-
-#: application/views/statistics/index.php:36
-msgid "June"
-msgstr "Červen"
-
-#: application/views/statistics/index.php:37
-msgid "July"
-msgstr "Červenec"
-
-#: application/views/statistics/index.php:38
-msgid "August"
-msgstr "Srpen"
-
-#: application/views/statistics/index.php:39
-msgid "September"
-msgstr "Září"
-
-#: application/views/statistics/index.php:40
-msgid "October"
-msgstr "Říjen"
-
-#: application/views/statistics/index.php:41
-msgid "November"
-msgstr "Listopad"
-
-#: application/views/statistics/index.php:42
-msgid "December"
-msgstr "Prosinec"
 
 #: application/views/statistics/index.php:50
 #: application/views/statistics/index.php:55
@@ -24199,7 +24409,17 @@ msgstr "Pouze předchozí QSO"
 msgid "No prefill"
 msgstr "Bez předvyplnění"
 
-#: application/views/user/edit.php:488
+#: application/views/user/edit.php:483
+msgid "Previous QSOs scanned for prefill"
+msgstr ""
+
+#: application/views/user/edit.php:484
+msgid ""
+"How many past QSOs with a callsign are checked for name, QTH, locator etc. 0 "
+"= callbook only (if configured)."
+msgstr ""
+
+#: application/views/user/edit.php:501
 msgid ""
 "Show profile picture of QSO partner from qrz.com/hamqth.com profile in the "
 "log QSO section."
@@ -24207,27 +24427,27 @@ msgstr ""
 "Zobrazit profilový obrázek partnera z QSO záznamu z profilu qrz.com/"
 "hamqth.com v sekci protokolu QSO."
 
-#: application/views/user/edit.php:489
+#: application/views/user/edit.php:502
 msgid ""
 "Please set your qrz.com/hamqth.com credentials in the general config file."
 msgstr ""
 "Prosím, nastavte své přihlašovací údaje pro qrz.com/hamqth.com v obecném "
 "konfiguračním souboru."
 
-#: application/views/user/edit.php:501
+#: application/views/user/edit.php:514
 msgid "Location auto lookup."
 msgstr "Automatické vyhledávání umístění."
 
-#: application/views/user/edit.php:502
+#: application/views/user/edit.php:515
 msgid "If set, gridsquare is fetched based on location name."
 msgstr "Pokud je nastaveno, lokátor je získán na základě názvu umístění."
 
-#: application/views/user/edit.php:513
+#: application/views/user/edit.php:526
 msgid "SOTA auto lookup gridsquare and name for summit."
 msgstr "Automatické vyhledávání lokátoru a jména pro SOTA vrchol."
 
-#: application/views/user/edit.php:514 application/views/user/edit.php:526
-#: application/views/user/edit.php:538
+#: application/views/user/edit.php:527 application/views/user/edit.php:539
+#: application/views/user/edit.php:551
 msgid ""
 "If set, name and gridsquare is fetched from the API and filled in location "
 "and locator."
@@ -24235,43 +24455,43 @@ msgstr ""
 "Pokud je nastaveno, jméno a lokátor jsou získány z API a vyplněny do "
 "umístění a lokátoru."
 
-#: application/views/user/edit.php:525
+#: application/views/user/edit.php:538
 msgid "WWFF auto lookup gridsquare and name for reference."
 msgstr "Automatické vyhledávání lokátoru a jména pro WWFF referenci."
 
-#: application/views/user/edit.php:537
+#: application/views/user/edit.php:550
 msgid "POTA auto lookup gridsquare and name for park."
 msgstr "Automatické vyhledávání lokátoru a jména pro POTA park."
 
-#: application/views/user/edit.php:542
+#: application/views/user/edit.php:555
 msgid "Number of previous contacts displayed on QSO page."
 msgstr "Počet předchozích kontaktů zobrazených na stránce QSO."
 
-#: application/views/user/edit.php:553
+#: application/views/user/edit.php:566
 msgid "DX Waterfall"
 msgstr "DX vodopád"
 
-#: application/views/user/edit.php:557
+#: application/views/user/edit.php:570
 msgid "squelched"
 msgstr "potlačeno"
 
-#: application/views/user/edit.php:560
+#: application/views/user/edit.php:573
 msgid "Show an interactive DX Cluster 'Waterfall' on the QSO logging page."
 msgstr "Zobrazit interaktivní DX Cluster 'Waterfall' na stránce záznamu QSO."
 
-#: application/views/user/edit.php:571
+#: application/views/user/edit.php:584
 msgid "Menu Options"
 msgstr "Hlavní menu"
 
-#: application/views/user/edit.php:580
+#: application/views/user/edit.php:593
 msgid "Show notes in the main menu."
 msgstr "Zobrazovat poznámky v hlavním menu."
 
-#: application/views/user/edit.php:593
+#: application/views/user/edit.php:606
 msgid "Quicklog Field"
 msgstr "Pole rychlého záznamu"
 
-#: application/views/user/edit.php:594
+#: application/views/user/edit.php:607
 msgid ""
 "With this feature, you can log callsigns using the search field in the "
 "header."
@@ -24279,25 +24499,25 @@ msgstr ""
 "S touto funkcí můžete zaznamenávat značky pomocí vyhledávacího pole v "
 "hlavičce."
 
-#: application/views/user/edit.php:599
+#: application/views/user/edit.php:612
 msgid "Quicklog - Action on press Enter"
 msgstr "Rychlý záznam - Akce po stisku Enter"
 
-#: application/views/user/edit.php:603
+#: application/views/user/edit.php:616
 msgid "Log Callsign"
 msgstr "Zaznamenat značku"
 
-#: application/views/user/edit.php:605
+#: application/views/user/edit.php:618
 msgid ""
 "What action should be performed when Enter is pressed in the quicklog field?"
 msgstr ""
 "Jaká akce by měla být provedena při stisknutí Enter v poli rychlého záznamu?"
 
-#: application/views/user/edit.php:616
+#: application/views/user/edit.php:629
 msgid "Station Locations Quickswitch"
 msgstr "Rychlé přepínání umístění stanic"
 
-#: application/views/user/edit.php:617
+#: application/views/user/edit.php:630
 msgid ""
 "Show the Station Locations Quickswitch in the main menu. You can add "
 "locations by adding them to favourites at the station setup page."
@@ -24305,106 +24525,106 @@ msgstr ""
 "Zobrazit rychlé přepínání umístění stanic v hlavním menu. Umístění sem "
 "přidáte tak, že je na stránce Nastavení stanoviště označíte jako oblíbená."
 
-#: application/views/user/edit.php:627
+#: application/views/user/edit.php:640
 msgid "UTC Time in Menu"
 msgstr "Čas UTC v menu"
 
-#: application/views/user/edit.php:628
+#: application/views/user/edit.php:641
 msgid "Show the current UTC Time in the menu"
 msgstr "Zobrazit aktuální čas UTC v menu"
 
-#: application/views/user/edit.php:638
+#: application/views/user/edit.php:651
 msgid "Quick Theme Switcher"
 msgstr "Rychlý přepínač motivu"
 
-#: application/views/user/edit.php:639
+#: application/views/user/edit.php:652
 msgid "Show the quick theme switcher in the header menu."
 msgstr "Zobrazit rychlý přepínač motivu v horním menu."
 
-#: application/views/user/edit.php:651
+#: application/views/user/edit.php:664
 msgid "Map Settings"
 msgstr "Nastavení mapy"
 
-#: application/views/user/edit.php:658
+#: application/views/user/edit.php:671
 msgid "Icon"
 msgstr "Ikona"
 
-#: application/views/user/edit.php:661
+#: application/views/user/edit.php:674
 msgid "Not display"
 msgstr "Nezobrazovat"
 
-#: application/views/user/edit.php:665
+#: application/views/user/edit.php:678
 msgid "Not displayed"
 msgstr "Nezobrazeno"
 
-#: application/views/user/edit.php:674
+#: application/views/user/edit.php:687
 msgid "QSO (worked, not confirmed)"
 msgstr "QSO (pracováno, nepotvrzeno)"
 
-#: application/views/user/edit.php:693
+#: application/views/user/edit.php:706
 msgid "QSO (confirmed)"
 msgstr "QSO (potvrzeno)"
 
-#: application/views/user/edit.php:694
+#: application/views/user/edit.php:707
 msgid "(If 'No', displayed as 'QSO (worked, not confirmed)')"
 msgstr "(Pokud 'Ne', zobrazeno jako 'QSO (pracováno, nepotvrzeno)')"
 
-#: application/views/user/edit.php:713
+#: application/views/user/edit.php:726
 msgid "Unworked (e.g. Zones)"
 msgstr "Nezpracováno (např. zóny)"
 
-#: application/views/user/edit.php:714
+#: application/views/user/edit.php:727
 msgid "(Color for unworked zones)"
 msgstr "(Barva pro nezpracované zóny)"
 
-#: application/views/user/edit.php:728
+#: application/views/user/edit.php:741
 msgid "Show Locator"
 msgstr "Zobrazit lokátor"
 
-#: application/views/user/edit.php:740
+#: application/views/user/edit.php:753
 msgid "Map Tile Style"
 msgstr "Styl mapových dlaždic"
 
-#: application/views/user/edit.php:747
+#: application/views/user/edit.php:760
 msgid ""
 "Choose the map tile rendering method; this will override the theme settings."
 msgstr ""
 "Vyberte způsob vykreslování mapových dlaždic; toto nastavení má přednost "
 "před nastavením motivu."
 
-#: application/views/user/edit.php:759
+#: application/views/user/edit.php:772
 msgid "Previous QSL Type"
 msgstr "Předchozí typ QSL"
 
-#: application/views/user/edit.php:763
+#: application/views/user/edit.php:776
 msgid "Select the type of QSL to show in the previous QSOs section."
 msgstr "Vyberte typ QSL k zobrazení v sekci předchozích QSO."
 
-#: application/views/user/edit.php:780
+#: application/views/user/edit.php:793
 msgid "Dashboard Settings"
 msgstr "Nastavení přehledu"
 
-#: application/views/user/edit.php:784
+#: application/views/user/edit.php:797
 msgid "Select the number of latest QSOs to be displayed on dashboard."
 msgstr "Vyberte počet nejnovějších QSO zobrazených na přehledu."
 
-#: application/views/user/edit.php:791
+#: application/views/user/edit.php:804
 msgid "Choose the number of latest QSOs to be displayed on dashboard."
 msgstr "Vyberte počet nejnovějších QSO zobrazených na přehledu."
 
-#: application/views/user/edit.php:795
+#: application/views/user/edit.php:808
 msgid "Show Dashboard Map"
 msgstr "Zobrazit mapu na přehledu"
 
-#: application/views/user/edit.php:803
+#: application/views/user/edit.php:816
 msgid "Choose whether to show map on dashboard or not"
 msgstr "Vyberte, zda se má na přehledu zobrazovat mapa"
 
-#: application/views/user/edit.php:811
+#: application/views/user/edit.php:824
 msgid "Dashboard solar and propagation data"
 msgstr "Data o slunci a šíření na přehledu"
 
-#: application/views/user/edit.php:817
+#: application/views/user/edit.php:830
 msgid ""
 "Show solar and propagation data on the dashboard above the active "
 "expeditions cards (Top), at the bottom of the dashboard (Bottom), or hide it "
@@ -24413,19 +24633,19 @@ msgstr ""
 "Zobrazit solární data a data o šíření na přehledu nad kartami aktivních "
 "expedic (Nahoře), v dolní části přehledu (Dole), nebo je skrýt (Vypnuto)."
 
-#: application/views/user/edit.php:827
+#: application/views/user/edit.php:840
 msgid "Dashboard Notification Banner"
 msgstr "Oznámení na přehledu"
 
-#: application/views/user/edit.php:828
+#: application/views/user/edit.php:841
 msgid "This allows to disable the global notification banner on the dashboard."
 msgstr "Umožňuje vypnout globální oznámení na přehledu."
 
-#: application/views/user/edit.php:839
+#: application/views/user/edit.php:852
 msgid "Dashboard KPI statistics"
 msgstr "KPI statistiky na přehledu"
 
-#: application/views/user/edit.php:840
+#: application/views/user/edit.php:853
 msgid ""
 "This switches the display of the KPI statistics (Total QSOs, QSOs this year/"
 "month/today, Current Streak, Unique callsigns) on the dashboard."
@@ -24433,38 +24653,38 @@ msgstr ""
 "Přepíná zobrazení KPI statistik (Celkem QSO, QSO letos/tento měsíc/dnes, "
 "Aktuální série, Jedinečné značky) na přehledu."
 
-#: application/views/user/edit.php:890
+#: application/views/user/edit.php:903
 msgid "Show Fields on QSO Tab"
 msgstr "Zobrazit pole na záložce QSO"
 
-#: application/views/user/edit.php:899
+#: application/views/user/edit.php:912
 msgid "Show map at QSO-Window"
 msgstr "Zobrazit mapu v okně QSO"
 
-#: application/views/user/edit.php:904
+#: application/views/user/edit.php:917
 msgid ""
 "The enabled items will be shown on the QSO tab rather than the General tab."
 msgstr "Povolené položky budou zobrazeny na záložce QSO místo záložky Obecné."
 
-#: application/views/user/edit.php:946
+#: application/views/user/edit.php:959
 msgid "Online QSL request (OQRS) settings"
 msgstr "Nastavení online žádosti o QSL (OQRS)"
 
-#: application/views/user/edit.php:950
+#: application/views/user/edit.php:963
 msgid "Global text"
 msgstr "Globální text"
 
-#: application/views/user/edit.php:952
+#: application/views/user/edit.php:965
 msgid ""
 "This text is an optional text that can be displayed on top of the OQRS page."
 msgstr ""
 "Tento text je nepovinný text, který lze zobrazit na horní části stránky OQRS."
 
-#: application/views/user/edit.php:961
+#: application/views/user/edit.php:974
 msgid "Grouped search"
 msgstr "Seskupené vyhledávání"
 
-#: application/views/user/edit.php:962
+#: application/views/user/edit.php:975
 msgid ""
 "When this is on, all station locations with OQRS active, will be searched at "
 "once."
@@ -24472,11 +24692,11 @@ msgstr ""
 "Když je tato možnost zapnutá, budou všechny stanice s aktivním OQRS "
 "vyhledávány najednou."
 
-#: application/views/user/edit.php:973
+#: application/views/user/edit.php:986
 msgid "Show station location name in grouped search results"
 msgstr "Zobrazit název umístění stanice ve výsledcích seskupeného vyhledávání"
 
-#: application/views/user/edit.php:974
+#: application/views/user/edit.php:987
 msgid ""
 "If grouped search is ON, you can decide if the name of the station location "
 "shall be shown in the results table."
@@ -24484,11 +24704,11 @@ msgstr ""
 "Pokud je seskupené vyhledávání ZAPNUTO, můžete určit, zda se v tabulce "
 "výsledků zobrazí název umístění stanice."
 
-#: application/views/user/edit.php:985
+#: application/views/user/edit.php:998
 msgid "Automatic OQRS matching"
 msgstr "Automatické párování OQRS"
 
-#: application/views/user/edit.php:986
+#: application/views/user/edit.php:999
 msgid ""
 "If this is on, automatic OQRS matching will happen, and the system will try "
 "to match incoming requests with existing logs automatically."
@@ -24496,32 +24716,32 @@ msgstr ""
 "Pokud je toto zapnuto, dojde k automatickému párování OQRS a systém se "
 "pokusí automaticky spárovat příchozí žádosti s existujícími logy."
 
-#: application/views/user/edit.php:997
+#: application/views/user/edit.php:1010
 msgid "Automatic OQRS matching for direct requests"
 msgstr "Automatické párování OQRS pro přímé žádosti"
 
-#: application/views/user/edit.php:998
+#: application/views/user/edit.php:1011
 msgid "If this is on, automatic OQRS matching for direct request will happen."
 msgstr ""
 "Pokud je toto zapnuto, dojde k automatickému párování OQRS pro přímé žádosti."
 
-#: application/views/user/edit.php:1003
+#: application/views/user/edit.php:1016
 msgid "QSL delivery methods offered via OQRS"
 msgstr "Metody doručení QSL nabízené přes OQRS"
 
-#: application/views/user/edit.php:1005
+#: application/views/user/edit.php:1018
 msgid "Bureau and Direct"
 msgstr "Bureau a přímá"
 
-#: application/views/user/edit.php:1006
+#: application/views/user/edit.php:1019
 msgid "Bureau only"
 msgstr "Pouze bureau"
 
-#: application/views/user/edit.php:1007
+#: application/views/user/edit.php:1020
 msgid "Direct only"
 msgstr "Pouze přímá"
 
-#: application/views/user/edit.php:1009
+#: application/views/user/edit.php:1022
 msgid ""
 "Restrict which QSL delivery methods requesters can choose on your public "
 "OQRS page."
@@ -24529,55 +24749,55 @@ msgstr ""
 "Omezte, které metody doručení QSL si mohou žadatelé vybrat na vaší veřejné "
 "stránce OQRS."
 
-#: application/views/user/edit.php:1025
+#: application/views/user/edit.php:1038
 msgid "Default Values"
 msgstr "Výchozí hodnoty"
 
-#: application/views/user/edit.php:1033
+#: application/views/user/edit.php:1046
 msgid "Settings for Default Band and Confirmation"
 msgstr "Nastavení pro výchozí pásmo a potvrzení"
 
-#: application/views/user/edit.php:1036
+#: application/views/user/edit.php:1049
 msgid "Default Band"
 msgstr "Výchozí pásma"
 
-#: application/views/user/edit.php:1046
+#: application/views/user/edit.php:1059
 msgid "Default QSL-Methods"
 msgstr "Výchozí metody QSL"
 
-#: application/views/user/edit.php:1111
+#: application/views/user/edit.php:1124
 msgid "Third Party Services"
 msgstr "Služby třetích stran"
 
-#: application/views/user/edit.php:1122
+#: application/views/user/edit.php:1135
 msgid "Logbook of The World (LoTW) Username"
 msgstr "Přihlašovací jméno Logbook of The World (LoTW)"
 
-#: application/views/user/edit.php:1128
+#: application/views/user/edit.php:1141
 msgid "Logbook of The World (LoTW) Password"
 msgstr "Heslo Logbook of The World (LoTW)"
 
-#: application/views/user/edit.php:1132 application/views/user/edit.php:1186
+#: application/views/user/edit.php:1145 application/views/user/edit.php:1199
 msgid "Test Login"
 msgstr "Test přihlášení"
 
-#: application/views/user/edit.php:1150
+#: application/views/user/edit.php:1163
 msgid "eQSL.cc Username"
 msgstr "Uživatelské jméno eQSL.cc"
 
-#: application/views/user/edit.php:1156
+#: application/views/user/edit.php:1169
 msgid "eQSL.cc Password"
 msgstr "Heslo eQSL.cc"
 
-#: application/views/user/edit.php:1176
+#: application/views/user/edit.php:1189
 msgid "Club Log Email"
 msgstr "E-mail Club Logu"
 
-#: application/views/user/edit.php:1182
+#: application/views/user/edit.php:1195
 msgid "Club Log Password"
 msgstr "Heslo Club Logu"
 
-#: application/views/user/edit.php:1189
+#: application/views/user/edit.php:1202
 #, php-format
 msgid ""
 "If you have 2FA enabled at Clublog, you have to generate an App. Password to "
@@ -24586,11 +24806,11 @@ msgstr ""
 "Pokud máte povoleno 2FA v Clublogu, musíte vygenerovat heslo aplikace pro "
 "použití Clublogu ve Wavelogu. Navštivte %svaši stránku nastavení Clublogu%s."
 
-#: application/views/user/edit.php:1198
+#: application/views/user/edit.php:1211
 msgid "Fetch Club Log OQRS requests"
 msgstr "Stahovat OQRS požadavky z Club Logu"
 
-#: application/views/user/edit.php:1199
+#: application/views/user/edit.php:1212
 msgid ""
 "If enabled, OQRS requests made via Club Log are fetched during the Club Log "
 "sync and matching QSOs are marked as requested."
@@ -24598,15 +24818,15 @@ msgstr ""
 "Pokud je zapnuto, během synchronizace s Club Logem se stáhnou OQRS požadavky "
 "podané přes Club Log a odpovídající QSO se označí jako vyžádaná."
 
-#: application/views/user/edit.php:1212
+#: application/views/user/edit.php:1225
 msgid "Widgets"
 msgstr "Widgety"
 
-#: application/views/user/edit.php:1220
+#: application/views/user/edit.php:1233
 msgid "On-Air widget"
 msgstr "Widget On-Air"
 
-#: application/views/user/edit.php:1231
+#: application/views/user/edit.php:1244
 msgid ""
 "Note: In order to use this widget, you need to have at least one CAT radio "
 "configured and working."
@@ -24614,16 +24834,16 @@ msgstr ""
 "Poznámka: Pro použití tohoto widgetu musíte mít nakonfigurované a funkční "
 "alespoň jedno CAT rádio."
 
-#: application/views/user/edit.php:1235 application/views/user/edit.php:1313
+#: application/views/user/edit.php:1248 application/views/user/edit.php:1326
 #, php-format
 msgid "If enabled, widget will be available at %s."
 msgstr "Když je povoleno, widget bude dostupný na %s."
 
-#: application/views/user/edit.php:1247
+#: application/views/user/edit.php:1260
 msgid "Display \"Last seen\" time"
 msgstr "Zobrazit čas 'Naposledy viděno'"
 
-#: application/views/user/edit.php:1248
+#: application/views/user/edit.php:1261
 msgid ""
 "This setting control whether the 'Last seen' time is displayed in widget or "
 "not."
@@ -24631,25 +24851,25 @@ msgstr ""
 "Toto nastavení řídí, zda se v widgetu zobrazuje čas 'Naposledy viděno' nebo "
 "ne."
 
-#: application/views/user/edit.php:1258
+#: application/views/user/edit.php:1271
 msgid "Display radio name"
 msgstr "Zobrazit název rádia"
 
-#: application/views/user/edit.php:1259
+#: application/views/user/edit.php:1272
 msgid ""
 "This setting controls whether the radio's name is displayed in the widget or "
 "not."
 msgstr "Toto nastavení určuje, zda se ve widgetu zobrazuje název rádia."
 
-#: application/views/user/edit.php:1263
+#: application/views/user/edit.php:1276
 msgid "Display only most recently updated radio"
 msgstr "Zobrazit pouze nejnověji aktualizované rádio"
 
-#: application/views/user/edit.php:1267
+#: application/views/user/edit.php:1280
 msgid "No, show all radios"
 msgstr "Ne, zobrazit všechna rádia"
 
-#: application/views/user/edit.php:1269
+#: application/views/user/edit.php:1282
 msgid ""
 "If you have multiple CAT radios configured, this setting controls whether "
 "the widget should display all on-air radios of the user, or just the most "
@@ -24661,15 +24881,15 @@ msgstr ""
 "aktualizované. V případě, že máte pouze jedno rádio, toto nastavení nemá "
 "žádný efekt."
 
-#: application/views/user/edit.php:1279
+#: application/views/user/edit.php:1292
 msgid "QSOs widget"
 msgstr "Widget QSO"
 
-#: application/views/user/edit.php:1288
+#: application/views/user/edit.php:1301
 msgid "Display exact QSO time"
 msgstr "Zobrazit přesný čas QSO"
 
-#: application/views/user/edit.php:1289
+#: application/views/user/edit.php:1302
 msgid ""
 "This setting control whether exact QSO time should displayed in the QSO "
 "widget or not."
@@ -24677,40 +24897,40 @@ msgstr ""
 "Toto nastavení řídí, zda se má v widgetu QSO zobrazovat přesný čas QSO nebo "
 "ne."
 
-#: application/views/user/edit.php:1300
+#: application/views/user/edit.php:1313
 msgid "Last LoTW Upload widget"
 msgstr "Widget posledního nahrání do LoTW"
 
-#: application/views/user/edit.php:1329
+#: application/views/user/edit.php:1342
 msgid "Miscellaneous"
 msgstr "Různé"
 
-#: application/views/user/edit.php:1337
+#: application/views/user/edit.php:1350
 msgid "AMSAT Status Upload"
 msgstr "Nahrávání stavu AMSAT"
 
-#: application/views/user/edit.php:1346
+#: application/views/user/edit.php:1359
 msgid "Upload status of SAT QSOs to"
 msgstr "Nahrávání stavu SAT QSO na"
 
-#: application/views/user/edit.php:1356
+#: application/views/user/edit.php:1369
 msgid "Mastodonserver"
 msgstr "Mastodon server"
 
-#: application/views/user/edit.php:1359
+#: application/views/user/edit.php:1372
 msgid "URL of Mastodonserver"
 msgstr "URL Mastodon serveru"
 
-#: application/views/user/edit.php:1361
+#: application/views/user/edit.php:1374
 #, php-format
 msgid "Main URL of your Mastodon server, e.g. %s"
 msgstr "Hlavní URL vašeho Mastodon serveru, např. %s"
 
-#: application/views/user/edit.php:1379
+#: application/views/user/edit.php:1392
 msgid "Winkeyer Features Enabled"
 msgstr "Funkce Winkeyer povoleny"
 
-#: application/views/user/edit.php:1380
+#: application/views/user/edit.php:1393
 #, php-format
 msgid ""
 "Winkeyer support in Wavelog is very experimental. Read the wiki first at %s "
@@ -24719,25 +24939,25 @@ msgstr ""
 "Podpora Winkeyer ve Wavelogu je velmi experimentální. Před povolením si "
 "nejprve přečtěte wiki na %s."
 
-#: application/views/user/edit.php:1392
+#: application/views/user/edit.php:1405
 msgid "Hams.at"
 msgstr "Hams.at"
 
-#: application/views/user/edit.php:1395
+#: application/views/user/edit.php:1408
 msgid "Private Feed Key"
 msgstr "Soukromý klíč feedu"
 
-#: application/views/user/edit.php:1397
+#: application/views/user/edit.php:1410
 #, php-format
 msgctxt "Hint for Hamsat API Key; uses Link"
 msgid "See your profile at %s."
 msgstr "Podívejte se na svůj profil na %s."
 
-#: application/views/user/edit.php:1406
+#: application/views/user/edit.php:1419
 msgid "Show Workable Passes Only"
 msgstr "Zobrazit pouze pracovatelné přelety"
 
-#: application/views/user/edit.php:1407
+#: application/views/user/edit.php:1420
 msgid ""
 "If enabled shows only workable passes based on the gridsquare set in your "
 "hams.at account. Requires private feed key to be set."
@@ -24745,15 +24965,15 @@ msgstr ""
 "Pokud je povoleno, zobrazí pouze pracovatelné přelety podle lokátoru "
 "nastaveného ve vašem účtu hams.at. Vyžaduje nastavený soukromý klíč feedu."
 
-#: application/views/user/edit.php:1420
+#: application/views/user/edit.php:1433
 msgid "Save Account"
 msgstr "Uložit změny účtu"
 
-#: application/views/user/edit.php:1426
+#: application/views/user/edit.php:1439
 msgid "Search settings"
 msgstr "Prohledat nastavení"
 
-#: application/views/user/edit.php:1428
+#: application/views/user/edit.php:1441
 msgid "No settings match your search."
 msgstr "Vašemu hledání neodpovídá žádné nastavení."
 
@@ -25227,6 +25447,10 @@ msgstr "Elevace antény"
 #: application/views/view_log/qso.php:285
 msgid "Show all QSOs with this DXCC"
 msgstr "Zobrazit všechna QSO s tímto DXCC"
+
+#: application/views/view_log/qso.php:444
+msgid "QSL Info"
+msgstr "QSL Info"
 
 #: application/views/view_log/qso.php:448
 msgid "QSL Card has been sent via the bureau"
