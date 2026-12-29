@@ -10,7 +10,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-09-10 09:03+0000\n"
+"POT-Creation-Date: 2026-12-29 09:55+0000\n"
 "PO-Revision-Date: 2026-11-07 19:49+0000\n"
 "Last-Translator: om8hop <om8hop@gmail.com>\n"
 "Language-Team: Slovak <https://translate.wavelog.org/projects/wavelog/"
@@ -219,7 +219,7 @@ msgstr "Wiki"
 msgid "Thank you for installing Wavelog!"
 msgstr "Ďakujeme za inštaláciu Wavelogu!"
 
-#: install/index.php:91 install/index.php:94 install/index.php:1099
+#: install/index.php:91 install/index.php:94 install/index.php:1100
 msgid "Language"
 msgstr "Jazyk"
 
@@ -227,7 +227,7 @@ msgstr "Jazyk"
 msgid "Select a language"
 msgstr "Výber jazyka"
 
-#: install/index.php:116 install/index.php:484
+#: install/index.php:116 install/index.php:485
 msgid "Close"
 msgstr "Zatvoriť"
 
@@ -345,8 +345,8 @@ msgstr ""
 msgid ""
 "This is the URL where you can access this Wavelog instance after the "
 "installer has run. If this does not display what you expect, you may need to "
-"check your web server configuration. This is the base_url in your config."
-"php, which can be edited after the installation."
+"check your web server configuration. This is the base_url in your "
+"config.php, which can be edited after the installation."
 msgstr ""
 "Toto je URL adresa, na ktorej môžete pristupovať k tejto inštancii Wavelogu "
 "po spustení inštalátora. Ak sa nezobrazuje to, čo očakávate, možno budete "
@@ -366,45 +366,39 @@ msgstr "Voliteľné: vyhľadávanie v svetových callbook-och"
 msgid ""
 "This configuration is optional. The callsign lookup will be available for "
 "all users of this installation. You can choose between QRZ.com, HamQTH, "
-"QRZCQ, QRZ.ru and QRZCALL.EU. While HamQTH also works without username and "
-"password, you will need credentials for the other providers. QRZ.com needs "
-"an XML subscription for the Call Locator; QRZCALL.EU needs a Data or Extra "
-"subscription on %s. HamQTH does not always provide the locator information."
+"QRZCQ, QRZ.ru, QRZCALL.EU and HamDB. HamDB requires no account or API key. "
+"While HamQTH also works without username and password, you will need "
+"credentials for the other providers. QRZ.com needs an XML subscription for "
+"the Call Locator; QRZCALL.EU needs a Data or Extra subscription on %s. "
+"HamQTH does not always provide the locator information."
 msgstr ""
-"Táto konfigurácia je voliteľná. Vyhľadávanie volacích znakov bude k "
-"dispozícii všetkým používateľom tejto inštalácie. Môžete si vybrať medzi "
-"službami QRZ.com, HamQTH, QRZCQ, QRZ.ru a QRZCALL.EU. Hoci služba HamQTH "
-"funguje aj bez používateľského mena a hesla, pre ostatných poskytovateľov "
-"budete potrebovať prihlasovacie údaje. Služba QRZ.com vyžaduje predplatné "
-"XML pre vyhľadávanie volacích znakov; služba QRZCALL.EU vyžaduje predplatné "
-"Data alebo Extra na %s. Služba HamQTH neposkytuje informácie o lokátore vždy."
 
-#: install/index.php:415 install/index.php:516 install/index.php:968
+#: install/index.php:416 install/index.php:517 install/index.php:969
 msgid "Username"
 msgstr "Používateľské meno"
 
-#: install/index.php:418 install/index.php:520 install/index.php:978
+#: install/index.php:419 install/index.php:521 install/index.php:979
 msgid "Password"
 msgstr "Heslo"
 
-#: install/index.php:423
+#: install/index.php:424
 msgid "Callbook Username"
 msgstr "Používateľské meno pre callbook"
 
-#: install/index.php:426
+#: install/index.php:427
 msgid "Callbook Password"
 msgstr "Heslo pre callbook"
 
-#: install/index.php:428
+#: install/index.php:429
 #, php-format
 msgid "Password can't contain %s or be empty"
 msgstr "Heslo nemôže obsahovať %s ani byť prázdne"
 
-#: install/index.php:433 install/index.php:451
+#: install/index.php:434 install/index.php:452
 msgid "Good to know:"
 msgstr "Dobré vedieť:"
 
-#: install/index.php:434
+#: install/index.php:435
 msgid ""
 "Use your callsign as your username for QRZ.com. The XML API does not support "
 "email addresses."
@@ -412,31 +406,31 @@ msgstr ""
 "Použi svoju volaciu značku ako svoje používateľské meno pre QRZ.com. XML API "
 "nepodporuje emailové adresy."
 
-#: install/index.php:442
+#: install/index.php:443
 msgid "API Token"
 msgstr "API kľúč"
 
-#: install/index.php:452
+#: install/index.php:453
 msgid "Generate a Personal Access Token at"
 msgstr "Vygeneruj osobný prístupový kľúč na"
 
-#: install/index.php:454
+#: install/index.php:455
 msgid "Requires a Data or Extra subscription."
 msgstr "Vyžaduje predplatné Data alebo Extra."
 
-#: install/index.php:457 install/index.php:462
+#: install/index.php:458 install/index.php:463
 msgid "Advanced Settings"
 msgstr "Rozšírené nastavenia"
 
-#: install/index.php:465
+#: install/index.php:466
 msgid "These settings should only be set if you know what you're doing."
 msgstr "Tieto nastavenia by sa mali meniť iba v prípade, že viete, čo robíte."
 
-#: install/index.php:468
+#: install/index.php:469
 msgid "Error Logs"
 msgstr "Error logy"
 
-#: install/index.php:469
+#: install/index.php:470
 msgid ""
 "Optional: Enable Error Logging by setting the log threshold bigger then 0. "
 "Only enable this if you really need it."
@@ -444,27 +438,27 @@ msgstr ""
 "Voliteľné: Povolenie logovania chýb nastavením prahovej hodnoty väčšej ako "
 "0. Povoliť iba v prípade, že to naozaj potrebujete."
 
-#: install/index.php:474
+#: install/index.php:475
 msgid "0 - No logs"
 msgstr "0 - žiadne logy"
 
-#: install/index.php:475
+#: install/index.php:476
 msgid "1 - Error messages"
 msgstr "1 - Chybové hlásenia"
 
-#: install/index.php:476
+#: install/index.php:477
 msgid "2 - Debug messages"
 msgstr "2 - chybové správy"
 
-#: install/index.php:477
+#: install/index.php:478
 msgid "3 - Info messages"
 msgstr "3 - Informačné správy"
 
-#: install/index.php:478
+#: install/index.php:479
 msgid "4 - All messages"
 msgstr "4 - Všetky správy"
 
-#: install/index.php:500
+#: install/index.php:501
 msgid ""
 "To properly install Wavelog you already should have setup a mariadb/mysql "
 "database. Provide the parameters here."
@@ -472,11 +466,11 @@ msgstr ""
 "Na správnu inštaláciu Wavelogu by ste už mali mať nastavenú databázu mariadb/"
 "mysql. Uveďte tu parametre."
 
-#: install/index.php:504
+#: install/index.php:505
 msgid "Hostname or IP"
 msgstr "Názov hostiteľa alebo IP"
 
-#: install/index.php:504
+#: install/index.php:505
 msgid ""
 "Usually 'localhost'.<br>Optional with '[host]:[port]'. Default port: 3306."
 "<br>In a docker compose install type 'wavelog-db'."
@@ -484,29 +478,29 @@ msgstr ""
 "Zvyčajne 'localhost'.<br>Voliteľne s '[host]:[port]'. Predvolený port: 3306."
 "<br>V inštalácii docker compose zadaj 'wavelog-db'."
 
-#: install/index.php:510
+#: install/index.php:511
 msgid "Database Name"
 msgstr "Názov databázy"
 
-#: install/index.php:510
+#: install/index.php:511
 msgid "Name of the Database"
 msgstr "Názov databázy"
 
-#: install/index.php:516
+#: install/index.php:517
 msgid "Username of the Database User which has full access to the database."
 msgstr ""
 "Používateľské meno databázového používateľa, ktorý má plný prístup do "
 "databáze."
 
-#: install/index.php:520
+#: install/index.php:521
 msgid "Password of the Database User"
 msgstr "Heslo používateľa databázy"
 
-#: install/index.php:524
+#: install/index.php:525
 msgid "Connection Test"
 msgstr "Test pripojenia"
 
-#: install/index.php:535
+#: install/index.php:536
 msgid ""
 "Now you can create your first user in Wavelog. Fill out all fields and click "
 "continue. Make sure you use a safe password."
@@ -514,136 +508,136 @@ msgstr ""
 "Teraz môžete vytvoriť svojho prvého používateľa vo Wavelog-u. Vyplňte všetky "
 "polia a kliknite na pokračovať. Uistite sa, že používate bezpečné heslo."
 
-#: install/index.php:536
+#: install/index.php:537
 msgid "All fields are required!"
 msgstr "Všetky polia sú povinné!"
 
-#: install/index.php:544
+#: install/index.php:545
 msgid "First Name"
 msgstr "Krstné meno"
 
-#: install/index.php:548
+#: install/index.php:549
 msgid "DXCC"
 msgstr "DXCC"
 
-#: install/index.php:550
+#: install/index.php:551
 msgid "Please select one"
 msgstr "Prosím vyberte jeden"
 
-#: install/index.php:551 install/index.php:557 install/index.php:581
-#: install/index.php:593 install/index.php:596 install/index.php:601
-#: install/index.php:602 install/index.php:611 install/index.php:615
-#: install/index.php:630 install/index.php:643 install/index.php:644
-#: install/index.php:648 install/index.php:669 install/index.php:676
-#: install/index.php:678 install/index.php:679 install/index.php:681
-#: install/index.php:685 install/index.php:686 install/index.php:687
-#: install/index.php:691 install/index.php:692 install/index.php:711
-#: install/index.php:719 install/index.php:725 install/index.php:732
-#: install/index.php:733 install/index.php:739 install/index.php:741
-#: install/index.php:743 install/index.php:761 install/index.php:766
-#: install/index.php:767 install/index.php:781 install/index.php:796
-#: install/index.php:797 install/index.php:801 install/index.php:812
-#: install/index.php:813 install/index.php:818 install/index.php:822
-#: install/index.php:824 install/index.php:825 install/index.php:832
-#: install/index.php:847 install/index.php:849 install/index.php:866
-#: install/index.php:869 install/index.php:874 install/index.php:877
-#: install/index.php:880 install/index.php:890 install/index.php:896
-#: install/index.php:900 install/index.php:906 install/index.php:909
-#: install/index.php:912 install/index.php:917 install/index.php:943
-#: install/index.php:949 install/index.php:951 install/index.php:1788
+#: install/index.php:552 install/index.php:558 install/index.php:582
+#: install/index.php:594 install/index.php:597 install/index.php:602
+#: install/index.php:603 install/index.php:612 install/index.php:616
+#: install/index.php:631 install/index.php:644 install/index.php:645
+#: install/index.php:649 install/index.php:670 install/index.php:677
+#: install/index.php:679 install/index.php:680 install/index.php:682
+#: install/index.php:686 install/index.php:687 install/index.php:688
+#: install/index.php:692 install/index.php:693 install/index.php:712
+#: install/index.php:720 install/index.php:726 install/index.php:733
+#: install/index.php:734 install/index.php:740 install/index.php:742
+#: install/index.php:744 install/index.php:762 install/index.php:767
+#: install/index.php:768 install/index.php:782 install/index.php:797
+#: install/index.php:798 install/index.php:802 install/index.php:813
+#: install/index.php:814 install/index.php:819 install/index.php:823
+#: install/index.php:825 install/index.php:826 install/index.php:833
+#: install/index.php:848 install/index.php:850 install/index.php:867
+#: install/index.php:870 install/index.php:875 install/index.php:878
+#: install/index.php:881 install/index.php:891 install/index.php:897
+#: install/index.php:901 install/index.php:907 install/index.php:910
+#: install/index.php:913 install/index.php:918 install/index.php:944
+#: install/index.php:950 install/index.php:952 install/index.php:1798
 msgid "Deleted DXCC"
 msgstr "Zrušené DXCC"
 
-#: install/index.php:958
+#: install/index.php:959
 msgid "Last Name"
 msgstr "Priezvisko"
 
-#: install/index.php:962
+#: install/index.php:963
 msgid "Callsign"
 msgstr "Volacia značka"
 
-#: install/index.php:972
+#: install/index.php:973
 msgid "Gridsquare/Locator"
 msgstr "QTH lokátor"
 
-#: install/index.php:982
+#: install/index.php:983
 msgid "City"
 msgstr "Mesto"
 
-#: install/index.php:988
+#: install/index.php:989
 msgid "Confirm Password"
 msgstr "Potvrďte heslo"
 
-#: install/index.php:992
+#: install/index.php:993
 msgid "Timezone"
 msgstr "Časové pásmo"
 
-#: install/index.php:1095
+#: install/index.php:1096
 msgid "E-Mail Address"
 msgstr "E-mailová adresa"
 
-#: install/index.php:1118
+#: install/index.php:1119
 msgid "Checklist"
 msgstr "Kontrolný zoznam"
 
-#: install/index.php:1125
+#: install/index.php:1126
 msgid "Pre-Checks"
 msgstr "Predkontroly"
 
-#: install/index.php:1134
+#: install/index.php:1135
 msgid "Configuration"
 msgstr "Konfigurácia"
 
-#: install/index.php:1143
+#: install/index.php:1144
 msgid "Database"
 msgstr "Databáza"
 
-#: install/index.php:1152
+#: install/index.php:1153
 msgid "First User"
 msgstr "Prvý používateľ"
 
-#: install/index.php:1162
+#: install/index.php:1163
 msgid "Nearly done!"
 msgstr "Takmer hotovo!"
 
-#: install/index.php:1164
+#: install/index.php:1165
 msgid "You prepared all neccessary steps."
 msgstr "Pripravil si všetky potrebné kroky."
 
-#: install/index.php:1165
+#: install/index.php:1166
 msgid "We now can install Wavelog. This process can take a few minutes."
 msgstr ""
 "Teraz môžeme nainštalovať Wavelog. Tento proces môže trvať niekoľko minút."
 
-#: install/index.php:1171
+#: install/index.php:1172
 msgid "Reset"
 msgstr "Resetovať"
 
-#: install/index.php:1176
+#: install/index.php:1177
 msgid "Installer Reset"
 msgstr "Resetovať inštalátor"
 
-#: install/index.php:1179
+#: install/index.php:1180
 msgid "Do you really want to reset all data and start from scratch?"
 msgstr "Naozaj chcete resetovať všetky údaje a začať odznova?"
 
-#: install/index.php:1182
+#: install/index.php:1183
 msgid "Yes"
 msgstr "Áno"
 
-#: install/index.php:1183
+#: install/index.php:1184
 msgid "No"
 msgstr "Nie"
 
-#: install/index.php:1193
+#: install/index.php:1194
 msgid "Back"
 msgstr "Späť"
 
-#: install/index.php:1194
+#: install/index.php:1195
 msgid "Continue"
 msgstr "Pokračuj"
 
-#: install/index.php:1272
+#: install/index.php:1273
 msgid ""
 "You can't continue. Solve the red marked issues, restart the webserver and "
 "reload this page."
@@ -651,11 +645,11 @@ msgstr ""
 "Nie je možné pokračovať. Vyrieš červené označené problémy, reštartuj webový "
 "server a znovu načítaj túto stránku."
 
-#: install/index.php:1399
+#: install/index.php:1402
 msgid "Password can't contain ' / \\ < >"
 msgstr "Heslo nesmie obsahovať ' / \\ < >"
 
-#: install/index.php:1403
+#: install/index.php:1406
 msgid ""
 "The callsign should not contain any pre- or suffixes as it is used as "
 "personal operator callsign."
@@ -663,7 +657,7 @@ msgstr ""
 "Volacia značka by nemala obsahovať žiadne predpony ani prípony, pretože sa "
 "používa ako osobná volacia značka operátora."
 
-#: install/index.php:1415
+#: install/index.php:1418
 msgid ""
 "The callsign can not contain any special characters. It's your personal "
 "callsign without any pre- or suffixes."
@@ -671,20 +665,20 @@ msgstr ""
 "Volacia značka nesmie obsahovať žiadne špeciálne znaky. Je to Tvoja osobná "
 "volacia značka bez akýchkoľvek predpon alebo prípon."
 
-#: install/index.php:1576
+#: install/index.php:1586
 msgid "Error: At least Hostname/IP, Database Name and Username are required."
 msgstr ""
 "Chyba: je potrebné zadať aspoň host/IP, názov databázy a užívateľské meno."
 
-#: install/index.php:1586
+#: install/index.php:1596
 msgid "Connecting..."
 msgstr "Pripája sa..."
 
-#: install/index.php:1610
+#: install/index.php:1620
 msgid "Connection was successful and your database should be compatible."
 msgstr "Pripojenie bolo úspešné a vaša databáza by mala byť kompatibilná."
 
-#: install/index.php:1614
+#: install/index.php:1624
 msgid ""
 "Connection was successful but your database seems too old for Wavelog. You "
 "can try to continue but you could run into issues."
@@ -692,20 +686,20 @@ msgstr ""
 "Pripojenie bolo úspešné, ale vaša databáza sa zdá byť príliš stará pre "
 "Wavelog. Môžete skúsiť pokračovať, ale mohli by ste naraziť na problémy."
 
-#: install/index.php:1614
+#: install/index.php:1624
 #, php-format
 msgid "The min. version for MySQL is %s, for MariaDB it's %s."
 msgstr "Minimálna verzia pre MySQL je %s, pre MariaDB je %s."
 
-#: install/index.php:1734
+#: install/index.php:1744
 msgid "Search"
 msgstr "Hľadať"
 
-#: install/index.php:1771
+#: install/index.php:1781
 msgid "At least one field is empty."
 msgstr "Aspoň jedno pole je prázdne."
 
-#: install/index.php:1790
+#: install/index.php:1800
 msgid ""
 "Stop here for a Moment. Your chosen DXCC is outdated and not valid anymore. "
 "Check which DXCC for this particular location is the correct one. If you are "
@@ -715,7 +709,7 @@ msgstr ""
 "platná. Skontrolujte, ktorá entita DXCC je pre túto konkrétnu lokalitu "
 "správna. Ak ste si istí svojím výberom, môžete toto upozornenie ignorovať."
 
-#: install/index.php:1814
+#: install/index.php:1824
 msgid ""
 "The locator seems to be not in the correct format. Should look like AA11AA "
 "(6-char grid locator)."
@@ -723,7 +717,7 @@ msgstr ""
 "Zdá sa, že lokátor nemá správny formát. Mal by vyzerať ako AA11AA (6-znakový "
 "lokátor)."
 
-#: install/index.php:1828
+#: install/index.php:1838
 msgid ""
 "The e-mail adress does not look correct. Make sure it's a valid e-mail "
 "address"
@@ -731,35 +725,35 @@ msgstr ""
 "E-mailová adresa nevyzerá správne. Uistite sa, že je to platná e-mailová "
 "adresa"
 
-#: install/index.php:1855
+#: install/index.php:1865
 msgid "Password should be at least 8 characters long"
 msgstr "Heslo by malo mať aspoň 8 znakov"
 
-#: install/index.php:1864
+#: install/index.php:1874
 msgid "Passwords do not match"
 msgstr "Heslá sa nezhodujú"
 
-#: install/index.php:1920
+#: install/index.php:1930
 msgid "Install Now"
 msgstr "Nainštalovať teraz"
 
-#: install/index.php:1924
+#: install/index.php:1934
 msgid "Install not possible. Checklist incomplete."
 msgstr "Inštalácia nie je možná. Kontrolný zoznam nie je kompletný."
 
-#: install/index.php:2036
+#: install/index.php:2046
 msgid "PHP Module missing"
 msgstr "Chýba modul PHP"
 
-#: install/index.php:2038
+#: install/index.php:2048
 msgid "The following PHP modules are missing:"
 msgstr "Nasledujúce moduly PHP chýbajú:"
 
-#: install/index.php:2039
+#: install/index.php:2049
 msgid "Without this module the Wavelog Installer does not work!"
 msgstr "Bez tohto modulu inštalátor Wavelog nefunguje!"
 
-#: install/index.php:2040
+#: install/index.php:2050
 msgid "Please install the required modules and restart the webserver."
 msgstr "Nainštaluj potrebné moduly a reštartuj webový server."
 
@@ -837,6 +831,25 @@ msgstr "Nepodarilo sa aktualizovať údaje o DXCC"
 #: install/run.php:382
 msgid "Could not create install/.lock file"
 msgstr "Nie je možné vytvoriť install/.lock"
+
+#, php-format
+#~ msgid ""
+#~ "This configuration is optional. The callsign lookup will be available for "
+#~ "all users of this installation. You can choose between QRZ.com, HamQTH, "
+#~ "QRZCQ, QRZ.ru and QRZCALL.EU. While HamQTH also works without username "
+#~ "and password, you will need credentials for the other providers. QRZ.com "
+#~ "needs an XML subscription for the Call Locator; QRZCALL.EU needs a Data "
+#~ "or Extra subscription on %s. HamQTH does not always provide the locator "
+#~ "information."
+#~ msgstr ""
+#~ "Táto konfigurácia je voliteľná. Vyhľadávanie volacích znakov bude k "
+#~ "dispozícii všetkým používateľom tejto inštalácie. Môžete si vybrať medzi "
+#~ "službami QRZ.com, HamQTH, QRZCQ, QRZ.ru a QRZCALL.EU. Hoci služba HamQTH "
+#~ "funguje aj bez používateľského mena a hesla, pre ostatných poskytovateľov "
+#~ "budete potrebovať prihlasovacie údaje. Služba QRZ.com vyžaduje predplatné "
+#~ "XML pre vyhľadávanie volacích znakov; služba QRZCALL.EU vyžaduje "
+#~ "predplatné Data alebo Extra na %s. Služba HamQTH neposkytuje informácie o "
+#~ "lokátore vždy."
 
 #~ msgid ""
 #~ "This configuration is optional. The callsign lookup will be available for "
