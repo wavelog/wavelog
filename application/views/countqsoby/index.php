@@ -16,11 +16,14 @@
         var lang_distinct_counts_type_callsign = '<?= __("Callsign"); ?>';
         var lang_distinct_counts_type_station_profile = '<?= __("Station Location"); ?>';
         var lang_distinct_counts_deleted_dxcc = '<?= __("Deleted DXCC"); ?>';
+        var lang_distinct_counts_first_qso = '<?= __("First QSO"); ?>';
+        var lang_distinct_counts_last_qso = '<?= __("Last QSO"); ?>';
+        var lang_distinct_counts_show_qsos = '<?= __("Show QSOs"); ?>';
     </script>
 
     <style>
-        #distincttable th:nth-child(1) { text-align: left !important; }
-        #distincttable th:nth-child(2), #distincttable th:nth-child(3) { text-align: right !important; }
+        #distincttable:not(.text-center) th:nth-child(1) { text-align: left !important; }
+        #distincttable:not(.text-center) th:nth-child(2), #distincttable:not(.text-center) th:nth-child(3) { text-align: right !important; }
     </style>
 
     <div id="countqsoby_div">

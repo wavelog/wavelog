@@ -12,7 +12,8 @@ class Countqsoby_model extends CI_Model
 	 * @param array $postdata filters: type, band, sat, orbit, propagation, mode,
 	 *                        dateFrom, dateTo, mincount (groups with fewer QSOs
 	 *                        are dropped), qsl/lotw/eqsl/qrz/clublog
-	 * @return array 'summary' counts + 'groups' rows, or array('Error' => ...)
+	 * @return array 'summary' counts + 'groups' rows (with first_qso/last_qso,
+	 *               date-formatted for type callsign), or array('Error' => ...)
 	 */
 	public function get_counts($postdata) {
 		$clean = $this->security->xss_clean($postdata);
@@ -80,7 +81,7 @@ class Countqsoby_model extends CI_Model
 
 			$params = array();
 			$sql = "SELECT $group AS group_key" . $name_select . ',
-					COUNT(*) AS qso_count,
+					COUNT(*) AS qso_count, MIN(col_time_on) AS first_qso, MAX(col_time_on) AS last_qso,
 					SUM(CASE WHEN ' . $conf . ' THEN 1 ELSE 0 END) AS confirmed_count
 				FROM ' . $table . $join . '
 				LEFT OUTER JOIN satellite
@@ -117,6 +118,14 @@ class Countqsoby_model extends CI_Model
 		// A station location linked to several logbooks yields one row per
 		// logbook, so the summary must count each location only once.
 		$rows = array_values(array_filter($rows, fn($r) => $r['qso_count'] >= max(1, (int) ($clean['mincount'] ?? 1))));
+
+		if ($type == 'callsign') {
+			$date_format = $this->session->userdata('user_date_format') ?: $this->config->item('qso_date_format');
+			foreach ($rows as $i => $row) {
+				$rows[$i]['first_qso'] = date($date_format, strtotime($row['first_qso']));
+				$rows[$i]['last_qso'] = date($date_format, strtotime($row['last_qso']));
+			}
+		}
 
 		$unique_rows = array();
 		foreach ($rows as $row) {
