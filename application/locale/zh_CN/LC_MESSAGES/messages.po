@@ -40,7 +40,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-24 08:43+0000\n"
+"POT-Creation-Date: 2026-12-28 12:34+0000\n"
 "PO-Revision-Date: 2026-12-28 10:18+0000\n"
 "Last-Translator: \"Shen RuiQin(BH4FJN)\" <jerry19980425@gmail.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://"
@@ -163,7 +163,7 @@ msgstr "对流层波导传播"
 #: application/controllers/Api.php:82 application/controllers/Api.php:121
 #: application/controllers/Api.php:155 application/controllers/Api_token.php:32
 #: application/controllers/Api_token.php:85
-#: application/controllers/Awards.php:19
+#: application/controllers/Awards.php:19 application/controllers/Awards.php:412
 #: application/controllers/Azimuthal.php:8
 #: application/controllers/Backup.php:12 application/controllers/Backup.php:24
 #: application/controllers/Backup.php:68 application/controllers/Band.php:14
@@ -171,10 +171,10 @@ msgstr "对流层波导传播"
 #: application/controllers/Cabrillo.php:10
 #: application/controllers/Callstats.php:12
 #: application/controllers/Calltester.php:13
-#: application/controllers/Club.php:42 application/controllers/Club.php:80
-#: application/controllers/Club.php:118 application/controllers/Club.php:144
-#: application/controllers/Club.php:177 application/controllers/Club.php:246
-#: application/controllers/Club.php:298 application/controllers/Clublog.php:102
+#: application/controllers/Club.php:44 application/controllers/Club.php:82
+#: application/controllers/Club.php:120 application/controllers/Club.php:146
+#: application/controllers/Club.php:179 application/controllers/Club.php:248
+#: application/controllers/Club.php:300 application/controllers/Clublog.php:102
 #: application/controllers/Clublog.php:135
 #: application/controllers/Clublog.php:167
 #: application/controllers/Clublog.php:213
@@ -277,11 +277,7 @@ msgstr "对流层波导传播"
 #: application/controllers/Webadif.php:10
 #: application/controllers/Webadif.php:103
 #: application/controllers/Zonechecker.php:16
-#: application/models/Club_model.php:84 application/controllers/Awards.php:412
-#: application/controllers/Club.php:44 application/controllers/Club.php:82
-#: application/controllers/Club.php:120 application/controllers/Club.php:146
-#: application/controllers/Club.php:179 application/controllers/Club.php:248
-#: application/controllers/Club.php:300 application/models/Club_model.php:85
+#: application/models/Club_model.php:85
 msgid "You're not allowed to do that!"
 msgstr "你无权这样做！"
 
@@ -304,8 +300,8 @@ msgid "Activated Gridsquare Map"
 msgstr "已激活网格地图"
 
 #: application/controllers/Activated_gridmap.php:33
-#: application/controllers/Awards.php:1576
-#: application/controllers/Awards.php:1613
+#: application/controllers/Awards.php:1690
+#: application/controllers/Awards.php:1727
 #: application/controllers/Gridmap.php:34
 #: application/controllers/Visitor.php:532
 #: application/views/activators/index.php:107
@@ -313,8 +309,6 @@ msgstr "已激活网格地图"
 #: application/views/interface_assets/footer.php:54
 #: application/views/visitor/layout/footer.php:12
 #: application/views/visitor/layout/header.php:68
-#: application/controllers/Awards.php:1690
-#: application/controllers/Awards.php:1727
 msgid "Gridsquares"
 msgstr "网格代码"
 
@@ -372,9 +366,8 @@ msgid "Zones"
 msgstr "分区"
 
 #: application/controllers/Activationplanner.php:33
-#: application/controllers/Awards.php:2780
-#: application/views/awards/itu/index.php:27
 #: application/controllers/Awards.php:2894
+#: application/views/awards/itu/index.php:27
 msgid "ITU Zones"
 msgstr "ITU 分区"
 
@@ -383,7 +376,6 @@ msgid "States / Provinces"
 msgstr "州/省"
 
 #: application/controllers/Activationplanner.php:75
-#: application/views/interface_assets/header.php:342
 #: application/views/interface_assets/header.php:344
 msgid "Activation Planner"
 msgstr "激活规划器"
@@ -413,7 +405,6 @@ msgid "date incorrect"
 msgstr "日期错误"
 
 #: application/controllers/Adif.php:264
-#: application/views/interface_assets/header.php:553
 #: application/views/interface_assets/header.php:555
 msgid "ADIF Import / Export"
 msgstr "ADIF 导入/导出"
@@ -465,7 +456,6 @@ msgstr "AMSAT 状态服务目前不可用。请稍后再试。"
 #: application/controllers/Amsatstatus.php:37
 #: application/controllers/Amsatstatus.php:195
 #: application/views/amsatstatus/index.php:10
-#: application/views/interface_assets/header.php:336
 #: application/views/interface_assets/header.php:338
 msgid "AMSAT Satellite Status"
 msgstr "AMSAT 卫星状态"
@@ -553,29 +543,6 @@ msgstr "奖项"
 
 #: application/controllers/Awards.php:100
 #: application/controllers/Awards.php:211
-#: application/controllers/Awards.php:526
-#: application/controllers/Awards.php:614
-#: application/controllers/Awards.php:664
-#: application/controllers/Awards.php:786
-#: application/controllers/Awards.php:884
-#: application/controllers/Awards.php:984
-#: application/controllers/Awards.php:1154
-#: application/controllers/Awards.php:1216
-#: application/controllers/Awards.php:1278
-#: application/controllers/Awards.php:1340
-#: application/controllers/Awards.php:1425
-#: application/controllers/Awards.php:1458
-#: application/controllers/Awards.php:1598
-#: application/controllers/Awards.php:1805
-#: application/controllers/Awards.php:1956
-#: application/controllers/Awards.php:2007
-#: application/controllers/Awards.php:2588
-#: application/controllers/Awards.php:2780
-#: application/controllers/Awards.php:2910
-#: application/controllers/Awards.php:2984
-#: application/controllers/Awards.php:2997
-#: application/controllers/Awards.php:3072
-#: application/controllers/Awards.php:3214
 #: application/controllers/Awards.php:363
 #: application/controllers/Awards.php:640
 #: application/controllers/Awards.php:728
@@ -610,9 +577,9 @@ msgstr "奖项 - %s"
 #: application/views/bands/index.php:50
 #: application/views/contesting/manager/components/session_modal.php:119
 #: application/views/dashboard/index.php:13
-#: application/views/interface_assets/header.php:257
+#: application/views/interface_assets/header.php:259
 #: application/views/logbookadvanced/index.php:489
-#: application/views/logbookadvanced/index.php:1023
+#: application/views/logbookadvanced/index.php:1024
 #: application/views/logbookadvanced/useroptions.php:238
 #: application/views/lookup/index.php:14
 #: application/views/qslcard/searchresult.php:18
@@ -631,8 +598,6 @@ msgstr "奖项 - %s"
 #: application/views/view_log/partial/log_ajax.php:13
 #: application/views/view_log/qso.php:415
 #: application/views/visitor/index.php:23
-#: application/views/interface_assets/header.php:259
-#: application/views/logbookadvanced/index.php:1024
 msgid "DOK"
 msgstr "DOK"
 
@@ -652,12 +617,12 @@ msgstr "DOK"
 #: application/views/dbtools/showUpdateResult.php:84
 #: application/views/dbtools/statecheckresult.php:15
 #: application/views/dxatlas/index.php:58
-#: application/views/dxcalendar/index.php:16
-#: application/views/interface_assets/header.php:208
+#: application/views/dxcalendar/index.php:120
+#: application/views/interface_assets/header.php:210
 #: application/views/kml/index.php:47
 #: application/views/logbookadvanced/edit.php:33
 #: application/views/logbookadvanced/index.php:378
-#: application/views/logbookadvanced/index.php:999
+#: application/views/logbookadvanced/index.php:1000
 #: application/views/logbookadvanced/qslcarousel.php:35
 #: application/views/logbookadvanced/useroptions.php:175
 #: application/views/lookup/index.php:5
@@ -669,49 +634,42 @@ msgstr "DOK"
 #: application/views/stationsetup/linkedlocations.php:33
 #: application/views/stationsetup/locationlist.php:16
 #: application/views/timeplotter/index.php:21
-#: application/views/dxcalendar/index.php:120
-#: application/views/interface_assets/header.php:210
-#: application/views/logbookadvanced/index.php:1000
 msgid "DXCC"
 msgstr "DXCC"
 
-#: application/controllers/Awards.php:393
+#: application/controllers/Awards.php:363
+#: application/views/interface_assets/header.php:208
+msgid "DX Marathon"
+msgstr ""
+
 #: application/controllers/Awards.php:507
 msgid "Awards - WAPC"
 msgstr "奖项 - WAPC"
 
-#: application/controllers/Awards.php:473
 #: application/controllers/Awards.php:587
 msgid "Awards - WAJA"
 msgstr "奖项 - WAJA"
 
-#: application/controllers/Awards.php:526 application/views/bands/index.php:54
-#: application/views/interface_assets/header.php:279
-#: application/controllers/Awards.php:640
+#: application/controllers/Awards.php:640 application/views/bands/index.php:54
 #: application/views/interface_assets/header.php:281
 msgid "JCC"
 msgstr "JCC"
 
-#: application/controllers/Awards.php:614 application/views/bands/index.php:55
-#: application/views/interface_assets/header.php:281
-#: application/controllers/Awards.php:728
+#: application/controllers/Awards.php:728 application/views/bands/index.php:55
 #: application/views/interface_assets/header.php:283
 msgid "JCG"
 msgstr "JCG"
 
-#: application/controllers/Awards.php:664 application/views/bands/index.php:61
-#: application/views/interface_assets/header.php:214
-#: application/controllers/Awards.php:778
+#: application/controllers/Awards.php:778 application/views/bands/index.php:61
 #: application/views/interface_assets/header.php:216
 msgid "VUCC"
 msgstr "VUCC"
 
-#: application/controllers/Awards.php:695
 #: application/controllers/Awards.php:809
 msgid "Log View - VUCC"
 msgstr "日志视图 - VUCC"
 
-#: application/controllers/Awards.php:746
+#: application/controllers/Awards.php:860
 #: application/controllers/Callstats.php:101
 #: application/controllers/Distancerecords.php:87
 #: application/controllers/Statistics.php:399
@@ -721,17 +679,15 @@ msgstr "日志视图 - VUCC"
 #: application/controllers/Timeline.php:137
 #: application/controllers/Timeline.php:140
 #: application/controllers/Timeline.php:143
-#: application/controllers/Awards.php:860
 msgid "Log View"
 msgstr "日志视图"
 
-#: application/controllers/Awards.php:747
-#: application/controllers/Countqsoby.php:102
 #: application/controllers/Awards.php:861
+#: application/controllers/Countqsoby.php:102
 msgid "and"
 msgstr "和"
 
-#: application/controllers/Awards.php:748
+#: application/controllers/Awards.php:862
 #: application/controllers/Countqsoby.php:103
 #: application/views/awards/cq/index.php:146
 #: application/views/awards/dxcc/index.php:20
@@ -748,56 +704,49 @@ msgstr "和"
 #: application/views/awards/wwff/index.php:3
 #: application/views/awards/wwff/index.php:132
 #: application/views/countqsoby/index.php:81
-#: application/controllers/Awards.php:862
 msgid "Every band (w/o SAT)"
 msgstr "所有频段 (不含卫星)"
 
-#: application/controllers/Awards.php:748
-#: application/controllers/Countqsoby.php:103
 #: application/controllers/Awards.php:862
+#: application/controllers/Countqsoby.php:103
 msgid "band"
 msgstr "频段"
 
-#: application/controllers/Awards.php:751
-#: application/controllers/Countqsoby.php:106
 #: application/controllers/Awards.php:865
+#: application/controllers/Countqsoby.php:106
 msgid " and satellite "
 msgstr " 和卫星 "
 
-#: application/controllers/Awards.php:754
+#: application/controllers/Awards.php:868
 #: application/controllers/Callstats.php:108
 #: application/controllers/Countqsoby.php:109
-#: application/controllers/Awards.php:868
 msgid " and orbit type "
 msgstr " 和轨道类型 "
 
-#: application/controllers/Awards.php:758
+#: application/controllers/Awards.php:872
 #: application/controllers/Callstats.php:112
 #: application/controllers/Countqsoby.php:113
-#: application/controllers/Awards.php:872
 msgid " and propagation "
 msgstr " 和传播方式 "
 
-#: application/controllers/Awards.php:761
+#: application/controllers/Awards.php:875
 #: application/controllers/Callstats.php:115
 #: application/controllers/Countqsoby.php:116
-#: application/controllers/Awards.php:875
 msgid " and mode "
 msgstr " 和模式 "
 
-#: application/controllers/Awards.php:764
-#: application/controllers/Countqsoby.php:125
 #: application/controllers/Awards.php:878
+#: application/controllers/Countqsoby.php:125
 msgid " and "
 msgstr " 和 "
 
-#: application/controllers/Awards.php:786
+#: application/controllers/Awards.php:900
 #: application/controllers/Logbook.php:1540
 #: application/views/activationplanner/index.php:102
 #: application/views/awards/index.php:8 application/views/bandmap/list.php:335
 #: application/views/bands/index.php:59
 #: application/views/dashboard/index.php:10
-#: application/views/interface_assets/header.php:235
+#: application/views/interface_assets/header.php:237
 #: application/views/logbookadvanced/edit.php:39
 #: application/views/logbookadvanced/index.php:493
 #: application/views/logbookadvanced/useroptions.php:232
@@ -819,12 +768,10 @@ msgstr " 和 "
 #: application/views/user/edit.php:399
 #: application/views/view_log/partial/log_ajax.php:10
 #: application/views/visitor/index.php:21
-#: application/controllers/Awards.php:900
-#: application/views/interface_assets/header.php:237
 msgid "SOTA"
 msgstr "SOTA"
 
-#: application/controllers/Awards.php:884
+#: application/controllers/Awards.php:998
 #: application/controllers/Logbook.php:1541
 #: application/views/activationplanner/index.php:100
 #: application/views/bandmap/list.php:337 application/views/bands/index.php:66
@@ -844,20 +791,19 @@ msgstr "SOTA"
 #: application/views/user/edit.php:351 application/views/user/edit.php:375
 #: application/views/user/edit.php:400
 #: application/views/view_log/partial/log_ajax.php:11
-#: application/controllers/Awards.php:998
 msgid "WWFF"
 msgstr "WWFF"
 
-#: application/controllers/Awards.php:984
+#: application/controllers/Awards.php:1098
 #: application/controllers/Logbook.php:1542
 #: application/views/activationplanner/index.php:101
 #: application/views/adif/import.php:65 application/views/bandmap/list.php:336
 #: application/views/bands/index.php:56
 #: application/views/dashboard/index.php:12
-#: application/views/interface_assets/header.php:239
+#: application/views/interface_assets/header.php:241
 #: application/views/logbookadvanced/edit.php:37
 #: application/views/logbookadvanced/index.php:497
-#: application/views/logbookadvanced/index.php:1017
+#: application/views/logbookadvanced/index.php:1018
 #: application/views/logbookadvanced/useroptions.php:226
 #: application/views/lookup/index.php:9 application/views/qso/award_tabs.php:57
 #: application/views/qso/components/previous_contacts.php:85
@@ -870,93 +816,71 @@ msgstr "WWFF"
 #: application/views/user/edit.php:352 application/views/user/edit.php:376
 #: application/views/user/edit.php:401
 #: application/views/view_log/partial/log_ajax.php:12
-#: application/controllers/Awards.php:1098
-#: application/views/interface_assets/header.php:241
-#: application/views/logbookadvanced/index.php:1018
 msgid "POTA"
 msgstr "POTA"
 
-#: application/controllers/Awards.php:1154
 #: application/controllers/Awards.php:1268
 msgid "CQ WAZ (Worked All Zones)"
 msgstr "CQ WAZ(通联全部分区)"
 
-#: application/controllers/Awards.php:1216
+#: application/controllers/Awards.php:1330
 #: application/views/accumulate/index.php:60
 #: application/views/timeline/index.php:52
-#: application/controllers/Awards.php:1330
 msgid "Worked All States (WAS)"
 msgstr "通联全部美国州奖(WAS)"
 
-#: application/controllers/Awards.php:1278 application/views/bands/index.php:57
-#: application/views/interface_assets/header.php:245
-#: application/controllers/Awards.php:1392
+#: application/controllers/Awards.php:1392 application/views/bands/index.php:57
 #: application/views/interface_assets/header.php:247
 msgid "RAC"
 msgstr "RAC"
 
-#: application/controllers/Awards.php:1340 application/views/bands/index.php:52
-#: application/controllers/Awards.php:1454
+#: application/controllers/Awards.php:1454 application/views/bands/index.php:52
 msgid "H26"
 msgstr "H26"
 
-#: application/controllers/Awards.php:1425
 #: application/controllers/Awards.php:1539
 msgid "IOTA (Island On The Air)"
 msgstr "IOTA (空中之岛)"
 
-#: application/controllers/Awards.php:1458
-#: application/views/interface_assets/header.php:313
 #: application/controllers/Awards.php:1572
 #: application/views/interface_assets/header.php:315
 msgid "US Counties"
 msgstr "美国县奖"
 
-#: application/controllers/Awards.php:1542
 #: application/controllers/Awards.php:1656
 msgid "Log View - Counties"
 msgstr "日志视图 - 县(美国)"
 
-#: application/controllers/Awards.php:1558
 #: application/controllers/Awards.php:1672
 msgid "Awards - "
 msgstr "奖项 - "
 
-#: application/controllers/Awards.php:1577
-#: application/controllers/Awards.php:1614
 #: application/controllers/Awards.php:1691
 #: application/controllers/Awards.php:1728
 msgid "Gridsquares worked"
 msgstr "已通联网格"
 
-#: application/controllers/Awards.php:1578
-#: application/controllers/Awards.php:1615
 #: application/controllers/Awards.php:1692
 #: application/controllers/Awards.php:1729
 msgid "Gridsquares confirmed on LoTW"
 msgstr "LoTW 已确认网格"
 
-#: application/controllers/Awards.php:1579
-#: application/controllers/Awards.php:1616
 #: application/controllers/Awards.php:1693
 #: application/controllers/Awards.php:1730
 msgid "Gridsquares confirmed by paper QSL"
 msgstr "通过纸质QSL已确认网格"
 
-#: application/controllers/Awards.php:1580
-#: application/controllers/Awards.php:1617
 #: application/controllers/Awards.php:1694
 #: application/controllers/Awards.php:1731
 msgid "Total Gridsquares worked"
 msgstr "已确认网格的总数"
 
-#: application/controllers/Awards.php:1598
 #: application/controllers/Awards.php:1712
 msgid "Fred Fish Memorial Award (FFMA)"
 msgstr "Fred Fish 纪念奖（FFMA）"
 
-#: application/controllers/Awards.php:1805
-#: application/views/interface_assets/header.php:212
+#: application/controllers/Awards.php:1919
+#: application/views/interface_assets/header.php:214
 #: application/views/logbookadvanced/edit.php:257
 #: application/views/logbookadvanced/useroptions.php:250
 #: application/views/qso/edit_ajax.php:377 application/views/qso/index.php:349
@@ -964,110 +888,86 @@ msgstr "Fred Fish 纪念奖（FFMA）"
 #: application/views/stationsetup/locationlist.php:26
 #: application/views/user/edit.php:936 application/views/view_log/qso.php:380
 #: application/views/view_log/qso.php:700
-#: application/controllers/Awards.php:1919
-#: application/views/interface_assets/header.php:214
 msgid "SIG"
 msgstr "SIG"
 
-#: application/controllers/Awards.php:1824
 #: application/controllers/Awards.php:1938
 msgid "Awards - SIG - "
 msgstr "奖项 - SIG - "
 
-#: application/controllers/Awards.php:1956 application/views/bands/index.php:62
-#: application/controllers/Awards.php:2070
+#: application/controllers/Awards.php:2070 application/views/bands/index.php:62
 msgid "WAP"
 msgstr "WAP"
 
-#: application/controllers/Awards.php:2007
-#: application/views/interface_assets/header.php:271
 #: application/controllers/Awards.php:2121
 #: application/views/interface_assets/header.php:273
 msgid "WAIP"
 msgstr "WAIP"
 
-#: application/controllers/Awards.php:2688
 #: application/controllers/Awards.php:2802
 msgid "England"
 msgstr "英格兰"
 
-#: application/controllers/Awards.php:2689
 #: application/controllers/Awards.php:2803
 msgid "Isle of Man"
 msgstr "马恩岛"
 
-#: application/controllers/Awards.php:2690
 #: application/controllers/Awards.php:2804
 msgid "Northern Ireland"
 msgstr "北爱尔兰"
 
-#: application/controllers/Awards.php:2691
 #: application/controllers/Awards.php:2805
 msgid "Jersey"
 msgstr "泽西岛"
 
-#: application/controllers/Awards.php:2692
 #: application/controllers/Awards.php:2806
 msgid "Scotland"
 msgstr "苏格兰"
 
-#: application/controllers/Awards.php:2693
 #: application/controllers/Awards.php:2807
 msgid "Guernsey"
 msgstr "根西"
 
-#: application/controllers/Awards.php:2694
 #: application/controllers/Awards.php:2808
 msgid "Wales"
 msgstr "威尔士"
 
-#: application/controllers/Awards.php:2910
-#: application/views/awards/wac/index.php:7
-#: application/views/interface_assets/header.php:218
 #: application/controllers/Awards.php:3024
+#: application/views/awards/wac/index.php:7
 #: application/views/interface_assets/header.php:220
 msgid "Worked All Continents (WAC)"
 msgstr "通联世界大洲奖（WAC）"
 
-#: application/controllers/Awards.php:2984
 #: application/controllers/Awards.php:3098
 msgid "WAE"
 msgstr "WAE"
 
-#: application/controllers/Awards.php:2997
-#: application/views/interface_assets/header.php:228
 #: application/controllers/Awards.php:3111
 #: application/views/interface_assets/header.php:230
 msgid "73 on 73"
 msgstr "73 on 73"
 
-#: application/controllers/Awards.php:3072
-#: application/views/awards/wpx/wpx_details.php:19
 #: application/controllers/Awards.php:3186
+#: application/views/awards/wpx/wpx_details.php:19
 msgid "WPX"
 msgstr "WPX"
 
-#: application/controllers/Awards.php:3214
-#: application/views/awards/pl_polska/index.php:41
-#: application/views/interface_assets/header.php:295
 #: application/controllers/Awards.php:3328
+#: application/views/awards/pl_polska/index.php:41
 #: application/views/interface_assets/header.php:297
 msgid "\"Polska\" Award"
 msgstr "“波兰” 奖"
 
-#: application/controllers/Awards.php:3258
 #: application/controllers/Awards.php:3372
 msgid "Awards - AMSAT Rover"
 msgstr "奖状 - AMSAT 漫游者 (AMSAT Rover)"
 
 #: application/controllers/Azimuthal.php:14
-#: application/views/interface_assets/header.php:344
 #: application/views/interface_assets/header.php:346
 msgid "Azimuthal Map"
 msgstr "方位投影图"
 
 #: application/controllers/Backup.php:14 application/views/backup/main.php:14
-#: application/views/interface_assets/header.php:369
 #: application/views/interface_assets/header.php:371
 msgid "Backup"
 msgstr "备份"
@@ -1079,11 +979,10 @@ msgstr "笔记 - 备份"
 #: application/controllers/Band.php:25 application/controllers/Band.php:40
 #: application/models/Achievements_model.php:322
 #: application/views/bands/index.php:31 application/views/bands/index.php:35
-#: application/views/interface_assets/header.php:510
+#: application/views/interface_assets/header.php:512
 #: application/views/statistics/index.php:17
 #: application/views/statistics/index.php:110
 #: application/views/statistics/qsltable.php:115
-#: application/views/interface_assets/header.php:512
 msgid "Bands"
 msgstr "频段"
 
@@ -1150,103 +1049,91 @@ msgstr "CSV呼叫测试器"
 msgid "Callsign Tester"
 msgstr "呼号检测器"
 
-#: application/controllers/Club.php:46 application/models/Club_model.php:139
-#: application/models/Club_model.php:230 application/models/Club_model.php:272
 #: application/controllers/Club.php:48 application/models/Club_model.php:140
 #: application/models/Club_model.php:231 application/models/Club_model.php:273
 msgid "Invalid User ID!"
 msgstr "用户 ID 无效！"
 
-#: application/controllers/Club.php:50 application/controllers/Club.php:52
+#: application/controllers/Club.php:52
 msgid "This user is not a club station."
 msgstr "该用户不是集体台站。"
 
-#: application/controllers/Club.php:54
+#: application/controllers/Club.php:56
 #: application/views/club/permissions.php:10
-#: application/views/user/index.php:215 application/controllers/Club.php:56
+#: application/views/user/index.php:215
 msgid "Club Permissions"
 msgstr "集体台站权限"
 
-#: application/controllers/Club.php:73 application/controllers/Club.php:168
-#: application/controllers/Club.php:238
+#: application/controllers/Club.php:75 application/controllers/Club.php:170
+#: application/controllers/Club.php:240
 #: application/controllers/Contesting.php:650
 #: application/controllers/Contesting.php:718
 #: application/controllers/Contesting.php:765
 #: application/controllers/Contesting.php:777
-#: application/controllers/Club.php:75 application/controllers/Club.php:170
-#: application/controllers/Club.php:240
 msgid "Invalid request method."
 msgstr "请求方法无效。"
 
-#: application/controllers/Club.php:122 application/controllers/Club.php:148
-#: application/controllers/Club.php:181 application/controllers/Club.php:250
-#: application/controllers/Club.php:302 application/models/Club_model.php:55
-#: application/models/Club_model.php:134 application/models/Club_model.php:225
-#: application/models/Club_model.php:267 application/controllers/Club.php:124
-#: application/controllers/Club.php:150 application/controllers/Club.php:183
-#: application/controllers/Club.php:252 application/controllers/Club.php:304
-#: application/models/Club_model.php:56 application/models/Club_model.php:135
-#: application/models/Club_model.php:226 application/models/Club_model.php:268
+#: application/controllers/Club.php:124 application/controllers/Club.php:150
+#: application/controllers/Club.php:183 application/controllers/Club.php:252
+#: application/controllers/Club.php:304 application/models/Club_model.php:56
+#: application/models/Club_model.php:135 application/models/Club_model.php:226
+#: application/models/Club_model.php:268
 msgid "Invalid Club ID!"
 msgstr "集体台站 ID 无效！"
 
-#: application/controllers/Club.php:130 application/controllers/Club.php:221
 #: application/controllers/Club.php:132 application/controllers/Club.php:223
 msgid "User could not be notified. Please check your email settings."
 msgstr "未能通知用户。请检查你的邮件设置。"
 
-#: application/controllers/Club.php:134 application/controllers/Club.php:136
+#: application/controllers/Club.php:136
 msgid "Club member permissions have been updated."
 msgstr "集体台站成员权限已更新。"
 
-#: application/controllers/Club.php:153 application/controllers/Club.php:155
+#: application/controllers/Club.php:155
 msgid "User removed from club."
 msgstr "成员已从集体台站中移除。"
 
-#: application/controllers/Club.php:155 application/controllers/Club.php:157
+#: application/controllers/Club.php:157
 msgid "User could not be removed from club."
 msgstr "无法将成员移出集体台站。"
 
-#: application/controllers/Club.php:187 application/controllers/Club.php:256
 #: application/controllers/Club.php:189 application/controllers/Club.php:258
 msgid "No members selected."
 msgstr "未选择成员。"
 
-#: application/controllers/Club.php:194 application/controllers/Club.php:263
 #: application/controllers/Club.php:196 application/controllers/Club.php:265
 msgid "None of the selected users are members of this club."
 msgstr "所选用户中没有该俱乐部的成员。"
 
-#: application/controllers/Club.php:203 application/controllers/Club.php:271
 #: application/controllers/Club.php:205 application/controllers/Club.php:273
 msgid ""
 "Cannot proceed: this would remove the last Club Officer. An instance "
 "administrator must perform this action."
 msgstr "无法继续：这将移除最后一名俱乐部管理员。必须由实例管理员执行此操作。"
 
-#: application/controllers/Club.php:209 application/controllers/Club.php:211
+#: application/controllers/Club.php:211
 msgid "Club member permissions could not be updated."
 msgstr "无法更新俱乐部成员权限。"
 
-#: application/controllers/Club.php:213 application/controllers/Club.php:215
+#: application/controllers/Club.php:215
 msgid "No members were updated."
 msgstr "没有成员被更新。"
 
-#: application/controllers/Club.php:226 application/controllers/Club.php:228
+#: application/controllers/Club.php:228
 #, php-format
 msgid "%d member updated."
 msgid_plural "%d members updated."
 msgstr[0] "已更新%d个成员。"
 
-#: application/controllers/Club.php:277 application/controllers/Club.php:279
+#: application/controllers/Club.php:279
 msgid "Users could not be removed from club."
 msgstr "用户无法从俱乐部中移除。"
 
-#: application/controllers/Club.php:281 application/controllers/Club.php:283
+#: application/controllers/Club.php:283
 msgid "No members were removed."
 msgstr "没有成员被移除。"
 
-#: application/controllers/Club.php:285 application/controllers/Club.php:287
+#: application/controllers/Club.php:287
 #, php-format
 msgid "%d member removed."
 msgid_plural "%d members removed."
@@ -1323,7 +1210,6 @@ msgid "Contest %s updated"
 msgstr "比赛 %s 已更新"
 
 #: application/controllers/Contestcalendar.php:11
-#: application/views/interface_assets/header.php:332
 #: application/views/interface_assets/header.php:334
 msgid "Contest Calendar"
 msgstr "比赛日历"
@@ -1504,7 +1390,7 @@ msgstr "按条件统计 QSO"
 #: application/views/logbookadvanced/edit.php:34
 #: application/views/logbookadvanced/index.php:12
 #: application/views/logbookadvanced/index.php:405
-#: application/views/logbookadvanced/index.php:963
+#: application/views/logbookadvanced/index.php:964
 #: application/views/logbookadvanced/qslcarousel.php:39
 #: application/views/logbookadvanced/useroptions.php:85
 #: application/views/lookup/index.php:6 application/views/map/qso_map.php:34
@@ -1535,7 +1421,6 @@ msgstr "按条件统计 QSO"
 #: application/views/view_log/qso.php:630
 #: application/views/visitor/index.php:28
 #: application/views/zonechecker/result.php:54
-#: application/views/logbookadvanced/index.php:964
 msgid "Gridsquare"
 msgstr "网格坐标"
 
@@ -1550,7 +1435,7 @@ msgstr "网格坐标"
 #: application/views/logbookadvanced/edit.php:36
 #: application/views/logbookadvanced/index.php:21
 #: application/views/logbookadvanced/index.php:473
-#: application/views/logbookadvanced/index.php:1011
+#: application/views/logbookadvanced/index.php:1012
 #: application/views/logbookadvanced/useroptions.php:199
 #: application/views/lookup/index.php:8 application/views/map/qso_map.php:115
 #: application/views/qso/edit_ajax.php:301 application/views/qso/index.php:529
@@ -1559,7 +1444,6 @@ msgstr "网格坐标"
 #: application/views/stationsetup/locationlist.php:22
 #: application/views/user/modals/first_login_wizard.php:86
 #: application/views/zonechecker/index.php:24
-#: application/views/logbookadvanced/index.php:1012
 msgid "ITU Zone"
 msgstr "ITU 分区"
 
@@ -1567,6 +1451,7 @@ msgstr "ITU 分区"
 #: application/views/activationplanner/index.php:126
 #: application/views/awards/cq/index.php:3
 #: application/views/awards/cq/index.php:215
+#: application/views/awards/dxmarathon/index.php:125
 #: application/views/bandmap/list.php:569
 #: application/views/bandmap/list.php:607
 #: application/views/countqsoby/index.php:15
@@ -1577,7 +1462,7 @@ msgstr "ITU 分区"
 #: application/views/logbookadvanced/edit.php:31
 #: application/views/logbookadvanced/index.php:22
 #: application/views/logbookadvanced/index.php:459
-#: application/views/logbookadvanced/index.php:1008
+#: application/views/logbookadvanced/index.php:1009
 #: application/views/logbookadvanced/qslcarousel.php:37
 #: application/views/logbookadvanced/useroptions.php:193
 #: application/views/lookup/index.php:3 application/views/map/qso_map.php:114
@@ -1589,8 +1474,6 @@ msgstr "ITU 分区"
 #: application/views/timeplotter/index.php:39
 #: application/views/user/modals/first_login_wizard.php:75
 #: application/views/zonechecker/index.php:23
-#: application/views/awards/dxmarathon/index.php:125
-#: application/views/logbookadvanced/index.php:1009
 msgid "CQ Zone"
 msgstr "CQ 分区"
 
@@ -1671,7 +1554,6 @@ msgid "Invalid gridsquare"
 msgstr "无效的网格"
 
 #: application/controllers/Cron.php:37
-#: application/views/interface_assets/header.php:373
 #: application/views/interface_assets/header.php:375
 msgid "Cron Manager"
 msgstr "计划任务管理器"
@@ -1770,7 +1652,6 @@ msgid "Not running"
 msgstr "未运行"
 
 #: application/controllers/Csv.php:19 application/views/csv/index.php:3
-#: application/views/interface_assets/header.php:564
 #: application/views/interface_assets/header.php:566
 msgid "SOTA CSV Export"
 msgstr "SOTA CSV 导出"
@@ -1808,7 +1689,6 @@ msgid "Days with QSOs"
 msgstr "QSO 天数"
 
 #: application/controllers/Dbtools.php:22
-#: application/views/interface_assets/header.php:347
 #: application/views/interface_assets/header.php:349
 msgid "Database Tools"
 msgstr "数据库工具"
@@ -1829,7 +1709,7 @@ msgid "DCL Key Import"
 msgstr "DCL密钥导入"
 
 #: application/controllers/Dcl.php:61 application/views/dcl_views/index.php:3
-#: application/views/logbookadvanced/index.php:990
+#: application/views/logbookadvanced/index.php:991
 #: application/views/logbookadvanced/useroptions.php:148
 #: application/views/qso/edit_ajax.php:419
 #: application/views/search/search_result_ajax.php:129
@@ -1837,7 +1717,6 @@ msgstr "DCL密钥导入"
 #: application/views/view_log/partial/log_ajax.php:165
 #: application/views/view_log/qso.php:530
 #: application/views/view_log/qso.php:535
-#: application/views/logbookadvanced/index.php:991
 msgid "DCL"
 msgstr "DCL"
 
@@ -1939,14 +1818,11 @@ msgid "and propagation"
 msgstr "和传播方式"
 
 #: application/controllers/Dxatlas.php:18
-#: application/views/interface_assets/header.php:560
 #: application/views/interface_assets/header.php:562
 msgid "DX Atlas Gridsquare Export"
 msgstr "DX Atlas 网格导出"
 
 #: application/controllers/Dxcalendar.php:8
-#: application/views/dxcalendar/index.php:7
-#: application/views/interface_assets/header.php:330
 #: application/views/interface_assets/header.php:332
 msgid "DX Calendar"
 msgstr "DX 日历"
@@ -2148,9 +2024,8 @@ msgid "No QSOs found to upload."
 msgstr "无 QSO 可供上传。"
 
 #: application/controllers/Kmlexport.php:24
-#: application/views/interface_assets/header.php:558
-#: application/views/kml/index.php:3
 #: application/views/interface_assets/header.php:560
+#: application/views/kml/index.php:3
 msgid "KML Export"
 msgstr "KML 导出"
 
@@ -2393,9 +2268,10 @@ msgstr "日志簿"
 #: application/views/countqsoby/index.php:164
 #: application/views/countychecker/result.php:84
 #: application/views/dashboard/index.php:420
+#: application/views/dxcalendar/index.php:123
 #: application/views/gridmap/index.php:174
 #: application/views/interface_assets/footer.php:119
-#: application/views/logbookadvanced/index.php:978
+#: application/views/logbookadvanced/index.php:979
 #: application/views/logbookadvanced/useroptions.php:124
 #: application/views/oqrs/qsolist.php:12
 #: application/views/qslprint/qslprint.php:42
@@ -2404,8 +2280,6 @@ msgstr "日志簿"
 #: application/views/qso/edit_ajax.php:39 application/views/qso/index.php:117
 #: application/views/timeline/index.php:65 application/views/user/edit.php:779
 #: application/views/user/edit.php:1068 application/views/visitor/mini.php:187
-#: application/views/dxcalendar/index.php:123
-#: application/views/logbookadvanced/index.php:979
 msgid "QSL"
 msgstr "QSL"
 
@@ -2527,6 +2401,7 @@ msgstr "所有呼号簿的查询均失败或没有结果。"
 #: application/views/awards/dok/index.php:132
 #: application/views/awards/dxcc/index.php:188
 #: application/views/awards/dxcc/progress.php:5
+#: application/views/awards/dxmarathon/index.php:56
 #: application/views/awards/helvetia/index.php:124
 #: application/views/awards/iota/index.php:164
 #: application/views/awards/itu/index.php:157
@@ -2583,7 +2458,7 @@ msgstr "所有呼号簿的查询均失败或没有结果。"
 #: application/views/logbookadvanced/edit.php:17
 #: application/views/logbookadvanced/index.php:409
 #: application/views/logbookadvanced/index.php:562
-#: application/views/logbookadvanced/index.php:948
+#: application/views/logbookadvanced/index.php:949
 #: application/views/logbookadvanced/mergedialog.php:29
 #: application/views/logbookadvanced/mergedialog.php:52
 #: application/views/logbookadvanced/qslcarousel.php:32
@@ -2624,8 +2499,6 @@ msgstr "所有呼号簿的查询均失败或没有结果。"
 #: application/views/view_log/partial/log_ajax.php:5
 #: application/views/view_log/qso.php:115 application/views/visitor/index.php:6
 #: application/views/visitor/mini.php:185 application/views/widgets/qsos.php:18
-#: application/views/awards/dxmarathon/index.php:56
-#: application/views/logbookadvanced/index.php:949
 msgid "Mode"
 msgstr "模式"
 
@@ -2635,7 +2508,7 @@ msgstr "模式"
 #: application/views/awards/sota/index.php:183
 #: application/views/awards/wwff/index.php:181
 #: application/views/logbookadvanced/edit.php:23
-#: application/views/logbookadvanced/index.php:951
+#: application/views/logbookadvanced/index.php:952
 #: application/views/logbookadvanced/useroptions.php:52
 #: application/views/qslcard/searchresult.php:13
 #: application/views/qslcard/searchresult.php:30
@@ -2653,7 +2526,6 @@ msgstr "模式"
 #: application/views/user/edit.php:395
 #: application/views/view_log/partial/log_ajax.php:6
 #: application/views/view_log/qso.php:120 application/views/visitor/index.php:9
-#: application/views/logbookadvanced/index.php:952
 msgid "RST (S)"
 msgstr "我发对方"
 
@@ -2663,7 +2535,7 @@ msgstr "我发对方"
 #: application/views/awards/sota/index.php:184
 #: application/views/awards/wwff/index.php:182
 #: application/views/logbookadvanced/edit.php:22
-#: application/views/logbookadvanced/index.php:954
+#: application/views/logbookadvanced/index.php:955
 #: application/views/logbookadvanced/useroptions.php:58
 #: application/views/qslcard/searchresult.php:14
 #: application/views/qslcard/searchresult.php:31
@@ -2682,7 +2554,6 @@ msgstr "我发对方"
 #: application/views/view_log/partial/log_ajax.php:7
 #: application/views/view_log/qso.php:125
 #: application/views/visitor/index.php:12
-#: application/views/logbookadvanced/index.php:955
 msgid "RST (R)"
 msgstr "我收对方"
 
@@ -2713,10 +2584,10 @@ msgstr "DXCC 实体"
 #: application/views/bandmap/list.php:338 application/views/bands/index.php:53
 #: application/views/dashboard/index.php:9
 #: application/views/dbtools/checkresult.php:384
-#: application/views/interface_assets/header.php:237
+#: application/views/interface_assets/header.php:239
 #: application/views/logbookadvanced/edit.php:35
 #: application/views/logbookadvanced/index.php:503
-#: application/views/logbookadvanced/index.php:1014
+#: application/views/logbookadvanced/index.php:1015
 #: application/views/logbookadvanced/qslcarousel.php:38
 #: application/views/logbookadvanced/useroptions.php:220
 #: application/views/lookup/index.php:7
@@ -2737,8 +2608,6 @@ msgstr "DXCC 实体"
 #: application/views/user/edit.php:373 application/views/user/edit.php:398
 #: application/views/view_log/partial/log_ajax.php:9
 #: application/views/visitor/index.php:18
-#: application/views/interface_assets/header.php:239
-#: application/views/logbookadvanced/index.php:1015
 msgid "IOTA"
 msgstr "IOTA"
 
@@ -2753,7 +2622,7 @@ msgstr "IOTA"
 #: application/views/logbookadvanced/edit.php:40
 #: application/views/logbookadvanced/edit.php:106
 #: application/views/logbookadvanced/index.php:399
-#: application/views/logbookadvanced/index.php:1002
+#: application/views/logbookadvanced/index.php:1003
 #: application/views/logbookadvanced/qslcarousel.php:36
 #: application/views/logbookadvanced/useroptions.php:181
 #: application/views/qslcard/searchresult.php:19
@@ -2770,7 +2639,6 @@ msgstr "IOTA"
 #: application/views/user/edit.php:378 application/views/user/edit.php:403
 #: application/views/view_log/partial/log_ajax.php:14
 #: application/views/visitor/index.php:25
-#: application/views/logbookadvanced/index.php:1003
 msgid "State"
 msgstr "州"
 
@@ -2788,7 +2656,7 @@ msgstr "州"
 #: application/views/logbookadvanced/edit.php:16
 #: application/views/logbookadvanced/index.php:14
 #: application/views/logbookadvanced/index.php:548
-#: application/views/logbookadvanced/index.php:1056
+#: application/views/logbookadvanced/index.php:1057
 #: application/views/logbookadvanced/useroptions.php:318
 #: application/views/map/qso_map.php:112
 #: application/views/qslcard/searchresult.php:21
@@ -2804,7 +2672,6 @@ msgstr "州"
 #: application/views/user/edit.php:405
 #: application/views/view_log/partial/log_ajax.php:16
 #: application/views/visitor/index.php:31
-#: application/views/logbookadvanced/index.php:1057
 msgid "Distance"
 msgstr "距离"
 
@@ -2879,7 +2746,7 @@ msgstr "距离"
 #: application/views/logbookadvanced/help.php:58
 #: application/views/logbookadvanced/index.php:420
 #: application/views/logbookadvanced/index.php:561
-#: application/views/logbookadvanced/index.php:957
+#: application/views/logbookadvanced/index.php:958
 #: application/views/logbookadvanced/mergedialog.php:30
 #: application/views/logbookadvanced/mergedialog.php:53
 #: application/views/logbookadvanced/qslcarousel.php:33
@@ -2922,7 +2789,6 @@ msgstr "距离"
 #: application/views/visitor/mini.php:184
 #: application/views/wabtool/table.php:19 application/views/widgets/qsos.php:21
 #: application/views/zonechecker/result.php:55
-#: application/views/logbookadvanced/index.php:958
 msgid "Band"
 msgstr "频段"
 
@@ -2934,7 +2800,7 @@ msgstr "频段"
 #: application/views/contesting/logger/components/radio.php:65
 #: application/views/dashboard/index.php:18
 #: application/views/logbookadvanced/edit.php:11
-#: application/views/logbookadvanced/index.php:960
+#: application/views/logbookadvanced/index.php:961
 #: application/views/logbookadvanced/useroptions.php:70
 #: application/views/qslcard/searchresult.php:23
 #: application/views/qslcard/searchresult.php:40
@@ -2954,7 +2820,6 @@ msgstr "频段"
 #: application/views/view_log/partial/log_ajax.php:18
 #: application/views/view_log/qso.php:102
 #: application/views/visitor/index.php:37
-#: application/views/logbookadvanced/index.php:961
 msgid "Frequency"
 msgstr "频率"
 
@@ -2965,7 +2830,7 @@ msgstr "频率"
 #: application/views/dashboard/index.php:19
 #: application/views/logbookadvanced/edit.php:19
 #: application/views/logbookadvanced/index.php:519
-#: application/views/logbookadvanced/index.php:1038
+#: application/views/logbookadvanced/index.php:1039
 #: application/views/logbookadvanced/useroptions.php:278
 #: application/views/qslcard/searchresult.php:24
 #: application/views/qslcard/searchresult.php:58
@@ -2981,7 +2846,6 @@ msgstr "频率"
 #: application/views/view_log/partial/log_ajax.php:19
 #: application/views/view_log/qso.php:651
 #: application/views/visitor/index.php:40
-#: application/views/logbookadvanced/index.php:1039
 msgid "Operator"
 msgstr "操作员"
 
@@ -3024,13 +2888,11 @@ msgid "Quick Lookup"
 msgstr "快速查找"
 
 #: application/controllers/Lotw.php:68 application/controllers/Lotw.php:99
-#: application/views/interface_assets/header.php:600
+#: application/views/interface_assets/header.php:605
 #: application/views/lotw/import.php:3
 #: application/views/lotw_views/index.php:19
 #: application/views/lotw_views/upload_cert.php:3
 #: application/views/user/edit.php:1132 application/views/visitor/index.php:328
-#: application/views/interface_assets/header.php:602
-#: application/views/interface_assets/header.php:605
 msgid "Logbook of the World"
 msgstr "Logbook of The World"
 
@@ -3179,13 +3041,11 @@ msgstr "QSO 地图"
 
 #: application/controllers/Mode.php:24 application/controllers/Usermode.php:22
 #: application/models/Achievements_model.php:321
-#: application/views/interface_assets/header.php:361
-#: application/views/interface_assets/header.php:512
+#: application/views/interface_assets/header.php:363
+#: application/views/interface_assets/header.php:514
 #: application/views/mode/index.php:27
 #: application/views/statistics/qsltable.php:111
 #: application/views/usermode/index.php:25
-#: application/views/interface_assets/header.php:363
-#: application/views/interface_assets/header.php:514
 msgid "Modes"
 msgstr "模式"
 
@@ -3199,7 +3059,6 @@ msgid "Mode %s updated"
 msgstr "模式 %s 已更新"
 
 #: application/controllers/Most_wanted_squares.php:22
-#: application/views/interface_assets/header.php:562
 #: application/views/interface_assets/header.php:564
 msgid "Most Wanted Squares"
 msgstr "最稀缺网格"
@@ -3241,13 +3100,13 @@ msgid "Last Activations"
 msgstr "最后激活"
 
 #: application/controllers/Notes.php:31
+#: application/views/dxcalendar/index.php:124
 #: application/views/interface_assets/header.php:158
 #: application/views/notes/add.php:5 application/views/notes/edit.php:6
 #: application/views/notes/main.php:5 application/views/notes/view.php:6
 #: application/views/qso/edit_ajax.php:37
 #: application/views/qso/edit_ajax.php:394 application/views/qso/index.php:113
 #: application/views/view_log/qso.php:14 application/views/view_log/qso.php:713
-#: application/views/dxcalendar/index.php:124
 msgid "Notes"
 msgstr "笔记"
 
@@ -3323,9 +3182,9 @@ msgstr "通讯录中已存在带有此呼号的笔记。请输入一个唯一的
 
 #: application/controllers/Operator.php:30
 #: application/models/Logbook_model.php:163
-#: application/models/Logbook_model.php:1698
+#: application/models/Logbook_model.php:1710
 #: application/views/contesting/logger/components/qso-form.php:44
-#: application/views/qso/index.php:40 application/models/Logbook_model.php:1710
+#: application/views/qso/index.php:40
 msgid "Invalid callsign"
 msgstr "不合法的呼号"
 
@@ -3492,8 +3351,6 @@ msgid "Invalid station slug"
 msgstr "无效的台站标识符"
 
 #: application/controllers/Oqrs.php:180
-#: application/views/interface_assets/header.php:585
-#: application/views/interface_assets/header.php:587
 #: application/views/interface_assets/header.php:588
 msgid "OQRS Requests"
 msgstr "OQRS"
@@ -3558,8 +3415,6 @@ msgid ""
 msgstr "负数纬度表示南纬，负数经度表示西经。"
 
 #: application/controllers/Qrz.php:300
-#: application/views/interface_assets/header.php:603
-#: application/views/interface_assets/header.php:605
 #: application/views/interface_assets/header.php:608
 msgid "QRZ Logbook"
 msgstr "QRZ 日志簿"
@@ -3611,8 +3466,6 @@ msgstr ""
 "请将您当前的 config.php 和最新的 config.sample.php 进行比较，并相应更新。"
 
 #: application/controllers/Qslpostcard.php:34
-#: application/views/interface_assets/header.php:594
-#: application/views/interface_assets/header.php:596
 #: application/views/interface_assets/header.php:598
 msgid "QSL Postcard Designer"
 msgstr "QSL 明信片设计器"
@@ -3683,8 +3536,6 @@ msgid "Call Transfer"
 msgstr "通联转接"
 
 #: application/controllers/Radio.php:16
-#: application/views/interface_assets/header.php:617
-#: application/views/interface_assets/header.php:619
 #: application/views/interface_assets/header.php:622
 msgid "Hardware Interfaces"
 msgstr "硬件接口"
@@ -3701,12 +3552,11 @@ msgid "Timestamp"
 msgstr "时间戳"
 
 #: application/controllers/Radio.php:59
-#: application/views/logbookadvanced/index.php:907
+#: application/views/logbookadvanced/index.php:908
 #: application/views/lotw_views/index.php:50
 #: application/views/simplefle/index.php:20
 #: application/views/simplefle/index.php:185
 #: application/views/stationsetup/exportmapoptions.php:5
-#: application/views/logbookadvanced/index.php:908
 msgid "Options"
 msgstr "设置"
 
@@ -3742,7 +3592,7 @@ msgstr "上次更新"
 #: application/controllers/Radio.php:138
 #: application/controllers/Stationsetup.php:427
 #: application/views/api/index.php:74 application/views/bands/bandedges.php:32
-#: application/views/club/permissions.php:313
+#: application/views/club/permissions.php:317
 #: application/views/contest_admin/add.php:69
 #: application/views/contesting/logger/components/qso-form.php:39
 #: application/views/contesting/manager/index.php:72
@@ -3750,7 +3600,7 @@ msgstr "上次更新"
 #: application/views/interface_assets/footer.php:706
 #: application/views/interface_assets/footer.php:715
 #: application/views/labels/index.php:49 application/views/labels/index.php:85
-#: application/views/logbookadvanced/index.php:894
+#: application/views/logbookadvanced/index.php:895
 #: application/views/mode/index.php:64 application/views/satellite/edit.php:56
 #: application/views/satellite/index.php:58
 #: application/views/search/stored_queries.php:21
@@ -3758,8 +3608,6 @@ msgstr "上次更新"
 #: application/views/stationsetup/stationsetup.php:201
 #: application/views/themes/index.php:104 application/views/user/index.php:97
 #: application/views/user/index.php:203
-#: application/views/club/permissions.php:317
-#: application/views/logbookadvanced/index.php:895
 msgid "Edit"
 msgstr "编辑"
 
@@ -3767,21 +3615,21 @@ msgstr "编辑"
 #: application/controllers/Stationsetup.php:440
 #: application/views/api/index.php:84 application/views/api/index.php:174
 #: application/views/bands/bandedges.php:33
-#: application/views/club/permissions.php:370
-#: application/views/club/permissions.php:392
-#: application/views/club/permissions.php:453
+#: application/views/club/permissions.php:375
+#: application/views/club/permissions.php:397
+#: application/views/club/permissions.php:459
 #: application/views/contest_admin/add.php:73
 #: application/views/contesting/logger/components/qso-form.php:40
 #: application/views/contesting/manager/index.php:79
 #: application/views/interface_assets/footer.php:77
-#: application/views/interface_assets/footer.php:2699
-#: application/views/interface_assets/footer.php:2717
-#: application/views/interface_assets/footer.php:2736
-#: application/views/interface_assets/footer.php:2754
+#: application/views/interface_assets/footer.php:2751
+#: application/views/interface_assets/footer.php:2769
+#: application/views/interface_assets/footer.php:2788
+#: application/views/interface_assets/footer.php:2806
 #: application/views/labeldesigner/designer.php:413
 #: application/views/labeldesigner/designer.php:452
 #: application/views/labels/index.php:50 application/views/labels/index.php:86
-#: application/views/logbookadvanced/index.php:912
+#: application/views/logbookadvanced/index.php:913
 #: application/views/lotw_views/index.php:143
 #: application/views/mode/index.php:67
 #: application/views/oqrs/showrequests.php:80
@@ -3797,14 +3645,6 @@ msgstr "编辑"
 #: application/views/themes/index.php:107 application/views/user/index.php:119
 #: application/views/user/index.php:228 application/views/view_log/qso.php:728
 #: application/views/view_log/qso.php:736
-#: application/views/interface_assets/footer.php:2751
-#: application/views/interface_assets/footer.php:2769
-#: application/views/interface_assets/footer.php:2788
-#: application/views/interface_assets/footer.php:2806
-#: application/views/club/permissions.php:375
-#: application/views/club/permissions.php:397
-#: application/views/club/permissions.php:459
-#: application/views/logbookadvanced/index.php:913
 msgid "Delete"
 msgstr "删除"
 
@@ -3834,12 +3674,11 @@ msgstr "电台已成功移除"
 
 #: application/controllers/Satellite.php:40 application/models/Note.php:10
 #: application/views/amsatstatus/index.php:74
-#: application/views/interface_assets/header.php:365
+#: application/views/interface_assets/header.php:367
 #: application/views/satellite/index.php:40
 #: application/views/statistics/index.php:90
 #: application/views/statistics/index.php:158
 #: application/views/statistics/qsltable.php:120
-#: application/views/interface_assets/header.php:367
 msgid "Satellites"
 msgstr "卫星"
 
@@ -3852,7 +3691,6 @@ msgid "Edit Satellite"
 msgstr "编辑卫星"
 
 #: application/controllers/Satellite.php:201
-#: application/views/interface_assets/header.php:338
 #: application/views/interface_assets/header.php:340
 msgid "Satellite Flightpath"
 msgstr "卫星轨迹"
@@ -3904,10 +3742,10 @@ msgstr "发布到 hams.at 时发生一般错误。请稍后再试。"
 #: application/controllers/Search.php:13 application/views/bandmap/list.php:579
 #: application/views/continents/index.php:54
 #: application/views/interface_assets/footer.php:46
-#: application/views/interface_assets/header.php:425
-#: application/views/interface_assets/header.php:432
+#: application/views/interface_assets/header.php:427
+#: application/views/interface_assets/header.php:434
 #: application/views/logbookadvanced/index.php:76
-#: application/views/logbookadvanced/index.php:883
+#: application/views/logbookadvanced/index.php:884
 #: application/views/oqrs/index.php:30
 #: application/views/oqrs/showrequests.php:74
 #: application/views/qslcard/searchform.php:8
@@ -3921,9 +3759,6 @@ msgstr "发布到 hams.at 时发生一般错误。请稍后再试。"
 #: application/views/visitor/layout/footer.php:14
 #: application/views/visitor/layout/header.php:97
 #: application/views/visitor/layout/header.php:98
-#: application/views/interface_assets/header.php:427
-#: application/views/interface_assets/header.php:434
-#: application/views/logbookadvanced/index.php:884
 msgid "Search"
 msgstr "搜索"
 
@@ -3986,14 +3821,10 @@ msgstr "请检查网格定位的值 ( %s )"
 
 #: application/controllers/Stationsetup.php:66
 #: application/views/azimuthal/index.php:17
-#: application/views/interface_assets/header.php:509
-#: application/views/interface_assets/header.php:551
-#: application/views/interface_assets/header.php:701
-#: application/views/most_wanted_squares/index.php:9
 #: application/views/interface_assets/header.php:511
 #: application/views/interface_assets/header.php:553
-#: application/views/interface_assets/header.php:703
 #: application/views/interface_assets/header.php:706
+#: application/views/most_wanted_squares/index.php:9
 msgid "Station Setup"
 msgstr "台站设置"
 
@@ -4070,11 +3901,9 @@ msgid "Set as Active Logbook"
 msgstr "设为激活日志簿"
 
 #: application/controllers/Stationsetup.php:314
-#: application/views/interface_assets/header.php:699
+#: application/views/interface_assets/header.php:704
 #: application/views/stationsetup/stationsetup.php:61
 #: application/views/view_log/index.php:6
-#: application/views/interface_assets/header.php:701
-#: application/views/interface_assets/header.php:704
 msgid "Active Logbook"
 msgstr "启用"
 
@@ -4221,10 +4050,8 @@ msgid "EME Initials"
 msgstr "EME 首通记录"
 
 #: application/controllers/Themes.php:26
-#: application/views/interface_assets/header.php:367
-#: application/views/interface_assets/header.php:463
-#: application/views/interface_assets/header.php:465
 #: application/views/interface_assets/header.php:369
+#: application/views/interface_assets/header.php:465
 #: application/views/interface_assets/header.php:467
 msgid "Themes"
 msgstr "主题"
@@ -4386,7 +4213,6 @@ msgid "VUCC Grid file update failed. Result: "
 msgstr "VUCC 网格文件更新失败。结果： "
 
 #: application/controllers/User.php:51
-#: application/views/interface_assets/header.php:357
 #: application/views/interface_assets/header.php:359
 msgid "User Accounts"
 msgstr "用户账户"
@@ -4412,7 +4238,6 @@ msgid "Invalid Parameter!"
 msgstr "无效参数！"
 
 #: application/controllers/User.php:215
-#: application/views/club/permissions.php:207
 #: application/views/club/permissions.php:208
 msgid "Add User"
 msgstr "添加用户"
@@ -4445,7 +4270,6 @@ msgid "Can't be changed. Manage this through your Identity Provider."
 msgstr "无法修改设置，请通过您的身份提供商进行管理。"
 
 #: application/controllers/User.php:491
-#: application/views/club/permissions.php:318
 #: application/views/club/permissions.php:322
 msgid "Edit User"
 msgstr "编辑用户"
@@ -4460,7 +4284,6 @@ msgid "Profile"
 msgstr "个人资料"
 
 #: application/controllers/User.php:1269
-#: application/views/club/permissions.php:375
 #: application/views/club/permissions.php:380
 msgid "Delete User"
 msgstr "删除用户"
@@ -4492,10 +4315,9 @@ msgid "Login failed. Try again."
 msgstr "登录失败，请重试。"
 
 #: application/controllers/User.php:1458
-#: application/views/interface_assets/header.php:445
+#: application/views/interface_assets/header.php:447
 #: application/views/user/login.php:84
 #: application/views/visitor/layout/header.php:87
-#: application/views/interface_assets/header.php:447
 msgid "Login"
 msgstr "登录"
 
@@ -4701,8 +4523,6 @@ msgstr "未选择任何 QSO"
 
 #: application/controllers/Webadif.php:108
 #: application/controllers/Webadif.php:189
-#: application/views/interface_assets/header.php:604
-#: application/views/interface_assets/header.php:606
 #: application/views/interface_assets/header.php:609
 msgid "QO-100 Dx Club Upload"
 msgstr "QO-100 Dx Club 上传"
@@ -5259,24 +5079,28 @@ msgstr "集体台站管理员"
 msgid "Club Member ADIF"
 msgstr "俱乐部成员 ADIF"
 
-#: application/models/Club_model.php:14 application/models/Club_model.php:15
+#: application/models/Club_model.php:14
+msgid "Club QSL Manager"
+msgstr ""
+
+#: application/models/Club_model.php:15
 msgid "Club Member"
 msgstr "集体台站成员"
 
-#: application/models/Club_model.php:235 application/models/Club_model.php:236
+#: application/models/Club_model.php:236
 msgid "Invalid Permission Level!"
 msgstr "无效的角色！"
 
-#: application/models/Club_model.php:250 application/models/Club_model.php:251
+#: application/models/Club_model.php:251
 msgid "Error adding Club Member!"
 msgstr "添加集体台站成员错误！"
 
-#: application/models/Club_model.php:338 application/views/api/index.php:68
+#: application/models/Club_model.php:339 application/views/api/index.php:68
 #: application/views/contesting/logger/components/qso-form.php:35
 #: application/views/lookup/lotwuser.php:14
 #: application/views/satellite/index.php:94
 #: application/views/satellite/satinfo.php:51
-#: application/views/search/result.php:84 application/models/Club_model.php:339
+#: application/views/search/result.php:84
 msgid "Unknown"
 msgstr "未知"
 
@@ -5492,30 +5316,23 @@ msgstr "无效的位置"
 msgid "Station not accessible"
 msgstr "台站不可用"
 
-#: application/models/Logbook_model.php:1094
 #: application/models/Logbook_model.php:1106
 msgid "Realtime upload disabled"
 msgstr "实时上传已禁用"
 
-#: application/models/Logbook_model.php:1688
 #: application/models/Logbook_model.php:1700
 msgid "Station ID not allowed"
 msgstr "集体台站 ID 有误"
 
-#: application/models/Logbook_model.php:1693
 #: application/models/Logbook_model.php:1705
 msgid "No Call given"
 msgstr "未提供呼号"
 
-#: application/models/Logbook_model.php:1769
-#: application/models/Logbook_model.php:1968
 #: application/models/Logbook_model.php:1781
 #: application/models/Logbook_model.php:1980
 msgid "DXCC has to be Numeric"
 msgstr "DXCC 应该是数字"
 
-#: application/models/Logbook_model.php:5369
-#: application/models/Logbook_model.php:5381
 #: application/models/Logbook_model.php:5393
 #, php-format
 msgid ""
@@ -5524,8 +5341,6 @@ msgstr ""
 "导入的本台呼号 %s 与当前台站不匹配，这是与 %s 的 QSO，当前台站的呼号为 %s：已"
 "跳过"
 
-#: application/models/Logbook_model.php:5377
-#: application/models/Logbook_model.php:5389
 #: application/models/Logbook_model.php:5401
 #, php-format
 msgid ""
@@ -5535,16 +5350,12 @@ msgstr ""
 "导入的本台网格 %s 与当前台站不匹配，这是与 %s 的 QSO，当前台站的网格为 %s：已"
 "跳过"
 
-#: application/models/Logbook_model.php:5393
-#: application/models/Logbook_model.php:5405
 #: application/models/Logbook_model.php:5417
 msgid ""
 "You tried to import a QSO without valid date. This QSO wasn't imported. It's "
 "invalid"
 msgstr "导入 QSO 时使用了无效日期，该 QSO 未被导入。这是无效的"
 
-#: application/models/Logbook_model.php:5403
-#: application/models/Logbook_model.php:5415
 #: application/models/Logbook_model.php:5427
 #, php-format
 msgid ""
@@ -5552,8 +5363,6 @@ msgid ""
 "imported. It's invalid."
 msgstr "%s的QSO:你尝试导入一个未指定呼号的 QSO，该 QSO 未被导入因为是 无效的。"
 
-#: application/models/Logbook_model.php:5410
-#: application/models/Logbook_model.php:5422
 #: application/models/Logbook_model.php:5434
 #, php-format
 msgid ""
@@ -5561,8 +5370,6 @@ msgid ""
 "imported. The invalid input is '%s'."
 msgstr "%s的QSO:你尝试导入一个未指定呼号的QSO，该QSO未被导入，无效内容为“%s”。"
 
-#: application/models/Logbook_model.php:5416
-#: application/models/Logbook_model.php:5428
 #: application/models/Logbook_model.php:5440
 #, php-format
 msgid ""
@@ -5572,8 +5379,6 @@ msgstr ""
 "%s的 QSO：你尝试导入一个具有无效 PROP_MODE 的 QSO，该 QSO 未被导入，无效内容"
 "为“%s”。"
 
-#: application/models/Logbook_model.php:5422
-#: application/models/Logbook_model.php:5434
 #: application/models/Logbook_model.php:5446
 #, php-format
 msgid ""
@@ -5583,8 +5388,6 @@ msgstr ""
 "%s的 QSO：你尝试导入一个具有无效 SAT_MODE 的 QSO，该 QSO 未被导入，无效内容"
 "为“%s”。"
 
-#: application/models/Logbook_model.php:5428
-#: application/models/Logbook_model.php:5440
 #: application/models/Logbook_model.php:5452
 #, php-format
 msgid ""
@@ -5594,8 +5397,6 @@ msgstr ""
 "%s的 QSO：你尝试导入一个具有无效 MY_GRIDSQUARE 的 QSO，该 QSO 未被导入，无效"
 "内容为“%s”。"
 
-#: application/models/Logbook_model.php:5434
-#: application/models/Logbook_model.php:5446
 #: application/models/Logbook_model.php:5458
 #, php-format
 msgid ""
@@ -5605,8 +5406,6 @@ msgstr ""
 "%s的 QSO：你尝试导入一个具有无效 MY_VUCC_GRIDS 的 QSO，该 QSO 未被导入，无效"
 "内容为“%s”。"
 
-#: application/models/Logbook_model.php:5504
-#: application/models/Logbook_model.php:5516
 #: application/models/Logbook_model.php:5528
 #, php-format
 msgid ""
@@ -5614,8 +5413,6 @@ msgid ""
 "imported."
 msgstr "%s的QSO:频段“%s”不在频段配置中。该 QSO 未被导入。"
 
-#: application/models/Logbook_model.php:5511
-#: application/models/Logbook_model.php:5523
 #: application/models/Logbook_model.php:5535
 #, php-format
 msgid ""
@@ -5624,91 +5421,63 @@ msgid ""
 msgstr ""
 "在 %s 上的 QSO：你尝试导入一个未指定频段的 QSO。该 QSO 未被导入。此 QSO 无效"
 
-#: application/models/Logbook_model.php:5769
-#: application/models/Logbook_model.php:5781
 #: application/models/Logbook_model.php:5793
 msgid "the qslrdate is invalid (YYYYMMDD)"
 msgstr "qslrdate 字段错误（YYYYMMDD）"
 
-#: application/models/Logbook_model.php:5780
-#: application/models/Logbook_model.php:5792
 #: application/models/Logbook_model.php:5804
 msgid "the qslsdate is invalid (YYYYMMDD)"
 msgstr "qslsdate 字段错误（YYYYMMDD）"
 
-#: application/models/Logbook_model.php:5843
-#: application/models/Logbook_model.php:5855
 #: application/models/Logbook_model.php:5867
 msgid "the clublog_qso_upload_date is invalid (YYYYMMDD)"
 msgstr "clublog_qso_upload_date 字段错误（ YYYYMMDD）"
 
-#: application/models/Logbook_model.php:6189
-#: application/views/simplefle/index.php:41
-#: application/models/Logbook_model.php:6201
 #: application/models/Logbook_model.php:6213
+#: application/views/simplefle/index.php:41
 msgid "Duplicate for"
 msgstr "内容重复"
 
-#: application/models/Logbook_model.php:6256
-#: application/models/Logbook_model.php:6356
-#: application/models/Logbook_model.php:6268
-#: application/models/Logbook_model.php:6368
 #: application/models/Logbook_model.php:6280
 #: application/models/Logbook_model.php:6380
 msgid "QSO could not be matched"
 msgstr "QSO 无法匹配"
 
-#: application/models/Logbook_model.php:6264
-#: application/models/Logbook_model.php:6276
 #: application/models/Logbook_model.php:6288
 msgid "confirmed by LoTW/Clublog/eQSL/Contest"
 msgstr "已经通过 LoTW/Clublog/eQSL/竞赛 确认"
 
-#: application/models/Logbook_model.php:6270
-#: application/models/Logbook_model.php:6282
 #: application/models/Logbook_model.php:6294
 msgid "confirmed by award manager"
 msgstr "已经通过奖项管理员确认"
 
-#: application/models/Logbook_model.php:6274
-#: application/models/Logbook_model.php:6286
 #: application/models/Logbook_model.php:6298
 msgid "confirmed by cross-check of DCL data"
 msgstr "已经通过 DCL 数据交叉检查确认"
 
-#: application/models/Logbook_model.php:6278
-#: application/models/Logbook_model.php:6290
 #: application/models/Logbook_model.php:6302
 msgid "confirmation pending"
 msgstr "等待确认"
 
-#: application/models/Logbook_model.php:6281
-#: application/models/Logbook_model.php:6293
 #: application/models/Logbook_model.php:6305
 msgid "unconfirmed"
 msgstr "未确认"
 
-#: application/models/Logbook_model.php:6284
+#: application/models/Logbook_model.php:6308
 #: application/views/satellite/index.php:82
 #: application/views/satellite/satinfo.php:41
-#: application/models/Logbook_model.php:6296
-#: application/models/Logbook_model.php:6308
 msgid "unknown"
 msgstr "未知"
 
-#: application/models/Logbook_model.php:6359
-#: application/models/Logbook_model.php:6371
 #: application/models/Logbook_model.php:6383
 msgid "POTA reference already in log"
 msgstr "日志中已存在 POTA 编号"
 
-#: application/models/Logbook_model.php:6362
-#: application/models/Logbook_model.php:6374
 #: application/models/Logbook_model.php:6386
 msgid "QSO updated"
 msgstr "QSO 已上传"
 
-#: application/models/Logbook_model.php:6788
+#: application/models/Logbook_model.php:6812
 #: application/views/activated_gridmap/index.php:109
 #: application/views/activationplanner/index.php:9
 #: application/views/awards/ffma/index.php:42
@@ -5722,8 +5491,6 @@ msgstr "QSO 已上传"
 #: application/views/user/edit.php:335 application/views/user/edit.php:359
 #: application/views/user/edit.php:383 application/views/user/edit.php:409
 #: application/views/view_log/partial/log_ajax.php:22
-#: application/models/Logbook_model.php:6800
-#: application/models/Logbook_model.php:6812
 msgid "Bearing"
 msgstr "方位角"
 
@@ -5843,6 +5610,7 @@ msgid "Accumulated number of WAJA worked"
 msgstr "累计通联的 WAJA 数量"
 
 #: application/views/accumulate/index.php:8
+#: application/views/awards/dxmarathon/index.php:27
 #: application/views/contesting/manager/import_legacy.php:38
 #: application/views/dayswithqso/index.php:47
 #: application/views/dayswithqso/index.php:87
@@ -5850,7 +5618,6 @@ msgstr "累计通联的 WAJA 数量"
 #: application/views/statistics/qsltable.php:77
 #: application/views/timeline/index.php:99
 #: application/views/visitor/index.php:252
-#: application/views/awards/dxmarathon/index.php:27
 msgid "Year"
 msgstr "年"
 
@@ -5861,9 +5628,9 @@ msgid "Yearly"
 msgstr "每年"
 
 #: application/views/accumulate/index.php:10
+#: application/views/awards/dxmarathon/index.php:37
 #: application/views/statistics/index.php:22
 #: application/views/visitor/index.php:257
-#: application/views/awards/dxmarathon/index.php:37
 msgid "Month"
 msgstr "月"
 
@@ -5892,6 +5659,8 @@ msgstr "差异"
 #: application/views/awards/dxcc/index.php:212
 #: application/views/awards/dxcc/index.php:226
 #: application/views/awards/dxcc/index.php:241
+#: application/views/awards/dxmarathon/index.php:39
+#: application/views/awards/dxmarathon/index.php:58
 #: application/views/awards/helvetia/index.php:126
 #: application/views/awards/iota/index.php:166
 #: application/views/awards/itu/index.php:159
@@ -5955,6 +5724,7 @@ msgstr "差异"
 #: application/views/dxatlas/index.php:60
 #: application/views/dxatlas/index.php:82
 #: application/views/dxatlas/index.php:94
+#: application/views/dxcalendar/index.php:89
 #: application/views/gridmap/index.php:81
 #: application/views/gridmap/index.php:94
 #: application/views/gridmap/index.php:112
@@ -6014,9 +5784,6 @@ msgstr "差异"
 #: application/views/user/edit.php:1052
 #: application/views/visitor/layout/footer.php:170
 #: application/views/wabtool/index.php:20
-#: application/views/dxcalendar/index.php:89
-#: application/views/awards/dxmarathon/index.php:39
-#: application/views/awards/dxmarathon/index.php:58
 msgid "All"
 msgstr "所有"
 
@@ -6062,12 +5829,11 @@ msgstr "周期"
 #: application/views/gridmap/index.php:91
 #: application/views/logbookadvanced/edit.php:20
 #: application/views/logbookadvanced/index.php:449
-#: application/views/logbookadvanced/index.php:1044
+#: application/views/logbookadvanced/index.php:1045
 #: application/views/logbookadvanced/useroptions.php:290
 #: application/views/timeline/index.php:86 application/views/user/edit.php:410
 #: application/views/view_log/partial/log_ajax.php:23
 #: application/views/view_log/qso.php:236
-#: application/views/logbookadvanced/index.php:1045
 msgid "Propagation"
 msgstr "传播方式"
 
@@ -6095,6 +5861,7 @@ msgstr "无/空"
 #: application/views/awards/cq/index.php:51
 #: application/views/awards/dok/index.php:43
 #: application/views/awards/dxcc/index.php:45
+#: application/views/awards/dxmarathon/index.php:75
 #: application/views/awards/helvetia/index.php:52
 #: application/views/awards/iota/index.php:48
 #: application/views/awards/itu/index.php:53
@@ -6126,7 +5893,6 @@ msgstr "无/空"
 #: application/views/timeline/index.php:413
 #: application/views/timeline/index.php:448
 #: application/views/timeplotter/index.php:75
-#: application/views/awards/dxmarathon/index.php:75
 msgid "Show"
 msgstr "显示"
 
@@ -6177,7 +5943,7 @@ msgstr "奖杯"
 #: application/views/api/components/new_token_modal.php:7
 #: application/views/api/components/new_token_modal.php:23
 #: application/views/bands/index.php:164
-#: application/views/club/permissions.php:191
+#: application/views/club/permissions.php:192
 #: application/views/contesting/logger/components/winkeyer.php:22
 #: application/views/contesting/logger/index.php:67
 #: application/views/contesting/logger/index.php:93
@@ -6193,7 +5959,6 @@ msgstr "奖杯"
 #: application/views/user/modals/more_actions_modal.php:117
 #: application/views/user/modals/more_actions_modal.php:166
 #: application/views/version_dialog/index.php:79
-#: application/views/club/permissions.php:192
 msgid "Close"
 msgstr "关闭"
 
@@ -6220,7 +5985,7 @@ msgstr "激活的网格"
 #: application/views/distances/index.php:38
 #: application/views/gridmap/index.php:107
 #: application/views/hamsat/index.php:43
-#: application/views/interface_assets/header.php:226
+#: application/views/interface_assets/header.php:228
 #: application/views/logbookadvanced/dupesearchdialog.php:64
 #: application/views/logbookadvanced/edit.php:24
 #: application/views/logbookadvanced/help.php:59
@@ -6239,7 +6004,6 @@ msgstr "激活的网格"
 #: application/views/timeline/index.php:358
 #: application/views/timeline/index.php:395
 #: application/views/timeline/index.php:430
-#: application/views/interface_assets/header.php:228
 msgid "Satellite"
 msgstr "卫星"
 
@@ -6404,7 +6168,7 @@ msgstr "编号"
 #: application/views/dashboard/index.php:20
 #: application/views/labels/index.php:43 application/views/labels/index.php:77
 #: application/views/logbookadvanced/edit.php:18
-#: application/views/logbookadvanced/index.php:966
+#: application/views/logbookadvanced/index.php:967
 #: application/views/logbookadvanced/qslcarousel.php:34
 #: application/views/logbookadvanced/useroptions.php:91
 #: application/views/lotw/satupdate.php:7
@@ -6424,7 +6188,6 @@ msgstr "编号"
 #: application/views/view_log/partial/log_ajax.php:21
 #: application/views/view_log/qso.php:220
 #: application/views/view_log/qso.php:625
-#: application/views/logbookadvanced/index.php:967
 msgid "Name"
 msgstr "名称"
 
@@ -6570,11 +6333,11 @@ msgstr "Go"
 #: application/views/awards/wae/index.php:65
 #: application/views/awards/wwff/index.php:66
 #: application/views/countqsoby/index.php:44
+#: application/views/dxcalendar/index.php:100
 #: application/views/gridmap/index.php:54
 #: application/views/interface_assets/footer.php:58
 #: application/views/logbookadvanced/index.php:360
 #: application/views/qso/index.php:757 application/views/user/edit.php:1440
-#: application/views/dxcalendar/index.php:100
 msgid "Clear"
 msgstr "清除"
 
@@ -6676,7 +6439,7 @@ msgstr "未找到！"
 #: application/views/calltester/comparison_result.php:112
 #: application/views/calltester/comparison_result.php:161
 #: application/views/calltester/result.php:36
-#: application/views/club/permissions.php:284
+#: application/views/club/permissions.php:286
 #: application/views/contesting/logger/components/qso-form.php:67
 #: application/views/contesting/logger/components/qso-form.php:148
 #: application/views/countychecker/result.php:30
@@ -6691,6 +6454,7 @@ msgstr "未找到！"
 #: application/views/dcl_views/index.php:27
 #: application/views/distancerecords/index.php:22
 #: application/views/dxatlas/index.php:23
+#: application/views/dxcalendar/index.php:121
 #: application/views/email/oqrs_request.php:56
 #: application/views/eqsl/import.php:42 application/views/eqslcard/index.php:32
 #: application/views/gridmap/index.php:71 application/views/hamsat/index.php:41
@@ -6724,8 +6488,6 @@ msgstr "未找到！"
 #: application/views/wabtool/table.php:18
 #: application/views/widgets/lotw_upload.php:97
 #: application/views/zonechecker/result.php:50
-#: application/views/dxcalendar/index.php:121
-#: application/views/club/permissions.php:286
 msgid "Callsign"
 msgstr "呼号"
 
@@ -6891,7 +6653,6 @@ msgstr "时间"
 #: application/views/dbtools/showStateQsos.php:21
 #: application/views/dcl_views/key_import.php:45
 #: application/views/debug/index.php:845 application/views/debug/index.php:880
-#: application/views/dxcalendar/index.php:17
 #: application/views/eqsl/analysis.php:38
 #: application/views/eqsl/download.php:38 application/views/eqsl/result.php:35
 #: application/views/logbookadvanced/mergedialog.php:28
@@ -7032,7 +6793,6 @@ msgstr "如果不选择，Wavelog 将会自动判断 QSO 的 DXCC。"
 #: application/views/adif/import.php:166 application/views/adif/import.php:173
 #: application/views/interface_assets/footer.php:34
 #: application/views/interface_assets/footer.php:666
-#: application/views/interface_assets/footer.php:2466
 #: application/views/interface_assets/footer.php:2518
 msgid "DANGER"
 msgstr "警告"
@@ -7442,6 +7202,8 @@ msgstr "ADIF中的POTA编号"
 #: application/views/awards/cq/index.php:94
 #: application/views/awards/dok/index.php:75
 #: application/views/awards/dxcc/index.php:87
+#: application/views/awards/dxmarathon/index.php:126
+#: application/views/awards/dxmarathon/index.php:165
 #: application/views/awards/helvetia/index.php:67
 #: application/views/awards/iota/index.php:63
 #: application/views/awards/itu/index.php:96
@@ -7466,6 +7228,7 @@ msgstr "ADIF中的POTA编号"
 #: application/views/dashboard/index.php:639
 #: application/views/dashboard/index.php:669
 #: application/views/dashboard/index.php:699
+#: application/views/dxcalendar/index.php:122
 #: application/views/logbookadvanced/attachContest.php:11
 #: application/views/lotw/satupdate.php:7
 #: application/views/lotw_views/index.php:48
@@ -7475,9 +7238,6 @@ msgstr "ADIF中的POTA编号"
 #: application/views/stationsetup/stationsetup.php:45
 #: application/views/timeline/index.php:242
 #: application/views/usermode/index.php:41
-#: application/views/dxcalendar/index.php:122
-#: application/views/awards/dxmarathon/index.php:126
-#: application/views/awards/dxmarathon/index.php:165
 msgid "Status"
 msgstr "状态"
 
@@ -7645,12 +7405,11 @@ msgstr ""
 #: application/views/api/components/create_token_modal.php:78
 #: application/views/awards/wpx/index.php:146
 #: application/views/continents/index.php:55
-#: application/views/logbookadvanced/index.php:916
 #: application/views/logbookadvanced/index.php:917
+#: application/views/logbookadvanced/index.php:918
 #: application/views/oqrs/showrequests.php:75
 #: application/views/qrbcalc/index.php:13
 #: application/views/search/filter.php:37 application/views/user/edit.php:948
-#: application/views/logbookadvanced/index.php:918
 msgid "Reset"
 msgstr "重置筛选条件"
 
@@ -7662,11 +7421,11 @@ msgstr "预设将替换当前的选中内容。之后仍可调整范围。"
 
 #: application/views/api/components/create_token_modal.php:87
 #: application/views/club/clubswitch_modal.php:15
-#: application/views/club/permissions.php:258
-#: application/views/club/permissions.php:364
-#: application/views/club/permissions.php:393
-#: application/views/club/permissions.php:432
-#: application/views/club/permissions.php:454
+#: application/views/club/permissions.php:260
+#: application/views/club/permissions.php:369
+#: application/views/club/permissions.php:398
+#: application/views/club/permissions.php:438
+#: application/views/club/permissions.php:460
 #: application/views/contesting/logger/components/qso-form.php:41
 #: application/views/contesting/logger/index.php:196
 #: application/views/contesting/manager/components/confirm_delete.php:24
@@ -7681,11 +7440,6 @@ msgstr "预设将替换当前的选中内容。之后仍可调整范围。"
 #: application/views/satellite/pass.php:187
 #: application/views/user/modals/admin_impersonate_modal.php:45
 #: application/views/user/modals/stop_impersonate_modal.php:14
-#: application/views/club/permissions.php:260
-#: application/views/club/permissions.php:369
-#: application/views/club/permissions.php:398
-#: application/views/club/permissions.php:438
-#: application/views/club/permissions.php:460
 msgid "Cancel"
 msgstr "取消"
 
@@ -7703,9 +7457,9 @@ msgstr "如用于描述用途的名字。"
 
 #: application/views/api/components/edit_legacy.php:33
 #: application/views/bands/create.php:49 application/views/bands/edit.php:32
-#: application/views/club/permissions.php:257
-#: application/views/club/permissions.php:363
-#: application/views/club/permissions.php:431
+#: application/views/club/permissions.php:259
+#: application/views/club/permissions.php:368
+#: application/views/club/permissions.php:437
 #: application/views/contest_admin/edit.php:55
 #: application/views/contesting/logger/components/qso-form.php:38
 #: application/views/cron/edit.php:73
@@ -7725,9 +7479,6 @@ msgstr "如用于描述用途的名字。"
 #: application/views/satellite/create.php:82
 #: application/views/satellite/pass.php:188
 #: application/views/simplefle/index.php:22
-#: application/views/club/permissions.php:259
-#: application/views/club/permissions.php:368
-#: application/views/club/permissions.php:437
 msgid "Save"
 msgstr "保存"
 
@@ -7796,8 +7547,7 @@ msgstr "API URL"
 msgid "The API URL for this Wavelog instance is"
 msgstr "本站的 API URL 是"
 
-#: application/views/api/index.php:20 application/views/dxcalendar/index.php:20
-#: application/views/eqsl/export.php:33
+#: application/views/api/index.php:20 application/views/eqsl/export.php:33
 #: application/views/interface_assets/footer.php:40
 #: application/views/qso/index.php:47 application/views/radio/index.php:32
 #: application/views/search/filter.php:66
@@ -7842,7 +7592,7 @@ msgstr "权限"
 
 #: application/views/api/index.php:38 application/views/api/index.php:142
 #: application/views/awards/pl_polska/index.php:381
-#: application/views/club/permissions.php:288
+#: application/views/club/permissions.php:290
 #: application/views/clublog/export.php:39
 #: application/views/contesting/manager/index.php:38
 #: application/views/hrdlog/export.php:39
@@ -7853,7 +7603,6 @@ msgstr "权限"
 #: application/views/view_log/partial/log_ajax.php:170
 #: application/views/view_log/partial/log_ajax.php:604
 #: application/views/webadif/export.php:45
-#: application/views/club/permissions.php:290
 msgid "Actions"
 msgstr "操作"
 
@@ -7946,6 +7695,8 @@ msgstr "您目前还没有 API 令牌。请点击下方按钮创建一个。"
 #: application/views/awards/dok/index.php:20
 #: application/views/awards/dxcc/index.php:14
 #: application/views/awards/dxcc/index.php:23
+#: application/views/awards/dxmarathon/index.php:2
+#: application/views/awards/dxmarathon/index.php:15
 #: application/views/awards/ffma/index.php:10
 #: application/views/awards/ffma/index.php:18
 #: application/views/awards/gridmaster/index.php:9
@@ -7988,8 +7739,6 @@ msgstr "您目前还没有 API 令牌。请点击下方按钮创建一个。"
 #: application/views/awards/was/index.php:34
 #: application/views/awards/wwff/index.php:19
 #: application/views/awards/wwff/index.php:27
-#: application/views/awards/dxmarathon/index.php:2
-#: application/views/awards/dxmarathon/index.php:15
 msgid "Award Info"
 msgstr "奖状详情"
 
@@ -8078,6 +7827,7 @@ msgstr "跳转到台站设置"
 #: application/views/awards/dok/index.php:50
 #: application/views/awards/dxcc/index.php:44
 #: application/views/awards/dxcc/index.php:54
+#: application/views/awards/dxmarathon/index.php:21
 #: application/views/awards/helvetia/index.php:51
 #: application/views/awards/helvetia/index.php:61
 #: application/views/awards/iota/index.php:47
@@ -8115,7 +7865,6 @@ msgstr "跳转到台站设置"
 #: application/views/gridmap/index.php:35
 #: application/views/logbookadvanced/index.php:344
 #: application/views/mode/index.php:80 application/views/usermode/index.php:68
-#: application/views/awards/dxmarathon/index.php:21
 msgid "Filters"
 msgstr "筛选器"
 
@@ -8286,10 +8035,9 @@ msgstr "下载 CSV 文件"
 #: application/views/awards/counties/state_ajax.php:7
 #: application/views/calltester/call_info.php:46
 #: application/views/logbookadvanced/index.php:485
-#: application/views/logbookadvanced/index.php:1005
+#: application/views/logbookadvanced/index.php:1006
 #: application/views/logbookadvanced/useroptions.php:187
 #: application/views/stationsetup/locationlist.php:20
-#: application/views/logbookadvanced/index.php:1006
 msgid "County"
 msgstr "县"
 
@@ -8392,10 +8140,9 @@ msgstr "表格"
 #: application/views/dashboard/index.php:325
 #: application/views/dashboard/index.php:395
 #: application/views/dbtools/checkresult.php:158
-#: application/views/logbookadvanced/index.php:899
+#: application/views/logbookadvanced/index.php:900
 #: application/views/logbookadvanced/useroptions.php:7
 #: application/views/statistics/antennaanalytics.php:86
-#: application/views/logbookadvanced/index.php:900
 msgid "Map"
 msgstr "地图"
 
@@ -8531,12 +8278,12 @@ msgstr "已确认 %s%%"
 #: application/views/dashboard/index.php:507
 #: application/views/dashboard/index.php:710
 #: application/views/dbtools/missinggridlist.php:49
+#: application/views/dxcalendar/index.php:178
 #: application/views/hamsat/index.php:19
 #: application/views/interface_assets/footer.php:49
 #: application/views/map/qso_map.php:25 application/views/search/result.php:32
 #: application/views/visitor/index.php:272
 #: application/views/wabtool/table.php:23
-#: application/views/dxcalendar/index.php:178
 msgid "Confirmed"
 msgstr "已确认"
 
@@ -8796,7 +8543,6 @@ msgstr "去年"
 #: application/views/awards/wae/index.php:71
 #: application/views/awards/wwff/index.php:72
 #: application/views/countqsoby/index.php:49
-#: application/views/dxcalendar/index.php:14
 #: application/views/gridmap/index.php:60
 #: application/views/statistics/index.php:73
 msgid "Date from"
@@ -8810,7 +8556,6 @@ msgstr "开始日期"
 #: application/views/awards/wae/index.php:75
 #: application/views/awards/wwff/index.php:76
 #: application/views/countqsoby/index.php:55
-#: application/views/dxcalendar/index.php:15
 #: application/views/gridmap/index.php:64
 #: application/views/statistics/index.php:77
 msgid "Date to"
@@ -8873,87 +8618,87 @@ msgstr "显示未通联"
 #: application/views/awards/iota/index.php:91
 #: application/views/awards/itu/index.php:120
 #: application/views/awards/wac/index.php:31
-#: application/views/interface_assets/footer.php:2445
+#: application/views/interface_assets/footer.php:2497
 #: application/views/logbookadvanced/index.php:54
 #: application/views/qso/edit_ajax.php:404
 #: application/views/view_log/qso.php:25
-#: application/views/interface_assets/footer.php:2497
 msgid "QSL Card"
 msgstr "QSL 卡片"
 
 #: application/views/awards/cq/index.php:203
 #: application/views/awards/dxcc/index.php:438
+#: application/views/awards/dxmarathon/index.php:112
 #: application/views/awards/itu/index.php:205
 #: application/views/awards/wac/index.php:134
 #: application/views/awards/wae/index.php:210
 #: application/views/lookup/result.php:37
-#: application/views/awards/dxmarathon/index.php:112
 msgid "Legend:"
 msgstr "图例:"
 
 #: application/views/awards/cq/index.php:204
 #: application/views/awards/dxcc/index.php:439
+#: application/views/awards/dxmarathon/index.php:113
 #: application/views/awards/itu/index.php:206
 #: application/views/awards/wac/index.php:135
 #: application/views/awards/wae/index.php:211
 #: application/views/lookup/result.php:29
-#: application/views/awards/dxmarathon/index.php:113
 msgid "(Q)SL-Paper-Card"
 msgstr "纸质QSL卡片(Q)"
 
 #: application/views/awards/cq/index.php:205
 #: application/views/awards/dxcc/index.php:440
+#: application/views/awards/dxmarathon/index.php:114
 #: application/views/awards/itu/index.php:207
 #: application/views/awards/wac/index.php:136
 #: application/views/awards/wae/index.php:212
 #: application/views/lookup/result.php:30
-#: application/views/awards/dxmarathon/index.php:114
 msgid "(L)oTW"
 msgstr "LoTW(L)"
 
 #: application/views/awards/cq/index.php:206
 #: application/views/awards/dxcc/index.php:441
+#: application/views/awards/dxmarathon/index.php:115
 #: application/views/awards/itu/index.php:208
 #: application/views/awards/wac/index.php:137
 #: application/views/awards/wae/index.php:213
 #: application/views/lookup/result.php:31
-#: application/views/awards/dxmarathon/index.php:115
 msgid "(e)QSL"
 msgstr "eQSL(e)"
 
 #: application/views/awards/cq/index.php:207
 #: application/views/awards/dxcc/index.php:442
+#: application/views/awards/dxmarathon/index.php:116
 #: application/views/awards/itu/index.php:209
 #: application/views/awards/wac/index.php:138
 #: application/views/awards/wae/index.php:214
 #: application/views/lookup/result.php:32
-#: application/views/awards/dxmarathon/index.php:116
 msgid "QR(Z)-\"confirmation\""
 msgstr "QRZ确认(Z)"
 
 #: application/views/awards/cq/index.php:208
 #: application/views/awards/dxcc/index.php:443
+#: application/views/awards/dxmarathon/index.php:117
 #: application/views/awards/itu/index.php:210
 #: application/views/awards/wac/index.php:139
 #: application/views/awards/wae/index.php:215
 #: application/views/lookup/result.php:33
-#: application/views/awards/dxmarathon/index.php:117
 msgid "(C)lublog"
 msgstr "Clublog(C)"
 
 #: application/views/awards/cq/index.php:209
 #: application/views/awards/dxcc/index.php:444
+#: application/views/awards/dxmarathon/index.php:118
 #: application/views/awards/itu/index.php:211
 #: application/views/awards/wac/index.php:140
 #: application/views/awards/wae/index.php:216
 #: application/views/lookup/result.php:34
-#: application/views/awards/dxmarathon/index.php:118
 msgid "(W)orked"
 msgstr "已通联 (W)"
 
 #: application/views/awards/cq/index.php:235
 #: application/views/awards/dok/index.php:189
 #: application/views/awards/dxcc/index.php:478
+#: application/views/awards/dxmarathon/index.php:88
 #: application/views/awards/helvetia/index.php:188
 #: application/views/awards/iota/index.php:248
 #: application/views/awards/itu/index.php:237
@@ -8965,7 +8710,6 @@ msgstr "已通联 (W)"
 #: application/views/awards/wapc/index.php:198
 #: application/views/awards/was/index.php:190
 #: application/views/awards/wpx/index.php:156
-#: application/views/awards/dxmarathon/index.php:88
 msgid "Summary"
 msgstr "概览"
 
@@ -9258,12 +9002,11 @@ msgstr "按模式"
 #: application/views/continents/index.php:67
 #: application/views/logbookadvanced/edit.php:30
 #: application/views/logbookadvanced/index.php:527
-#: application/views/logbookadvanced/index.php:1053
+#: application/views/logbookadvanced/index.php:1054
 #: application/views/logbookadvanced/useroptions.php:205
 #: application/views/lookup/index.php:4 application/views/qso/award_tabs.php:37
 #: application/views/qso/edit_ajax.php:246 application/views/qso/index.php:490
 #: application/views/view_log/qso.php:297
-#: application/views/logbookadvanced/index.php:1054
 msgid "Continent"
 msgstr "大陆"
 
@@ -9286,12 +9029,12 @@ msgid "DXCC Name"
 msgstr "DXCC名称"
 
 #: application/views/awards/dxcc/index.php:451
+#: application/views/awards/dxmarathon/index.php:164
 #: application/views/awards/iota/index.php:219
 #: application/views/awards/wae/index.php:224
 #: application/views/dbtools/statecheckresult.php:14
 #: application/views/timeline/index.php:237
 #: application/views/timeline/index.php:356
-#: application/views/awards/dxmarathon/index.php:164
 msgid "Prefix"
 msgstr "前缀"
 
@@ -9308,8 +9051,129 @@ msgstr "根据您的搜索条件，未找到相关结果。请再试一次。"
 msgid "No mode data available."
 msgstr "没有模式数据可用。"
 
+#: application/views/awards/dxmarathon/index.php:3
+msgid "CQ DX Marathon"
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:4
+msgid ""
+"The CQ DX Marathon is a yearlong activity beginning at 00:00 UTC January 1 "
+"and ending at 23:59 UTC December 31."
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:5
+msgid ""
+"Score one point for each country and one point for each CQ zone worked "
+"during the year. The country list follows the CQ DX Countries List: the DXCC "
+"entities plus the WAE regions UN Vienna, European Turkey, Sicily, African "
+"Italy Islands, Bear Island and Shetland Islands, which are identified by the "
+"REGION tag, otherwise by callsign, prefix or IOTA reference."
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:6
+msgid ""
+"Only contacts on the 160m - 6m bands (including 60m and the WARC bands) are "
+"eligible, satellite contacts do not count. QSL confirmation is not required."
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:7
+#, php-format
+msgid "For more information, please visit: %s"
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:42
+#: application/views/statistics/index.php:32
+msgid "February"
+msgstr "二月"
+
+#: application/views/awards/dxmarathon/index.php:42
+#: application/views/statistics/index.php:31
+msgid "January"
+msgstr "一月"
+
+#: application/views/awards/dxmarathon/index.php:42
+#: application/views/statistics/index.php:33
+msgid "March"
+msgstr "三月"
+
+#: application/views/awards/dxmarathon/index.php:43
+#: application/views/statistics/index.php:34
+msgid "April"
+msgstr "四月"
+
+#: application/views/awards/dxmarathon/index.php:43
+#: application/views/statistics/index.php:36
+msgid "June"
+msgstr "六月"
+
+#: application/views/awards/dxmarathon/index.php:43
+#: application/views/statistics/index.php:35
+msgid "May"
+msgstr "五月"
+
+#: application/views/awards/dxmarathon/index.php:44
+#: application/views/statistics/index.php:38
+msgid "August"
+msgstr "八月"
+
+#: application/views/awards/dxmarathon/index.php:44
+#: application/views/statistics/index.php:37
+msgid "July"
+msgstr "七月"
+
+#: application/views/awards/dxmarathon/index.php:44
+#: application/views/statistics/index.php:39
+msgid "September"
+msgstr "九月"
+
+#: application/views/awards/dxmarathon/index.php:45
+#: application/views/statistics/index.php:42
+msgid "December"
+msgstr "十二月"
+
+#: application/views/awards/dxmarathon/index.php:45
+#: application/views/statistics/index.php:41
+msgid "November"
+msgstr "十一月"
+
+#: application/views/awards/dxmarathon/index.php:45
+#: application/views/statistics/index.php:40
+msgid "October"
+msgstr "十月"
+
+#: application/views/awards/dxmarathon/index.php:76
+#: application/views/contesting/manager/index.php:95
+msgid "Export ADIF"
+msgstr "导出 ADIF"
+
+#: application/views/awards/dxmarathon/index.php:92
+msgid "Countries"
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:93
+#: application/views/azimuthal/index.php:48
+msgid "CQ zones"
+msgstr "CQ 分区"
+
+#: application/views/awards/dxmarathon/index.php:94
+msgid "Score"
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:108
+msgid "CQ zones worked"
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:158
+msgid "Countries worked"
+msgstr ""
+
+#: application/views/awards/dxmarathon/index.php:163
+#: application/views/bandmap/list.php:570
+#: application/views/bandmap/list.php:609
+msgid "Entity"
+msgstr "实体"
+
 #: application/views/awards/ffma/index.php:11
-#: application/views/interface_assets/header.php:319
 #: application/views/interface_assets/header.php:321
 msgid "Fred Fish Memorial Award"
 msgstr "弗雷德·菲什纪念奖"
@@ -9616,10 +9480,10 @@ msgstr "已通联未确认"
 #: application/views/bandmap/list.php:90 application/views/bandmap/list.php:305
 #: application/views/dashboard/index.php:431
 #: application/views/dashboard/index.php:440
+#: application/views/dxcalendar/index.php:167
 #: application/views/hamsat/index.php:21
 #: application/views/interface_assets/footer.php:51
 #: application/views/map/qso_map.php:27
-#: application/views/dxcalendar/index.php:167
 msgid "Not worked"
 msgstr "未通联"
 
@@ -9863,7 +9727,6 @@ msgstr "频段分类"
 
 #: application/views/awards/pl_polska/index.php:381
 #: application/views/dbtools/index.php:88
-#: application/views/logbookadvanced/index.php:856
 #: application/views/logbookadvanced/index.php:857
 msgid "Fix State"
 msgstr "修正省/州"
@@ -10080,7 +9943,7 @@ msgstr "QSO 列表"
 #: application/views/awards/sig/qso_list.php:14
 #: application/views/dbtools/missinggridlist.php:45
 #: application/views/dbtools/showStateQsos.php:22
-#: application/views/logbookadvanced/index.php:933
+#: application/views/logbookadvanced/index.php:934
 #: application/views/logbookadvanced/mergedialog.php:27
 #: application/views/logbookadvanced/mergedialog.php:50
 #: application/views/logbookadvanced/qslcarousel.php:31
@@ -10089,7 +9952,6 @@ msgstr "QSO 列表"
 #: application/views/qso/components/previous_contacts.php:6
 #: application/views/search/lotw_unconfirmed_result.php:7
 #: application/views/view_log/qso.php:72 application/views/wabtool/table.php:17
-#: application/views/logbookadvanced/index.php:934
 msgid "Date/Time"
 msgstr "日期/时间"
 
@@ -10751,11 +10613,6 @@ msgstr "距离环"
 msgid "Maidenhead fields"
 msgstr "梅登黑德地域"
 
-#: application/views/azimuthal/index.php:48
-#: application/views/awards/dxmarathon/index.php:93
-msgid "CQ zones"
-msgstr "CQ 分区"
-
 #: application/views/azimuthal/index.php:53
 msgid "ITU zones"
 msgstr "ITU 分区"
@@ -11130,11 +10987,10 @@ msgstr "新 spot（< 5分钟）"
 #: application/views/logbookadvanced/attachContest.php:14
 #: application/views/logbookadvanced/edit.php:13
 #: application/views/logbookadvanced/index.php:523
-#: application/views/logbookadvanced/index.php:1047
+#: application/views/logbookadvanced/index.php:1048
 #: application/views/logbookadvanced/useroptions.php:296
 #: application/views/qso/edit_ajax.php:42
 #: application/views/simplefle/index.php:84
-#: application/views/logbookadvanced/index.php:1048
 msgid "Contest"
 msgstr "比赛"
 
@@ -11186,7 +11042,6 @@ msgstr "点击即可在 IOTA-World.org 上查看"
 
 #: application/views/bandmap/list.php:125
 #: application/views/bandmap/list.php:413
-#: application/views/dxcalendar/index.php:19
 #: application/views/dxcalendar/index.php:219
 msgid "Source"
 msgstr "来源"
@@ -11247,12 +11102,11 @@ msgstr "Spotter"
 #: application/views/logbookadvanced/attachContest.php:16
 #: application/views/logbookadvanced/edit.php:12
 #: application/views/logbookadvanced/index.php:544
-#: application/views/logbookadvanced/index.php:1041
+#: application/views/logbookadvanced/index.php:1042
 #: application/views/logbookadvanced/useroptions.php:284
 #: application/views/qso/edit_ajax.php:182 application/views/qso/index.php:390
 #: application/views/satellite/hamsatpost.php:113
 #: application/views/view_log/qso.php:228
-#: application/views/logbookadvanced/index.php:1042
 msgid "Comment"
 msgstr "备注"
 
@@ -11342,7 +11196,6 @@ msgid "Return to Home"
 msgstr "返回主页"
 
 #: application/views/bandmap/list.php:212
-#: application/views/interface_assets/header.php:328
 #: application/views/interface_assets/header.php:330
 msgid "DX Cluster"
 msgstr "DX Cluster"
@@ -11626,12 +11479,6 @@ msgstr "子模式"
 msgid "DX Station"
 msgstr "DX 电台"
 
-#: application/views/bandmap/list.php:570
-#: application/views/bandmap/list.php:609
-#: application/views/awards/dxmarathon/index.php:163
-msgid "Entity"
-msgstr "实体"
-
 #: application/views/bandmap/list.php:571
 #: application/views/bandmap/list.php:615
 #: application/views/oqrs/notinlogform.php:30
@@ -11808,19 +11655,16 @@ msgid "USA County"
 msgstr "县(美国)"
 
 #: application/views/bands/index.php:63
-#: application/views/interface_assets/header.php:251
 #: application/views/interface_assets/header.php:253
 msgid "WAPC"
 msgstr "WAPC"
 
 #: application/views/bands/index.php:64
-#: application/views/interface_assets/header.php:277
 #: application/views/interface_assets/header.php:279
 msgid "WAJA"
 msgstr "WAJA"
 
 #: application/views/bands/index.php:65
-#: application/views/interface_assets/header.php:315
 #: application/views/interface_assets/header.php:317
 msgid "WAS"
 msgstr "WAS"
@@ -11941,12 +11785,11 @@ msgstr "RST 收"
 
 #: application/views/calltester/call_info.php:53
 #: application/views/contesting/manager/export_cbr.php:194
-#: application/views/logbookadvanced/index.php:873
+#: application/views/logbookadvanced/index.php:874
 #: application/views/oqrs/showrequests.php:36
 #: application/views/qso/index.php:373
 #: application/views/station_profile/create.php:78
 #: application/views/station_profile/edit.php:95
-#: application/views/logbookadvanced/index.php:874
 msgid "Location"
 msgstr "位置"
 
@@ -12086,10 +11929,9 @@ msgstr "呼号 DXCC 识别"
 #: application/views/countychecker/index.php:32
 #: application/views/dbtools/index.php:33
 #: application/views/interface_assets/footer.php:902
-#: application/views/logbookadvanced/index.php:878
+#: application/views/logbookadvanced/index.php:879
 #: application/views/wabtool/index.php:23
 #: application/views/zonechecker/index.php:16
-#: application/views/logbookadvanced/index.php:879
 msgid "Callsign: "
 msgstr "呼号： "
 
@@ -12169,122 +12011,104 @@ msgstr ""
 "加用户并分配角色。"
 
 #: application/views/club/permissions.php:24
+#, php-format
+msgid ""
+"%s has the same rights as %s, and may additionally set QSL Sent / Received "
+"on all QSOs of this clubstation and manage its OQRS requests."
+msgstr ""
+
 #: application/views/club/permissions.php:25
 msgid "See available Permissions"
 msgstr "查看可用的角色"
 
-#: application/views/club/permissions.php:29
 #: application/views/club/permissions.php:30
 msgid "Available Permissions"
 msgstr "可用的角色"
 
-#: application/views/club/permissions.php:36
+#: application/views/club/permissions.php:37
 #: application/views/dbtools/statecheckresult.php:17
 #: application/views/eqsl/download.php:45
-#: application/views/club/permissions.php:37
 msgid "Action"
 msgstr "操作"
 
-#: application/views/club/permissions.php:44
 #: application/views/club/permissions.php:45
 msgid "Log QSOs via Web GUI (live and post)"
 msgstr "通过 Web GUI 记录 QSO （实时和手动）"
 
-#: application/views/club/permissions.php:53
 #: application/views/club/permissions.php:54
 msgid "Log QSOs via API"
 msgstr "通过 API 记录 QSO"
 
-#: application/views/club/permissions.php:62
 #: application/views/club/permissions.php:63
 msgid "Edit a QSO"
 msgstr "编辑 QSO"
 
-#: application/views/club/permissions.php:68
-#: application/views/club/permissions.php:89
 #: application/views/club/permissions.php:69
 #: application/views/club/permissions.php:90
 msgid "QSO was done by the operator"
 msgstr "当前操作员完成的 QSO"
 
-#: application/views/club/permissions.php:74
-#: application/views/club/permissions.php:95
 #: application/views/club/permissions.php:75
 #: application/views/club/permissions.php:96
 msgid "QSO was done by another operator"
 msgstr "其他操作员完成的 QSO"
 
-#: application/views/club/permissions.php:83
 #: application/views/club/permissions.php:84
 msgid "Delete a QSO"
 msgstr "删除 QSO"
 
-#: application/views/club/permissions.php:104
 #: application/views/club/permissions.php:105
 msgid "Manage Stationsetup (edit/create logbooks and locations)"
 msgstr "管理台站设置（编辑/创建日志簿和位置）"
 
-#: application/views/club/permissions.php:113
 #: application/views/club/permissions.php:114
 msgid "Manage Third-Party services"
 msgstr "管理第三方服务"
 
-#: application/views/club/permissions.php:122
 #: application/views/club/permissions.php:123
 msgid "Import QSO per ADIF"
 msgstr "从 ADIF 导入 QSO"
 
-#: application/views/club/permissions.php:132
 #: application/views/club/permissions.php:133
 msgid "Export QSO per ADIF"
 msgstr "导出 QSO 到 ADIF"
 
-#: application/views/club/permissions.php:138
 #: application/views/club/permissions.php:139
 msgid "Export own QSO per ADIF"
 msgstr "根据 ADIF 导出自己的 QSO"
 
-#: application/views/club/permissions.php:147
 #: application/views/club/permissions.php:148
 msgid "Start or Create a Contest"
 msgstr "开始或创建竞赛"
 
-#: application/views/club/permissions.php:153
 #: application/views/club/permissions.php:154
 msgid "Edit a Contest"
 msgstr "编辑竞赛"
 
-#: application/views/club/permissions.php:163
 #: application/views/club/permissions.php:164
 msgid "User Management"
 msgstr "用户管理"
 
-#: application/views/club/permissions.php:169
 #: application/views/club/permissions.php:170
 msgid "Can create new users in Wavelog"
 msgstr "能够在 Wavelog 中创建新用户"
 
-#: application/views/club/permissions.php:175
 #: application/views/club/permissions.php:176
 msgid "Can edit other users in Wavelog"
 msgstr "能够编辑其他 Wavelog 中的用户"
 
-#: application/views/club/permissions.php:181
 #: application/views/club/permissions.php:182
 msgid "Can edit Club permissions and add/remove users"
 msgstr "可以编辑集体台站的权限并添加/移除用户"
 
-#: application/views/club/permissions.php:200
 #: application/views/club/permissions.php:201
 msgid "Users with Permissions"
 msgstr "用户角色"
 
-#: application/views/club/permissions.php:213
 #: application/views/club/permissions.php:214
 msgid "Add new User to Club"
 msgstr "添加新用户到集体台站"
 
-#: application/views/club/permissions.php:219
 #: application/views/club/permissions.php:220
 #, php-format
 msgid ""
@@ -12292,148 +12116,120 @@ msgid ""
 "Wavelog Server."
 msgstr "你只能添加已经存在在 Wavelog 服务器中的用户到 %s 集体台站。"
 
-#: application/views/club/permissions.php:220
 #: application/views/club/permissions.php:221
 msgid ""
 "If they don't exist, please ask your Wavelog Administrator to create an "
 "account for them."
 msgstr "如果用户不存在，请联系你的 Wavelog 管理员来为他们创建账号。"
 
-#: application/views/club/permissions.php:221
 #: application/views/club/permissions.php:222
 msgid ""
 "Search for the user by their callsign or first/lastname and select the "
 "permission level."
 msgstr "通过姓名/呼号搜索用户来选择角色。"
 
-#: application/views/club/permissions.php:227
 #: application/views/club/permissions.php:228
 msgid "User (Callsign or Name)"
 msgstr "用户名（呼号或者名字）"
 
-#: application/views/club/permissions.php:228
-#: application/views/club/permissions.php:287
-#: application/views/club/permissions.php:334
 #: application/views/club/permissions.php:229
 #: application/views/club/permissions.php:289
 #: application/views/club/permissions.php:338
 msgid "Permission"
 msgstr "角色"
 
-#: application/views/club/permissions.php:235
 #: application/views/club/permissions.php:236
 msgid "Type at least 2 characters."
 msgstr "输入至少两个字符。"
 
-#: application/views/club/permissions.php:247
 #: application/views/club/permissions.php:249
 msgid "Notify the user via email"
 msgstr "通过电子邮件通知用户"
 
-#: application/views/club/permissions.php:266
 #: application/views/club/permissions.php:268
 msgid "No users currently have access to this club station."
 msgstr "当前没有用户可以访问这个集体台站。"
 
-#: application/views/club/permissions.php:271
 #: application/views/club/permissions.php:273
 msgid "Edit Selected"
 msgstr "编辑已选内容"
 
-#: application/views/club/permissions.php:274
-#: application/views/contesting/manager/index.php:23
 #: application/views/club/permissions.php:276
+#: application/views/contesting/manager/index.php:23
 msgid "Delete Selected"
 msgstr "删除所选"
 
-#: application/views/club/permissions.php:282
 #: application/views/club/permissions.php:284
 msgid "Firstname"
 msgstr "名 (Firstname)"
 
-#: application/views/club/permissions.php:283
 #: application/views/club/permissions.php:285
 msgid "Lastname"
 msgstr "姓 (Lastname)"
 
-#: application/views/club/permissions.php:285
+#: application/views/club/permissions.php:287
 #: application/views/contesting/logger/index.php:180
 #: application/views/user/edit.php:70 application/views/user/index.php:152
 #: application/views/user/login.php:51 application/views/user/login.php:63
 #: application/views/user/login.php:64 application/views/user/profile.php:14
-#: application/views/club/permissions.php:287
 msgid "Username"
 msgstr "用户名"
 
-#: application/views/club/permissions.php:286
-#: application/views/contesting/manager/export_cbr.php:257
 #: application/views/club/permissions.php:288
+#: application/views/contesting/manager/export_cbr.php:257
 msgid "E-Mail"
 msgstr "E-Mail"
 
-#: application/views/club/permissions.php:309
 #: application/views/club/permissions.php:313
 msgid "Wavelog Administrator"
 msgstr "Wavelog 管理员"
 
-#: application/views/club/permissions.php:326
 #: application/views/club/permissions.php:330
 msgid "You can modify the users permission level for this Clubstation."
 msgstr "你可以修改用户在这个集体台站的角色。"
 
-#: application/views/club/permissions.php:333
 #: application/views/club/permissions.php:337
 msgid "User Callsign"
 msgstr "用户呼号"
 
-#: application/views/club/permissions.php:352
 #: application/views/club/permissions.php:357
 msgid "Notify the user via email about the change"
 msgstr "通过电子邮件通知用户关于角色的修改"
 
-#: application/views/club/permissions.php:382
 #: application/views/club/permissions.php:387
 msgid "Are you sure you want to delete this user from the club?"
 msgstr "你确定想要从集体台站中删除这个用户？"
 
-#: application/views/club/permissions.php:386
 #: application/views/club/permissions.php:391
 #, php-format
 msgid "Callsign: %s"
 msgstr "呼号：%s"
 
-#: application/views/club/permissions.php:387
 #: application/views/club/permissions.php:392
 #, php-format
 msgid "Role: %s"
 msgstr "角色：%s"
 
-#: application/views/club/permissions.php:409
 #: application/views/club/permissions.php:414
 msgid "Edit Selected Members"
 msgstr "编辑已选成员"
 
-#: application/views/club/permissions.php:415
 #: application/views/club/permissions.php:420
 msgid "Set the permission level for all selected members:"
 msgstr "为所有选定的成员设置权限级别："
 
-#: application/views/club/permissions.php:426
 #: application/views/club/permissions.php:432
 msgid "Notify the users via email about the change"
 msgstr "通过电子邮件通知用户此变更"
 
-#: application/views/club/permissions.php:443
 #: application/views/club/permissions.php:449
 msgid "Delete Selected Members"
 msgstr "删除选中的成员"
 
-#: application/views/club/permissions.php:449
 #: application/views/club/permissions.php:455
 msgid "Are you sure you want to delete the selected users from the club?"
 msgstr "您确定要将选中的用户从集体台站中删除吗？"
 
-#: application/views/club/permissions.php:450
 #: application/views/club/permissions.php:456
 msgid "user(s) will be removed."
 msgstr "这些用户将被移除。"
@@ -12470,13 +12266,12 @@ msgstr "请先设置用户名及密码，并且启用台站的日志上传功能
 
 #: application/views/clublog/export.php:34
 #: application/views/hrdlog/export.php:34
-#: application/views/logbookadvanced/index.php:1065
+#: application/views/logbookadvanced/index.php:1066
 #: application/views/logbookadvanced/useroptions.php:336
 #: application/views/qrz/export.php:39
 #: application/views/qslprint/qslprint.php:44
 #: application/views/qslprint/qsolist.php:15
 #: application/views/webadif/export.php:41
-#: application/views/logbookadvanced/index.php:1066
 msgid "Profile name"
 msgstr "台站"
 
@@ -12718,15 +12513,13 @@ msgstr "ADIF 名称"
 #: application/views/contest_admin/edit.php:43
 #: application/views/contest_admin/edit.php:46
 #: application/views/debug/index.php:515 application/views/debug/index.php:526
-#: application/views/interface_assets/header.php:678
+#: application/views/interface_assets/header.php:683
 #: application/views/mode/create.php:46 application/views/mode/create.php:48
 #: application/views/mode/edit.php:57 application/views/mode/edit.php:60
 #: application/views/mode/index.php:8 application/views/mode/index.php:55
 #: application/views/stationsetup/locationlist.php:10
 #: application/views/usermode/index.php:6
 #: application/views/usermode/index.php:51
-#: application/views/interface_assets/header.php:680
-#: application/views/interface_assets/header.php:683
 msgid "Active"
 msgstr "启用"
 
@@ -12800,9 +12593,8 @@ msgid "Set to active if to be listed in Contest-list"
 msgstr "如果要列在竞赛列表中，则设置为启用"
 
 #: application/views/contestcalendar/index.php:10
-#: application/views/dxcalendar/index.php:3
-#: application/views/hamsat/index.php:13
 #: application/views/dxcalendar/index.php:4
+#: application/views/hamsat/index.php:13
 msgid "This data comes from"
 msgstr "该数据来自"
 
@@ -13313,8 +13105,6 @@ msgstr "重新加载"
 #: application/views/contesting/logger/index.php:104
 #: application/views/contesting/logger/index.php:171
 #: application/views/contesting/logger/index.php:198
-#: application/views/interface_assets/header.php:643
-#: application/views/interface_assets/header.php:645
 #: application/views/interface_assets/header.php:648
 msgid "Switch Operator"
 msgstr "切换操作员"
@@ -13568,10 +13358,9 @@ msgstr "网格坐标"
 
 #: application/views/contesting/manager/components/session_modal.php:121
 #: application/views/logbookadvanced/edit.php:21
-#: application/views/logbookadvanced/index.php:969
+#: application/views/logbookadvanced/index.php:970
 #: application/views/logbookadvanced/useroptions.php:97
 #: application/views/qso/edit_ajax.php:176
-#: application/views/logbookadvanced/index.php:970
 msgid "QTH"
 msgstr "QTH"
 
@@ -13670,7 +13459,6 @@ msgid ""
 msgstr "你没有权限导出文件，请联系集体台站管理员。"
 
 #: application/views/contesting/manager/export_cbr.php:46
-#: application/views/interface_assets/header.php:566
 #: application/views/interface_assets/header.php:568
 msgid "Cabrillo Export"
 msgstr "Cabrillo 导出"
@@ -13857,7 +13645,6 @@ msgid "Download Cabrillo"
 msgstr "下载 Cabrillo"
 
 #: application/views/contesting/manager/export_edi.php:46
-#: application/views/interface_assets/header.php:568
 #: application/views/interface_assets/header.php:570
 msgid "EDI Export"
 msgstr "EDI 导出"
@@ -14052,7 +13839,6 @@ msgid "Are you sure you want to import the selected contest sessions?"
 msgstr "你确定要导入所选的竞赛会话吗？"
 
 #: application/views/contesting/manager/index.php:17
-#: application/views/interface_assets/header.php:363
 #: application/views/interface_assets/header.php:365
 msgid "Contests"
 msgstr "比赛列表"
@@ -14094,11 +13880,6 @@ msgstr "已经结束"
 #: application/views/contesting/manager/index.php:60
 msgid "START"
 msgstr "开始"
-
-#: application/views/contesting/manager/index.php:95
-#: application/views/awards/dxmarathon/index.php:76
-msgid "Export ADIF"
-msgstr "导出 ADIF"
 
 #: application/views/contesting/manager/index.php:98
 msgid "Export CBR"
@@ -14229,7 +14010,6 @@ msgid "GeoJSON"
 msgstr "GeoJSON"
 
 #: application/views/countychecker/index.php:13
-#: application/views/interface_assets/header.php:424
 #: application/views/interface_assets/header.php:426
 msgid "Log"
 msgstr "日志"
@@ -14752,8 +14532,8 @@ msgid "Deleted DXCCs"
 msgstr "删除 DXCC"
 
 #: application/views/dashboard/index.php:515
-#: application/views/visitor/index.php:279
 #: application/views/dxcalendar/index.php:186
+#: application/views/visitor/index.php:279
 msgid "Needed"
 msgstr "待通联"
 
@@ -16272,10 +16052,113 @@ msgstr "导出你的日志以在 DX Atlas 中使用以显示已通联/已确认�
 msgid "Only QSOs with a gridsquare defined will be exported!"
 msgstr "只有有网格座标的 QSO 才会被导出！"
 
-#: application/views/dxcalendar/index.php:18
-#: application/views/view_log/qso.php:444
-msgid "QSL Info"
-msgstr "QSL 信息"
+#: application/views/dxcalendar/index.php:9
+msgid "No DXpeditions found"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:43
+#: application/views/dxcalendar/index.php:90
+#: application/views/dxcalendar/index.php:141
+msgid "On air now"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:47
+msgid "Active DXpeditions today"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:54
+#: application/views/dxcalendar/index.php:91
+msgid "Needed DXCC"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:58
+msgid "Not worked in active logbook"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:65
+msgid "Worked, unconfirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:69
+msgid "Entities needing confirmation"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:76
+msgid "Total upcoming"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:80
+#, php-format
+msgid "%d needed IOTA refs"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:92
+#: application/views/dxcalendar/index.php:182
+msgid "Unconfirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:93
+msgid "Needed IOTA"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:99
+msgid "Search callsign, DXCC, IOTA …"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:103
+#, php-format
+msgid "%d shown"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:141
+msgid "Ended"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:141
+msgid "Upcoming"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:167
+msgid "Callsign worked"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:167
+msgid "Callsign worked and confirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:168
+msgid "Search in logbook"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:169
+msgid "External info"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:178
+msgid "DXCC confirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:182
+msgid "DXCC worked, not confirmed"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:186
+msgid "DXCC not worked in active logbook"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:205
+msgid "Island reference not worked in active logbook"
+msgstr ""
+
+#: application/views/dxcalendar/index.php:209
+#: application/views/station_profile/create.php:201
+#: application/views/station_profile/edit.php:223
+msgid "IOTA World website"
+msgstr "IOTA World 网站"
+
+#: application/views/dxcalendar/index.php:235
+msgid "No matching DXpeditions"
+msgstr ""
 
 #: application/views/email/admin_reset_password.php:3
 #: application/views/email/forgot_password.php:3
@@ -16489,7 +16372,6 @@ msgstr "上传 QSO"
 #: application/views/eqsl/download.php:17 application/views/eqsl/export.php:16
 #: application/views/eqsl/import.php:15 application/views/eqsl/result.php:17
 #: application/views/eqsl/tools.php:15
-#: application/views/interface_assets/header.php:326
 #: application/views/interface_assets/header.php:328
 msgid "Tools"
 msgstr "工具"
@@ -16659,18 +16541,14 @@ msgid "QSL Date"
 msgstr "QSL 日期"
 
 #: application/views/eqslcard/index.php:68
-#: application/views/interface_assets/footer.php:2700
-#: application/views/interface_assets/footer.php:2718
-#: application/views/interface_assets/footer.php:2737
-#: application/views/interface_assets/footer.php:2755
-#: application/views/qslcard/index.php:73
-#: application/views/statistics/antennaanalytics.php:85
-#: application/views/view_log/qso.php:729
-#: application/views/view_log/qso.php:737
 #: application/views/interface_assets/footer.php:2752
 #: application/views/interface_assets/footer.php:2770
 #: application/views/interface_assets/footer.php:2789
 #: application/views/interface_assets/footer.php:2807
+#: application/views/qslcard/index.php:73
+#: application/views/statistics/antennaanalytics.php:85
+#: application/views/view_log/qso.php:729
+#: application/views/view_log/qso.php:737
 msgid "View"
 msgstr "查看"
 
@@ -17231,10 +17109,8 @@ msgid ""
 msgstr "要将你的电台连接到 Wavelog，请访问 Wavelog Wiki 获取设置说明。"
 
 #: application/views/interface_assets/footer.php:231
-#: application/views/interface_assets/header.php:631
-#: application/views/options/tabs.php:37
-#: application/views/interface_assets/header.php:633
 #: application/views/interface_assets/header.php:636
+#: application/views/options/tabs.php:37
 msgid "Version Info"
 msgstr "版本信息"
 
@@ -17355,89 +17231,71 @@ msgstr "网格"
 msgid "Total count"
 msgstr "总数"
 
-#: application/views/interface_assets/footer.php:2447
 #: application/views/interface_assets/footer.php:2499
 msgid "QSL Card for "
 msgstr "QSL 卡片至 "
 
-#: application/views/interface_assets/footer.php:2467
 #: application/views/interface_assets/footer.php:2519
 msgid "Warning! Are you sure you want to delete this QSL card?"
 msgstr "警告！确定要删除这个 QSL 卡片吗？"
 
-#: application/views/interface_assets/footer.php:2507
-#: application/views/view_log/qso.php:43
 #: application/views/interface_assets/footer.php:2559
+#: application/views/view_log/qso.php:43
 msgid "eQSL Card"
 msgstr "电子 QSL 卡片"
 
-#: application/views/interface_assets/footer.php:2509
 #: application/views/interface_assets/footer.php:2561
 msgid "eQSL Card for "
 msgstr "eQSL 卡片至 "
 
-#: application/views/interface_assets/footer.php:2711
-#: application/views/interface_assets/footer.php:2748
-#: application/views/view_log/qso.php:727
 #: application/views/interface_assets/footer.php:2763
 #: application/views/interface_assets/footer.php:2800
+#: application/views/view_log/qso.php:727
 msgid "QSL image file"
 msgstr "QSL 图片文件"
 
-#: application/views/interface_assets/footer.php:2730
 #: application/views/interface_assets/footer.php:2782
 msgid "Front QSL Card"
 msgstr "QSL 卡片正面"
 
-#: application/views/interface_assets/footer.php:2766
 #: application/views/interface_assets/footer.php:2818
 msgid "Back QSL Card"
 msgstr "QSL 卡片背面"
 
-#: application/views/interface_assets/footer.php:2770
 #: application/views/interface_assets/footer.php:2822
 msgid "The QSL card upload could not be completed."
 msgstr "QSL 卡片上传未能完成。"
 
-#: application/views/interface_assets/footer.php:2770
-#: application/views/qslpostcard/designer.php:31
 #: application/views/interface_assets/footer.php:2822
+#: application/views/qslpostcard/designer.php:31
 msgid "Upload failed"
 msgstr "上传失败"
 
-#: application/views/interface_assets/footer.php:2778
-#: application/views/interface_assets/footer.php:2803
 #: application/views/interface_assets/footer.php:2830
 #: application/views/interface_assets/footer.php:2855
 msgid "Add additional QSOs to a QSL Card"
 msgstr "向一张卡片添加额外的 QSO"
 
-#: application/views/interface_assets/footer.php:2814
 #: application/views/interface_assets/footer.php:2866
 msgid "Something went wrong. Please try again!"
 msgstr "出现了错误，请重试！"
 
-#: application/views/interface_assets/footer.php:2900
 #: application/views/interface_assets/footer.php:2952
 msgid "US Counties for state"
 msgstr "美国州下辖的县"
 
-#: application/views/interface_assets/footer.php:2948
 #: application/views/interface_assets/footer.php:3000
 msgid "Worked counties for state:"
 msgstr "此州已通联的县："
 
-#: application/views/interface_assets/footer.php:2949
 #: application/views/interface_assets/footer.php:3001
 msgid "Confirmed counties for state:"
 msgstr "此州已确认的县："
 
-#: application/views/interface_assets/footer.php:2950
 #: application/views/interface_assets/footer.php:3002
 msgid "Counties in state:"
 msgstr "州内的县："
 
-#: application/views/interface_assets/footer.php:2951
 #: application/views/interface_assets/footer.php:3003
 msgid "Needed counties for state:"
 msgstr "此州还需要的县："
@@ -17508,334 +17366,253 @@ msgstr "国际"
 msgid "CQ WAZ"
 msgstr "CQ WAZ"
 
-#: application/views/interface_assets/header.php:210
 #: application/views/interface_assets/header.php:212
 msgid "ITU"
 msgstr "ITU"
 
-#: application/views/interface_assets/header.php:216
 #: application/views/interface_assets/header.php:218
 msgid "Worked All Europe (WAE)"
 msgstr "全欧洲DX竞赛（WAE）"
 
-#: application/views/interface_assets/header.php:220
 #: application/views/interface_assets/header.php:222
 msgid "Worked All Prefixes (WPX)"
 msgstr "全前缀奖（WPX）"
 
-#: application/views/interface_assets/header.php:222
 #: application/views/interface_assets/header.php:224
 msgid "World Wide Flora Fauna (WWFF)"
 msgstr "业余无线电中的世界动植物（WWFF）"
 
-#: application/views/interface_assets/header.php:229
 #: application/views/interface_assets/header.php:231
 msgid "AMSAT Rover"
 msgstr "AMSAT 漫游者（AMSAT Rover）"
 
-#: application/views/interface_assets/header.php:243
 #: application/views/interface_assets/header.php:245
 msgid "Canada"
 msgstr "加拿大"
 
-#: application/views/interface_assets/header.php:249
 #: application/views/interface_assets/header.php:251
 msgid "China"
 msgstr "中国"
 
-#: application/views/interface_assets/header.php:255
 #: application/views/interface_assets/header.php:257
 msgid "Germany"
 msgstr "德国"
 
-#: application/views/interface_assets/header.php:259
 #: application/views/interface_assets/header.php:261
 msgid "DL Gridmaster"
 msgstr "DL Gridmaster"
 
-#: application/views/interface_assets/header.php:263
 #: application/views/interface_assets/header.php:265
 msgid "Great Britain"
 msgstr "英国"
 
-#: application/views/interface_assets/header.php:265
 #: application/views/interface_assets/header.php:267
 msgid "WAB"
 msgstr "WAB"
 
-#: application/views/interface_assets/header.php:269
 #: application/views/interface_assets/header.php:271
 msgid "Italy"
 msgstr "意大利"
 
-#: application/views/interface_assets/header.php:275
 #: application/views/interface_assets/header.php:277
 msgid "Japan"
 msgstr "日本"
 
-#: application/views/interface_assets/header.php:283
 #: application/views/interface_assets/header.php:285
 msgid "JA Gridmaster"
 msgstr "JA Gridmaster"
 
-#: application/views/interface_assets/header.php:287
 #: application/views/interface_assets/header.php:289
 msgid "Luxemburg"
 msgstr "卢森堡"
 
-#: application/views/interface_assets/header.php:289
 #: application/views/interface_assets/header.php:291
 msgid "LX Gridmaster"
 msgstr "LX Gridmaster"
 
-#: application/views/interface_assets/header.php:293
 #: application/views/interface_assets/header.php:295
 msgid "Poland"
 msgstr "波兰"
 
-#: application/views/interface_assets/header.php:299
 #: application/views/interface_assets/header.php:301
 msgid "Switzerland"
 msgstr "瑞士"
 
-#: application/views/interface_assets/header.php:305
 #: application/views/interface_assets/header.php:307
 msgid "The Netherlands"
 msgstr "荷兰"
 
-#: application/views/interface_assets/header.php:307
 #: application/views/interface_assets/header.php:309
 msgid "WAP Worked All Provinces"
 msgstr "WAP 通联各省"
 
-#: application/views/interface_assets/header.php:311
 #: application/views/interface_assets/header.php:313
 msgid "USA"
 msgstr "美国"
 
-#: application/views/interface_assets/header.php:317
 #: application/views/interface_assets/header.php:319
 msgid "US Gridmaster"
 msgstr "US Gridmaster"
 
-#: application/views/interface_assets/header.php:340
 #: application/views/interface_assets/header.php:342
 msgid "Satellite Pass"
 msgstr "卫星过境"
 
-#: application/views/interface_assets/header.php:354
-#: application/views/stationsetup/stationsetup.php:147
 #: application/views/interface_assets/header.php:356
+#: application/views/stationsetup/stationsetup.php:147
 msgid "Admin"
 msgstr "管理员"
 
-#: application/views/interface_assets/header.php:359
 #: application/views/interface_assets/header.php:361
 msgid "Global Options"
 msgstr "全局选项"
 
-#: application/views/interface_assets/header.php:371
 #: application/views/interface_assets/header.php:373
 msgid "Update Country Files"
 msgstr "更新国别文件"
 
-#: application/views/interface_assets/header.php:375
 #: application/views/interface_assets/header.php:377
 msgid "Debug Information"
 msgstr "调试信息"
 
-#: application/views/interface_assets/header.php:422
 #: application/views/interface_assets/header.php:424
 msgid "Add/Search Callsign"
 msgstr "添加/搜索 呼号"
 
-#: application/views/interface_assets/header.php:431
+#: application/views/interface_assets/header.php:433
 #: application/views/logbookadvanced/index.php:779
 #: application/views/oqrs/index.php:28 application/views/user/edit.php:615
 #: application/views/visitor/layout/header.php:95
-#: application/views/interface_assets/header.php:433
 msgid "Search Callsign"
 msgstr "搜索呼号"
 
-#: application/views/interface_assets/header.php:495
 #: application/views/interface_assets/header.php:497
 #, php-format
 msgctxt "Operator: Callsign"
 msgid "Op: %s"
 msgstr "操作员：%s"
 
-#: application/views/interface_assets/header.php:505
-#: application/views/user/edit.php:58
 #: application/views/interface_assets/header.php:507
+#: application/views/user/edit.php:58
 msgid "Account"
 msgstr "账户信息"
 
-#: application/views/interface_assets/header.php:511
 #: application/views/interface_assets/header.php:513
 msgid "Band Edges"
 msgstr "频段边界"
 
-#: application/views/interface_assets/header.php:519
 #: application/views/interface_assets/header.php:521
 msgid "Switch to Clubstation"
 msgstr "切换到集体台站"
 
-#: application/views/interface_assets/header.php:522
 #: application/views/interface_assets/header.php:524
 msgid "Switch to Clubstation:"
 msgstr "切换到集体台站："
 
-#: application/views/interface_assets/header.php:527
+#: application/views/interface_assets/header.php:529
 #: application/views/user/modals/first_login_wizard.php:119
 #: application/views/user/modals/first_login_wizard.php:133
-#: application/views/interface_assets/header.php:529
 #, php-format
 msgid "Switch to %s"
 msgstr "切换到 %s"
 
-#: application/views/interface_assets/header.php:531
 #: application/views/interface_assets/header.php:533
 #, php-format
 msgctxt "Managing a Club Callsign"
 msgid "Manage %s"
 msgstr "管理 %s"
 
-#: application/views/interface_assets/header.php:544
 #: application/views/interface_assets/header.php:546
 msgid "No Clubstations available"
 msgstr "没有可用的集体台站"
 
-#: application/views/interface_assets/header.php:556
 #: application/views/interface_assets/header.php:558
 msgid "Other Export Options"
 msgstr "其它导出选项"
 
-#: application/views/interface_assets/header.php:590
-#: application/views/interface_assets/header.php:592
 #: application/views/interface_assets/header.php:594
 msgid "QSL Queue"
 msgstr "QSL 队列"
 
-#: application/views/interface_assets/header.php:591
-#: application/views/interface_assets/header.php:593
 #: application/views/interface_assets/header.php:595
 msgid "Labels"
 msgstr "标签"
 
-#: application/views/interface_assets/header.php:598
-#: application/views/interface_assets/header.php:600
 #: application/views/interface_assets/header.php:603
 msgid "Third-Party Services"
 msgstr "第三方服务"
 
-#: application/views/interface_assets/header.php:601
-#: application/views/interface_assets/header.php:603
 #: application/views/interface_assets/header.php:606
 msgid "eQSL Import / Export"
 msgstr "eQSL 导入/导出"
 
-#: application/views/interface_assets/header.php:602
-#: application/views/interface_assets/header.php:604
 #: application/views/interface_assets/header.php:607
 msgid "HRDLog Logbook"
 msgstr "HRDLog 日志簿"
 
-#: application/views/interface_assets/header.php:605
-#: application/views/interface_assets/header.php:607
 #: application/views/interface_assets/header.php:610
 msgid "Clublog Import / Export"
 msgstr "Clublog 导入/导出"
 
-#: application/views/interface_assets/header.php:608
-#: application/views/interface_assets/header.php:610
 #: application/views/interface_assets/header.php:613
 msgid "DCL Export"
 msgstr "DCL 导出"
 
-#: application/views/interface_assets/header.php:616
-#: application/views/interface_assets/header.php:618
 #: application/views/interface_assets/header.php:621
 msgid "API Keys"
 msgstr "API 密钥"
 
-#: application/views/interface_assets/header.php:621
-#: application/views/interface_assets/header.php:623
 #: application/views/interface_assets/header.php:626
 msgid "Internal tools"
 msgstr "内部工具"
 
-#: application/views/interface_assets/header.php:623
-#: application/views/interface_assets/header.php:625
 #: application/views/interface_assets/header.php:628
 msgid "Callsign DXCC checker"
 msgstr "呼号 DXCC 检查器"
 
-#: application/views/interface_assets/header.php:624
-#: application/views/interface_assets/header.php:626
 #: application/views/interface_assets/header.php:629
 msgid "GeoJSON QSO Map"
 msgstr "GeoJSON QSO 地图"
 
-#: application/views/interface_assets/header.php:625
-#: application/views/interface_assets/header.php:627
 #: application/views/interface_assets/header.php:630
 msgid "Gridsquare Zone checker"
 msgstr "网格分区检查器"
 
-#: application/views/interface_assets/header.php:632
-#: application/views/logbookadvanced/index.php:919
-#: application/views/interface_assets/header.php:634
 #: application/views/interface_assets/header.php:637
 #: application/views/logbookadvanced/index.php:920
 msgid "Help"
 msgstr "帮助"
 
-#: application/views/interface_assets/header.php:633
-#: application/views/interface_assets/header.php:635
 #: application/views/interface_assets/header.php:638
 msgid "Forum"
 msgstr "论坛"
 
-#: application/views/interface_assets/header.php:637
-#: application/views/interface_assets/header.php:639
 #: application/views/interface_assets/header.php:642
 #, php-format
 msgid "Stop impersonate and switch back to %s"
 msgstr "登出并返回到 %s"
 
-#: application/views/interface_assets/header.php:638
-#: application/views/interface_assets/header.php:640
 #: application/views/interface_assets/header.php:643
 #, php-format
 msgid "Switch back to %s"
 msgstr "切换回 %s"
 
-#: application/views/interface_assets/header.php:645
-#: application/views/interface_assets/header.php:647
 #: application/views/interface_assets/header.php:650
 msgid "Logout"
 msgstr "注销"
 
-#: application/views/interface_assets/header.php:651
-#: application/views/interface_assets/header.php:653
 #: application/views/interface_assets/header.php:656
 msgid "Station locations and logbooks"
 msgstr "台站位置和日志簿"
 
-#: application/views/interface_assets/header.php:653
-#: application/views/interface_assets/header.php:655
 #: application/views/interface_assets/header.php:658
 msgid "Select a Location"
 msgstr "选择台站位置"
 
-#: application/views/interface_assets/header.php:701
-#: application/views/interface_assets/header.php:703
 #: application/views/interface_assets/header.php:706
 msgid "You miss station-locations here? Go to stationsetup and fav them"
 msgstr "没有看到你的台站位置？前往台站设置并收藏它们"
 
-#: application/views/interface_assets/header.php:738
-#: application/views/interface_assets/header.php:740
 #: application/views/interface_assets/header.php:743
 msgid "Extras"
 msgstr "额外"
@@ -18738,11 +18515,10 @@ msgid "DARC DOK"
 msgstr "DARC DOK"
 
 #: application/views/logbookadvanced/edit.php:38
-#: application/views/logbookadvanced/index.php:1035
+#: application/views/logbookadvanced/index.php:1036
 #: application/views/logbookadvanced/useroptions.php:263
 #: application/views/map/qso_map.php:22 application/views/qso/edit_ajax.php:312
 #: application/views/qso/index.php:503 application/views/view_log/qso.php:430
-#: application/views/logbookadvanced/index.php:1036
 msgid "Region"
 msgstr "区"
 
@@ -18816,9 +18592,8 @@ msgstr "QSL 发送方式"
 
 #: application/views/logbookadvanced/edit.php:61
 #: application/views/logbookadvanced/index.php:727
-#: application/views/logbookadvanced/index.php:972
-#: application/views/logbookadvanced/useroptions.php:103
 #: application/views/logbookadvanced/index.php:973
+#: application/views/logbookadvanced/useroptions.php:103
 msgid "QSL via"
 msgstr "QSL Via"
 
@@ -19433,7 +19208,6 @@ msgid "You need to select exactly 2 QSOs to merge!"
 msgstr "请选择恰好 2 个 QSO 来合并！"
 
 #: application/views/logbookadvanced/index.php:86
-#: application/views/logbookadvanced/index.php:857
 #: application/views/logbookadvanced/index.php:858
 msgid "Merge QSOs"
 msgstr "合并 QSO"
@@ -19530,9 +19304,8 @@ msgid "To"
 msgstr "截止日期"
 
 #: application/views/logbookadvanced/index.php:374
-#: application/views/logbookadvanced/index.php:945
-#: application/views/logbookadvanced/useroptions.php:40
 #: application/views/logbookadvanced/index.php:946
+#: application/views/logbookadvanced/useroptions.php:40
 msgid "Dx"
 msgstr "对方呼号(Dx)"
 
@@ -19542,7 +19315,6 @@ msgid "None/Empty"
 msgstr "无/空"
 
 #: application/views/logbookadvanced/index.php:538
-#: application/views/logbookadvanced/index.php:890
 #: application/views/logbookadvanced/index.php:891
 msgid "Invalid"
 msgstr "无效"
@@ -19554,12 +19326,11 @@ msgid ""
 msgstr "距离（公里）。搜索将查找大于或等于此值的项目。"
 
 #: application/views/logbookadvanced/index.php:552
-#: application/views/logbookadvanced/index.php:936
+#: application/views/logbookadvanced/index.php:937
 #: application/views/logbookadvanced/useroptions.php:28
 #: application/views/satellite/passtable.php:10
 #: application/views/satellite/skedtable.php:9
 #: application/views/satellite/skedtable.php:43
-#: application/views/logbookadvanced/index.php:937
 msgid "Duration"
 msgstr "持续时间"
 
@@ -19810,112 +19581,94 @@ msgstr "QSL 展示窗"
 msgid "Print QSL Card"
 msgstr "打印 QSL 卡"
 
-#: application/views/logbookadvanced/index.php:860
 #: application/views/logbookadvanced/index.php:861
 msgid "Attach to Contest"
 msgstr "链接到竞赛"
 
-#: application/views/logbookadvanced/index.php:861
 #: application/views/logbookadvanced/index.php:862
 msgid "Detach from Contest"
 msgstr "从竞赛中剥离"
 
-#: application/views/logbookadvanced/index.php:862
 #: application/views/logbookadvanced/index.php:863
 msgid "Export to CSV"
 msgstr "导出为CSV"
 
-#: application/views/logbookadvanced/index.php:866
-#: application/views/oqrs/showrequests.php:63
 #: application/views/logbookadvanced/index.php:867
+#: application/views/oqrs/showrequests.php:63
 msgid "# Results"
 msgstr "每页结果数"
 
-#: application/views/logbookadvanced/index.php:887
 #: application/views/logbookadvanced/index.php:888
 msgid "Dupes"
 msgstr "重复的 QSO"
 
-#: application/views/logbookadvanced/index.php:903
 #: application/views/logbookadvanced/index.php:904
 msgid "Globe map"
 msgstr "全球地图"
 
-#: application/views/logbookadvanced/index.php:939
-#: application/views/logbookadvanced/useroptions.php:349
 #: application/views/logbookadvanced/index.php:940
+#: application/views/logbookadvanced/useroptions.php:349
 msgid "Last modified"
 msgstr "上次修改"
 
-#: application/views/logbookadvanced/index.php:942
-#: application/views/logbookadvanced/useroptions.php:34
 #: application/views/logbookadvanced/index.php:943
+#: application/views/logbookadvanced/useroptions.php:34
 msgid "De"
 msgstr "本台呼号(De)"
 
-#: application/views/logbookadvanced/index.php:987
+#: application/views/logbookadvanced/index.php:988
 #: application/views/logbookadvanced/useroptions.php:142
 #: application/views/qso/edit_ajax.php:413
 #: application/views/timeline/index.php:81 application/views/user/edit.php:782
-#: application/views/logbookadvanced/index.php:988
 msgid "QRZ"
 msgstr "QRZ"
 
-#: application/views/logbookadvanced/index.php:993
+#: application/views/logbookadvanced/index.php:994
 #: application/views/logbookadvanced/useroptions.php:154
 #: application/views/qso/edit_ajax.php:510
-#: application/views/logbookadvanced/index.php:994
 msgid "QSL Msg (S)"
 msgstr "QSL 消息（发送）"
 
-#: application/views/logbookadvanced/index.php:996
+#: application/views/logbookadvanced/index.php:997
 #: application/views/logbookadvanced/useroptions.php:160
 #: application/views/qso/edit_ajax.php:519
-#: application/views/logbookadvanced/index.php:997
 msgid "QSL Msg (R)"
 msgstr "QSL 消息（接收）"
 
-#: application/views/logbookadvanced/index.php:1032
+#: application/views/logbookadvanced/index.php:1033
 #: application/views/qso/edit_ajax.php:381 application/views/qso/index.php:356
 #: application/views/qso/index.php:639
 #: application/views/stationsetup/locationlist.php:27
 #: application/views/user/edit.php:936 application/views/view_log/qso.php:396
 #: application/views/view_log/qso.php:705
-#: application/views/logbookadvanced/index.php:1033
 msgid "SIG Info"
 msgstr "SIG 信息"
 
-#: application/views/logbookadvanced/index.php:1050
-#: application/views/logbookadvanced/useroptions.php:302
 #: application/views/logbookadvanced/index.php:1051
+#: application/views/logbookadvanced/useroptions.php:302
 msgid "My Refs"
 msgstr "我的参考号"
 
-#: application/views/logbookadvanced/index.php:1059
 #: application/views/logbookadvanced/index.php:1060
 msgid "Ant az"
 msgstr "天线方向角"
 
-#: application/views/logbookadvanced/index.php:1059
-#: application/views/logbookadvanced/useroptions.php:324
 #: application/views/logbookadvanced/index.php:1060
+#: application/views/logbookadvanced/useroptions.php:324
 msgid "Antenna azimuth"
 msgstr "天线方向角"
 
-#: application/views/logbookadvanced/index.php:1062
 #: application/views/logbookadvanced/index.php:1063
 msgid "Ant el"
 msgstr "天线仰角"
 
-#: application/views/logbookadvanced/index.php:1062
-#: application/views/logbookadvanced/useroptions.php:330
 #: application/views/logbookadvanced/index.php:1063
+#: application/views/logbookadvanced/useroptions.php:330
 msgid "Antenna elevation"
 msgstr "天线仰角"
 
-#: application/views/logbookadvanced/index.php:1068
-#: application/views/logbookadvanced/useroptions.php:342
 #: application/views/logbookadvanced/index.php:1069
+#: application/views/logbookadvanced/useroptions.php:342
 msgid "Station power"
 msgstr "台站功率"
 
@@ -23003,12 +22756,6 @@ msgstr "台站 IOTA 编号，例如 EU-005"
 
 #: application/views/station_profile/create.php:201
 #: application/views/station_profile/edit.php:223
-#: application/views/dxcalendar/index.php:209
-msgid "IOTA World website"
-msgstr "IOTA World 网站"
-
-#: application/views/station_profile/create.php:201
-#: application/views/station_profile/edit.php:223
 #, php-format
 msgid "You can look up IOTA references at the %s."
 msgstr "你可以在 %s 查看 IOTA 编号。"
@@ -23547,66 +23294,6 @@ msgstr "每年通联的 QSO 数量"
 #: application/views/statistics/index.php:20
 msgid "Number of QSOs worked each month"
 msgstr "每月完成 QSO 数"
-
-#: application/views/statistics/index.php:31
-#: application/views/awards/dxmarathon/index.php:42
-msgid "January"
-msgstr "一月"
-
-#: application/views/statistics/index.php:32
-#: application/views/awards/dxmarathon/index.php:42
-msgid "February"
-msgstr "二月"
-
-#: application/views/statistics/index.php:33
-#: application/views/awards/dxmarathon/index.php:42
-msgid "March"
-msgstr "三月"
-
-#: application/views/statistics/index.php:34
-#: application/views/awards/dxmarathon/index.php:43
-msgid "April"
-msgstr "四月"
-
-#: application/views/statistics/index.php:35
-#: application/views/awards/dxmarathon/index.php:43
-msgid "May"
-msgstr "五月"
-
-#: application/views/statistics/index.php:36
-#: application/views/awards/dxmarathon/index.php:43
-msgid "June"
-msgstr "六月"
-
-#: application/views/statistics/index.php:37
-#: application/views/awards/dxmarathon/index.php:44
-msgid "July"
-msgstr "七月"
-
-#: application/views/statistics/index.php:38
-#: application/views/awards/dxmarathon/index.php:44
-msgid "August"
-msgstr "八月"
-
-#: application/views/statistics/index.php:39
-#: application/views/awards/dxmarathon/index.php:44
-msgid "September"
-msgstr "九月"
-
-#: application/views/statistics/index.php:40
-#: application/views/awards/dxmarathon/index.php:45
-msgid "October"
-msgstr "十月"
-
-#: application/views/statistics/index.php:41
-#: application/views/awards/dxmarathon/index.php:45
-msgid "November"
-msgstr "十一月"
-
-#: application/views/statistics/index.php:42
-#: application/views/awards/dxmarathon/index.php:45
-msgid "December"
-msgstr "十二月"
 
 #: application/views/statistics/index.php:50
 #: application/views/statistics/index.php:55
@@ -25100,6 +24787,10 @@ msgstr "天线仰角"
 msgid "Show all QSOs with this DXCC"
 msgstr "显示所有与此 DXCC 实体的所有 QSO"
 
+#: application/views/view_log/qso.php:444
+msgid "QSL Info"
+msgstr "QSL 信息"
+
 #: application/views/view_log/qso.php:448
 msgid "QSL Card has been sent via the bureau"
 msgstr "QSL 卡片已由卡片局发出"
@@ -25468,170 +25159,6 @@ msgstr "Clublog 日志搜索"
 #: src/QSLManager/QSO.php:921
 msgid "LoTW User. Last upload was "
 msgstr "LoTW 用户。最后上传于 "
-
-#: application/views/dxcalendar/index.php:9
-msgid "No DXpeditions found"
-msgstr ""
-
-#: application/views/dxcalendar/index.php:43
-#: application/views/dxcalendar/index.php:90
-#: application/views/dxcalendar/index.php:141
-msgid "On air now"
-msgstr ""
-
-#: application/views/dxcalendar/index.php:47
-msgid "Active DXpeditions today"
-msgstr ""
-
-#: application/views/dxcalendar/index.php:54
-#: application/views/dxcalendar/index.php:91
-msgid "Needed DXCC"
-msgstr ""
-
-#: application/views/dxcalendar/index.php:58
-msgid "Not worked in active logbook"
-msgstr ""
-
-#: application/views/dxcalendar/index.php:65
-msgid "Worked, unconfirmed"
-msgstr ""
-
-#: application/views/dxcalendar/index.php:69
-msgid "Entities needing confirmation"
-msgstr ""
-
-#: application/views/dxcalendar/index.php:76
-msgid "Total upcoming"
-msgstr ""
-
-#: application/views/dxcalendar/index.php:80
-#, php-format
-msgid "%d needed IOTA refs"
-msgstr ""
-
-#: application/views/dxcalendar/index.php:92
-#: application/views/dxcalendar/index.php:182
-msgid "Unconfirmed"
-msgstr ""
-
-#: application/views/dxcalendar/index.php:93
-msgid "Needed IOTA"
-msgstr ""
-
-#: application/views/dxcalendar/index.php:99
-msgid "Search callsign, DXCC, IOTA …"
-msgstr ""
-
-#: application/views/dxcalendar/index.php:103
-#, php-format
-msgid "%d shown"
-msgstr ""
-
-#: application/views/dxcalendar/index.php:141
-msgid "Ended"
-msgstr ""
-
-#: application/views/dxcalendar/index.php:141
-msgid "Upcoming"
-msgstr ""
-
-#: application/views/dxcalendar/index.php:167
-msgid "Callsign worked"
-msgstr ""
-
-#: application/views/dxcalendar/index.php:167
-msgid "Callsign worked and confirmed"
-msgstr ""
-
-#: application/views/dxcalendar/index.php:168
-msgid "Search in logbook"
-msgstr ""
-
-#: application/views/dxcalendar/index.php:169
-msgid "External info"
-msgstr ""
-
-#: application/views/dxcalendar/index.php:178
-msgid "DXCC confirmed"
-msgstr ""
-
-#: application/views/dxcalendar/index.php:182
-msgid "DXCC worked, not confirmed"
-msgstr ""
-
-#: application/views/dxcalendar/index.php:186
-msgid "DXCC not worked in active logbook"
-msgstr ""
-
-#: application/views/dxcalendar/index.php:205
-msgid "Island reference not worked in active logbook"
-msgstr ""
-
-#: application/views/dxcalendar/index.php:235
-msgid "No matching DXpeditions"
-msgstr ""
-
-#: application/controllers/Awards.php:363
-#: application/views/interface_assets/header.php:208
-msgid "DX Marathon"
-msgstr ""
-
-#: application/views/awards/dxmarathon/index.php:3
-msgid "CQ DX Marathon"
-msgstr ""
-
-#: application/views/awards/dxmarathon/index.php:4
-msgid ""
-"The CQ DX Marathon is a yearlong activity beginning at 00:00 UTC January 1 "
-"and ending at 23:59 UTC December 31."
-msgstr ""
-
-#: application/views/awards/dxmarathon/index.php:5
-msgid ""
-"Score one point for each country and one point for each CQ zone worked "
-"during the year. The country list follows the CQ DX Countries List: the DXCC "
-"entities plus the WAE regions UN Vienna, European Turkey, Sicily, African "
-"Italy Islands, Bear Island and Shetland Islands, which are identified by the "
-"REGION tag, otherwise by callsign, prefix or IOTA reference."
-msgstr ""
-
-#: application/views/awards/dxmarathon/index.php:6
-msgid ""
-"Only contacts on the 160m - 6m bands (including 60m and the WARC bands) are "
-"eligible, satellite contacts do not count. QSL confirmation is not required."
-msgstr ""
-
-#: application/views/awards/dxmarathon/index.php:7
-#, php-format
-msgid "For more information, please visit: %s"
-msgstr ""
-
-#: application/views/awards/dxmarathon/index.php:92
-msgid "Countries"
-msgstr ""
-
-#: application/views/awards/dxmarathon/index.php:94
-msgid "Score"
-msgstr ""
-
-#: application/views/awards/dxmarathon/index.php:108
-msgid "CQ zones worked"
-msgstr ""
-
-#: application/views/awards/dxmarathon/index.php:158
-msgid "Countries worked"
-msgstr ""
-
-#: application/models/Club_model.php:14
-msgid "Club QSL Manager"
-msgstr ""
-
-#: application/views/club/permissions.php:24
-#, php-format
-msgid ""
-"%s has the same rights as %s, and may additionally set QSL Sent / Received "
-"on all QSOs of this clubstation and manage its OQRS requests."
-msgstr ""
 
 #~ msgid "Search spots..."
 #~ msgstr "搜索 spot…"
