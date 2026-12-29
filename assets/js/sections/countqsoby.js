@@ -115,6 +115,7 @@ function distinctPlot() {
 			'mode': $("#distinctplot_mode").val(),
 			'dateFrom': $("#distinctdateFrom").val(),
 			'dateTo': $("#distinctdateTo").val(),
+			'mincount': $("#distinctmincount").val(),
 			'qsl': $("#distinctqsl").is(":checked"),
 			'lotw': $("#distinctlotw").is(":checked"),
 			'eqsl': $("#distincteqsl").is(":checked"),
@@ -150,7 +151,7 @@ function distinctBadgeStyle(color) {
 }
 
 function renderDistinctTable(tmp) {
-	var typeLabels = { dxcc: lang_distinct_counts_type_dxcc, grid: lang_distinct_counts_type_grid, itu: lang_distinct_counts_type_itu, cq: lang_distinct_counts_type_cq, station_profile: lang_distinct_counts_type_station_profile };
+	var typeLabels = { dxcc: lang_distinct_counts_type_dxcc, callsign: lang_distinct_counts_type_callsign, grid: lang_distinct_counts_type_grid, itu: lang_distinct_counts_type_itu, cq: lang_distinct_counts_type_cq, station_profile: lang_distinct_counts_type_station_profile };
 	var typeLabel = typeLabels[tmp.type] || lang_distinct_counts_type_ref;
 
 	var workedColor = (typeof user_map_custom !== 'undefined' && user_map_custom.qso && user_map_custom.qso.color) ? user_map_custom.qso.color : '#0d6efd';

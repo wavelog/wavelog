@@ -13,6 +13,7 @@
         var lang_distinct_counts_type_ref = '<?= __("Reference"); ?>';
         var lang_distinct_counts_type_itu = '<?= __("ITU Zone"); ?>';
         var lang_distinct_counts_type_cq = '<?= __("CQ Zone"); ?>';
+        var lang_distinct_counts_type_callsign = '<?= __("Callsign"); ?>';
         var lang_distinct_counts_type_station_profile = '<?= __("Station Location"); ?>';
         var lang_distinct_counts_deleted_dxcc = '<?= __("Deleted DXCC"); ?>';
     </script>
@@ -65,6 +66,7 @@
                     <div class="col-md-4">
                         <select class="form-select form-select-sm" id="distincttype">
                             <option value="dxcc" selected="selected"><?= __("DXCC"); ?></option>
+                            <option value="callsign"><?= __("Callsign"); ?></option>
                             <option value="grid"><?= __("Gridsquare"); ?></option>
                             <option value="itu"><?= __("ITU Zone"); ?></option>
                             <option value="cq"><?= __("CQ Zone"); ?></option>
@@ -79,6 +81,7 @@
                     <div class="col-md-4">
                         <select class="form-select form-select-sm" id="distinctplot_bands">
                             <option value="All"><?= __("Every band (w/o SAT)"); ?></option>
+                            <option value=""><?= __("All Bands (incl. SAT)"); ?></option>
                             <?php foreach($user_bands as $band) {
                                 echo '<option value="' . html_escape($band) . '"';
                                 if ($user_default_band == $band) {
@@ -149,6 +152,13 @@
 								echo "<option value=\"$mode\">".htmlspecialchars_decode($desc)."</option>\n";
                             } ?>
                         </select>
+                    </div>
+                </div>
+
+                <div class="mb-3 row">
+                    <label class="col-md-2 control-label" for="distinctmincount"><?= __("Minimum Count"); ?></label>
+                    <div class="col-md-4">
+                        <input id="distinctmincount" type="number" min="1" value="1" class="form-control form-control-sm w-auto">
                     </div>
                 </div>
 

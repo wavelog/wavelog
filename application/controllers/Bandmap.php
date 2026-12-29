@@ -36,7 +36,6 @@ class Bandmap extends CI_Controller {
 			'assets/js/leaflet/leaflet.geodesic.js',
 			'assets/js/leaflet.polylineDecorator.js',
 			'assets/js/leaflet/L.Terminator.js',
-			'assets/js/sections/callstats.js',
 			'assets/js/sections/bandmap_list.js',
 		];
 
