@@ -1218,6 +1218,7 @@ class Update_model extends CI_Model {
 		curl_setopt($ch, CURLOPT_TIMEOUT, 10);
 		curl_setopt($ch, CURLOPT_USERAGENT, 'Wavelog Updater');
 		curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+		curl_setopt($ch, CURLOPT_FOLLOWLOCATION, true);
 		$response = curl_exec($ch);
 		$http_result = curl_getinfo($ch);
 		if ($http_result['http_code'] == "200") {
