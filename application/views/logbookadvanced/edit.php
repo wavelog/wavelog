@@ -28,6 +28,7 @@
 
 			<optgroup label="<?= __("Awards"); ?>">
 				<option value="continent"><?= __("Continent"); ?></option>
+				<option value="county"><?= __("County"); ?></option>
 				<option value="cqz"><?= __("CQ Zone"); ?></option>
 				<option value="dok"><?= __("DARC DOK"); ?></option>
 				<option value="dxcc"><?= __("DXCC"); ?></option>
@@ -108,6 +109,11 @@
 		<select style="display:none" class="form-select form-select-sm w-auto" id="editDxccStateList" name="dxccstatelist" required>
 
 		</select>
+
+		<div style="display:none; width: 12rem" id="editCountyDiv">
+			<select style="display:none" class="form-select form-select-sm" id="editCountySelect"></select>
+			<input class="form-control form-control-sm" id="editCountyInput" type="text" name="editCountyInput" aria-label="<?= __("County"); ?>">
+		</div>
 
 		<select style="display:none" class="form-select form-select-sm w-auto" id="editSatellite" name="satellite" required>
 

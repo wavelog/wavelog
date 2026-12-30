@@ -42,7 +42,8 @@ function editQsos() {
 								return;
 							}
 						}
-						saveBatchEditQsos(id_list);
+						if (column == 'county' && ($("#editDxccState").val() == '' || $("#editDxccStateList").val() == '')) return;
+					saveBatchEditQsos(id_list);
 
 						$('#editButton').prop("disabled", false);
 						$('#closeButton').prop("disabled", true);
@@ -106,8 +107,17 @@ function prepareEditDialog() {
 	});
 
 	$('#editDxccState').change(function(){
-		var statedxcc = $('#editDxccState').val();
-		changeState(statedxcc);
+		$('#editCountySelect').empty().hide();
+		updateStateDropdown('#editDxccState', '#editDxccStateListLabel', $('#editColumn').val() == 'county' ? '#editCountyDiv' : '', '#editCountyInput', '#editDxccStateList');
+	});
+
+	$('#editDxccStateList').change(function(){
+		if (!['6', '110', '291'].includes($('#editDxccState').val())) return;
+		var state = $(this).val();
+		$('#editCountySelect').show();
+		$.getJSON(base_url + 'index.php/lookup/get_county', { state: $('option:selected', this).text() }, function(d) {
+			$('#editCountySelect').empty().append(new Option('-', '')).append($.map(d, function(c) { return new Option(c.name, state + ',' + c.name); }));
+		});
 	});
 
 	$('#clearSig').change(function(){
@@ -170,8 +180,11 @@ function saveBatchEditQsos(id_list) {
 	if (column == 'iota') {
 		value = $("#editIota").val();
 	}
-	if (column == 'state') {
+	if (column == 'state' || column == 'county') {
 		value = $("#editDxccStateList").val();
+	}
+	if (column == 'county') {
+		value2 = $("#editCountySelect").val() ?? $("#editCountyInput").val();
 	}
 	if (column == 'propagation') {
 		value = $("#editPropagation").val();
@@ -301,6 +314,7 @@ function changeEditType(type) {
 	$('#editDxccState').hide();
 	$('#editDxccStateList').hide();
 	$('#editDxccStateListLabel').hide();
+	$('#editCountyDiv').hide();
 	$('#editContest').hide();
 	$('#editLoTW').hide();
 	$('#editContinent').hide();
@@ -336,10 +350,11 @@ function changeEditType(type) {
 		$('#editCqz').show();
 	} else if (type == "ituz") {
 		$('#editItuz').show();
-	} else if (type == "state") {
+	} else if (type == "state" || type == "county") {
 		$('#editDxccState').show();
 		$('#editDxccStateList').show();
 		$('#editDxccStateListLabel').show();
+		if (type == "county") $('#editDxccState').trigger('change');
 	} else if (type == "propagation") {
 		$('#editPropagation').show();
 	} else if (type == "station") {
@@ -409,29 +424,4 @@ function changeEditType(type) {
 		$('#clearSigInfoLabel').show();
 		$('#editSigInfoLabel').show();
 	}
-}
-
-function changeState(dxcc) {
-	$('#editDxccStateList').empty();
-	$.ajax({
-		url: base_url + 'index.php/logbookadvanced/getSubdivisionsForDxcc',
-		type: 'post',
-		data: {
-			dxcc: dxcc
-		},
-		success: function (data) {
-			if (data != []) {
-				// Build the options array
-				var items = [];
-				$.each( data, function( key, val ) {
-					items.push(
-						'<option value="' + val.state + '">' + val.state + ' - ' + val.subdivision + '</option>'
-					);
-				});
-
-				// Add to the datalist
-				$('#editDxccStateList').append(items.join( "" ));
-			}
-		}
-	});
 }

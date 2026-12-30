@@ -859,16 +859,6 @@ class Logbookadvanced extends CI_Controller {
 		]);
 	}
 
-	public function getSubdivisionsForDxcc() {
-		$dxcc = xss_clean($this->input->post('dxcc'));
-
-		$this->load->model('logbookadvanced_model');
-		$result = $this->logbookadvanced_model->getSubdivisons($dxcc);
-
-		header("Content-Type: application/json");
-		print json_encode($result);
-	}
-
 	public function helpDialog() {
 		$this->load->view('logbookadvanced/help');
 	}
