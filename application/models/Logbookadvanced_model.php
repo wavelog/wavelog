@@ -1192,6 +1192,17 @@ class Logbookadvanced_model extends CI_Model {
         return $this->db->get()->result();
     }
 
+	/**
+	 * Apply one batch edit to the given QSOs.
+	 *
+	 * @param string $ids    JSON array of QSO primary keys
+	 * @param string $column Column key posted by the batch edit dialog
+	 * @param mixed  $value  Main value (county: state code)
+	 * @param mixed  $value2 Second value (county: "STATE,County" or name, empty = NULL)
+	 * @param mixed  $value3 Third value
+	 * @param mixed  $value4 Fourth value
+	 * @return array Status message
+	 */
 	function saveEditedQsos($ids, $column, $value, $value2, $value3, $value4) {
 		$skipqrzupdate = false;
 		switch($column) {
@@ -1200,6 +1211,7 @@ class Logbookadvanced_model extends CI_Model {
 			case "dxcc": $column = 'COL_DXCC'; break;
 			case "iota": $column = 'COL_IOTA'; break;
 			case "state": $column = 'COL_STATE'; break;
+			case "county": $column = 'COL_CNTY'; break;
 			case "propagation": $column = 'COL_PROP_MODE'; break;
 			case "station": $column = 'station_id'; break;
 			case "operator": $column = 'COL_OPERATOR'; break;
@@ -1580,6 +1592,10 @@ class Logbookadvanced_model extends CI_Model {
 				$args[] = $this->session->userdata('user_id');
 				$query = $this->db->query($sql, $args);
 			}
+		} else if ($column == 'COL_CNTY') {
+			$sql = "UPDATE " . $this->config->item('table_name') . " JOIN station_profile ON " . $this->config->item('table_name') . ".station_id = station_profile.station_id" .
+				" SET COL_CNTY = ?, COL_STATE = ? WHERE col_primary_key IN ? AND station_profile.user_id = ?";
+			$query = $this->db->query($sql, array(trim($value2 ?? '') ?: null, $value, json_decode($ids, true), $this->session->userdata('user_id')));
 		} else {
 
 			if ($value == "null") {
@@ -1649,13 +1665,6 @@ class Logbookadvanced_model extends CI_Model {
 		order by prefix";
 
 		$query = $this->db->query($sql);
-		return $query->result();
-    }
-
-	function getSubdivisons($dxccid) {
-		$sql = "select * from primary_subdivisions where adif = ? order by subdivision";
-
-		$query = $this->db->query($sql, array($dxccid));
 		return $query->result();
     }
 
