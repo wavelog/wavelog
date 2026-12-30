@@ -607,6 +607,7 @@ msgstr "DOK"
 #: application/views/stationsetup/linkedlocations.php:33
 #: application/views/stationsetup/locationlist.php:16
 #: application/views/timeplotter/index.php:21
+#: application/views/logbookadvanced/edit.php:34
 msgid "DXCC"
 msgstr "DXCC"
 
@@ -737,6 +738,7 @@ msgstr " 及び "
 #: application/views/user/edit.php:399
 #: application/views/view_log/partial/log_ajax.php:10
 #: application/views/visitor/index.php:21
+#: application/views/logbookadvanced/edit.php:40
 msgid "SOTA"
 msgstr "SOTA"
 
@@ -760,6 +762,7 @@ msgstr "SOTA"
 #: application/views/user/edit.php:351 application/views/user/edit.php:375
 #: application/views/user/edit.php:400
 #: application/views/view_log/partial/log_ajax.php:11
+#: application/views/logbookadvanced/edit.php:43
 msgid "WWFF"
 msgstr "WWFF"
 
@@ -785,6 +788,7 @@ msgstr "WWFF"
 #: application/views/user/edit.php:352 application/views/user/edit.php:376
 #: application/views/user/edit.php:401
 #: application/views/view_log/partial/log_ajax.php:12
+#: application/views/logbookadvanced/edit.php:38
 msgid "POTA"
 msgstr "POTA"
 
@@ -857,6 +861,7 @@ msgstr "Fred Fish Memorial アワード (FFMA)"
 #: application/views/stationsetup/locationlist.php:26
 #: application/views/user/edit.php:936 application/views/view_log/qso.php:380
 #: application/views/view_log/qso.php:700
+#: application/views/logbookadvanced/edit.php:263
 msgid "SIG"
 msgstr "SIG"
 
@@ -1385,6 +1390,7 @@ msgstr "交信数をカウントする..."
 #: application/views/view_log/qso.php:630
 #: application/views/visitor/index.php:28
 #: application/views/zonechecker/result.php:54
+#: application/views/logbookadvanced/edit.php:35
 msgid "Gridsquare"
 msgstr "グリッドスクエア"
 
@@ -1408,6 +1414,7 @@ msgstr "グリッドスクエア"
 #: application/views/stationsetup/locationlist.php:22
 #: application/views/user/modals/first_login_wizard.php:86
 #: application/views/zonechecker/index.php:24
+#: application/views/logbookadvanced/edit.php:37
 msgid "ITU Zone"
 msgstr "ITU ゾーン"
 
@@ -1438,6 +1445,7 @@ msgstr "ITU ゾーン"
 #: application/views/timeplotter/index.php:39
 #: application/views/user/modals/first_login_wizard.php:75
 #: application/views/zonechecker/index.php:23
+#: application/views/logbookadvanced/edit.php:32
 msgid "CQ Zone"
 msgstr "CQゾーン"
 
@@ -2674,6 +2682,7 @@ msgstr "国"
 #: application/views/user/edit.php:373 application/views/user/edit.php:398
 #: application/views/view_log/partial/log_ajax.php:9
 #: application/views/visitor/index.php:18
+#: application/views/logbookadvanced/edit.php:36
 msgid "IOTA"
 msgstr "IOTA"
 
@@ -2705,6 +2714,8 @@ msgstr "IOTA"
 #: application/views/user/edit.php:378 application/views/user/edit.php:403
 #: application/views/view_log/partial/log_ajax.php:14
 #: application/views/visitor/index.php:25
+#: application/views/logbookadvanced/edit.php:41
+#: application/views/logbookadvanced/edit.php:107
 msgid "State"
 msgstr "州"
 
@@ -5654,6 +5665,7 @@ msgid "Bearing"
 msgstr "方位"
 
 #: application/models/Logbookadvanced_model.php:1831
+#: application/models/Logbookadvanced_model.php:1840
 msgid ""
 "Invalid primary QSO ID, or you do not have permission to access one of the "
 "QSOs"
@@ -5661,14 +5673,17 @@ msgstr "プライマリQSOIDが無効、またはQSOへのアクセス権限が�
 
 #: application/models/Logbookadvanced_model.php:1841
 #: application/views/view_log/qso.php:878
+#: application/models/Logbookadvanced_model.php:1850
 msgid "QSO not found"
 msgstr "QSOが見つかりません"
 
 #: application/models/Logbookadvanced_model.php:1927
+#: application/models/Logbookadvanced_model.php:1936
 msgid "No fields selected for merge or no differences between QSOs"
 msgstr "統合用のフィールドが選択されていないか、QSO同士の違いもありません"
 
 #: application/models/Logbookadvanced_model.php:1940
+#: application/models/Logbookadvanced_model.php:1949
 msgid "QSOs merged successfully"
 msgstr "QSOの統合に成功しました"
 
@@ -6004,6 +6019,8 @@ msgstr "SAT以外すべて"
 #: application/views/logbookadvanced/edit.php:230
 #: application/views/logbookadvanced/index.php:530
 #: application/views/timeline/index.php:91
+#: application/views/logbookadvanced/edit.php:228
+#: application/views/logbookadvanced/edit.php:236
 msgid "None/Empty"
 msgstr "なし/空"
 
@@ -8177,6 +8194,8 @@ msgstr "CSVファイルをダウンロード"
 #: application/views/logbookadvanced/index.php:1006
 #: application/views/logbookadvanced/useroptions.php:187
 #: application/views/stationsetup/locationlist.php:20
+#: application/views/logbookadvanced/edit.php:31
+#: application/views/logbookadvanced/edit.php:115
 msgid "County"
 msgstr "郡"
 
@@ -9029,6 +9048,7 @@ msgstr "削除済みを含める"
 #: application/views/options/dxcluster.php:29
 #: application/views/qso/edit_ajax.php:250 application/views/qso/index.php:494
 #: application/views/view_log/qso.php:305
+#: application/views/logbookadvanced/edit.php:238
 msgid "Antarctica"
 msgstr "南極大陸"
 
@@ -9043,6 +9063,7 @@ msgstr "南極大陸"
 #: application/views/options/dxcluster.php:28
 #: application/views/qso/edit_ajax.php:249 application/views/qso/index.php:493
 #: application/views/view_log/qso.php:302
+#: application/views/logbookadvanced/edit.php:237
 msgid "Africa"
 msgstr "アフリカ"
 
@@ -9057,6 +9078,7 @@ msgstr "アフリカ"
 #: application/views/options/dxcluster.php:30
 #: application/views/qso/edit_ajax.php:251 application/views/qso/index.php:495
 #: application/views/view_log/qso.php:308
+#: application/views/logbookadvanced/edit.php:240
 msgid "Asia"
 msgstr "アジア"
 
@@ -9071,6 +9093,7 @@ msgstr "アジア"
 #: application/views/options/dxcluster.php:31
 #: application/views/qso/edit_ajax.php:252 application/views/qso/index.php:496
 #: application/views/view_log/qso.php:311
+#: application/views/logbookadvanced/edit.php:241
 msgid "Europe"
 msgstr "ヨーロッパ"
 
@@ -9085,6 +9108,7 @@ msgstr "ヨーロッパ"
 #: application/views/options/dxcluster.php:32
 #: application/views/qso/edit_ajax.php:253 application/views/qso/index.php:497
 #: application/views/view_log/qso.php:314
+#: application/views/logbookadvanced/edit.php:239
 msgid "North America"
 msgstr "北米"
 
@@ -9099,6 +9123,7 @@ msgstr "北米"
 #: application/views/options/dxcluster.php:34
 #: application/views/qso/edit_ajax.php:255 application/views/qso/index.php:499
 #: application/views/view_log/qso.php:320
+#: application/views/logbookadvanced/edit.php:242
 msgid "South America"
 msgstr "南アメリカ"
 
@@ -9113,6 +9138,7 @@ msgstr "南アメリカ"
 #: application/views/options/dxcluster.php:33
 #: application/views/qso/edit_ajax.php:254 application/views/qso/index.php:498
 #: application/views/view_log/qso.php:317
+#: application/views/logbookadvanced/edit.php:243
 msgid "Oceania"
 msgstr "オセアニア"
 
@@ -10388,6 +10414,9 @@ msgstr "WABスクエア"
 #: application/views/stationsetup/locationlist.php:57
 #: application/views/user/edit.php:712 application/views/user/edit.php:716
 #: application/views/user/edit.php:814
+#: application/views/logbookadvanced/edit.php:189
+#: application/views/logbookadvanced/edit.php:196
+#: application/views/logbookadvanced/edit.php:222
 msgid "No"
 msgstr "いいえ"
 
@@ -13885,6 +13914,9 @@ msgstr ""
 #: application/views/stationsetup/locationlist.php:49
 #: application/views/stationsetup/locationlist.php:59
 #: application/views/user/edit.php:1279
+#: application/views/logbookadvanced/edit.php:188
+#: application/views/logbookadvanced/edit.php:195
+#: application/views/logbookadvanced/edit.php:221
 msgid "Yes"
 msgstr "はい"
 
@@ -14960,7 +14992,9 @@ msgstr "送信済み"
 #: src/QSLManager/QSO.php:471 src/QSLManager/QSO.php:533
 #: src/QSLManager/QSO.php:556 src/QSLManager/QSO.php:670
 #: src/QSLManager/QSO.php:697 src/QSLManager/QSO.php:822
-#: src/QSLManager/QSO.php:847
+#: src/QSLManager/QSO.php:847 application/views/logbookadvanced/edit.php:190
+#: application/views/logbookadvanced/edit.php:197
+#: application/views/logbookadvanced/edit.php:223
 msgid "Requested"
 msgstr "リクエスト"
 
@@ -16914,7 +16948,8 @@ msgstr "すべてのQSOをeQSLに送信済みとしてマークする"
 msgid ""
 "Use this if you have lots of QSOs to upload to eQSL it will save the server "
 "timing out."
-msgstr "eQSLにアップロードするQSOがたくさんある場合は、こちらを使用してください。"
+msgstr ""
+"eQSLにアップロードするQSOがたくさんある場合は、こちらを使用してください。"
 
 #: application/views/eqslcard/index.php:8
 #, php-format
@@ -18945,6 +18980,7 @@ msgid "Station Power"
 msgstr "送信出力"
 
 #: application/views/logbookadvanced/edit.php:32
+#: application/views/logbookadvanced/edit.php:33
 msgid "DARC DOK"
 msgstr "ダーク・ドック"
 
@@ -18953,74 +18989,92 @@ msgstr "ダーク・ドック"
 #: application/views/logbookadvanced/useroptions.php:263
 #: application/views/map/qso_map.php:22 application/views/qso/edit_ajax.php:312
 #: application/views/qso/index.php:503 application/views/view_log/qso.php:430
+#: application/views/logbookadvanced/edit.php:39
 msgid "Region"
 msgstr "地域"
 
 #: application/views/logbookadvanced/edit.php:41
+#: application/views/logbookadvanced/edit.php:42
 msgid "SIG / SIG_INFO"
 msgstr "SIG / SIG_INFO"
 
 #: application/views/logbookadvanced/edit.php:45
+#: application/views/logbookadvanced/edit.php:46
 msgid "QSL / LoTW / Clublog / eQSL / QRZ / DCL"
 msgstr "QSL / LoTW / Clublog / eQSL / QRZ / DCL"
 
 #: application/views/logbookadvanced/edit.php:46
+#: application/views/logbookadvanced/edit.php:47
 msgid "Clublog Received"
 msgstr "Clublog受信"
 
 #: application/views/logbookadvanced/edit.php:47
+#: application/views/logbookadvanced/edit.php:48
 msgid "Clublog Sent"
 msgstr "Clublog送信"
 
 #: application/views/logbookadvanced/edit.php:48
+#: application/views/logbookadvanced/edit.php:49
 msgid "DCL Sent"
 msgstr "DCL 送信"
 
 #: application/views/logbookadvanced/edit.php:49
+#: application/views/logbookadvanced/edit.php:50
 msgid "DCL Received"
 msgstr "DCL受信"
 
 #: application/views/logbookadvanced/edit.php:50
+#: application/views/logbookadvanced/edit.php:51
 msgid "eQSL Received"
 msgstr "eQSL受信"
 
 #: application/views/logbookadvanced/edit.php:51
+#: application/views/logbookadvanced/edit.php:52
 msgid "eQSL Sent"
 msgstr "eQSL送信"
 
 #: application/views/logbookadvanced/edit.php:52
+#: application/views/logbookadvanced/edit.php:53
 msgid "LoTW Received"
 msgstr "LoTW受信"
 
 #: application/views/logbookadvanced/edit.php:53
+#: application/views/logbookadvanced/edit.php:54
 msgid "LoTW Sent"
 msgstr "LoTW送信"
 
 #: application/views/logbookadvanced/edit.php:54
+#: application/views/logbookadvanced/edit.php:55
 msgid "QRZ Received"
 msgstr "QRZ受信"
 
 #: application/views/logbookadvanced/edit.php:55
+#: application/views/logbookadvanced/edit.php:56
 msgid "QRZ Sent"
 msgstr "QRZ送信"
 
 #: application/views/logbookadvanced/edit.php:56
+#: application/views/logbookadvanced/edit.php:57
 msgid "QSL Received"
 msgstr "QSL受信"
 
 #: application/views/logbookadvanced/edit.php:57
+#: application/views/logbookadvanced/edit.php:58
 msgid "QSL Sent"
 msgstr "QSLを送信しました"
 
 #: application/views/logbookadvanced/edit.php:58
+#: application/views/logbookadvanced/edit.php:59
 msgid "QSLMSG"
 msgstr "QSLメッセージ"
 
 #: application/views/logbookadvanced/edit.php:59
+#: application/views/logbookadvanced/edit.php:60
 msgid "QSL Received Method"
 msgstr "QSL受取方法"
 
 #: application/views/logbookadvanced/edit.php:60
+#: application/views/logbookadvanced/edit.php:61
 msgid "QSL Sent Method"
 msgstr "QSL送付方法"
 
@@ -19028,28 +19082,34 @@ msgstr "QSL送付方法"
 #: application/views/logbookadvanced/index.php:727
 #: application/views/logbookadvanced/index.php:973
 #: application/views/logbookadvanced/useroptions.php:103
+#: application/views/logbookadvanced/edit.php:62
 msgid "QSL via"
 msgstr "QSL経由"
 
 #: application/views/logbookadvanced/edit.php:115
 #: application/views/satellite/edit.php:51
 #: application/views/satellite/index.php:55
+#: application/views/logbookadvanced/edit.php:121
 msgid "SAT Mode"
 msgstr "SATモード"
 
 #: application/views/logbookadvanced/edit.php:118
+#: application/views/logbookadvanced/edit.php:124
 msgid "Band TX"
 msgstr "バンドTX"
 
 #: application/views/logbookadvanced/edit.php:131
+#: application/views/logbookadvanced/edit.php:137
 msgid "Band RX"
 msgstr "バンドRX"
 
 #: application/views/logbookadvanced/edit.php:144
+#: application/views/logbookadvanced/edit.php:150
 msgid "Frequency TX (Hz)"
 msgstr "送信周波数（Hz）"
 
 #: application/views/logbookadvanced/edit.php:147
+#: application/views/logbookadvanced/edit.php:153
 msgid "Frequency RX (Hz)"
 msgstr "受信周波数（Hz）"
 
@@ -19112,6 +19172,9 @@ msgstr "受信周波数（Hz）"
 #: src/QSLManager/QSO.php:673 src/QSLManager/QSO.php:700
 #: src/QSLManager/QSO.php:730 src/QSLManager/QSO.php:779
 #: src/QSLManager/QSO.php:814 src/QSLManager/QSO.php:843
+#: application/views/logbookadvanced/edit.php:191
+#: application/views/logbookadvanced/edit.php:217
+#: application/views/logbookadvanced/edit.php:224
 msgid "Invalid (Ignore)"
 msgstr "無効（無視）"
 
@@ -19143,6 +19206,7 @@ msgstr "無効（無視）"
 #: src/QSLManager/QSO.php:529 src/QSLManager/QSO.php:592
 #: src/QSLManager/QSO.php:667 src/QSLManager/QSO.php:694
 #: src/QSLManager/QSO.php:738 src/QSLManager/QSO.php:818
+#: application/views/logbookadvanced/edit.php:198
 msgid "Queued"
 msgstr "キュー"
 
@@ -19162,6 +19226,7 @@ msgstr "キュー"
 #: application/views/view_log/partial/log_ajax.php:247
 #: application/views/view_log/partial/log_ajax.php:285
 #: src/QSLManager/QSO.php:449 src/QSLManager/QSO.php:492
+#: application/views/logbookadvanced/edit.php:229
 msgid "Direct"
 msgstr "ダイレクト"
 
@@ -19183,6 +19248,7 @@ msgstr "ダイレクト"
 #: application/views/view_log/partial/log_ajax.php:244
 #: application/views/view_log/partial/log_ajax.php:282
 #: src/QSLManager/QSO.php:446 src/QSLManager/QSO.php:489
+#: application/views/logbookadvanced/edit.php:230
 msgid "Bureau"
 msgstr "ビューロー"
 
@@ -19202,6 +19268,7 @@ msgstr "ビューロー"
 #: application/views/view_log/partial/log_ajax.php:253
 #: application/views/view_log/partial/log_ajax.php:291
 #: src/QSLManager/QSO.php:455 src/QSLManager/QSO.php:498
+#: application/views/logbookadvanced/edit.php:231
 msgid "Electronic"
 msgstr "電子"
 
@@ -19214,50 +19281,60 @@ msgstr "電子"
 #: application/views/qso/edit_ajax.php:477 application/views/qso/index.php:728
 #: application/views/search/search_result_ajax.php:252
 #: application/views/view_log/partial/log_ajax.php:288
+#: application/views/logbookadvanced/edit.php:232
 msgid "Manager"
 msgstr "マネージャー"
 
 #: application/views/logbookadvanced/edit.php:242
 #: application/views/qso/edit_ajax.php:315 application/views/qso/index.php:506
+#: application/views/logbookadvanced/edit.php:248
 msgid "NONE"
 msgstr "なし"
 
 #: application/views/logbookadvanced/edit.php:243
 #: application/views/qso/edit_ajax.php:316 application/views/qso/index.php:507
+#: application/views/logbookadvanced/edit.php:249
 msgid "African Italy"
 msgstr "アフリカ系イタリア"
 
 #: application/views/logbookadvanced/edit.php:244
 #: application/views/qso/edit_ajax.php:317 application/views/qso/index.php:508
+#: application/views/logbookadvanced/edit.php:250
 msgid "Bear Island"
 msgstr "ベアアイランド"
 
 #: application/views/logbookadvanced/edit.php:245
 #: application/views/qso/edit_ajax.php:318 application/views/qso/index.php:509
+#: application/views/logbookadvanced/edit.php:251
 msgid "European Turkey"
 msgstr "ヨーロッパ系トルコ"
 
 #: application/views/logbookadvanced/edit.php:246
 #: application/views/qso/edit_ajax.php:319 application/views/qso/index.php:510
+#: application/views/logbookadvanced/edit.php:252
 msgid "ITU Vienna"
 msgstr "ITUウィーン"
 
 #: application/views/logbookadvanced/edit.php:247
 #: application/views/qso/edit_ajax.php:320 application/views/qso/index.php:511
+#: application/views/logbookadvanced/edit.php:253
 msgid "Kosovo"
 msgstr "コソボ"
 
 #: application/views/logbookadvanced/edit.php:248
 #: application/views/qso/edit_ajax.php:321 application/views/qso/index.php:512
+#: application/views/logbookadvanced/edit.php:254
 msgid "Shetland Islands"
 msgstr "シェトランド諸島"
 
 #: application/views/logbookadvanced/edit.php:249
 #: application/views/qso/edit_ajax.php:322 application/views/qso/index.php:513
+#: application/views/logbookadvanced/edit.php:255
 msgid "Sicily"
 msgstr "シチリア島"
 
 #: application/views/logbookadvanced/edit.php:252
+#: application/views/logbookadvanced/edit.php:258
 msgid ""
 "Distance (in km). Leave blank to recalculate distance. (It will only work if "
 "a gridsquare is set)."
@@ -19267,10 +19344,13 @@ msgstr ""
 
 #: application/views/logbookadvanced/edit.php:259
 #: application/views/logbookadvanced/edit.php:262
+#: application/views/logbookadvanced/edit.php:265
+#: application/views/logbookadvanced/edit.php:268
 msgid "clear"
 msgstr "クリア"
 
 #: application/views/logbookadvanced/edit.php:260
+#: application/views/logbookadvanced/edit.php:266
 msgid "SIG_INFO"
 msgstr "SIG_INFO"
 
