@@ -41,8 +41,8 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
 "POT-Creation-Date: 2026-12-29 17:13+0000\n"
-"PO-Revision-Date: 2026-12-28 10:18+0000\n"
-"Last-Translator: \"Shen RuiQin(BH4FJN)\" <jerry19980425@gmail.com>\n"
+"PO-Revision-Date: 2026-12-30 13:59+0000\n"
+"Last-Translator: \"Xu, Zefan (BI1GHZ)\" <ceba_robot@outlook.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://"
 "translate.wavelog.org/projects/wavelog/main-translation/zh_Hans/>\n"
 "Language: zh_CN\n"
@@ -639,7 +639,7 @@ msgstr "DXCC"
 #: application/controllers/Awards.php:363
 #: application/views/interface_assets/header.php:206
 msgid "DX Marathon"
-msgstr ""
+msgstr "DX 马拉松"
 
 #: application/controllers/Awards.php:507
 msgid "Awards - WAPC"
@@ -5148,7 +5148,7 @@ msgstr "俱乐部成员 ADIF"
 
 #: application/models/Club_model.php:14
 msgid "Club QSL Manager"
-msgstr ""
+msgstr "俱乐部 QSL 管理员"
 
 #: application/models/Club_model.php:15
 msgid "Club Member"
@@ -9025,13 +9025,15 @@ msgstr "没有模式数据可用。"
 
 #: application/views/awards/dxmarathon/index.php:3
 msgid "CQ DX Marathon"
-msgstr ""
+msgstr "CQ DX 马拉松"
 
 #: application/views/awards/dxmarathon/index.php:4
 msgid ""
 "The CQ DX Marathon is a yearlong activity beginning at 00:00 UTC January 1 "
 "and ending at 23:59 UTC December 31."
 msgstr ""
+"CQ DX 马拉松是一项持续一整年的活动，于1月1日00:00 UTC开始，于12月31日23:59 "
+"UTC结束。"
 
 #: application/views/awards/dxmarathon/index.php:5
 msgid ""
@@ -9041,17 +9043,23 @@ msgid ""
 "Italy Islands, Bear Island and Shetland Islands, which are identified by the "
 "REGION tag, otherwise by callsign, prefix or IOTA reference."
 msgstr ""
+"年内每个通联过的国家和地区、每个 CQ 分区各得 1 分。国家和地区列表遵循 CQ DX "
+"国家和地区列表：DXCC 实体，以及 WAE 区域中的 UN 维也纳、欧洲土耳其、西西里、"
+"非洲意大利群岛、熊岛和设得兰群岛；这些实体通过 REGION 标签识别，否则通过呼号"
+"、前缀或 IOTA 参考编号识别。"
 
 #: application/views/awards/dxmarathon/index.php:6
 msgid ""
 "Only contacts on the 160m - 6m bands (including 60m and the WARC bands) are "
 "eligible, satellite contacts do not count. QSL confirmation is not required."
 msgstr ""
+"只有在 160m - 6m 频段（包括 60m 和 WARC 频段）上的通联才符合资格，卫星通联不"
+"计入。无需 QSL 确认。"
 
 #: application/views/awards/dxmarathon/index.php:7
 #, php-format
 msgid "For more information, please visit: %s"
-msgstr ""
+msgstr "如需了解更多信息，请访问： %s"
 
 #: application/views/awards/dxmarathon/index.php:42
 #: application/views/statistics/index.php:32
@@ -9120,7 +9128,7 @@ msgstr "导出 ADIF"
 
 #: application/views/awards/dxmarathon/index.php:92
 msgid "Countries"
-msgstr ""
+msgstr "国家和地区"
 
 #: application/views/awards/dxmarathon/index.php:93
 #: application/views/azimuthal/index.php:48
@@ -9129,15 +9137,15 @@ msgstr "CQ 分区"
 
 #: application/views/awards/dxmarathon/index.php:94
 msgid "Score"
-msgstr ""
+msgstr "得分"
 
 #: application/views/awards/dxmarathon/index.php:108
 msgid "CQ zones worked"
-msgstr ""
+msgstr "通联过的 CQ 分区"
 
 #: application/views/awards/dxmarathon/index.php:158
 msgid "Countries worked"
-msgstr ""
+msgstr "通联过的国家或地区"
 
 #: application/views/awards/dxmarathon/index.php:163
 #: application/views/bandmap/list.php:570
@@ -11964,6 +11972,8 @@ msgid ""
 "%s has the same rights as %s, and may additionally set QSL Sent / Received "
 "on all QSOs of this clubstation and manage its OQRS requests."
 msgstr ""
+"%s与%s拥有相同的权限，并且还可以为该集体台站的所有 QSO 设置 QSL 已发送/已接收"
+"状态，以及管理其 OQRS 请求。"
 
 #: application/views/club/permissions.php:25
 msgid "See available Permissions"
@@ -13916,7 +13926,7 @@ msgstr "按条件统计 QSO"
 
 #: application/views/countqsoby/index.php:87
 msgid "All Bands (incl. SAT)"
-msgstr ""
+msgstr "所有波段（含卫星）"
 
 #: application/views/countychecker/index.php:2
 msgid "An error occurred while processing the request."
@@ -16017,101 +16027,101 @@ msgstr "只有有网格座标的 QSO 才会被导出！"
 
 #: application/views/dxcalendar/index.php:9
 msgid "No DXpeditions found"
-msgstr ""
+msgstr "未找到 DX 远征活动"
 
 #: application/views/dxcalendar/index.php:43
 #: application/views/dxcalendar/index.php:90
 #: application/views/dxcalendar/index.php:141
 msgid "On air now"
-msgstr ""
+msgstr "当前通联中"
 
 #: application/views/dxcalendar/index.php:47
 msgid "Active DXpeditions today"
-msgstr ""
+msgstr "今天进行中的 DX 远征活动"
 
 #: application/views/dxcalendar/index.php:54
 #: application/views/dxcalendar/index.php:91
 msgid "Needed DXCC"
-msgstr ""
+msgstr "所需 DXCC"
 
 #: application/views/dxcalendar/index.php:58
 msgid "Not worked in active logbook"
-msgstr ""
+msgstr "未在当前日志簿中通联过"
 
 #: application/views/dxcalendar/index.php:65
 msgid "Worked, unconfirmed"
-msgstr ""
+msgstr "已通联，未确认"
 
 #: application/views/dxcalendar/index.php:69
 msgid "Entities needing confirmation"
-msgstr ""
+msgstr "需要确认的 DXCC 实体"
 
 #: application/views/dxcalendar/index.php:76
 msgid "Total upcoming"
-msgstr ""
+msgstr "即将到来的总数"
 
 #: application/views/dxcalendar/index.php:80
 #, php-format
 msgid "%d needed IOTA refs"
-msgstr ""
+msgstr "%d 个需要 IOTA 参考号"
 
 #: application/views/dxcalendar/index.php:92
 #: application/views/dxcalendar/index.php:182
 msgid "Unconfirmed"
-msgstr ""
+msgstr "未确认"
 
 #: application/views/dxcalendar/index.php:93
 msgid "Needed IOTA"
-msgstr ""
+msgstr "所需 IOTA"
 
 #: application/views/dxcalendar/index.php:99
 msgid "Search callsign, DXCC, IOTA …"
-msgstr ""
+msgstr "搜索呼号、DXCC、IOTA …"
 
 #: application/views/dxcalendar/index.php:103
 #, php-format
 msgid "%d shown"
-msgstr ""
+msgstr "已显示 %d 个"
 
 #: application/views/dxcalendar/index.php:141
 msgid "Ended"
-msgstr ""
+msgstr "已结束"
 
 #: application/views/dxcalendar/index.php:141
 msgid "Upcoming"
-msgstr ""
+msgstr "即将到来"
 
 #: application/views/dxcalendar/index.php:167
 msgid "Callsign worked"
-msgstr ""
+msgstr "通联过的呼号"
 
 #: application/views/dxcalendar/index.php:167
 msgid "Callsign worked and confirmed"
-msgstr ""
+msgstr "呼号已通联过并已确认"
 
 #: application/views/dxcalendar/index.php:168
 msgid "Search in logbook"
-msgstr ""
+msgstr "在日志簿中搜索"
 
 #: application/views/dxcalendar/index.php:169
 msgid "External info"
-msgstr ""
+msgstr "外部信息"
 
 #: application/views/dxcalendar/index.php:178
 msgid "DXCC confirmed"
-msgstr ""
+msgstr "DXCC 已确认"
 
 #: application/views/dxcalendar/index.php:182
 msgid "DXCC worked, not confirmed"
-msgstr ""
+msgstr "DXCC 已通联，未确认"
 
 #: application/views/dxcalendar/index.php:186
 msgid "DXCC not worked in active logbook"
-msgstr ""
+msgstr "DXCC 在当前日志簿中未通联过"
 
 #: application/views/dxcalendar/index.php:205
 msgid "Island reference not worked in active logbook"
-msgstr ""
+msgstr "岛屿参考编号在当前日志簿中未通联过"
 
 #: application/views/dxcalendar/index.php:209
 #: application/views/station_profile/create.php:201
@@ -16121,7 +16131,7 @@ msgstr "IOTA World 网站"
 
 #: application/views/dxcalendar/index.php:235
 msgid "No matching DXpeditions"
-msgstr ""
+msgstr "没有匹配的DX远征活动"
 
 #: application/views/email/admin_reset_password.php:3
 #: application/views/email/forgot_password.php:3
