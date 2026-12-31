@@ -26,7 +26,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-30 13:59+0000\n"
+"POT-Creation-Date: 2026-12-31 12:26+0000\n"
 "PO-Revision-Date: 2026-12-30 13:59+0000\n"
 "Last-Translator: Fabian Franz BSc <franz.fabian.94@gmail.com>\n"
 "Language-Team: German <https://translate.wavelog.org/projects/wavelog/main-"
@@ -5539,7 +5539,7 @@ msgstr "Kein Rufzeichen angegeben"
 msgid "DXCC has to be Numeric"
 msgstr "DXCC muss numerisch sein"
 
-#: application/models/Logbook_model.php:5393
+#: application/models/Logbook_model.php:5405
 #, php-format
 msgid ""
 "Differing station callsign %s while importing QSO with %s for %s: SKIPPED"
@@ -5547,7 +5547,7 @@ msgstr ""
 "Abweichendes Stationsrufzeichen %s beim Import des QSO mit %s für %s: "
 "ÜBERSPRUNGEN"
 
-#: application/models/Logbook_model.php:5401
+#: application/models/Logbook_model.php:5413
 #, php-format
 msgid ""
 "Differing locator %s while importing QSO with %s for station locator %s: "
@@ -5556,7 +5556,7 @@ msgstr ""
 "Abweichendes Planquadrat %s beim Import des QSO mit %s für "
 "Stationsplanquadrat %s: ÜBERSPRUNGEN"
 
-#: application/models/Logbook_model.php:5417
+#: application/models/Logbook_model.php:5429
 msgid ""
 "You tried to import a QSO without valid date. This QSO wasn't imported. It's "
 "invalid"
@@ -5564,7 +5564,7 @@ msgstr ""
 "Du hast versucht, ein QSO mit ungültigem Datum zu importieren. Dieses QSO "
 "wurde nicht importiert. Es ist ungültig"
 
-#: application/models/Logbook_model.php:5427
+#: application/models/Logbook_model.php:5439
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO without any given CALL. This QSO wasn't "
@@ -5573,7 +5573,7 @@ msgstr ""
 "QSO bei %s: Du hast versucht, ein QSO ohne jedes Rufzeichen zu importieren. "
 "Dieses QSO wurde nicht importiert. Es ist ungültig."
 
-#: application/models/Logbook_model.php:5434
+#: application/models/Logbook_model.php:5446
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid CALL. This QSO wasn't "
@@ -5582,7 +5582,7 @@ msgstr ""
 "QSO bei %s: Du hast versucht, ein QSO mit einem ungültigen Rufzeichen zu "
 "importieren. Dieses QSO wurde nicht importiert. Der ungültige Wert ist '%s'."
 
-#: application/models/Logbook_model.php:5440
+#: application/models/Logbook_model.php:5452
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid PROP_MODE. This QSO "
@@ -5591,7 +5591,7 @@ msgstr ""
 "QSO in %s: Du hast versucht, ein QSO mit ungültigem PROP_MODE zu "
 "importieren. Dieses QSO wurde nicht importiert. Der ungültige Wert ist: '%s'."
 
-#: application/models/Logbook_model.php:5446
+#: application/models/Logbook_model.php:5458
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid SAT_MODE. This QSO "
@@ -5600,7 +5600,7 @@ msgstr ""
 "QSO in %s: Du hast versucht, ein QSO mit ungültigem SAT_MODE zu importieren. "
 "Dieses QSO wurde nicht importiert. Der ungültige Wert ist: '%s'."
 
-#: application/models/Logbook_model.php:5452
+#: application/models/Logbook_model.php:5464
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_GRIDSQUARE. This QSO "
@@ -5609,7 +5609,7 @@ msgstr ""
 "QSO in %s: Du hast versucht, ein QSO mit ungültigem MY_GRIDSQUARE zu "
 "importieren. Dieses QSO wurde nicht importiert. Der ungültige Wert ist: '%s'."
 
-#: application/models/Logbook_model.php:5458
+#: application/models/Logbook_model.php:5470
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_VUCC_GRIDS. This QSO "
@@ -5618,7 +5618,7 @@ msgstr ""
 "QSO in %s: Du hast versucht, ein QSO mit ungültigem MY_VUCC_GRIDS zu "
 "importieren. Dieses QSO wurde nicht importiert. Der ungültige Wert ist: '%s'."
 
-#: application/models/Logbook_model.php:5528
+#: application/models/Logbook_model.php:5540
 #, php-format
 msgid ""
 "QSO on %s: Band '%s' is not in the band configuration. This QSO wasn't "
@@ -5627,7 +5627,7 @@ msgstr ""
 "QSO bei %s: Band '%s' ist nicht in der Bandkonfiguration. Dieses QSO wurde "
 "nicht importiert."
 
-#: application/models/Logbook_model.php:5535
+#: application/models/Logbook_model.php:5547
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO without any given Band. This QSO wasn't "
@@ -5636,63 +5636,63 @@ msgstr ""
 "QSO um %s: Du hast versucht, ein QSO ohne Bandinformationen zu importieren. "
 "Dieses QSO wurde nicht importiert. Es ist ungültig"
 
-#: application/models/Logbook_model.php:5793
+#: application/models/Logbook_model.php:5805
 msgid "the qslrdate is invalid (YYYYMMDD)"
 msgstr "Das (Papier-)QSL-Empfangsdatum hat das falsche Format (JJJJMMDD)"
 
-#: application/models/Logbook_model.php:5804
+#: application/models/Logbook_model.php:5816
 msgid "the qslsdate is invalid (YYYYMMDD)"
 msgstr "Das (Papier-)QSL Sendedatum hat das falsche Format (JJJJMMTT)"
 
-#: application/models/Logbook_model.php:5867
+#: application/models/Logbook_model.php:5879
 msgid "the clublog_qso_upload_date is invalid (YYYYMMDD)"
 msgstr "Das Format des Clublog-Upload-Datums ist falsch (JJJJMMTT)"
 
-#: application/models/Logbook_model.php:6213
+#: application/models/Logbook_model.php:6225
 #: application/views/simplefle/index.php:41
 msgid "Duplicate for"
 msgstr "Doublette zu"
 
-#: application/models/Logbook_model.php:6280
-#: application/models/Logbook_model.php:6380
+#: application/models/Logbook_model.php:6292
+#: application/models/Logbook_model.php:6392
 msgid "QSO could not be matched"
 msgstr "QSO konnte nicht gefunden werden"
 
-#: application/models/Logbook_model.php:6288
+#: application/models/Logbook_model.php:6300
 msgid "confirmed by LoTW/Clublog/eQSL/Contest"
 msgstr "bestätigt durch LoTW/Clublog/eQSL/Contest"
 
-#: application/models/Logbook_model.php:6294
+#: application/models/Logbook_model.php:6306
 msgid "confirmed by award manager"
 msgstr "bestätigt durch Diplommananger"
 
-#: application/models/Logbook_model.php:6298
+#: application/models/Logbook_model.php:6310
 msgid "confirmed by cross-check of DCL data"
 msgstr "bestätigt durch Cross-Check von DCL-Daten"
 
-#: application/models/Logbook_model.php:6302
+#: application/models/Logbook_model.php:6314
 msgid "confirmation pending"
 msgstr "Bestätigung ausstehend"
 
-#: application/models/Logbook_model.php:6305
+#: application/models/Logbook_model.php:6317
 msgid "unconfirmed"
 msgstr "nicht bestätigt"
 
-#: application/models/Logbook_model.php:6308
+#: application/models/Logbook_model.php:6320
 #: application/views/satellite/index.php:82
 #: application/views/satellite/satinfo.php:41
 msgid "unknown"
 msgstr "unbekannt"
 
-#: application/models/Logbook_model.php:6383
+#: application/models/Logbook_model.php:6395
 msgid "POTA reference already in log"
 msgstr "POTA Referenz bereits im Log"
 
-#: application/models/Logbook_model.php:6386
+#: application/models/Logbook_model.php:6398
 msgid "QSO updated"
 msgstr "QSO aktualisiert"
 
-#: application/models/Logbook_model.php:6812
+#: application/models/Logbook_model.php:6824
 #: application/views/activated_gridmap/index.php:109
 #: application/views/activationplanner/index.php:9
 #: application/views/awards/ffma/index.php:42
@@ -5709,7 +5709,7 @@ msgstr "QSO aktualisiert"
 msgid "Bearing"
 msgstr "Peilung"
 
-#: application/models/Logbookadvanced_model.php:1840
+#: application/models/Logbookadvanced_model.php:1845
 msgid ""
 "Invalid primary QSO ID, or you do not have permission to access one of the "
 "QSOs"
@@ -5717,18 +5717,18 @@ msgstr ""
 "Invalide primäre QSO ID oder du hast keinen Zugriff auf mindestens eines der "
 "QSOs"
 
-#: application/models/Logbookadvanced_model.php:1850
+#: application/models/Logbookadvanced_model.php:1855
 #: application/views/view_log/qso.php:878
 msgid "QSO not found"
 msgstr "QSO nicht gefunden"
 
-#: application/models/Logbookadvanced_model.php:1936
+#: application/models/Logbookadvanced_model.php:1941
 msgid "No fields selected for merge or no differences between QSOs"
 msgstr ""
 "Keine Felder für die Zusammenführung ausgewählt oder es exisitieren keine "
 "Unterschiede zwischen den QSOs"
 
-#: application/models/Logbookadvanced_model.php:1949
+#: application/models/Logbookadvanced_model.php:1958
 msgid "QSOs merged successfully"
 msgstr "QSOs erfolgreich zusammengeführt"
 

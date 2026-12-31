@@ -40,7 +40,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-30 13:59+0000\n"
+"POT-Creation-Date: 2026-12-31 12:26+0000\n"
 "PO-Revision-Date: 2026-12-30 13:59+0000\n"
 "Last-Translator: \"Xu, Zefan (BI1GHZ)\" <ceba_robot@outlook.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://"
@@ -5400,7 +5400,7 @@ msgstr "未提供呼号"
 msgid "DXCC has to be Numeric"
 msgstr "DXCC 应该是数字"
 
-#: application/models/Logbook_model.php:5393
+#: application/models/Logbook_model.php:5405
 #, php-format
 msgid ""
 "Differing station callsign %s while importing QSO with %s for %s: SKIPPED"
@@ -5408,7 +5408,7 @@ msgstr ""
 "导入的本台呼号 %s 与当前台站不匹配，这是与 %s 的 QSO，当前台站的呼号为 %s：已"
 "跳过"
 
-#: application/models/Logbook_model.php:5401
+#: application/models/Logbook_model.php:5413
 #, php-format
 msgid ""
 "Differing locator %s while importing QSO with %s for station locator %s: "
@@ -5417,27 +5417,27 @@ msgstr ""
 "导入的本台网格 %s 与当前台站不匹配，这是与 %s 的 QSO，当前台站的网格为 %s：已"
 "跳过"
 
-#: application/models/Logbook_model.php:5417
+#: application/models/Logbook_model.php:5429
 msgid ""
 "You tried to import a QSO without valid date. This QSO wasn't imported. It's "
 "invalid"
 msgstr "导入 QSO 时使用了无效日期，该 QSO 未被导入。这是无效的"
 
-#: application/models/Logbook_model.php:5427
+#: application/models/Logbook_model.php:5439
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO without any given CALL. This QSO wasn't "
 "imported. It's invalid."
 msgstr "%s的QSO:你尝试导入一个未指定呼号的 QSO，该 QSO 未被导入因为是 无效的。"
 
-#: application/models/Logbook_model.php:5434
+#: application/models/Logbook_model.php:5446
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid CALL. This QSO wasn't "
 "imported. The invalid input is '%s'."
 msgstr "%s的QSO:你尝试导入一个未指定呼号的QSO，该QSO未被导入，无效内容为“%s”。"
 
-#: application/models/Logbook_model.php:5440
+#: application/models/Logbook_model.php:5452
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid PROP_MODE. This QSO "
@@ -5446,7 +5446,7 @@ msgstr ""
 "%s的 QSO：你尝试导入一个具有无效 PROP_MODE 的 QSO，该 QSO 未被导入，无效内容"
 "为“%s”。"
 
-#: application/models/Logbook_model.php:5446
+#: application/models/Logbook_model.php:5458
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid SAT_MODE. This QSO "
@@ -5455,7 +5455,7 @@ msgstr ""
 "%s的 QSO：你尝试导入一个具有无效 SAT_MODE 的 QSO，该 QSO 未被导入，无效内容"
 "为“%s”。"
 
-#: application/models/Logbook_model.php:5452
+#: application/models/Logbook_model.php:5464
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_GRIDSQUARE. This QSO "
@@ -5464,7 +5464,7 @@ msgstr ""
 "%s的 QSO：你尝试导入一个具有无效 MY_GRIDSQUARE 的 QSO，该 QSO 未被导入，无效"
 "内容为“%s”。"
 
-#: application/models/Logbook_model.php:5458
+#: application/models/Logbook_model.php:5470
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_VUCC_GRIDS. This QSO "
@@ -5473,14 +5473,14 @@ msgstr ""
 "%s的 QSO：你尝试导入一个具有无效 MY_VUCC_GRIDS 的 QSO，该 QSO 未被导入，无效"
 "内容为“%s”。"
 
-#: application/models/Logbook_model.php:5528
+#: application/models/Logbook_model.php:5540
 #, php-format
 msgid ""
 "QSO on %s: Band '%s' is not in the band configuration. This QSO wasn't "
 "imported."
 msgstr "%s的QSO:频段“%s”不在频段配置中。该 QSO 未被导入。"
 
-#: application/models/Logbook_model.php:5535
+#: application/models/Logbook_model.php:5547
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO without any given Band. This QSO wasn't "
@@ -5488,63 +5488,63 @@ msgid ""
 msgstr ""
 "在 %s 上的 QSO：你尝试导入一个未指定频段的 QSO。该 QSO 未被导入。此 QSO 无效"
 
-#: application/models/Logbook_model.php:5793
+#: application/models/Logbook_model.php:5805
 msgid "the qslrdate is invalid (YYYYMMDD)"
 msgstr "qslrdate 字段错误（YYYYMMDD）"
 
-#: application/models/Logbook_model.php:5804
+#: application/models/Logbook_model.php:5816
 msgid "the qslsdate is invalid (YYYYMMDD)"
 msgstr "qslsdate 字段错误（YYYYMMDD）"
 
-#: application/models/Logbook_model.php:5867
+#: application/models/Logbook_model.php:5879
 msgid "the clublog_qso_upload_date is invalid (YYYYMMDD)"
 msgstr "clublog_qso_upload_date 字段错误（ YYYYMMDD）"
 
-#: application/models/Logbook_model.php:6213
+#: application/models/Logbook_model.php:6225
 #: application/views/simplefle/index.php:41
 msgid "Duplicate for"
 msgstr "内容重复"
 
-#: application/models/Logbook_model.php:6280
-#: application/models/Logbook_model.php:6380
+#: application/models/Logbook_model.php:6292
+#: application/models/Logbook_model.php:6392
 msgid "QSO could not be matched"
 msgstr "QSO 无法匹配"
 
-#: application/models/Logbook_model.php:6288
+#: application/models/Logbook_model.php:6300
 msgid "confirmed by LoTW/Clublog/eQSL/Contest"
 msgstr "已经通过 LoTW/Clublog/eQSL/竞赛 确认"
 
-#: application/models/Logbook_model.php:6294
+#: application/models/Logbook_model.php:6306
 msgid "confirmed by award manager"
 msgstr "已经通过奖项管理员确认"
 
-#: application/models/Logbook_model.php:6298
+#: application/models/Logbook_model.php:6310
 msgid "confirmed by cross-check of DCL data"
 msgstr "已经通过 DCL 数据交叉检查确认"
 
-#: application/models/Logbook_model.php:6302
+#: application/models/Logbook_model.php:6314
 msgid "confirmation pending"
 msgstr "等待确认"
 
-#: application/models/Logbook_model.php:6305
+#: application/models/Logbook_model.php:6317
 msgid "unconfirmed"
 msgstr "未确认"
 
-#: application/models/Logbook_model.php:6308
+#: application/models/Logbook_model.php:6320
 #: application/views/satellite/index.php:82
 #: application/views/satellite/satinfo.php:41
 msgid "unknown"
 msgstr "未知"
 
-#: application/models/Logbook_model.php:6383
+#: application/models/Logbook_model.php:6395
 msgid "POTA reference already in log"
 msgstr "日志中已存在 POTA 编号"
 
-#: application/models/Logbook_model.php:6386
+#: application/models/Logbook_model.php:6398
 msgid "QSO updated"
 msgstr "QSO 已上传"
 
-#: application/models/Logbook_model.php:6812
+#: application/models/Logbook_model.php:6824
 #: application/views/activated_gridmap/index.php:109
 #: application/views/activationplanner/index.php:9
 #: application/views/awards/ffma/index.php:42
@@ -5561,22 +5561,22 @@ msgstr "QSO 已上传"
 msgid "Bearing"
 msgstr "方位角"
 
-#: application/models/Logbookadvanced_model.php:1840
+#: application/models/Logbookadvanced_model.php:1845
 msgid ""
 "Invalid primary QSO ID, or you do not have permission to access one of the "
 "QSOs"
 msgstr "主 QSO ID 无效，或您无权访问其中一个 QSO"
 
-#: application/models/Logbookadvanced_model.php:1850
+#: application/models/Logbookadvanced_model.php:1855
 #: application/views/view_log/qso.php:878
 msgid "QSO not found"
 msgstr "QSO 未找到"
 
-#: application/models/Logbookadvanced_model.php:1936
+#: application/models/Logbookadvanced_model.php:1941
 msgid "No fields selected for merge or no differences between QSOs"
 msgstr "未选择要合并的字段，或 QSO 之间无差异"
 
-#: application/models/Logbookadvanced_model.php:1949
+#: application/models/Logbookadvanced_model.php:1958
 msgid "QSOs merged successfully"
 msgstr "QSO 合并成功"
 
