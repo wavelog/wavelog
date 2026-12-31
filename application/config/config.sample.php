@@ -584,11 +584,11 @@ $config['sess_gc_divisor'] = 1000;
 |       'cookie_httponly') will also affect sessions.
 |
 */
-$config['cookie_prefix']	= '';
-$config['cookie_domain']	= '';
-$config['cookie_path']		= '/';
-$config['cookie_secure']	= FALSE;
-$config['cookie_samesite']  = 'Lax';
+$config['cookie_prefix'] = '';
+$config['cookie_domain'] = '';
+$config['cookie_path'] = '/';
+$config['cookie_secure'] = FALSE;
+$config['cookie_samesite'] = 'Lax';
 
 /*
 |--------------------------------------------------------------------------
@@ -960,3 +960,18 @@ $config['internal_tools'] = false;
 //     'api_v2_qso'     => ['requests' => 10, 'window' => 60],
 //     'default'        => ['requests' => 30, 'window' => 60],
 // ];
+
+/*
+|--------------------------------------------------------------------------
+| MQTT
+|--------------------------------------------------------------------------
+|
+| This enables the MQTT client publishing information about logged, edited
+| or deleted QSOs. Server name can be a FQDN or IP address
+*/
+
+// Example configuration (uncomment to enable):
+//$config['mqtt_server'] = '192.168.1.1';
+//$config['mqtt_username'] = 'wavelog';
+//$config['mqtt_password'] = 'wavelog';
+//$config['mqtt_prefix'] = 'wavelog/';
