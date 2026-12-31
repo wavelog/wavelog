@@ -691,7 +691,7 @@ class Qso_resource extends Api_v2_resource {
 			throw new Api_v2_exception('validation_error', 'No editable fields in request body', 400);
 		}
 
-		$this->CI->logbook_model->update_qso_columns($id, $data);
+		$this->CI->logbook_model->update_qso_columns($id, $data, $this->user_id());
 
 		// Respond with the fresh state of the QSO.
 		$query = $this->CI->logbook_model->get_qso($id, true);

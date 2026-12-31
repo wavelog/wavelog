@@ -2093,6 +2093,8 @@ class Logbook_model extends CI_Model {
 
 			// Invalidate DXCluster cache for this callsign
 			$this->dxclustercache->invalidate_for_callsign($data['COL_CALL']);
+			$this->load->is_loaded('Mh') ?: $this->load->library('Mh');
+			$this->mh->qso_event('edited', [(int) $this->input->post('id')]);
 		} catch (Exception $e) {
 			$retvals['success']=false;
 			$retvals['detail']=$e;
@@ -2107,8 +2109,13 @@ class Logbook_model extends CI_Model {
 	 * Unlike edit() above this reads nothing from POST or the session, so it
 	 * works for sessionless contexts. Ownership must be verified by the caller
 	 * via check_qso_is_accessible() beforehand.
+	 *
+	 * @param int      $id      QSO primary key (COL_PRIMARY_KEY)
+	 * @param array    $data    COL_* column => value pairs to update
+	 * @param int|null $user_id Station owner, scopes the MQTT edit event; null = session user
+	 * @return bool True
 	 */
-	function update_qso_columns($id, $data) {
+	function update_qso_columns($id, $data, $user_id = null) {
 		$data = $this->sanitize_utf8($data);
 
 		// Flag the QSO as modified for HRDLog re-upload, same as edit() does.
@@ -2141,6 +2148,8 @@ class Logbook_model extends CI_Model {
 		if (isset($data['COL_CALL'])) {
 			$this->dxclustercache->invalidate_for_callsign($data['COL_CALL']);
 		}
+		$this->load->is_loaded('Mh') ?: $this->load->library('Mh');
+		$this->mh->qso_event('edited', [$id], $user_id);
 
 		return true;
 	}
@@ -4979,6 +4988,9 @@ class Logbook_model extends CI_Model {
 
 			$this->qsl_model->del_image_for_qso($id);
 			$this->eqsl_images->del_image($id);
+
+			$this->load->is_loaded('Mh') ?: $this->load->library('Mh');
+			$this->mh->qso_event('deleted', [$id], $user_id);
 
 			$this->db->where('COL_PRIMARY_KEY', $id);
 			$this->db->delete($this->config->item('table_name'));
