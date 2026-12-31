@@ -1613,6 +1613,8 @@ class Logbookadvanced_model extends CI_Model {
 		}
 
 		$this->db->trans_complete();
+		$this->load->is_loaded('Mh') ?: $this->load->library('Mh');
+		$this->mh->qso_event('edited', json_decode($ids, true));
 
 		return array('message' => 'OK');
     }
@@ -1651,6 +1653,9 @@ class Logbookadvanced_model extends CI_Model {
 
 	function deleteQsos($ids) {
 		$this->db->trans_start();
+
+		$this->load->is_loaded('Mh') ?: $this->load->library('Mh');
+		$this->mh->qso_event('deleted', json_decode($ids, true));
 
 		$sql = "delete from " . $this->config->item('table_name') . " WHERE col_primary_key in ? and station_id in (select station_id from station_profile where user_id = ?)";
 
@@ -1939,6 +1944,10 @@ class Logbookadvanced_model extends CI_Model {
 		// Update the primary QSO
 		$this->db->where('COL_PRIMARY_KEY', $primaryId);
 		$this->db->update($this->config->item('table_name'), $updateData);
+
+		$this->load->is_loaded('Mh') ?: $this->load->library('Mh');
+		$this->mh->qso_event('edited', [$primaryId]);
+		$this->mh->qso_event('deleted', [$secondaryId]);
 
 		// Delete the secondary QSO
 		$this->db->where('COL_PRIMARY_KEY', $secondaryId);
