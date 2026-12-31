@@ -5,6 +5,8 @@ class Club extends CI_Controller
 	/** 
 	 * Permission Levels:
 	 * 9 - Officer
+	 * 6 - Member ADIF
+	 * 5 - QSL Manager (Member + QSL sent/received on all QSOs + OQRS)
 	 * 3 - Member
 	 * 
 	 * These permission levels are independent of the codeigniter permission levels and managed in the club_permissions table!

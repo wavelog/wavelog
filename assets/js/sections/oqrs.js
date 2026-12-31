@@ -522,7 +522,7 @@ function echo_qsl_method(method) {
 }
 
 function echo_searchlog_button(callsign, id, qsoid) {
-    return '<button class="btn btn-primary btn-sm" type="button" onclick="searchLog(\'' + callsign + '\', ' + qsoid + ', ' + id + ');"><i class="fas fa-search"></i> Call</button> ' +
+    return '<button class="btn btn-primary btn-sm" type="button" data-callsign="' + escapeHtml(callsign) + '" onclick="searchLog(this.dataset.callsign, ' + qsoid + ', ' + id + ');"><i class="fas fa-search"></i> Call</button> ' +
     '<button class="btn btn-primary btn-sm" type="button" onclick="searchLogTimeDate(' + id + ', ' + qsoid + ');"><i class="fas fa-search"></i> Date/Time</button>';
 }
 

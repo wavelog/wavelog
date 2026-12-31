@@ -637,6 +637,18 @@ class Logbook_model extends CI_Model {
 				$binding[] = $searchphrase;
 				$binding[] = $searchphrase;
 				break;
+			case 'DXMarathon':
+				// DX Marathon country: 'D<dxcc>' for a DXCC entity, or the
+				// WAE region code for the special DX Marathon countries.
+				// The matching (REGION tag, callsigns, prefix, IOTA) is
+				// shared with the Dxmarathon award model.
+				$this->load->model('dxmarathon');
+				$sql .= ' WHERE (' . $this->dxmarathon->entity_key_sql() . ') = ?';
+				$binding[] = $searchphrase;
+				// Only marathon-eligible contacts (160m - 6m, w/o SAT) score
+				$sql .= $this->dxmarathon->marathon_bands_sql($binding, '');
+				$sql .= ' AND (`COL_PROP_MODE` != "SAT" OR `COL_PROP_MODE` IS NULL)';
+				break;
 			case 'DXCC':
 				$sql .= ' WHERE `COL_COUNTRY` = ?';
 				$binding[] = $searchphrase;
@@ -2081,6 +2093,8 @@ class Logbook_model extends CI_Model {
 
 			// Invalidate DXCluster cache for this callsign
 			$this->dxclustercache->invalidate_for_callsign($data['COL_CALL']);
+			$this->load->is_loaded('Mh') ?: $this->load->library('Mh');
+			$this->mh->qso_event('edited', [(int) $this->input->post('id')]);
 		} catch (Exception $e) {
 			$retvals['success']=false;
 			$retvals['detail']=$e;
@@ -2095,8 +2109,13 @@ class Logbook_model extends CI_Model {
 	 * Unlike edit() above this reads nothing from POST or the session, so it
 	 * works for sessionless contexts. Ownership must be verified by the caller
 	 * via check_qso_is_accessible() beforehand.
+	 *
+	 * @param int      $id      QSO primary key (COL_PRIMARY_KEY)
+	 * @param array    $data    COL_* column => value pairs to update
+	 * @param int|null $user_id Station owner, scopes the MQTT edit event; null = session user
+	 * @return bool True
 	 */
-	function update_qso_columns($id, $data) {
+	function update_qso_columns($id, $data, $user_id = null) {
 		$data = $this->sanitize_utf8($data);
 
 		// Flag the QSO as modified for HRDLog re-upload, same as edit() does.
@@ -2129,6 +2148,8 @@ class Logbook_model extends CI_Model {
 		if (isset($data['COL_CALL'])) {
 			$this->dxclustercache->invalidate_for_callsign($data['COL_CALL']);
 		}
+		$this->load->is_loaded('Mh') ?: $this->load->library('Mh');
+		$this->mh->qso_event('edited', [$id], $user_id);
 
 		return true;
 	}
@@ -3618,8 +3639,8 @@ class Logbook_model extends CI_Model {
 	 *               'dxcc' => [adif => ['wked' => bool, 'cnfmd' => bool]]]
 	 *               Absent key means not worked (wked/cnfmd both false).
 	 */
-	function get_status_batch($callsigns, $dxccs) {
-		$result = ['call' => [], 'dxcc' => []];
+	function get_status_batch($callsigns, $dxccs, $iotas = array()) {
+		$result = ['call' => [], 'dxcc' => [], 'iota' => []];
 
 		$this->load->model('logbooks_model');
 		$logbooks_locations_array = $this->logbooks_model->list_logbook_relationships($this->session->userdata('active_station_logbook'));
@@ -3652,6 +3673,18 @@ class Logbook_model extends CI_Model {
 				. " GROUP BY COL_DXCC";
 			foreach ($this->db->query($sql, array_merge($logbooks_locations_array, $dxccs))->result() as $row) {
 				$result['dxcc'][$row->k] = ['wked' => true, 'cnfmd' => $row->cnf == 1];
+			}
+		}
+
+		if (!empty($iotas)) {
+			$iotas = array_map('strtoupper', $iotas);
+			$iota_marks = implode(',', array_fill(0, count($iotas), '?'));
+			$sql = "SELECT UPPER(COL_IOTA) AS k, MAX(CASE WHEN (" . $extrawhere . ") THEN 1 ELSE 0 END) AS cnf"
+				. " FROM " . $table
+				. " WHERE station_id IN (" . $loc_marks . ") AND UPPER(COL_IOTA) IN (" . $iota_marks . ")"
+				. " GROUP BY UPPER(COL_IOTA)";
+			foreach ($this->db->query($sql, array_merge($logbooks_locations_array, $iotas))->result() as $row) {
+				$result['iota'][$row->k] = ['wked' => true, 'cnfmd' => $row->cnf == 1];
 			}
 		}
 
@@ -4955,6 +4988,9 @@ class Logbook_model extends CI_Model {
 
 			$this->qsl_model->del_image_for_qso($id);
 			$this->eqsl_images->del_image($id);
+
+			$this->load->is_loaded('Mh') ?: $this->load->library('Mh');
+			$this->mh->qso_event('deleted', [$id], $user_id);
 
 			$this->db->where('COL_PRIMARY_KEY', $id);
 			$this->db->delete($this->config->item('table_name'));

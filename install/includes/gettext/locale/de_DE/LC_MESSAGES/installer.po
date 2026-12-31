@@ -12,9 +12,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-09-10 09:03+0000\n"
-"PO-Revision-Date: 2026-09-11 15:17+0000\n"
-"Last-Translator: Jörg Dorgeist <wavelog@dj7nt.de>\n"
+"POT-Creation-Date: 2026-12-29 09:55+0000\n"
+"PO-Revision-Date: 2026-12-29 11:07+0000\n"
+"Last-Translator: Florian Wolters <wavelog@df2et.de>\n"
 "Language-Team: German <https://translate.wavelog.org/projects/wavelog/"
 "installer/de/>\n"
 "Language: de_DE\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: install/includes/install_config/install_lib.php:123
 msgid "not detected"
@@ -221,7 +221,7 @@ msgstr "Wiki"
 msgid "Thank you for installing Wavelog!"
 msgstr "Danke, dass du Wavelog installierst!"
 
-#: install/index.php:91 install/index.php:94 install/index.php:1099
+#: install/index.php:91 install/index.php:94 install/index.php:1100
 msgid "Language"
 msgstr "Sprache"
 
@@ -229,7 +229,7 @@ msgstr "Sprache"
 msgid "Select a language"
 msgstr "Wähle eine Sprache"
 
-#: install/index.php:116 install/index.php:484
+#: install/index.php:116 install/index.php:485
 msgid "Close"
 msgstr "Schließen"
 
@@ -350,8 +350,8 @@ msgstr ""
 msgid ""
 "This is the URL where you can access this Wavelog instance after the "
 "installer has run. If this does not display what you expect, you may need to "
-"check your web server configuration. This is the base_url in your config."
-"php, which can be edited after the installation."
+"check your web server configuration. This is the base_url in your "
+"config.php, which can be edited after the installation."
 msgstr ""
 "Dies ist die URL, unter der du auf diese Wavelog-Instanz zugreifen kannst, "
 "nachdem der Installer ausgeführt wurde. Wenn dies nicht das anzeigt, was du "
@@ -372,45 +372,47 @@ msgstr "Optional: Globaler Callbook Lookup"
 msgid ""
 "This configuration is optional. The callsign lookup will be available for "
 "all users of this installation. You can choose between QRZ.com, HamQTH, "
-"QRZCQ, QRZ.ru and QRZCALL.EU. While HamQTH also works without username and "
-"password, you will need credentials for the other providers. QRZ.com needs "
-"an XML subscription for the Call Locator; QRZCALL.EU needs a Data or Extra "
-"subscription on %s. HamQTH does not always provide the locator information."
+"QRZCQ, QRZ.ru, QRZCALL.EU and HamDB. HamDB requires no account or API key. "
+"While HamQTH also works without username and password, you will need "
+"credentials for the other providers. QRZ.com needs an XML subscription for "
+"the Call Locator; QRZCALL.EU needs a Data or Extra subscription on %s. "
+"HamQTH does not always provide the locator information."
 msgstr ""
 "Diese Konfiguration ist optional. Der Callbook-Lookup wird für alle Nutzer "
 "dieser Installation verfügbar sein. Du kannst zwischen QRZ.com, HamQTH, "
-"QRZCQ, QRZ.ru und QRZCALL.EU wählen. Während HamQTH auch ohne Benutzernamen "
-"und Passwort funktioniert, benötigst du für die anderen Anbieter "
-"Anmeldedaten. QRZ.com benötigt ein XML-Abonnement für den Call Locator; "
-"QRZCALL.EU benötigt ein Data- oder Extra-Abonnement auf %s. HamQTH stellt "
-"nicht immer die Locator-Informationen bereit."
+"QRZCQ, QRZ.ru, QRZCALL.EU und HamDB wählen. HamDB benötigt keinen Account "
+"oder API-Schlüssel. Während HamQTH auch ohne Benutzernamen und Passwort "
+"funktioniert, benötigst du für die anderen Anbieter Anmeldedaten. QRZ.com "
+"benötigt ein XML-Abonnement für den Call Locator; QRZCALL.EU benötigt ein "
+"Data- oder Extra-Abonnement auf %s. HamQTH stellt nicht immer die Locator-"
+"Informationen bereit."
 
-#: install/index.php:415 install/index.php:516 install/index.php:968
+#: install/index.php:416 install/index.php:517 install/index.php:969
 msgid "Username"
 msgstr "Benutzername"
 
-#: install/index.php:418 install/index.php:520 install/index.php:978
+#: install/index.php:419 install/index.php:521 install/index.php:979
 msgid "Password"
 msgstr "Passwort"
 
-#: install/index.php:423
+#: install/index.php:424
 msgid "Callbook Username"
 msgstr "Callbook-Benutzername"
 
-#: install/index.php:426
+#: install/index.php:427
 msgid "Callbook Password"
 msgstr "Callbook-Passwort"
 
-#: install/index.php:428
+#: install/index.php:429
 #, php-format
 msgid "Password can't contain %s or be empty"
 msgstr "Das Passwort darf %s nicht enthalten oder leer sein"
 
-#: install/index.php:433 install/index.php:451
+#: install/index.php:434 install/index.php:452
 msgid "Good to know:"
 msgstr "Gut zu wissen:"
 
-#: install/index.php:434
+#: install/index.php:435
 msgid ""
 "Use your callsign as your username for QRZ.com. The XML API does not support "
 "email addresses."
@@ -418,33 +420,33 @@ msgstr ""
 "Verwende dein Rufzeichen als Benutzernamen für QRZ.com. Die XML-API "
 "unterstützt keine E-Mail-Adressen."
 
-#: install/index.php:442
+#: install/index.php:443
 msgid "API Token"
 msgstr "API-Token"
 
-#: install/index.php:452
+#: install/index.php:453
 msgid "Generate a Personal Access Token at"
 msgstr "Erstelle einen Personal Access Token unter"
 
-#: install/index.php:454
+#: install/index.php:455
 msgid "Requires a Data or Extra subscription."
 msgstr "Erfordert eine Data- oder Extra-Subscription."
 
-#: install/index.php:457 install/index.php:462
+#: install/index.php:458 install/index.php:463
 msgid "Advanced Settings"
 msgstr "Erweiterte Einstellungen"
 
-#: install/index.php:465
+#: install/index.php:466
 msgid "These settings should only be set if you know what you're doing."
 msgstr ""
 "Diese Einstellungen sollten nur vorgenommen werden, wenn du weißt, was du "
 "tust."
 
-#: install/index.php:468
+#: install/index.php:469
 msgid "Error Logs"
 msgstr "Fehlerprotokoll"
 
-#: install/index.php:469
+#: install/index.php:470
 msgid ""
 "Optional: Enable Error Logging by setting the log threshold bigger then 0. "
 "Only enable this if you really need it."
@@ -452,27 +454,27 @@ msgstr ""
 "Optional: Fehlerlogging kann mit einem Schwellwert größer 0 aktiviert "
 "werden. Nur aktivieren, wenn du das wirklich benötigst."
 
-#: install/index.php:474
+#: install/index.php:475
 msgid "0 - No logs"
 msgstr "0 - Kein Protokoll"
 
-#: install/index.php:475
+#: install/index.php:476
 msgid "1 - Error messages"
 msgstr "1 - Fehlermeldungen"
 
-#: install/index.php:476
+#: install/index.php:477
 msgid "2 - Debug messages"
 msgstr "2 - Debugmeldungen"
 
-#: install/index.php:477
+#: install/index.php:478
 msgid "3 - Info messages"
 msgstr "3 - Informationen"
 
-#: install/index.php:478
+#: install/index.php:479
 msgid "4 - All messages"
 msgstr "4 - Alle Nachrichten"
 
-#: install/index.php:500
+#: install/index.php:501
 msgid ""
 "To properly install Wavelog you already should have setup a mariadb/mysql "
 "database. Provide the parameters here."
@@ -480,11 +482,11 @@ msgstr ""
 "Um Wavelog richtig zu installieren, solltest du bereits eine mariadb/mysql-"
 "Datenbank eingerichtet haben. Gib hier die Parameter an."
 
-#: install/index.php:504
+#: install/index.php:505
 msgid "Hostname or IP"
 msgstr "Hostname oder IP"
 
-#: install/index.php:504
+#: install/index.php:505
 msgid ""
 "Usually 'localhost'.<br>Optional with '[host]:[port]'. Default port: 3306."
 "<br>In a docker compose install type 'wavelog-db'."
@@ -492,29 +494,29 @@ msgstr ""
 "Normalerweise 'localhost'.<br>Optional mit '[host]:[port]'. Standardport: "
 "3306.<br>In einer docker compose Installation bitte 'wavelog-db' eintragen."
 
-#: install/index.php:510
+#: install/index.php:511
 msgid "Database Name"
 msgstr "Datenbankname"
 
-#: install/index.php:510
+#: install/index.php:511
 msgid "Name of the Database"
 msgstr "Name der Datenbank"
 
-#: install/index.php:516
+#: install/index.php:517
 msgid "Username of the Database User which has full access to the database."
 msgstr ""
 "Benutzername des Datenbankbenutzers, der vollen Zugriff auf die Datenbank "
 "hat."
 
-#: install/index.php:520
+#: install/index.php:521
 msgid "Password of the Database User"
 msgstr "Passwort des Datenbankbenutzers"
 
-#: install/index.php:524
+#: install/index.php:525
 msgid "Connection Test"
 msgstr "Verbindungstest"
 
-#: install/index.php:535
+#: install/index.php:536
 msgid ""
 "Now you can create your first user in Wavelog. Fill out all fields and click "
 "continue. Make sure you use a safe password."
@@ -523,137 +525,137 @@ msgstr ""
 "aus und klicke auf fortsetzen. Vergewissere dich, dass du ein sicheres "
 "Passwort verwendest."
 
-#: install/index.php:536
+#: install/index.php:537
 msgid "All fields are required!"
 msgstr "Alle Felder werden benötigt!"
 
-#: install/index.php:544
+#: install/index.php:545
 msgid "First Name"
 msgstr "Vorname"
 
-#: install/index.php:548
+#: install/index.php:549
 msgid "DXCC"
 msgstr "DXCC"
 
-#: install/index.php:550
+#: install/index.php:551
 msgid "Please select one"
 msgstr "Bitte wähle eines"
 
-#: install/index.php:551 install/index.php:557 install/index.php:581
-#: install/index.php:593 install/index.php:596 install/index.php:601
-#: install/index.php:602 install/index.php:611 install/index.php:615
-#: install/index.php:630 install/index.php:643 install/index.php:644
-#: install/index.php:648 install/index.php:669 install/index.php:676
-#: install/index.php:678 install/index.php:679 install/index.php:681
-#: install/index.php:685 install/index.php:686 install/index.php:687
-#: install/index.php:691 install/index.php:692 install/index.php:711
-#: install/index.php:719 install/index.php:725 install/index.php:732
-#: install/index.php:733 install/index.php:739 install/index.php:741
-#: install/index.php:743 install/index.php:761 install/index.php:766
-#: install/index.php:767 install/index.php:781 install/index.php:796
-#: install/index.php:797 install/index.php:801 install/index.php:812
-#: install/index.php:813 install/index.php:818 install/index.php:822
-#: install/index.php:824 install/index.php:825 install/index.php:832
-#: install/index.php:847 install/index.php:849 install/index.php:866
-#: install/index.php:869 install/index.php:874 install/index.php:877
-#: install/index.php:880 install/index.php:890 install/index.php:896
-#: install/index.php:900 install/index.php:906 install/index.php:909
-#: install/index.php:912 install/index.php:917 install/index.php:943
-#: install/index.php:949 install/index.php:951 install/index.php:1788
+#: install/index.php:552 install/index.php:558 install/index.php:582
+#: install/index.php:594 install/index.php:597 install/index.php:602
+#: install/index.php:603 install/index.php:612 install/index.php:616
+#: install/index.php:631 install/index.php:644 install/index.php:645
+#: install/index.php:649 install/index.php:670 install/index.php:677
+#: install/index.php:679 install/index.php:680 install/index.php:682
+#: install/index.php:686 install/index.php:687 install/index.php:688
+#: install/index.php:692 install/index.php:693 install/index.php:712
+#: install/index.php:720 install/index.php:726 install/index.php:733
+#: install/index.php:734 install/index.php:740 install/index.php:742
+#: install/index.php:744 install/index.php:762 install/index.php:767
+#: install/index.php:768 install/index.php:782 install/index.php:797
+#: install/index.php:798 install/index.php:802 install/index.php:813
+#: install/index.php:814 install/index.php:819 install/index.php:823
+#: install/index.php:825 install/index.php:826 install/index.php:833
+#: install/index.php:848 install/index.php:850 install/index.php:867
+#: install/index.php:870 install/index.php:875 install/index.php:878
+#: install/index.php:881 install/index.php:891 install/index.php:897
+#: install/index.php:901 install/index.php:907 install/index.php:910
+#: install/index.php:913 install/index.php:918 install/index.php:944
+#: install/index.php:950 install/index.php:952 install/index.php:1798
 msgid "Deleted DXCC"
 msgstr "Gelöschtes DXCC"
 
-#: install/index.php:958
+#: install/index.php:959
 msgid "Last Name"
 msgstr "Nachname"
 
-#: install/index.php:962
+#: install/index.php:963
 msgid "Callsign"
 msgstr "Rufzeichen"
 
-#: install/index.php:972
+#: install/index.php:973
 msgid "Gridsquare/Locator"
 msgstr "Planquadrat/Locator"
 
-#: install/index.php:982
+#: install/index.php:983
 msgid "City"
 msgstr "Stadt"
 
-#: install/index.php:988
+#: install/index.php:989
 msgid "Confirm Password"
 msgstr "Passwort bestätigen"
 
-#: install/index.php:992
+#: install/index.php:993
 msgid "Timezone"
 msgstr "Zeitzone"
 
-#: install/index.php:1095
+#: install/index.php:1096
 msgid "E-Mail Address"
 msgstr "E-Mail-Adresse"
 
-#: install/index.php:1118
+#: install/index.php:1119
 msgid "Checklist"
 msgstr "Checkliste"
 
-#: install/index.php:1125
+#: install/index.php:1126
 msgid "Pre-Checks"
 msgstr "Vorabprüfungen"
 
-#: install/index.php:1134
+#: install/index.php:1135
 msgid "Configuration"
 msgstr "Konfiguration"
 
-#: install/index.php:1143
+#: install/index.php:1144
 msgid "Database"
 msgstr "Datenbank"
 
-#: install/index.php:1152
+#: install/index.php:1153
 msgid "First User"
 msgstr "Erster Benutzer"
 
-#: install/index.php:1162
+#: install/index.php:1163
 msgid "Nearly done!"
 msgstr "Fast fertig!"
 
-#: install/index.php:1164
+#: install/index.php:1165
 msgid "You prepared all neccessary steps."
 msgstr "Du hast alle notwendigen Schritte vorbereitet."
 
-#: install/index.php:1165
+#: install/index.php:1166
 msgid "We now can install Wavelog. This process can take a few minutes."
 msgstr ""
 "Wir können jetzt Wavelog installieren. Dieser Vorgang kann ein paar Minuten "
 "dauern."
 
-#: install/index.php:1171
+#: install/index.php:1172
 msgid "Reset"
 msgstr "Zurücksetzen"
 
-#: install/index.php:1176
+#: install/index.php:1177
 msgid "Installer Reset"
 msgstr "Installer zurücksetzen"
 
-#: install/index.php:1179
+#: install/index.php:1180
 msgid "Do you really want to reset all data and start from scratch?"
 msgstr "Willst du wirklich alle Eingaben zurücksetzen und von vorne beginnen?"
 
-#: install/index.php:1182
+#: install/index.php:1183
 msgid "Yes"
 msgstr "Ja"
 
-#: install/index.php:1183
+#: install/index.php:1184
 msgid "No"
 msgstr "Nein"
 
-#: install/index.php:1193
+#: install/index.php:1194
 msgid "Back"
 msgstr "Zurück"
 
-#: install/index.php:1194
+#: install/index.php:1195
 msgid "Continue"
 msgstr "Weiter"
 
-#: install/index.php:1272
+#: install/index.php:1273
 msgid ""
 "You can't continue. Solve the red marked issues, restart the webserver and "
 "reload this page."
@@ -661,11 +663,11 @@ msgstr ""
 "Du kannst nicht weitermachen. Beseitige die rot markierten Probleme, starte "
 "den Web-Server neu und aktualisiere diese Seite."
 
-#: install/index.php:1399
+#: install/index.php:1402
 msgid "Password can't contain ' / \\ < >"
 msgstr "Passworte dürfen ' / \\ < > nicht enthalten"
 
-#: install/index.php:1403
+#: install/index.php:1406
 msgid ""
 "The callsign should not contain any pre- or suffixes as it is used as "
 "personal operator callsign."
@@ -673,7 +675,7 @@ msgstr ""
 "Das Rufzeichen sollte keine Prä- oder Suffixe enthalten, da es als "
 "persönliches Operator-Rufzeichen verwendet wird."
 
-#: install/index.php:1415
+#: install/index.php:1418
 msgid ""
 "The callsign can not contain any special characters. It's your personal "
 "callsign without any pre- or suffixes."
@@ -681,21 +683,21 @@ msgstr ""
 "Das Rufzeichen darf keine Sonderzeichen enthalten. Es ist dein persönliches "
 "Rufzeichen ohne Prä- oder Suffixe."
 
-#: install/index.php:1576
+#: install/index.php:1586
 msgid "Error: At least Hostname/IP, Database Name and Username are required."
 msgstr ""
 "Fehler: Mindestens Hostname/IP, Datenbankname und Benutzername werden "
 "benötigt."
 
-#: install/index.php:1586
+#: install/index.php:1596
 msgid "Connecting..."
 msgstr "Verbinden..."
 
-#: install/index.php:1610
+#: install/index.php:1620
 msgid "Connection was successful and your database should be compatible."
 msgstr "Verbindung war erfolgreich und die Datenbank sollte kompatibel sein."
 
-#: install/index.php:1614
+#: install/index.php:1624
 msgid ""
 "Connection was successful but your database seems too old for Wavelog. You "
 "can try to continue but you could run into issues."
@@ -703,20 +705,20 @@ msgstr ""
 "Verbindung war erfolgreich, aber deine Datenbank scheint zu alt für Wavelog "
 "zu sein. Du kannst es weiter versuchen, es könnten jedoch Probleme auftreten."
 
-#: install/index.php:1614
+#: install/index.php:1624
 #, php-format
 msgid "The min. version for MySQL is %s, for MariaDB it's %s."
 msgstr "Die min. Version für MySQL ist %s, für MariaDB ist es %s."
 
-#: install/index.php:1734
+#: install/index.php:1744
 msgid "Search"
 msgstr "Suche"
 
-#: install/index.php:1771
+#: install/index.php:1781
 msgid "At least one field is empty."
 msgstr "Mindestens ein Feld ist leer."
 
-#: install/index.php:1790
+#: install/index.php:1800
 msgid ""
 "Stop here for a Moment. Your chosen DXCC is outdated and not valid anymore. "
 "Check which DXCC for this particular location is the correct one. If you are "
@@ -728,7 +730,7 @@ msgstr ""
 "'Federal Republic of Germany'. Wenn du dir sicher bist, ignoriere diese "
 "Warnung."
 
-#: install/index.php:1814
+#: install/index.php:1824
 msgid ""
 "The locator seems to be not in the correct format. Should look like AA11AA "
 "(6-char grid locator)."
@@ -736,7 +738,7 @@ msgstr ""
 "Der Locator scheint nicht im richtigen Format zu sein. Sollte wie AA11AA "
 "aussehen (6-stelliger Grid-Locator)."
 
-#: install/index.php:1828
+#: install/index.php:1838
 msgid ""
 "The e-mail adress does not look correct. Make sure it's a valid e-mail "
 "address"
@@ -744,35 +746,35 @@ msgstr ""
 "Die E-Mail-Adresse sieht nicht korrekt aus. Stelle sicher, dass es eine "
 "gültige E-Mail-Adresse ist"
 
-#: install/index.php:1855
+#: install/index.php:1865
 msgid "Password should be at least 8 characters long"
 msgstr "Das Passwort sollte mindestens 8 Zeichen lang sein"
 
-#: install/index.php:1864
+#: install/index.php:1874
 msgid "Passwords do not match"
 msgstr "Passwörter stimmen nicht überein"
 
-#: install/index.php:1920
+#: install/index.php:1930
 msgid "Install Now"
 msgstr "Jetzt installieren"
 
-#: install/index.php:1924
+#: install/index.php:1934
 msgid "Install not possible. Checklist incomplete."
 msgstr "Installation nicht möglich. Checkliste unvollständig."
 
-#: install/index.php:2036
+#: install/index.php:2046
 msgid "PHP Module missing"
 msgstr "PHP-Modul fehlt"
 
-#: install/index.php:2038
+#: install/index.php:2048
 msgid "The following PHP modules are missing:"
 msgstr "Die folgenden PHP-Module fehlen:"
 
-#: install/index.php:2039
+#: install/index.php:2049
 msgid "Without this module the Wavelog Installer does not work!"
 msgstr "Ohne dieses Modul funktioniert der Wavelog-Installer nicht!"
 
-#: install/index.php:2040
+#: install/index.php:2050
 msgid "Please install the required modules and restart the webserver."
 msgstr "Bitte installiere die benötigten Module und starte den Webserver neu."
 
@@ -850,6 +852,24 @@ msgstr "Konnte DXCC-Daten nicht aktualisieren"
 #: install/run.php:382
 msgid "Could not create install/.lock file"
 msgstr "Konnte die install/.lock Datei nicht anlegen"
+
+#, php-format
+#~ msgid ""
+#~ "This configuration is optional. The callsign lookup will be available for "
+#~ "all users of this installation. You can choose between QRZ.com, HamQTH, "
+#~ "QRZCQ, QRZ.ru and QRZCALL.EU. While HamQTH also works without username "
+#~ "and password, you will need credentials for the other providers. QRZ.com "
+#~ "needs an XML subscription for the Call Locator; QRZCALL.EU needs a Data "
+#~ "or Extra subscription on %s. HamQTH does not always provide the locator "
+#~ "information."
+#~ msgstr ""
+#~ "Diese Konfiguration ist optional. Der Callbook-Lookup wird für alle "
+#~ "Nutzer dieser Installation verfügbar sein. Du kannst zwischen QRZ.com, "
+#~ "HamQTH, QRZCQ, QRZ.ru und QRZCALL.EU wählen. Während HamQTH auch ohne "
+#~ "Benutzernamen und Passwort funktioniert, benötigst du für die anderen "
+#~ "Anbieter Anmeldedaten. QRZ.com benötigt ein XML-Abonnement für den Call "
+#~ "Locator; QRZCALL.EU benötigt ein Data- oder Extra-Abonnement auf %s. "
+#~ "HamQTH stellt nicht immer die Locator-Informationen bereit."
 
 #~ msgid ""
 #~ "This configuration is optional. The callsign lookup will be available for "
@@ -1017,8 +1037,8 @@ msgstr "Konnte die install/.lock Datei nicht anlegen"
 #~ "you don't know your grid square then <a href='%s' target='_blank'>click "
 #~ "here</a>!"
 #~ msgstr ""
-#~ "Der Grid-Locator ist nicht gültig. Verwende einen 6-stelligen Locator, z."
-#~ "B. HA44AA. Wenn du dein Planquadrat nicht kennst, dann <a href='%s' "
+#~ "Der Grid-Locator ist nicht gültig. Verwende einen 6-stelligen Locator, "
+#~ "z.B. HA44AA. Wenn du dein Planquadrat nicht kennst, dann <a href='%s' "
 #~ "target='_blank'>klicke hier</a>!"
 
 #, php-format

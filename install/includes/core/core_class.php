@@ -34,7 +34,7 @@ class Core
 		if ($data['directory'] ?? '' != "") {
 			$doc_root = realpath($_SERVER['DOCUMENT_ROOT']);
 			$target   = realpath($_SERVER['DOCUMENT_ROOT'] . '/' . $data['directory']);
-			if ($doc_root !== false && $target !== false && strpos($target . '/', $doc_root . '/') === 0) {
+			if ($doc_root !== false && $target !== false && strpos($target . DIRECTORY_SEPARATOR, $doc_root . DIRECTORY_SEPARATOR) === 0) {
 				$counter++;
 			} else {
 				$errors[] = "Directory does not exist or is outside the web root.";

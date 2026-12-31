@@ -528,7 +528,10 @@ class Contesting_model extends CI_Model {
 	function update_contest_qso($qso_id, $fields) {
 		$table = $this->config->item('table_name');
 		$this->db->where('COL_PRIMARY_KEY', $qso_id)->update($table, $fields);
-		return $this->db->affected_rows() > 0;
+		$updated = $this->db->affected_rows() > 0;
+		$this->load->is_loaded('Mh') ?: $this->load->library('Mh');
+		$this->mh->qso_event('edited', [$qso_id]);
+		return $updated;
 	}
 
 	/**

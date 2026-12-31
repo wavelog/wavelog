@@ -19,7 +19,7 @@ class QSLPrint extends CI_Controller {
 	public function index($station_id = 'All')
 	{
 		// Check if users logged in
-		if(!$this->user_model->authorize(2) || !clubaccess_check(9)) { $this->session->set_flashdata('error', __("You're not allowed to do that!")); redirect('dashboard'); }
+		if(!$this->user_model->authorize(2) || !clubaccess_qsl()) { $this->session->set_flashdata('error', __("You're not allowed to do that!")); redirect('dashboard'); }
 
 		$this->load->model('stations');
 		$data['station_id'] = $this->security->xss_clean($station_id);

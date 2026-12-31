@@ -157,14 +157,14 @@ class Wac extends CI_Model{
 			}
 
 			if ($isConfirmed) {
-				$wacMatrix[$wac->col_cont][$wac->col_band] = '<div class="bg-success awardsBgSuccess"><a href=\'javascript:displayContacts("' . str_replace("&", "%26", $wac->col_cont) . '","' . $wac->col_band . '","All", "All","'. $postdata['mode'] . '","WAC","'.$qsl.'","","")\'>'.$confirmationLetters.'</a></div>';
+				$wacMatrix[$wac->col_cont][$wac->col_band] = '<div class="bg-success awardsBgSuccess"><a href=\'javascript:displayContacts("' . str_replace("&", "%26", $wac->col_cont) . '","' . $wac->col_band . '","All", "All",' . js_escape($postdata['mode']) . ',"WAC","'.$qsl.'","","")\'>'.$confirmationLetters.'</a></div>';
 				// Track confirmed continents for summary
 				if (!isset($confirmedContinents[$wac->col_band][$wac->col_cont])) {
 					$confirmedContinents[$wac->col_band][$wac->col_cont] = true;
 					$summary['confirmed'][$wac->col_band]++;
 				}
 			} else {
-				$wacMatrix[$wac->col_cont][$wac->col_band] = '<div class="bg-danger awardsBgWarning"><a href=\'javascript:displayContacts("' . str_replace("&", "%26", $wac->col_cont) . '","' . $wac->col_band . '","All", "All","'. $postdata['mode'] . '","WAC","","","")\'>W</a></div>';
+				$wacMatrix[$wac->col_cont][$wac->col_band] = '<div class="bg-danger awardsBgWarning"><a href=\'javascript:displayContacts("' . str_replace("&", "%26", $wac->col_cont) . '","' . $wac->col_band . '","All", "All",' . js_escape($postdata['mode']) . ',"WAC","","","")\'>W</a></div>';
 			}
 
 			// Track worked continents for summary

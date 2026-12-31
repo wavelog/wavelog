@@ -42,6 +42,11 @@ class Countqsoby extends CI_Controller {
         echo json_encode($data);
     }
 
+    /*
+     * Renders the QSO drill-down (awards/details partial) for one group.
+     * Reads type, group, band, sat, orbit, propagation, mode, dateFrom, dateTo
+     * and the confirmation checkboxes from POST.
+     */
     public function details() {
         $this->load->model('countqsoby_model');
 
@@ -74,6 +79,7 @@ class Countqsoby extends CI_Controller {
             'grid' => __("Gridsquare"),
             'itu' => __("ITU Zone"),
             'cq' => __("CQ Zone"),
+            'callsign' => __("Callsign"),
             'pota' => __("POTA Reference"),
             'sota' => __("SOTA Reference"),
             'iota' => __("IOTA Reference"),
@@ -100,7 +106,7 @@ class Countqsoby extends CI_Controller {
 		}
 
         $data['filter'] = $type_label . " " . htmlspecialchars($group_label) . " " . __("and") . " ";
-        $data['filter'] .= ($band == 'All' ? lcfirst(__("Every band (w/o SAT)")) : __("band") . " " . htmlspecialchars((string) $band));
+        $data['filter'] .= $band == 'All' ? lcfirst(__("Every band (w/o SAT)")) : ($band == '' ? __("Every band") : __("band") . " " . htmlspecialchars((string) $band));
         if ($band == 'SAT') {
             if ($sat != 'All' && $sat != null) {
                 $data['filter'] .= __(" and satellite ") . htmlspecialchars((string) $sat);

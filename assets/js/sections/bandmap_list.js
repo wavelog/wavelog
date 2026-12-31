@@ -1237,7 +1237,7 @@ $(function() {
 	// Submode column: show submode if available
 	let submode = (single.submode && single.submode !== '') ? single.submode : '';
 	data[0].push(submode);		// Callsign column: wrap in callstats link with color coding
-		let callstatsLink = '<a href="javascript:displayCallstatsContacts(\'' + single.spotted + '\',\'All\',\'All\',\'All\',\'All\',\'\');" onclick="event.stopPropagation();">' + single.spotted + '</a>';
+		let callstatsLink = '<a href="javascript:displayCallsignQsos(\'' + single.spotted + '\');" onclick="event.stopPropagation();">' + single.spotted + '</a>';
 		wked_info = '<span style="color:' + wked_info + '">' + callstatsLink + '</span>';
 		var spotted = wked_info;
 		data[0].push(spotted);
@@ -1283,7 +1283,7 @@ $(function() {
 	}
 
 	// de Callsign column (Spotter) - clickable callstats link
-	let spotterCallstatsLink = '<a href="javascript:displayCallstatsContacts(\'' + single.spotter + '\',\'All\',\'All\',\'All\',\'All\',\'\');" onclick="event.stopPropagation();">' + single.spotter + '</a>';
+	let spotterCallstatsLink = '<a href="javascript:displayCallsignQsos(\'' + single.spotter + '\');" onclick="event.stopPropagation();">' + single.spotter + '</a>';
 	data[0].push(spotterCallstatsLink);
 
 	// de Cont column: spotter's continent
@@ -5093,3 +5093,27 @@ $(function() {
 		}
 	}, 100); // Small delay to ensure cat.js has loaded and exposed the function
 });
+
+function displayCallsignQsos(call) {
+	$.post(site_url + '/countqsoby/details', { type: 'callsign', group: call, band: '', sat: 'All', orbit: 'All', propagation: 'All', mode: 'All' }, function (html) {
+		BootstrapDialog.show({
+			title: lang_general_word_qso_data,
+			size: BootstrapDialog.SIZE_WIDE,
+			cssClass: 'qso-was-dialog',
+			nl2br: false,
+			message: html,
+			onshown: function (dialog) {
+				$('[data-bs-toggle="tooltip"]').tooltip();
+				$('.table-responsive .dropdown-toggle').off('mouseenter').on('mouseenter', function () {
+					showQsoActionsMenu($(this).closest('.dropdown'));
+				});
+			},
+			buttons: [{
+				label: lang_admin_close,
+				action: function (dialogItself) {
+					dialogItself.close();
+				}
+			}]
+		});
+	});
+}

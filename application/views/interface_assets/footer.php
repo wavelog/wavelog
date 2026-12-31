@@ -1059,7 +1059,7 @@ function searchButtonPress(searchDxcc) {
 
 $(document).ready(function(){
     <?php if($this->input->post('callsign') != "") { ?>
-        $('#callsign').val('<?php echo $this->input->post('callsign'); ?>');
+        $('#callsign').val(<?php echo js_escape($this->input->post('callsign')); ?>);
         searchButtonPress();
     <?php } ?>
     <?php if($this->input->post('dxcc') !== null && is_numeric($this->input->post('dxcc'))) { ?>
@@ -1078,7 +1078,7 @@ $($('#callsign')).on('keypress',function(e) {
 </script>
 <?php } ?>
 
-<?php if ($this->uri->segment(1) == "logbook" || $this->uri->segment(1) == "logbookadvanced" || $this->uri->segment(1) == "eqsl" || $this->uri->segment(1) == "generic_qsl" || $this->uri->segment(1) == "activators" || $this->uri->segment(1) == "distances" || $this->uri->segment(1) == "distancerecords" || $this->uri->segment(1) == "timeline" || $this->uri->segment(1) == "callstats" || $this->uri->segment(1) == "statistics" || $this->uri->segment(1) == "countqsoby" || $this->uri->segment(1) == "awards" || $this->uri->segment(1) == "calltester" || $this->uri->segment(1) == "zonechecker" || $this->uri->segment(1) == "qslprint" || $this->uri->segment(1) == "qso" || $this->uri->segment(1) == "dbtools" || $this->uri->segment(1) == "qsl" || $this->uri->segment(1) == "search" || $this->uri->segment(1) == "adif" || $this->uri->segment(1) == "lotw" || $this->uri->segment(1) == "qrz") { ?>
+<?php if ($this->uri->segment(1) == "logbook" || $this->uri->segment(1) == "logbookadvanced" || $this->uri->segment(1) == "eqsl" || $this->uri->segment(1) == "generic_qsl" || $this->uri->segment(1) == "activators" || $this->uri->segment(1) == "distances" || $this->uri->segment(1) == "distancerecords" || $this->uri->segment(1) == "timeline" || $this->uri->segment(1) == "statistics" || $this->uri->segment(1) == "countqsoby" || $this->uri->segment(1) == "awards" || $this->uri->segment(1) == "calltester" || $this->uri->segment(1) == "zonechecker" || $this->uri->segment(1) == "qslprint" || $this->uri->segment(1) == "qso" || $this->uri->segment(1) == "dbtools" || $this->uri->segment(1) == "qsl" || $this->uri->segment(1) == "search" || $this->uri->segment(1) == "adif" || $this->uri->segment(1) == "lotw" || $this->uri->segment(1) == "qrz") { ?>
     <script type="text/javascript" src="<?php echo $this->paths->cache_buster('/assets/js/leaflet/L.Maidenhead.js'); ?>"></script>
     <script type="text/javascript" src="<?php echo $this->paths->cache_buster('/assets/js/leaflet/L.Terminator.js'); ?>"></script>
     <script id="leafembed" type="text/javascript" src="<?php echo $this->paths->cache_buster('/assets/js/leaflet/leafembed.js'); ?>" tileUrl="<?php echo $this->optionslib->get_option('option_map_tile_server');?>"></script>
@@ -2145,6 +2145,58 @@ $('#sats').change(function(){
             "language": {
                 url: getDataTablesLanguageUrl(),
             },
+            buttons: [
+                {
+				extend: 'csv',
+				className: 'mb-1 btn btn-primary', // Bootstrap classes
+					init: function(api, node, config) {
+						$(node).removeClass('dt-button').addClass('btn btn-primary'); // Ensure Bootstrap class applies
+					},
+			}
+            ]
+        });
+
+        // change color of csv-button if dark mode is chosen
+        if (isDarkModeTheme()) {
+            $(".buttons-csv").css("color", "white");
+        }
+    </script>
+<?php } ?>
+
+<?php if ($this->uri->segment(2) == "dxmarathon") { ?>
+    <script>
+        $('.tabledxmarathon').DataTable({
+            "pageLength": 25,
+            responsive: false,
+            ordering: false,
+            "scrollY":        "400px",
+            "scrollCollapse": true,
+            "paging":         false,
+            "scrollX": true,
+            "language": {
+                url: getDataTablesLanguageUrl(),
+            },
+            dom: 'Bfrtip',
+            buttons: [
+                {
+				extend: 'csv',
+				className: 'mb-1 btn btn-primary', // Bootstrap classes
+					init: function(api, node, config) {
+						$(node).removeClass('dt-button').addClass('btn btn-primary'); // Ensure Bootstrap class applies
+					},
+			}
+            ]
+        });
+
+        $('.tablesummary').DataTable({
+            info: false,
+            searching: false,
+            ordering: false,
+            "paging":         false,
+            "language": {
+                url: getDataTablesLanguageUrl(),
+            },
+            dom: 'Bfrtip',
             buttons: [
                 {
 				extend: 'csv',

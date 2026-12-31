@@ -160,7 +160,7 @@ class WAE extends CI_Model {
 			}
 
 			if ($isConfirmed) {
-				$dxccMatrix[$entityKey][$wae->col_band] = '<div class="bg-success awardsBgSuccess" additional_successinfo=">C<"><a href=\'javascript:displayContacts("'.$entityKey.'","'. $wae->col_band . '","'. $postdata['sat'] . '","'. $postdata['orbit'] . '","'. $postdata['mode'] . '","WAE","'.$qsl.'","'.$postdata['dateFrom'].'","'.$postdata['dateTo'].'")\'>'.$confirmationLetters.'</a></div>';
+				$dxccMatrix[$entityKey][$wae->col_band] = '<div class="bg-success awardsBgSuccess" additional_successinfo=">C<"><a href=\'javascript:displayContacts("'.$entityKey.'","'. $wae->col_band . '",' . js_escape($postdata['sat']) . ',' . js_escape($postdata['orbit']) . ',' . js_escape($postdata['mode']) . ',"WAE","'.$qsl.'",' . js_escape($postdata['dateFrom']) . ',' . js_escape($postdata['dateTo']) . ')\'>'.$confirmationLetters.'</a></div>';
 				// Track confirmed entities for summary
 				if (!isset($confirmedEntities[$wae->col_band][$entityKey])) {
 					$confirmedEntities[$wae->col_band][$entityKey] = true;
@@ -168,7 +168,7 @@ class WAE extends CI_Model {
 				}
 			} else {
 				if ($postdata['worked'] != NULL) {
-					$dxccMatrix[$entityKey][$wae->col_band] = '<div class="bg-danger awardsBgWarning" ><a href=\'javascript:displayContacts("'.$entityKey.'","'. $wae->col_band . '","'. $postdata['sat'] . '","'. $postdata['orbit'] . '","'. $postdata['mode'] . '","WAE", "", "'.$postdata['dateFrom'].'", "'.$postdata['dateTo'].'")\'>W</a></div>';
+					$dxccMatrix[$entityKey][$wae->col_band] = '<div class="bg-danger awardsBgWarning" ><a href=\'javascript:displayContacts("'.$entityKey.'","'. $wae->col_band . '",' . js_escape($postdata['sat']) . ',' . js_escape($postdata['orbit']) . ',' . js_escape($postdata['mode']) . ',"WAE", "", ' . js_escape($postdata['dateFrom']) . ', ' . js_escape($postdata['dateTo']) . ')\'>W</a></div>';
 				}
 			}
 
@@ -221,14 +221,14 @@ class WAE extends CI_Model {
 				}
 
 				if ($isConfirmed) {
-					$dxccMatrix[$entityKey]['SAT'] = '<div class="bg-success awardsBgSuccess" additional_successinfo=">C<"><a href=\'javascript:displayContacts("'.$entityKey.'","SAT","'. $postdata['sat'] . '","'. $postdata['orbit'] . '","'. $postdata['mode'] . '","WAE","'.$qsl.'","'.$postdata['dateFrom'].'","'.$postdata['dateTo'].'")\'>'.$confirmationLetters.'</a></div>';
+					$dxccMatrix[$entityKey]['SAT'] = '<div class="bg-success awardsBgSuccess" additional_successinfo=">C<"><a href=\'javascript:displayContacts("'.$entityKey.'","SAT",' . js_escape($postdata['sat']) . ',' . js_escape($postdata['orbit']) . ',' . js_escape($postdata['mode']) . ',"WAE","'.$qsl.'",' . js_escape($postdata['dateFrom']) . ',' . js_escape($postdata['dateTo']) . ')\'>'.$confirmationLetters.'</a></div>';
 					// Track confirmed entities for summary
 					if (!isset($confirmedEntities['SAT'][$entityKey])) {
 						$confirmedEntities['SAT'][$entityKey] = true;
 						$summary['confirmed']['SAT']++;
 					}
 				} else {
-					$dxccMatrix[$entityKey]['SAT'] = '<div class="bg-danger awardsBgWarning" ><a href=\'javascript:displayContacts("'.$entityKey.'","SAT","'. $postdata['sat'] . '","'. $postdata['orbit'] . '","'. $postdata['mode'] . '","WAE", "", "'.$postdata['dateFrom'].'", "'.$postdata['dateTo'].'")\'>W</a></div>';
+					$dxccMatrix[$entityKey]['SAT'] = '<div class="bg-danger awardsBgWarning" ><a href=\'javascript:displayContacts("'.$entityKey.'","SAT",' . js_escape($postdata['sat']) . ',' . js_escape($postdata['orbit']) . ',' . js_escape($postdata['mode']) . ',"WAE", "", ' . js_escape($postdata['dateFrom']) . ', ' . js_escape($postdata['dateTo']) . ')\'>W</a></div>';
 				}
 
 				// Track worked entities for summary
