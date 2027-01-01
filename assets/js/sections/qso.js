@@ -170,6 +170,7 @@ function setNotesVisibility(state, noteText = "",show_notes = user_show_notes) {
 			forceSync: true,
 			status: false,
 			maxHeight: '150px',
+			renderingConfig: { sanitizerFunction: cleanNoteLinks },
 			autoDownloadFontAwesome: false,
 			autoRefresh: { delay: 250 },
 		});

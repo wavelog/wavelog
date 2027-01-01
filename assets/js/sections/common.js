@@ -1797,3 +1797,10 @@ window.wlLoadInto = function (url, target) {
 console.log("Ready to unleash your coding prowess and join the fun?\n\n" +
     "Check out our GitHub Repository and dive into the coding adventure:\n\n" +
     "🚀 https://www.github.com/wavelog/wavelog");
+
+// EasyMDE sanitizer: notes may only link to web and mail addresses
+function cleanNoteLinks(html) {
+    const doc = new DOMParser().parseFromString(html, 'text/html');
+    doc.querySelectorAll('a[href]').forEach(a => { if (!/^(https?|mailto):$/.test(a.protocol)) a.removeAttribute('href'); });
+    return doc.body.innerHTML;
+}
