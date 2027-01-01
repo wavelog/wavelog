@@ -71,12 +71,19 @@ class Visitor_model extends CI_Model {
 		}
 	}
 
+	/**
+	 * Returns the newest QSO time, filtered by the export-map band option stored for the slug's owner
+	 *
+	 * @param string $slug Public slug of the logbook
+	 * @return CI_DB_result Single row with column lastqso (NULL when no QSO matches)
+	 */
 	function getlastqsodate ($slug) {
 		$this->load->model('stationsetup_model');
         $logbook_id = $this->stationsetup_model->public_slug_exists_logbook_id($slug);
 		$userid = $this->stationsetup_model->public_slug_exists_userid($slug);
 		$band = $this->user_options_model->get_options('ExportMapOptions',array('option_name'=>'band','option_key'=>$slug), $userid)->row()->option_value ?? '';
 
+		$bindings = [];
 		$sql = "select max(col_time_on) lastqso from " . $this->config->item('table_name') .
 		" join station_profile on station_profile.station_id = " . $this->config->item('table_name') . ".station_id where 1 = 1";
 
@@ -85,11 +92,12 @@ class Visitor_model extends CI_Model {
 				$sql .= " and " . $this->config->item('table_name') . ".col_prop_mode = 'SAT'";
 			} else {
 				$sql .= " and " . $this->config->item('table_name') . ".col_prop_mode != 'SAT'";
-				$sql .= " and " . $this->config->item('table_name') . ".col_band = '". $band . "'";
+				$sql .= " and " . $this->config->item('table_name') . ".col_band = ?";
+				$bindings[] = $band;
 			}
 		}
 
-		return $this->db->query($sql);
+		return $this->db->query($sql, $bindings);
 	}
 
 	function qso_is_confirmed($qso, $user_default_confirmation) {
