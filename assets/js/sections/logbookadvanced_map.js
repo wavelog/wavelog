@@ -546,7 +546,7 @@ function createContentMessageDx(qso) {
 	'<tr>';
 	if (qso.satname != "") {
 		table += '<td>Band</td>' +
-		'<td>SAT ' + qso.satname
+		'<td>SAT ' + escapeHtml(qso.satname)
 		if (qso.orbit != "") {
 			table += ' (' + qso.orbit + ') '
 		}
