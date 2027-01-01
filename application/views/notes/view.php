@@ -40,7 +40,7 @@
         </div>
         <!-- Note contents -->
         <div class="mb-4">
-          <textarea name="content" style="display:none" id="notes_view"><?php echo $row->note; ?></textarea>
+          <textarea name="content" style="display:none" id="notes_view"><?= htmlspecialchars($row->note); ?></textarea>
         </div>
         <div class="row">
           <div class="col text-end">

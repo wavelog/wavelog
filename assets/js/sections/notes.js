@@ -6,6 +6,7 @@ if (typeof EasyMDE !== 'undefined') {
         spellChecker: false,
         placeholder: 'Create note...',
         maxHeight: '350px',
+        renderingConfig: { sanitizerFunction: cleanNoteLinks },
         toolbar: [
             {
                 name: "bold",
