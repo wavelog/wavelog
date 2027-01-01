@@ -50,20 +50,20 @@ foreach ($qslsnotdownloaded->result_array() as $qsl) {
 	$timestamp = strtotime($qsl['COL_TIME_ON']);
 	echo "<td>".date($custom_date_format, $timestamp)."</td>";
 	echo "<td>".date('H:i', $timestamp)."</td>";
-	echo "<td><a id=\"view_eqsl_qso\" class=\"callsign\" href=\"javascript:displayQso(".$qsl['COL_PRIMARY_KEY'].")\">".$qsl['COL_CALL']."</a></td>";
-	echo "<td>".$qsl['COL_MODE']."</td>";
+	echo "<td><a id=\"view_eqsl_qso\" class=\"callsign\" href=\"javascript:displayQso(".$qsl['COL_PRIMARY_KEY'].")\">".html_escape($qsl['COL_CALL'])."</a></td>";
+	echo "<td>".html_escape($qsl['COL_MODE'])."</td>";
 	if(isset($qsl['COL_SUBMODE'])) {
-		echo "<td>".$qsl['COL_SUBMODE']."</td>";
+		echo "<td>".html_escape($qsl['COL_SUBMODE'])."</td>";
 	} else {
 		echo "<td></td>";
 	}
-	echo "<td>".$qsl['COL_BAND']."</td>";
+	echo "<td>".html_escape($qsl['COL_BAND'])."</td>";
 	echo "<td>";
 	if (!empty($qsl['COL_QSLMSG_RCVD'])) {
 		echo htmlentities($qsl['COL_QSLMSG_RCVD']);
 	}
 	echo "</td>";
-	echo "<td>".$qsl['COL_PROP_MODE']."</td>";
+	echo "<td>".html_escape($qsl['COL_PROP_MODE'])."</td>";
 	echo "<td>";
 	if (!empty($qsl['COL_EQSL_QSLRDATE'])) {
 		echo date($custom_date_format, strtotime($qsl['COL_EQSL_QSLRDATE'])) ?? '';
