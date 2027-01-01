@@ -247,7 +247,7 @@ msgstr "Troposfärisk ducting"
 #: application/controllers/Webadif.php:10
 #: application/controllers/Webadif.php:103
 #: application/controllers/Zonechecker.php:16
-#: application/models/Club_model.php:85
+#: application/models/Club_model.php:85 application/controllers/Band.php:22
 msgid "You're not allowed to do that!"
 msgstr "Det är inte tillåtet!"
 
@@ -950,14 +950,17 @@ msgstr "Anteckningar - Säkerhetskopiera"
 #: application/views/statistics/index.php:17
 #: application/views/statistics/index.php:110
 #: application/views/statistics/qsltable.php:115
+#: application/controllers/Band.php:33 application/controllers/Band.php:48
 msgid "Bands"
 msgstr "Band"
 
 #: application/controllers/Band.php:66 application/controllers/Mode.php:40
+#: application/controllers/Band.php:74
 msgid "Create Mode"
 msgstr "Skapa trafiksätt"
 
 #: application/controllers/Band.php:88 application/views/bands/index.php:162
+#: application/controllers/Band.php:96
 msgid "Edit Band"
 msgstr "Redigera band"
 
@@ -4116,6 +4119,7 @@ msgid "Edit Export Map options"
 msgstr "Redigera alternativ för exportkarta"
 
 #: application/controllers/Stationsetup.php:552
+#: application/controllers/Stationsetup.php:561
 msgid "Station location list"
 msgstr "Lista över stationsplatser"
 

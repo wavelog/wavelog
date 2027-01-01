@@ -531,6 +531,12 @@ class Stationsetup extends CI_Controller {
 		$this->load->view('stationsetup/exportmapoptions', $data);
 	}
 
+	/**
+	 * Saves the export map options (layers, QSO count, band) for a logbook of the logged-in user.
+	 * The band is whitelisted against the user's active bands; anything else is stored as '' (all bands).
+	 *
+	 * @return void
+	 */
 	public function saveExportmapOptions() {
 		$this->load->model('stationsetup_model');
 		$container = $this->stationsetup_model->getContainer($this->input->post('id', true))->row();
@@ -543,7 +549,10 @@ class Stationsetup extends CI_Controller {
 		$this->user_options_model->set_option('ExportMapOptions', 'cqzone_layer',  array($slug => xss_clean($this->input->post('cqzone_layer'))));
 		$this->user_options_model->set_option('ExportMapOptions', 'nightshadow_layer',  array($slug => xss_clean($this->input->post('nightshadow_layer'))));
 		$this->user_options_model->set_option('ExportMapOptions', 'qsocount',  array($slug => xss_clean($this->input->post('qsocount'))));
-		$this->user_options_model->set_option('ExportMapOptions', 'band',  array($slug => xss_clean($this->input->post('band'))));
+		$this->load->model('bands');
+		$band = $this->input->post('band', true);
+		$band = in_array($band, $this->bands->get_user_bands(), true) ? $band : '';
+		$this->user_options_model->set_option('ExportMapOptions', 'band',  array($slug => $band));
 	}
 
 	public function list_locations() {
