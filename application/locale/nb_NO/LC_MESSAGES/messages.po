@@ -4,12 +4,13 @@
 #
 # Fabian Berg <fabian.berg@hb9hil.org>, 2026.
 # Lars Granheim <lb3qj.lars@gmail.com>, 2026.
+# Andreas Kristiansen <andreask1979@gmail.com>, 2027.
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2027-01-01 17:06+0000\n"
-"PO-Revision-Date: 2026-12-30 13:59+0000\n"
-"Last-Translator: Lars Granheim <lb3qj.lars@gmail.com>\n"
+"POT-Creation-Date: 2027-01-01 12:47+0000\n"
+"PO-Revision-Date: 2027-01-01 17:06+0000\n"
+"Last-Translator: Andreas Kristiansen <andreask1979@gmail.com>\n"
 "Language-Team: Norwegian Bokmål <https://translate.wavelog.org/projects/"
 "wavelog/main-translation/nb/>\n"
 "Language: nb_NO\n"
@@ -37,7 +38,7 @@ msgstr "Aurora-E"
 #: application/config/adif_propmodes.php:10
 msgctxt "Propagation Mode"
 msgid "Back scatter"
-msgstr ""
+msgstr "Back scatter"
 
 #: application/config/adif_propmodes.php:11
 msgctxt "Propagation Mode"
@@ -47,7 +48,7 @@ msgstr "EchoLink"
 #: application/config/adif_propmodes.php:12
 msgctxt "Propagation Mode"
 msgid "Earth-Moon-Earth"
-msgstr ""
+msgstr "Earth-Moon-Earth"
 
 #: application/config/adif_propmodes.php:13
 msgctxt "Propagation Mode"
@@ -57,7 +58,7 @@ msgstr "Sporadisk E"
 #: application/config/adif_propmodes.php:14
 msgctxt "Propagation Mode"
 msgid "Field Aligned Irregularities"
-msgstr ""
+msgstr "Field Aligned Irregularities"
 
 #: application/config/adif_propmodes.php:15
 msgctxt "Propagation Mode"
@@ -233,9 +234,9 @@ msgstr "Troposfærisk kanalisering"
 #: application/controllers/User.php:131 application/controllers/User.php:159
 #: application/controllers/User.php:430 application/controllers/User.php:431
 #: application/controllers/User.php:1243 application/controllers/User.php:1261
-#: application/controllers/User.php:1307 application/controllers/User.php:1565
-#: application/controllers/User.php:1703 application/controllers/User.php:1941
-#: application/controllers/User.php:1957 application/controllers/User.php:1981
+#: application/controllers/User.php:1307 application/controllers/User.php:1562
+#: application/controllers/User.php:1700 application/controllers/User.php:1938
+#: application/controllers/User.php:1954 application/controllers/User.php:1978
 #: application/controllers/User_options.php:8
 #: application/controllers/Usermode.php:14
 #: application/controllers/Version_Dialog.php:15
@@ -243,7 +244,9 @@ msgstr "Troposfærisk kanalisering"
 #: application/controllers/Webadif.php:10
 #: application/controllers/Webadif.php:103
 #: application/controllers/Zonechecker.php:16
-#: application/models/Club_model.php:85
+#: application/models/Club_model.php:85 application/controllers/User.php:1565
+#: application/controllers/User.php:1703 application/controllers/User.php:1941
+#: application/controllers/User.php:1957 application/controllers/User.php:1981
 msgid "You're not allowed to do that!"
 msgstr "Du har ikke lov til å gjøre det!"
 
@@ -351,12 +354,12 @@ msgstr "Aktiveringsplanlegger"
 #: application/views/activators/index.php:10
 #: application/views/interface_assets/header.php:174
 msgid "Gridsquare Activators"
-msgstr ""
+msgstr "Ruteaktivatorer"
 
 #: application/controllers/Activatorsmap.php:16
 #: application/views/activators/index.php:2
 msgid "Activators Map"
-msgstr ""
+msgstr "Aktivatorkart"
 
 #: application/controllers/Adif.php:60 application/controllers/Adif.php:72
 msgid "You're not allowed to access this functionality!"
@@ -479,11 +482,11 @@ msgstr "API-nøkkel %s har blitt slettet"
 
 #: application/controllers/Api_token.php:36
 msgid "Please provide a token name"
-msgstr ""
+msgstr "Oppgi et navn på tokenet"
 
 #: application/controllers/Api_token.php:45
 msgid "Please select at least one scope"
-msgstr ""
+msgstr "Velg minst ett tilgangsområde"
 
 #: application/controllers/Api_token.php:67
 msgid "API Token generated"
@@ -1149,7 +1152,7 @@ msgstr "Clublog QSL-import"
 
 #: application/controllers/Clublog.php:249
 msgid "No Club Log credentials provided."
-msgstr ""
+msgstr "Ingen påloggingsinformasjon for Club Log er oppgitt."
 
 #: application/controllers/Contest_admin.php:42
 msgid "Contests Administration"
@@ -1268,7 +1271,7 @@ msgid "Access denied"
 msgstr "Tilgang nektet"
 
 #: application/controllers/Contesting.php:1058
-#: application/controllers/User.php:1521
+#: application/controllers/User.php:1518 application/controllers/User.php:1521
 msgid "Incorrect username or password!"
 msgstr "Feil brukernavn eller passord!"
 
@@ -1584,17 +1587,17 @@ msgstr "Hvert bånd"
 #: application/controllers/Countychecker.php:73
 #: application/views/dbtools/index.php:156
 msgid "Gridsquare County checker"
-msgstr ""
+msgstr "Fylkessjekk for lokatorruter"
 
 #: application/controllers/Countychecker.php:500
 msgid "Invalid request"
-msgstr ""
+msgstr "Ugyldig forespørsel"
 
 #: application/controllers/Countychecker.php:577
 #: application/controllers/Wabtool.php:174
 #: application/controllers/Zonechecker.php:202
 msgid "Invalid gridsquare"
-msgstr ""
+msgstr "Ugyldig lokatorrute"
 
 #: application/controllers/Cron.php:37
 #: application/views/interface_assets/header.php:373
@@ -1810,7 +1813,7 @@ msgstr "Ingen data å migrere"
 
 #: application/controllers/Debug.php:198 application/controllers/Debug.php:203
 msgid "No migration possible"
-msgstr ""
+msgstr "Migrering er ikke mulig"
 
 #: application/controllers/Debug.php:268
 msgid "Wavelog was updated successfully!"
@@ -1896,7 +1899,7 @@ msgstr "Du har ikke angitt eQSL.cc-påloggingsinformasjonen din!"
 
 #: application/controllers/Eqsl.php:141
 msgid "Please chose a Station Location"
-msgstr ""
+msgstr "Velg en stasjonsplassering"
 
 #: application/controllers/Eqsl.php:145
 msgid "eQSL Import"
@@ -1937,7 +1940,7 @@ msgstr "Kunne ikke hente bildedata fra eQSL"
 
 #: application/controllers/Eqsl.php:397
 msgid "Check credentials. Login to eQSL denied"
-msgstr ""
+msgstr "Kontroller påloggingsinformasjonen. Pålogging til eQSL ble avvist"
 
 #: application/controllers/Eqsl.php:399 application/controllers/Eqsl.php:419
 msgid "eQSL image not available"
@@ -2028,43 +2031,47 @@ msgstr "SSO-autentisering er deaktivert. Sjekk konfigurasjonen din."
 
 #: application/controllers/Header_auth.php:92
 msgid "Sorry. This instance is currently in maintenance mode."
-msgstr ""
+msgstr "Beklager. Denne installasjonen er for øyeblikket i vedlikeholdsmodus."
 
 #: application/controllers/Header_auth.php:99
 msgid "User not found."
-msgstr ""
+msgstr "Brukeren ble ikke funnet."
 
 #: application/controllers/Header_auth.php:114
-#: application/controllers/User.php:1508
+#: application/controllers/User.php:1505
 msgid ""
 "You can't login to a clubstation directly. Use your personal account instead."
 msgstr ""
+"Du kan ikke logge inn direkte på en klubbstasjon. Bruk din personlige konto "
+"i stedet."
 
 #: application/controllers/Header_auth.php:119
 msgid ""
 "Sorry. This instance is currently in maintenance mode. Only administrators "
 "are currently allowed to log in."
 msgstr ""
+"Beklager. Denne installasjonen er for øyeblikket i vedlikeholdsmodus. Kun "
+"administratorer kan logge inn nå."
 
 #: application/controllers/Header_auth.php:368
 #: application/controllers/Header_auth.php:372
 msgid "Something went terribly wrong. Check the error log."
-msgstr ""
+msgstr "Noe gikk fryktelig galt. Sjekk feilloggen."
 
 #: application/controllers/Header_auth.php:448
 msgid "SSO Config Error. Check error log."
-msgstr ""
+msgstr "SSO-konfigurasjonsfeil. Sjekk feilloggen."
 
 #: application/controllers/Hrdlog.php:74 application/controllers/Hrdlog.php:75
 msgid "HRD Log upload for this station is disabled."
-msgstr ""
+msgstr "HRD Log-opplasting er deaktivert for denne stasjonen."
 
 #: application/controllers/Hrdlog.php:97
 #, php-format
 msgid "%d QSO is now uploaded to HRDlog"
 msgid_plural "%d QSOs are now uploaded to HRDlog"
-msgstr[0] "%d QSO er nå lastet opp til HRDlog"
-msgstr[1] "%d QSO-er er nå lastet opp til HRDlog"
+msgstr[0] "%d QSOer nå lastet opp til HRDlog"
+msgstr[1] "%d QSOer er nå lastet opp til HRDlog"
 
 #: application/controllers/Hrdlog.php:102
 msgid "No QSOs found to upload."
@@ -2115,46 +2122,48 @@ msgstr "Du må tilordne en paper type til etiketten før utskrift"
 #: application/controllers/Labeldesigner.php:149
 #: application/controllers/Qslpostcard.php:207
 msgid "No QSOs returned by get_sample_qsos()"
-msgstr ""
+msgstr "Ingen QSO-er returnert av get_sample_qsos()"
 
 #: application/controllers/Labeldesigner.php:156
 #: application/controllers/Qslpostcard.php:217
 msgid "PDF file was not created"
-msgstr ""
+msgstr "PDF-filen ble ikke opprettet"
 
 #: application/controllers/Labeldesigner.php:165
 msgid "Label PDF failed: "
-msgstr ""
+msgstr "Oppretting av etikett-PDF mislyktes: "
 
 #: application/controllers/Labeldesigner.php:180
 msgid ""
 "The label type of this template no longer exists. Please select another one "
 "before exporting."
 msgstr ""
+"Etikettypen for denne malen finnes ikke lenger. Velg en annen før du "
+"eksporterer."
 
 #: application/controllers/Labels.php:39 application/views/labels/index.php:31
 msgid "QSL Card Labels"
-msgstr ""
+msgstr "Etiketter for QSL-kort"
 
 #: application/controllers/Labels.php:70
 msgid "Create Label Type"
-msgstr ""
+msgstr "Opprett etikettype"
 
 #: application/controllers/Labels.php:77 application/controllers/Labels.php:534
 #: application/views/labels/create.php:22 application/views/labels/edit.php:22
 msgid "Label Name"
-msgstr ""
+msgstr "Etikettnavn"
 
 #: application/controllers/Labels.php:78 application/controllers/Labels.php:535
 #: application/views/labels/create.php:28 application/views/labels/edit.php:28
 #: application/views/labels/index.php:78
 msgid "Paper Type"
-msgstr ""
+msgstr "Papirtype"
 
 #: application/controllers/Labels.php:79 application/controllers/Labels.php:536
 #: application/views/labels/index.php:44 application/views/labels/index.php:79
 msgid "Measurement"
-msgstr ""
+msgstr "Måleenhet"
 
 #: application/controllers/Labels.php:80 application/controllers/Labels.php:537
 msgid "Top Margin"
@@ -3879,6 +3888,7 @@ msgid "Duplicate Station Location:"
 msgstr "Duplikat av stasjonslokasjon:"
 
 #: application/controllers/Station.php:305
+#: application/controllers/User.php:1583 application/controllers/User.php:1854
 #: application/controllers/User.php:1586 application/controllers/User.php:1857
 #, php-format
 msgid "Please check value for grid locator (%s)"
@@ -4370,22 +4380,24 @@ msgid ""
 "first time."
 msgstr ""
 
-#: application/controllers/User.php:1403
+#: application/controllers/User.php:1400 application/controllers/User.php:1403
 msgid "This is not allowed!"
 msgstr ""
 
+#: application/controllers/User.php:1437 application/controllers/User.php:1450
 #: application/controllers/User.php:1440 application/controllers/User.php:1453
 msgid "Login failed. Try again."
 msgstr ""
 
-#: application/controllers/User.php:1461
+#: application/controllers/User.php:1458
 #: application/views/interface_assets/header.php:445
 #: application/views/user/login.php:84
 #: application/views/visitor/layout/header.php:87
+#: application/controllers/User.php:1461
 msgid "Login"
 msgstr ""
 
-#: application/controllers/User.php:1511
+#: application/controllers/User.php:1508 application/controllers/User.php:1511
 msgid ""
 "Your account is locked, due to too many failed login-attempts. Please reset "
 "your password."
@@ -4393,59 +4405,63 @@ msgstr ""
 "Kontoen din er låst på grunn av for mange mislykkede innloggingsforsøk. "
 "Vennligst tilbakestill passordet ditt."
 
-#: application/controllers/User.php:1514
+#: application/controllers/User.php:1511 application/controllers/User.php:1514
 msgid "Direct login is disabled. Please use the SSO option to log in."
 msgstr ""
 
-#: application/controllers/User.php:1518
+#: application/controllers/User.php:1515 application/controllers/User.php:1518
 msgid ""
 "Sorry. This instance is currently in maintenance mode. If this message "
 "appears unexpectedly or keeps showing up, please contact an administrator. "
 "Only administrators are currently allowed to log in."
 msgstr ""
 
-#: application/controllers/User.php:1545
+#: application/controllers/User.php:1542 application/controllers/User.php:1545
 #, php-format
 msgid "User %s logged out."
 msgstr ""
 
-#: application/controllers/User.php:1568
+#: application/controllers/User.php:1565
 #: application/views/oqrs/request_grouped.php:19
 #: application/views/user/modals/first_login_wizard.php:26
+#: application/controllers/User.php:1568
 msgid "Station Name"
 msgstr ""
 
-#: application/controllers/User.php:1569 application/views/debug/index.php:848
+#: application/controllers/User.php:1566 application/views/debug/index.php:848
 #: application/views/public_search/result.php:17
 #: application/views/station_profile/create.php:60
 #: application/views/station_profile/edit.php:77
 #: application/views/stationsetup/linkedlocations.php:32
 #: application/views/stationsetup/stationsetup.php:157
 #: application/views/user/modals/first_login_wizard.php:34
+#: application/controllers/User.php:1569
 msgid "Station Callsign"
 msgstr ""
 
-#: application/controllers/User.php:1570
+#: application/controllers/User.php:1567
 #: application/views/station_profile/create.php:82
 #: application/views/station_profile/edit.php:99
 #: application/views/user/modals/first_login_wizard.php:42
+#: application/controllers/User.php:1570
 msgid "Station DXCC"
 msgstr ""
 
-#: application/controllers/User.php:1571
+#: application/controllers/User.php:1568 application/controllers/User.php:1571
 msgid "Station CQ Zone"
 msgstr ""
 
-#: application/controllers/User.php:1572
+#: application/controllers/User.php:1569 application/controllers/User.php:1572
 msgid "Station ITU Zone"
 msgstr ""
 
-#: application/controllers/User.php:1573
+#: application/controllers/User.php:1570
 #: application/views/user/modals/first_login_wizard.php:93
+#: application/controllers/User.php:1573
 msgid "Station Locator"
 msgstr ""
 
-#: application/controllers/User.php:1594
+#: application/controllers/User.php:1591 application/controllers/User.php:1594
 #, php-format
 msgid ""
 "Station created successfully! Welcome to Wavelog! To complete your station "
@@ -4454,35 +4470,38 @@ msgstr ""
 "Stasjon er opprettet! Velkommen til Wavelog! For å fullføre "
 "stasjonsoppsettet, klikk %sher%s."
 
-#: application/controllers/User.php:1597
+#: application/controllers/User.php:1594 application/controllers/User.php:1597
 msgid "Station setup failed! Please set up your station manually."
 msgstr "Stasjonsoppsettet mislyktes! Konfigurer stasjonen manuelt."
 
-#: application/controllers/User.php:1614
+#: application/controllers/User.php:1611 application/controllers/User.php:1614
 msgid "Password Reset is disabled on the Demo!"
 msgstr "Tilbakestilling av passord er deaktivert for demo-konto!"
 
-#: application/controllers/User.php:1628
+#: application/controllers/User.php:1625 application/controllers/User.php:1628
 msgid "Forgot Password"
 msgstr "Glemt passord"
 
-#: application/controllers/User.php:1678
+#: application/controllers/User.php:1675
 #: application/views/user/modals/more_actions_modal.php:88
+#: application/controllers/User.php:1678
 msgid "Email settings are incorrect."
 msgstr ""
 
+#: application/controllers/User.php:1679 application/controllers/User.php:1684
 #: application/controllers/User.php:1682 application/controllers/User.php:1687
 msgid "Password Reset Processed."
 msgstr "Tilbakestilling av passordet er utført."
 
-#: application/controllers/User.php:1793
+#: application/controllers/User.php:1790
 #: application/views/user/forgot_password.php:51
 #: application/views/user/reset_password.php:8
 #: application/views/user/reset_password.php:35
+#: application/controllers/User.php:1793
 msgid "Reset Password"
 msgstr "Tilbakestill passord"
 
-#: application/controllers/User.php:1819
+#: application/controllers/User.php:1816 application/controllers/User.php:1819
 #, php-format
 msgid ""
 "Couldn't set account to this username. Please try another one than \"%s\"."
@@ -4490,67 +4509,70 @@ msgstr ""
 "Kunne ikke sette kontoen til dette brukernavnet. Vennligst prøv et annet enn "
 "\"%s\"."
 
-#: application/controllers/User.php:1834
+#: application/controllers/User.php:1831 application/controllers/User.php:1834
 #, php-format
 msgid ""
 "Couldn't set account to this email. Please try another address than \"%s\"."
 msgstr ""
 
-#: application/controllers/User.php:1879
+#: application/controllers/User.php:1876 application/controllers/User.php:1879
 #, php-format
 msgid ""
 "You currently can't impersonate another user. You need to set %s to %s in "
 "your config.php!"
 msgstr ""
 
-#: application/controllers/User.php:1890
+#: application/controllers/User.php:1887
 #: application/views/user/modals/admin_impersonate_modal.php:36
+#: application/controllers/User.php:1890
 msgid ""
 "You currently can't impersonate another user. Please change the "
 "encryption_key in your config.php file first!"
 msgstr ""
 
-#: application/controllers/User.php:1897
+#: application/controllers/User.php:1894 application/controllers/User.php:1897
 msgid "Invalid Hash"
 msgstr ""
 
-#: application/controllers/User.php:1910
+#: application/controllers/User.php:1907 application/controllers/User.php:1910
 msgid "The impersonation hash is too old. Please try again."
 msgstr ""
 
-#: application/controllers/User.php:1917
+#: application/controllers/User.php:1914 application/controllers/User.php:1917
 msgid ""
 "You can't impersonate another user while you're not logged in as the source "
 "user"
 msgstr ""
 
-#: application/controllers/User.php:1923
+#: application/controllers/User.php:1920 application/controllers/User.php:1923
 msgid "There was a problem with your session. Please try again."
 msgstr ""
 
-#: application/controllers/User.php:1930
+#: application/controllers/User.php:1927 application/controllers/User.php:1930
 msgid "The requested user to impersonate does not exist"
 msgstr ""
 
-#: application/controllers/User.php:1951
+#: application/controllers/User.php:1948 application/controllers/User.php:1951
 msgid ""
 "Could not determine the correct permission level for the clubstation. Try "
 "again after re-login."
 msgstr ""
 
-#: application/controllers/User.php:1992 application/controllers/User.php:2004
-#: application/controllers/User.php:2010 application/controllers/User.php:2019
-#: application/controllers/User.php:2027
+#: application/controllers/User.php:1989 application/controllers/User.php:2001
+#: application/controllers/User.php:2007 application/controllers/User.php:2016
+#: application/controllers/User.php:2024 application/controllers/User.php:1992
+#: application/controllers/User.php:2004 application/controllers/User.php:2010
+#: application/controllers/User.php:2019 application/controllers/User.php:2027
 msgid "Ups.. Something went wrong. Try to log back in."
 msgstr ""
 
-#: application/controllers/User.php:2033
+#: application/controllers/User.php:2030 application/controllers/User.php:2033
 msgid ""
 "The ability to return quickly has been disabled after the security hash "
 "expired. Please log in again."
 msgstr ""
 
-#: application/controllers/User.php:2049
+#: application/controllers/User.php:2046 application/controllers/User.php:2049
 #, php-format
 msgid ""
 "You have been logged out of the account %s. Welcome back, %s, to your "
