@@ -1317,7 +1317,7 @@ $(function() {
 	if (message) {
 		// Escape HTML for tooltip to prevent XSS
 		let messageTooltip = message.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#039;');
-		messageDisplay = '<span data-bs-toggle="tooltip" title="' + messageTooltip + '">' + message + '</span>';
+		messageDisplay = '<span data-bs-toggle="tooltip" title="' + messageTooltip + '">' + messageTooltip + '</span>';
 	}
 	data[0].push(messageDisplay);
 

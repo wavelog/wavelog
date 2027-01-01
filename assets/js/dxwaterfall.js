@@ -5015,7 +5015,7 @@ var dxWaterfall = {
                 awards += ' <i class="fas fa-medal new-callsign-icon" title="' + lang_dxwaterfall_new_callsign + '"></i>';
             }
 
-            infoText += awards + ' ' + lang_dxwaterfall_comment + spotInfo.message;
+            infoText += awards + ' ' + lang_dxwaterfall_comment + escapeHtml(spotInfo.message);
         }
 
         // Update the div only when content actually changed
