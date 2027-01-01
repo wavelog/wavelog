@@ -19,7 +19,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2027-01-01 20:02+0000\n"
+"POT-Creation-Date: 2027-01-01 20:15+0000\n"
 "PO-Revision-Date: 2026-11-03 17:16+0000\n"
 "Last-Translator: Telectroboy <telectroboy@hotmail.com>\n"
 "Language-Team: French <https://translate.wavelog.org/projects/wavelog/main-"
@@ -2945,7 +2945,7 @@ msgid "Operator"
 msgstr "Opérateur"
 
 #: application/controllers/Logbook.php:1570
-#: application/controllers/Stationsetup.php:449
+#: application/controllers/Stationsetup.php:455
 #: application/views/awards/dxcc/index.php:466
 #: application/views/awards/wae/index.php:239
 #: application/views/countqsoby/index.php:18 application/views/csv/index.php:65
@@ -3706,7 +3706,7 @@ msgid "last updated"
 msgstr "dernière mise à jour"
 
 #: application/controllers/Radio.php:138
-#: application/controllers/Stationsetup.php:427
+#: application/controllers/Stationsetup.php:433
 #: application/views/api/index.php:74 application/views/bands/bandedges.php:32
 #: application/views/club/permissions.php:317
 #: application/views/contest_admin/add.php:69
@@ -3728,7 +3728,7 @@ msgid "Edit"
 msgstr "Editer"
 
 #: application/controllers/Radio.php:139
-#: application/controllers/Stationsetup.php:440
+#: application/controllers/Stationsetup.php:446
 #: application/views/api/index.php:84 application/views/api/index.php:174
 #: application/views/bands/bandedges.php:33
 #: application/views/club/permissions.php:375
@@ -3910,7 +3910,7 @@ msgid "Empty Logbook"
 msgstr "Carnet vide"
 
 #: application/controllers/Station.php:35
-#: application/controllers/Stationsetup.php:277
+#: application/controllers/Stationsetup.php:283
 msgid "Create Station Location"
 msgstr "Créer un emplacement de station"
 
@@ -3951,8 +3951,8 @@ msgstr "Configuration de la station"
 
 #: application/controllers/Stationsetup.php:91
 #: application/controllers/Stationsetup.php:119
-#: application/controllers/Stationsetup.php:463
-#: application/controllers/Stationsetup.php:477
+#: application/controllers/Stationsetup.php:469
+#: application/controllers/Stationsetup.php:483
 msgid "Not allowed"
 msgstr "Interdit"
 
@@ -3962,7 +3962,7 @@ msgstr "Interdit"
 #: application/controllers/Stationsetup.php:169
 #: application/controllers/Stationsetup.php:182
 #: application/controllers/Stationsetup.php:203
-#: application/controllers/Stationsetup.php:504
+#: application/controllers/Stationsetup.php:510
 #: application/views/activationplanner/index.php:36
 #: application/views/contesting/logger/components/qso-form.php:31
 #: application/views/contesting/logger/components/qso-form.php:34
@@ -3995,11 +3995,18 @@ msgstr "Modifier les emplacements liés"
 msgid "Edit visitor site"
 msgstr "Modifier le site du visiteur"
 
-#: application/controllers/Stationsetup.php:263
+#: application/controllers/Stationsetup.php:251
+#: application/views/stationsetup/stationsetup.php:4
+msgid "Invalid characters entered in link! Enter only the slug."
+msgstr ""
+"Caractères invalides saisis dans le lien ! Veuillez saisir uniquement le "
+"slug."
+
+#: application/controllers/Stationsetup.php:269
 msgid "Error. Link is already in use!"
 msgstr "Erreur. Le lien est déjà utilisé !"
 
-#: application/controllers/Stationsetup.php:304
+#: application/controllers/Stationsetup.php:310
 #: application/views/debug/index.php:920
 #: application/views/options/appearance.php:31
 #: application/views/options/appearance.php:40
@@ -4016,19 +4023,19 @@ msgstr "Erreur. Le lien est déjà utilisé !"
 msgid "Disabled"
 msgstr "Désactivé"
 
-#: application/controllers/Stationsetup.php:312
+#: application/controllers/Stationsetup.php:318
 #: application/views/stationsetup/stationsetup.php:59
 msgid "Set as Active Logbook"
 msgstr "Activer ce journal"
 
-#: application/controllers/Stationsetup.php:314
+#: application/controllers/Stationsetup.php:320
 #: application/views/interface_assets/header.php:702
 #: application/views/stationsetup/stationsetup.php:61
 #: application/views/view_log/index.php:6
 msgid "Active Logbook"
 msgstr "Journal actif"
 
-#: application/controllers/Stationsetup.php:321
+#: application/controllers/Stationsetup.php:327
 #: application/views/stationsetup/stationsetup.php:70
 #, php-format
 msgid ""
@@ -4039,34 +4046,34 @@ msgstr ""
 "Vous devez relier tous les emplacements associés ici à un autre journal de "
 "bord."
 
-#: application/controllers/Stationsetup.php:329
+#: application/controllers/Stationsetup.php:335
 #: application/views/stationsetup/stationsetup.php:8
 #: application/views/stationsetup/stationsetup.php:78
 msgid "Edit Visitor Link"
 msgstr ""
 
-#: application/controllers/Stationsetup.php:331
+#: application/controllers/Stationsetup.php:337
 #: application/views/stationsetup/stationsetup.php:85
 msgid "View Public Page for Logbook: "
 msgstr "Voir la page publique pour le journal de bord : "
 
-#: application/controllers/Stationsetup.php:332
+#: application/controllers/Stationsetup.php:338
 #: application/views/stationsetup/stationsetup.php:92
 msgid "Are you sure you want to delete the public slug?"
 msgstr "Êtes-vous sûr de vouloir supprimer le slug public ?"
 
-#: application/controllers/Stationsetup.php:332
+#: application/controllers/Stationsetup.php:338
 #: application/views/stationsetup/stationsetup.php:91
 msgid "Delete Public Slug"
 msgstr ""
 
-#: application/controllers/Stationsetup.php:333
+#: application/controllers/Stationsetup.php:339
 #: application/views/stationsetup/stationsetup.php:5
 #: application/views/stationsetup/stationsetup.php:98
 msgid "Edit Export Map Options"
 msgstr ""
 
-#: application/controllers/Stationsetup.php:417
+#: application/controllers/Stationsetup.php:423
 #: application/views/stationsetup/stationsetup.php:190
 #, php-format
 msgid ""
@@ -4074,17 +4081,17 @@ msgid ""
 msgstr ""
 "Êtes-vous sûr de vouloir faire du profil de station %s la station active ?"
 
-#: application/controllers/Stationsetup.php:417
+#: application/controllers/Stationsetup.php:423
 #: application/views/stationsetup/stationsetup.php:190
 msgid "Set Active"
 msgstr "Définir actif"
 
-#: application/controllers/Stationsetup.php:419
+#: application/controllers/Stationsetup.php:425
 #: application/views/stationsetup/stationsetup.php:192
 msgid "Active Station"
 msgstr "Station active"
 
-#: application/controllers/Stationsetup.php:422
+#: application/controllers/Stationsetup.php:428
 #: application/views/interface_assets/header.php:138
 #: application/views/logbookadvanced/mergedialog.php:16
 #: application/views/logbookadvanced/mergedialog.php:39
@@ -4102,18 +4109,18 @@ msgid_plural "QSOs"
 msgstr[0] "QSO"
 msgstr[1] "QSOs"
 
-#: application/controllers/Stationsetup.php:431
+#: application/controllers/Stationsetup.php:437
 #: application/views/stationsetup/stationsetup.php:221
 msgid "Are you sure you want to delete all QSOs within this station profile?"
 msgstr "Etes-vous certain de supprimer tous les QSO de cette station ?"
 
-#: application/controllers/Stationsetup.php:431
+#: application/controllers/Stationsetup.php:437
 #: application/views/stationsetup/stationsetup.php:171
 #: application/views/stationsetup/stationsetup.php:226
 msgid "Empty Log"
 msgstr "Journal vide"
 
-#: application/controllers/Stationsetup.php:435
+#: application/controllers/Stationsetup.php:441
 #: application/models/Labeldesigner_model.php:74
 #: application/models/Qslpostcard_model.php:78
 #: application/views/stationsetup/stationsetup.php:164
@@ -4121,7 +4128,7 @@ msgstr "Journal vide"
 msgid "Copy"
 msgstr "Copier"
 
-#: application/controllers/Stationsetup.php:440
+#: application/controllers/Stationsetup.php:446
 #: application/views/stationsetup/stationsetup.php:231
 #, php-format
 msgid ""
@@ -4131,7 +4138,7 @@ msgstr ""
 "Etes-vous certain de supprimer le profil de station '%s' ? Cela supprimera "
 "tous les QSO de cette station."
 
-#: application/controllers/Stationsetup.php:447
+#: application/controllers/Stationsetup.php:453
 #: application/views/qso/edit_ajax.php:220
 #: application/views/station_profile/create.php:85
 #: application/views/station_profile/edit.php:102
@@ -4140,11 +4147,11 @@ msgstr ""
 msgid "Please select one"
 msgstr "Veuillez en choisir un"
 
-#: application/controllers/Stationsetup.php:530
+#: application/controllers/Stationsetup.php:536
 msgid "Edit Export Map options"
 msgstr "Modifier les options d'exportation de la carte"
 
-#: application/controllers/Stationsetup.php:561
+#: application/controllers/Stationsetup.php:567
 msgid "Station location list"
 msgstr "Liste des emplacements des stations"
 
@@ -23778,12 +23785,6 @@ msgstr ""
 msgctxt "Station Locations"
 msgid "Import Locations"
 msgstr ""
-
-#: application/views/stationsetup/stationsetup.php:4
-msgid "Invalid characters entered in link! Enter only the slug."
-msgstr ""
-"Caractères invalides saisis dans le lien ! Veuillez saisir uniquement le "
-"slug."
 
 #: application/views/stationsetup/stationsetup.php:6
 msgid "Edit Container Name"

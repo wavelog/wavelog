@@ -11,7 +11,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2027-01-01 20:02+0000\n"
+"POT-Creation-Date: 2027-01-01 20:15+0000\n"
 "PO-Revision-Date: 2026-11-09 06:59+0000\n"
 "Last-Translator: om8hop <om8hop@gmail.com>\n"
 "Language-Team: Slovak <https://translate.wavelog.org/projects/wavelog/main-"
@@ -2916,7 +2916,7 @@ msgid "Operator"
 msgstr "Operátor"
 
 #: application/controllers/Logbook.php:1570
-#: application/controllers/Stationsetup.php:449
+#: application/controllers/Stationsetup.php:455
 #: application/views/awards/dxcc/index.php:466
 #: application/views/awards/wae/index.php:239
 #: application/views/countqsoby/index.php:18 application/views/csv/index.php:65
@@ -3669,7 +3669,7 @@ msgid "last updated"
 msgstr "naposledy aktualizované"
 
 #: application/controllers/Radio.php:138
-#: application/controllers/Stationsetup.php:427
+#: application/controllers/Stationsetup.php:433
 #: application/views/api/index.php:74 application/views/bands/bandedges.php:32
 #: application/views/club/permissions.php:317
 #: application/views/contest_admin/add.php:69
@@ -3691,7 +3691,7 @@ msgid "Edit"
 msgstr "Upraviť"
 
 #: application/controllers/Radio.php:139
-#: application/controllers/Stationsetup.php:440
+#: application/controllers/Stationsetup.php:446
 #: application/views/api/index.php:84 application/views/api/index.php:174
 #: application/views/bands/bandedges.php:33
 #: application/views/club/permissions.php:375
@@ -3870,7 +3870,7 @@ msgid "Empty Logbook"
 msgstr "Prázdny denník"
 
 #: application/controllers/Station.php:35
-#: application/controllers/Stationsetup.php:277
+#: application/controllers/Stationsetup.php:283
 msgid "Create Station Location"
 msgstr "Zadať polohu stanice"
 
@@ -3911,8 +3911,8 @@ msgstr "Nastavenie stanice"
 
 #: application/controllers/Stationsetup.php:91
 #: application/controllers/Stationsetup.php:119
-#: application/controllers/Stationsetup.php:463
-#: application/controllers/Stationsetup.php:477
+#: application/controllers/Stationsetup.php:469
+#: application/controllers/Stationsetup.php:483
 msgid "Not allowed"
 msgstr "Nie je dovolené"
 
@@ -3922,7 +3922,7 @@ msgstr "Nie je dovolené"
 #: application/controllers/Stationsetup.php:169
 #: application/controllers/Stationsetup.php:182
 #: application/controllers/Stationsetup.php:203
-#: application/controllers/Stationsetup.php:504
+#: application/controllers/Stationsetup.php:510
 #: application/views/activationplanner/index.php:36
 #: application/views/contesting/logger/components/qso-form.php:31
 #: application/views/contesting/logger/components/qso-form.php:34
@@ -3955,11 +3955,16 @@ msgstr "Upraviť prepojené polohy"
 msgid "Edit visitor site"
 msgstr "Upraviť stránku návštevníka"
 
-#: application/controllers/Stationsetup.php:263
+#: application/controllers/Stationsetup.php:251
+#: application/views/stationsetup/stationsetup.php:4
+msgid "Invalid characters entered in link! Enter only the slug."
+msgstr ""
+
+#: application/controllers/Stationsetup.php:269
 msgid "Error. Link is already in use!"
 msgstr "Chyba. Odkaz sa už používa!"
 
-#: application/controllers/Stationsetup.php:304
+#: application/controllers/Stationsetup.php:310
 #: application/views/debug/index.php:920
 #: application/views/options/appearance.php:31
 #: application/views/options/appearance.php:40
@@ -3976,19 +3981,19 @@ msgstr "Chyba. Odkaz sa už používa!"
 msgid "Disabled"
 msgstr "Vypnuté"
 
-#: application/controllers/Stationsetup.php:312
+#: application/controllers/Stationsetup.php:318
 #: application/views/stationsetup/stationsetup.php:59
 msgid "Set as Active Logbook"
 msgstr "Nastaviť ako aktívny denník"
 
-#: application/controllers/Stationsetup.php:314
+#: application/controllers/Stationsetup.php:320
 #: application/views/interface_assets/header.php:702
 #: application/views/stationsetup/stationsetup.php:61
 #: application/views/view_log/index.php:6
 msgid "Active Logbook"
 msgstr "Aktívny denník"
 
-#: application/controllers/Stationsetup.php:321
+#: application/controllers/Stationsetup.php:327
 #: application/views/stationsetup/stationsetup.php:70
 #, php-format
 msgid ""
@@ -3998,51 +4003,51 @@ msgstr ""
 "Naozaj chcete odstrániť denník spojení stanice %s? Všetky stanovištia "
 "priradené k tomuto denníku musíte znova priradiť k inému denníku."
 
-#: application/controllers/Stationsetup.php:329
+#: application/controllers/Stationsetup.php:335
 #: application/views/stationsetup/stationsetup.php:8
 #: application/views/stationsetup/stationsetup.php:78
 msgid "Edit Visitor Link"
 msgstr "Upraviť odkaz pre návštevníkov"
 
-#: application/controllers/Stationsetup.php:331
+#: application/controllers/Stationsetup.php:337
 #: application/views/stationsetup/stationsetup.php:85
 msgid "View Public Page for Logbook: "
 msgstr "Zobraziť verejnú stránku pre denník: "
 
-#: application/controllers/Stationsetup.php:332
+#: application/controllers/Stationsetup.php:338
 #: application/views/stationsetup/stationsetup.php:92
 msgid "Are you sure you want to delete the public slug?"
 msgstr "Naozaj chcete odstrániť verejný identifikátor?"
 
-#: application/controllers/Stationsetup.php:332
+#: application/controllers/Stationsetup.php:338
 #: application/views/stationsetup/stationsetup.php:91
 msgid "Delete Public Slug"
 msgstr "Odstrániť verejný identifikátor URL"
 
-#: application/controllers/Stationsetup.php:333
+#: application/controllers/Stationsetup.php:339
 #: application/views/stationsetup/stationsetup.php:5
 #: application/views/stationsetup/stationsetup.php:98
 msgid "Edit Export Map Options"
 msgstr "Upraviť možnosti exportu mapy"
 
-#: application/controllers/Stationsetup.php:417
+#: application/controllers/Stationsetup.php:423
 #: application/views/stationsetup/stationsetup.php:190
 #, php-format
 msgid ""
 "Are you sure you want to make the station profile %s the active station?"
 msgstr "Si si istý, že chceš nastaviť profil stanice %s ako aktívnu stanicu?"
 
-#: application/controllers/Stationsetup.php:417
+#: application/controllers/Stationsetup.php:423
 #: application/views/stationsetup/stationsetup.php:190
 msgid "Set Active"
 msgstr "Aktivovať"
 
-#: application/controllers/Stationsetup.php:419
+#: application/controllers/Stationsetup.php:425
 #: application/views/stationsetup/stationsetup.php:192
 msgid "Active Station"
 msgstr "Aktívna stanica"
 
-#: application/controllers/Stationsetup.php:422
+#: application/controllers/Stationsetup.php:428
 #: application/views/interface_assets/header.php:138
 #: application/views/logbookadvanced/mergedialog.php:16
 #: application/views/logbookadvanced/mergedialog.php:39
@@ -4061,18 +4066,18 @@ msgstr[0] "QSO"
 msgstr[1] "QSO"
 msgstr[2] "QSO"
 
-#: application/controllers/Stationsetup.php:431
+#: application/controllers/Stationsetup.php:437
 #: application/views/stationsetup/stationsetup.php:221
 msgid "Are you sure you want to delete all QSOs within this station profile?"
 msgstr "Naozaj chcete odstrániť všetky QSO v tomto profile stanice?"
 
-#: application/controllers/Stationsetup.php:431
+#: application/controllers/Stationsetup.php:437
 #: application/views/stationsetup/stationsetup.php:171
 #: application/views/stationsetup/stationsetup.php:226
 msgid "Empty Log"
 msgstr "Prázdny denník"
 
-#: application/controllers/Stationsetup.php:435
+#: application/controllers/Stationsetup.php:441
 #: application/models/Labeldesigner_model.php:74
 #: application/models/Qslpostcard_model.php:78
 #: application/views/stationsetup/stationsetup.php:164
@@ -4080,7 +4085,7 @@ msgstr "Prázdny denník"
 msgid "Copy"
 msgstr "Kopírovať"
 
-#: application/controllers/Stationsetup.php:440
+#: application/controllers/Stationsetup.php:446
 #: application/views/stationsetup/stationsetup.php:231
 #, php-format
 msgid ""
@@ -4090,7 +4095,7 @@ msgstr ""
 "Naozaj chcete odstrániť profil stanice „%s“? Týmto sa odstránia všetky QSO "
 "patriace do tohto profilu."
 
-#: application/controllers/Stationsetup.php:447
+#: application/controllers/Stationsetup.php:453
 #: application/views/qso/edit_ajax.php:220
 #: application/views/station_profile/create.php:85
 #: application/views/station_profile/edit.php:102
@@ -4099,11 +4104,11 @@ msgstr ""
 msgid "Please select one"
 msgstr "Prosím vyberte jeden"
 
-#: application/controllers/Stationsetup.php:530
+#: application/controllers/Stationsetup.php:536
 msgid "Edit Export Map options"
 msgstr "Upraviť možnosti exportu mapy"
 
-#: application/controllers/Stationsetup.php:561
+#: application/controllers/Stationsetup.php:567
 msgid "Station location list"
 msgstr "Zoznam polôh staníc"
 
@@ -23474,10 +23479,6 @@ msgstr ""
 #: application/views/stationsetup/locationlist.php:143
 msgctxt "Station Locations"
 msgid "Import Locations"
-msgstr ""
-
-#: application/views/stationsetup/stationsetup.php:4
-msgid "Invalid characters entered in link! Enter only the slug."
 msgstr ""
 
 #: application/views/stationsetup/stationsetup.php:6
