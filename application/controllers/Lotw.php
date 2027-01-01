@@ -1099,6 +1099,13 @@ class Lotw extends CI_Controller {
 		HB9HIL, July 2024
 	*/
 	public function load_users() {
+		$this->load->helper('cronauth');
+		if (!cronauth_allowed(99)) {
+			// return a 403
+			$this->output->set_status_header(403);
+			exit();
+		}
+
 		$this->load->model('Update_model');
         $result = $this->Update_model->lotw_users();
         echo $result;
