@@ -1935,7 +1935,7 @@ class Awards extends CI_Controller {
 		$data['user_map_custom'] = $this->optionslib->get_map_custom();
 
 		// Render page
-		$data['page_title'] = __("Awards - SIG - ") . $type;
+		$data['page_title'] = __("Awards - SIG - ") . html_escape($type);
 		$this->load->view('interface_assets/header', $data);
 		$this->load->view('awards/sig/qso_list');
 		$this->load->view('interface_assets/footer');

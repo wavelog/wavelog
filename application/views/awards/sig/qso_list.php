@@ -38,7 +38,7 @@
             echo '<div class="alert alert-danger" role="alert">' . __("Nothing found!") . '</div>';
         }
         ?>
-            <p><a href="<?php echo site_url('/awards/sigexportadif/' . $type); ?>" title="<?= __("Export QSOs to ADIF"); ?>" target="_blank" class="btn btn-primary"><?= __("Export QSOs to ADIF"); ?></a></p>
+            <p><a href="<?php echo site_url('/awards/sigexportadif/' . rawurlencode($type)); ?>" title="<?= __("Export QSOs to ADIF"); ?>" target="_blank" class="btn btn-primary"><?= __("Export QSOs to ADIF"); ?></a></p>
         </div>
     </div>
 </div>
