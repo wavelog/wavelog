@@ -2,6 +2,12 @@
 
 class Lookup_model extends CI_Model{
 
+	/**
+	 * Get the worked/confirmed status of a callsign per satellite for the given station locations.
+	 *
+	 * @param array $queryinfo Needs 'sats', 'callsign' and 'location_list' (quoted, comma separated station ids)
+	 * @return array Satellite name => '-', 'W' or confirmation letters
+	 */
 	function getSatResult($queryinfo){
 		$resultArray = [];
 		foreach ($queryinfo['sats'] as $sat) {
@@ -13,7 +19,7 @@ class Lookup_model extends CI_Model{
 			MAX(case when col_eqsl_qsl_rcvd = 'Y' then 1 else 0 end) as eqsl,
 			MAX(case when col_qrzcom_qso_download_status = 'Y' then 1 else 0 end) as qrz,
 			MAX(case when col_clublog_qso_download_status = 'Y' then 1 else 0 end) as clublog
-			FROM ".$this->config->item('table_name')." WHERE COL_PROP_MODE = 'SAT' AND COL_CALL = ?
+			FROM ".$this->config->item('table_name')." WHERE station_id in (".$queryinfo['location_list'].") AND COL_PROP_MODE = 'SAT' AND COL_CALL = ?
 			GROUP BY COL_SAT_NAME";
 		$query = $this->db->query($sql, [$queryinfo['callsign']]);
 		foreach ($query->result() as $sat) {
