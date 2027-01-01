@@ -103,6 +103,14 @@ class API_Model extends CI_Model {
 		}
 	}
 
+	/**
+	 * Get the access rights of an API key
+	 *
+	 * @param string $key
+	 *
+	 * @return string 'r' or 'rw', otherwise an error text. Some callers look for
+	 *                an 'r' in the result, so error texts must not contain one.
+	 */
 	function access($key = '') {
 
 		// No key = no access, mate
@@ -116,6 +124,9 @@ class API_Model extends CI_Model {
 
 		if ($query->num_rows() > 0) {
 			foreach ($query->result() as $row) {
+				if (!$this->_club_access_valid($row)) {
+					return $status = "No Key Found";
+				}
 				if ($row->status == "active") {
 					return $status = $row->rights;
 				} else {
@@ -125,6 +136,24 @@ class API_Model extends CI_Model {
 		} else {
 			return $status = "No Key Found";
 		}
+	}
+
+	/**
+	 * Check if the creator of a clubstation key may still access the club.
+	 * Same rules as Api_v2::resolve_club_context().
+	 *
+	 * @param object $row Row of the api table
+	 *
+	 * @return bool
+	 */
+	private function _club_access_valid($row) {
+		if (!$this->config->item('special_callsign') || $row->created_by == $row->user_id) {
+			return true;
+		}
+
+		$this->load->model('club_model');
+		return $this->club_model->get_permission_noui($row->user_id, $row->created_by) > 0
+			|| $this->user_model->is_admin($row->created_by);
 	}
 
 	function authorize($key = '') {

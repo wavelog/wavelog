@@ -728,6 +728,11 @@ class User_Model extends CI_Model {
 
 		if($this->session->userdata('user_id'))
 		{
+			if (!$this->_refresh_impersonation()) {
+				$this->clear_session();
+				return 0;
+			}
+
 			$user_id = $this->session->userdata('user_id');
 			$user_type = $this->session->userdata('user_type');
 			$src_user_type = $this->session->userdata('cd_src_user_type');
@@ -763,6 +768,30 @@ class User_Model extends CI_Model {
 		} else {
 			return 0;
 		}
+	}
+
+	/**
+	 * Re-check the rights behind an impersonated session, they may have been
+	 * changed or withdrawn since the switch. Updates the club permission level.
+	 *
+	 * @return bool false if the source user may no longer impersonate this account
+	 */
+	private function _refresh_impersonation() {
+		$source_uid = $this->session->userdata('source_uid');
+		if (empty($source_uid) || $this->is_admin($source_uid)) {
+			return true;
+		}
+
+		// Only admins may impersonate regular users
+		if ($this->session->userdata('clubstation') != 1) {
+			return false;
+		}
+
+		$this->load->model('club_model');
+		$p_level = (int) $this->club_model->get_permission_noui($this->session->userdata('user_id'), $source_uid);
+		$this->session->set_userdata('cd_p_level', $p_level);
+
+		return $p_level >= 3;
 	}
 
 	/**
