@@ -59,7 +59,7 @@
 </div>
 <script>var gridsquaremap = true;
 var type = "worked";
-var dxcc = '<?php echo $dxcc; ?>';
+var dxcc = <?php echo js_escape($dxcc); ?>;
 <?php
     echo 'var jslayer ="' . $layer .'";';
     echo "var jsattribution ='" . $attribution . "';";

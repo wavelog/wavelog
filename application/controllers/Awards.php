@@ -1669,7 +1669,7 @@ class Awards extends CI_Controller {
 
     public function gridmaster($dxcc) {
       $dxcc = $this->security->xss_clean($dxcc);
-      $data['page_title'] = __("Awards - ").strtoupper($dxcc)." Gridmaster";
+      $data['page_title'] = __("Awards - ").html_escape(strtoupper($dxcc))." Gridmaster";
 
       $this->load->model('bands');
       $this->load->model('gridmap_model');

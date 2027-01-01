@@ -246,6 +246,12 @@ class Stationsetup extends CI_Controller {
 		$name = $this->input->post('name', true);
 		$id = $this->input->post('id', true);
 
+		// Same rule as in the form
+		if (!preg_match('/^[a-zA-Z0-9-]+$/D', $name ?? '')) {
+			echo json_encode(['success' => 0, 'flashdata' => __("Invalid characters entered in link! Enter only the slug.")]);
+			return;
+		}
+
 		$this->load->model('stationsetup_model');
 		$result = $this->stationsetup_model->is_public_slug_available($name);
 		if (!($result)) {

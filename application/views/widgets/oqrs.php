@@ -69,7 +69,7 @@ To use this widget insert this Element:
 <body>
     <div class="widget container d-flex">
         <div class="left-column">
-            <a href="<?php echo $logo_url; ?>" target="_blank"><img class="widgetLogo" src="<?php echo $this->paths->cache_buster('/assets/logo/' . $this->optionslib->get_logo('header_logo', $theme) . '.png'); ?>" alt="Logo" /></a>
+            <a href="<?php echo html_escape($logo_url); ?>" target="_blank"><img class="widgetLogo" src="<?php echo $this->paths->cache_buster('/assets/logo/' . $this->optionslib->get_logo('header_logo', $theme) . '.png'); ?>" alt="Logo" /></a>
         </div>
         <div class="right-column">
             <div class="top-right">
@@ -87,7 +87,7 @@ To use this widget insert this Element:
                         </div>
                         <div class="col-auto">
                             <input type="hidden" name="widget" value="true">
-							<input hidden class="form-control me-sm-2 w-auto" id="slug" type="search" name="slug" value = '<?php echo $slug; ?>'>
+							<input hidden class="form-control me-sm-2 w-auto" id="slug" type="search" name="slug" value = '<?php echo html_escape($slug); ?>'>
                             <button type="submit" class="btn btn-sm btn-primary"><?= __("Submit Request"); ?></button>
                         </div>
                     </div>
