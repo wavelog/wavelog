@@ -55,7 +55,7 @@ class Webadif extends CI_Controller {
 	 * Function gets all QSOs from given station_id, that are not previously uploaded to webADIF consumer.
 	 * Adif is build for each qso, and then uploaded, one at a time
 	 */
-	function mass_upload_qsos($station_id, $webadif_api_key, $webadif_api_url, $trusted = false) {
+	private function mass_upload_qsos($station_id, $webadif_api_key, $webadif_api_url, $trusted = false) {
 		$i = 0;
 		$data['qsos'] = $this->logbook_model->get_webadif_qsos($station_id, null, null, $trusted);
 		$errormessages=array();
