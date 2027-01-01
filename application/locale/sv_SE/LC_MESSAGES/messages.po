@@ -249,6 +249,9 @@ msgstr "Troposfärisk ducting"
 #: application/controllers/Zonechecker.php:16
 #: application/models/Club_model.php:85 application/controllers/Band.php:22
 #: application/controllers/Qslprint.php:161
+#: application/controllers/User.php:1565 application/controllers/User.php:1703
+#: application/controllers/User.php:1941 application/controllers/User.php:1957
+#: application/controllers/User.php:1981
 msgid "You're not allowed to do that!"
 msgstr "Det är inte tillåtet!"
 
@@ -1276,7 +1279,7 @@ msgid "Access denied"
 msgstr "Åtkomst nekad"
 
 #: application/controllers/Contesting.php:1058
-#: application/controllers/User.php:1518
+#: application/controllers/User.php:1518 application/controllers/User.php:1521
 msgid "Incorrect username or password!"
 msgstr "Fel användarnamn eller lösenord!"
 
@@ -2042,7 +2045,7 @@ msgid "User not found."
 msgstr "Användare hittades inte."
 
 #: application/controllers/Header_auth.php:114
-#: application/controllers/User.php:1505
+#: application/controllers/User.php:1505 application/controllers/User.php:1508
 msgid ""
 "You can't login to a clubstation directly. Use your personal account instead."
 msgstr ""
@@ -3911,6 +3914,7 @@ msgstr "Duplicera stationsplats:"
 
 #: application/controllers/Station.php:305
 #: application/controllers/User.php:1583 application/controllers/User.php:1854
+#: application/controllers/User.php:1586 application/controllers/User.php:1857
 #, php-format
 msgid "Please check value for grid locator (%s)"
 msgstr "Kontrollera värdet för Lokatorrutan (%s)"
@@ -4410,11 +4414,12 @@ msgstr ""
 "Grattis! Wavelog installerades framgångsrikt. Du kan nu logga in för första "
 "gången."
 
-#: application/controllers/User.php:1400
+#: application/controllers/User.php:1400 application/controllers/User.php:1403
 msgid "This is not allowed!"
 msgstr "Det här är inte tillåtet!"
 
 #: application/controllers/User.php:1437 application/controllers/User.php:1450
+#: application/controllers/User.php:1440 application/controllers/User.php:1453
 msgid "Login failed. Try again."
 msgstr "Inloggning misslyckades. Försök igen."
 
@@ -4422,10 +4427,11 @@ msgstr "Inloggning misslyckades. Försök igen."
 #: application/views/interface_assets/header.php:445
 #: application/views/user/login.php:84
 #: application/views/visitor/layout/header.php:87
+#: application/controllers/User.php:1461
 msgid "Login"
 msgstr "Logga in"
 
-#: application/controllers/User.php:1508
+#: application/controllers/User.php:1508 application/controllers/User.php:1511
 msgid ""
 "Your account is locked, due to too many failed login-attempts. Please reset "
 "your password."
@@ -4433,12 +4439,12 @@ msgstr ""
 "Ditt konto är låst på grund av för många misslyckade inloggningsförsök. "
 "Vänligen återställ ditt lösenord."
 
-#: application/controllers/User.php:1511
+#: application/controllers/User.php:1511 application/controllers/User.php:1514
 msgid "Direct login is disabled. Please use the SSO option to log in."
 msgstr ""
 "Direktinloggning är inaktiverad. Använd SSO-alternativet för att logga in."
 
-#: application/controllers/User.php:1515
+#: application/controllers/User.php:1515 application/controllers/User.php:1518
 msgid ""
 "Sorry. This instance is currently in maintenance mode. If this message "
 "appears unexpectedly or keeps showing up, please contact an administrator. "
@@ -4448,7 +4454,7 @@ msgstr ""
 "meddelande visas oväntat eller fortsätter att visas, vänligen kontakta en "
 "administratör. Endast administratörer får för närvarande logga in."
 
-#: application/controllers/User.php:1542
+#: application/controllers/User.php:1542 application/controllers/User.php:1545
 #, php-format
 msgid "User %s logged out."
 msgstr "Användare %s loggade ut."
@@ -4456,6 +4462,7 @@ msgstr "Användare %s loggade ut."
 #: application/controllers/User.php:1565
 #: application/views/oqrs/request_grouped.php:19
 #: application/views/user/modals/first_login_wizard.php:26
+#: application/controllers/User.php:1568
 msgid "Station Name"
 msgstr "Stationsnamn"
 
@@ -4466,6 +4473,7 @@ msgstr "Stationsnamn"
 #: application/views/stationsetup/linkedlocations.php:32
 #: application/views/stationsetup/stationsetup.php:157
 #: application/views/user/modals/first_login_wizard.php:34
+#: application/controllers/User.php:1569
 msgid "Station Callsign"
 msgstr "Stationsanropssignal"
 
@@ -4473,23 +4481,25 @@ msgstr "Stationsanropssignal"
 #: application/views/station_profile/create.php:82
 #: application/views/station_profile/edit.php:99
 #: application/views/user/modals/first_login_wizard.php:42
+#: application/controllers/User.php:1570
 msgid "Station DXCC"
 msgstr "Station DXCC"
 
-#: application/controllers/User.php:1568
+#: application/controllers/User.php:1568 application/controllers/User.php:1571
 msgid "Station CQ Zone"
 msgstr "Station CQ-zon"
 
-#: application/controllers/User.php:1569
+#: application/controllers/User.php:1569 application/controllers/User.php:1572
 msgid "Station ITU Zone"
 msgstr "Station ITU-zon"
 
 #: application/controllers/User.php:1570
 #: application/views/user/modals/first_login_wizard.php:93
+#: application/controllers/User.php:1573
 msgid "Station Locator"
 msgstr "Stationens Lokatorsruta"
 
-#: application/controllers/User.php:1591
+#: application/controllers/User.php:1591 application/controllers/User.php:1594
 #, php-format
 msgid ""
 "Station created successfully! Welcome to Wavelog! To complete your station "
@@ -4498,25 +4508,27 @@ msgstr ""
 "Station framgångsrikt skapad! Välkommen till Wavelog! För att slutföra dina "
 "stationsinställningar, klicka %shär%s."
 
-#: application/controllers/User.php:1594
+#: application/controllers/User.php:1594 application/controllers/User.php:1597
 msgid "Station setup failed! Please set up your station manually."
 msgstr ""
 "Stationsinställningar misslyckades! Vänligen ställ in din station manuellt."
 
-#: application/controllers/User.php:1611
+#: application/controllers/User.php:1611 application/controllers/User.php:1614
 msgid "Password Reset is disabled on the Demo!"
 msgstr "Återställning av lösenord är inaktiverad i demomod!"
 
-#: application/controllers/User.php:1625
+#: application/controllers/User.php:1625 application/controllers/User.php:1628
 msgid "Forgot Password"
 msgstr "Glömt lösenord"
 
 #: application/controllers/User.php:1675
 #: application/views/user/modals/more_actions_modal.php:88
+#: application/controllers/User.php:1678
 msgid "Email settings are incorrect."
 msgstr "E-postinställningarna är felaktiga."
 
 #: application/controllers/User.php:1679 application/controllers/User.php:1684
+#: application/controllers/User.php:1682 application/controllers/User.php:1687
 msgid "Password Reset Processed."
 msgstr "Lösenordsåterställning utförd."
 
@@ -4524,10 +4536,11 @@ msgstr "Lösenordsåterställning utförd."
 #: application/views/user/forgot_password.php:51
 #: application/views/user/reset_password.php:8
 #: application/views/user/reset_password.php:35
+#: application/controllers/User.php:1793
 msgid "Reset Password"
 msgstr "Återställ lösenord"
 
-#: application/controllers/User.php:1816
+#: application/controllers/User.php:1816 application/controllers/User.php:1819
 #, php-format
 msgid ""
 "Couldn't set account to this username. Please try another one than \"%s\"."
@@ -4535,13 +4548,13 @@ msgstr ""
 "Kunde inte använda detta användarnamn. Vänligen försök med ett annat än "
 "\"%s\"."
 
-#: application/controllers/User.php:1831
+#: application/controllers/User.php:1831 application/controllers/User.php:1834
 #, php-format
 msgid ""
 "Couldn't set account to this email. Please try another address than \"%s\"."
 msgstr "Kunde inte använda denna e-post. Försök med en annan adress än \"%s\"."
 
-#: application/controllers/User.php:1876
+#: application/controllers/User.php:1876 application/controllers/User.php:1879
 #, php-format
 msgid ""
 "You currently can't impersonate another user. You need to set %s to %s in "
@@ -4552,6 +4565,7 @@ msgstr ""
 
 #: application/controllers/User.php:1887
 #: application/views/user/modals/admin_impersonate_modal.php:36
+#: application/controllers/User.php:1890
 msgid ""
 "You currently can't impersonate another user. Please change the "
 "encryption_key in your config.php file first!"
@@ -4559,15 +4573,15 @@ msgstr ""
 "Du kan för närvarande inte utge dig för att vara en annan användare. Ändra "
 "först encryption_key i din config.php-fil!"
 
-#: application/controllers/User.php:1894
+#: application/controllers/User.php:1894 application/controllers/User.php:1897
 msgid "Invalid Hash"
 msgstr "Ogiltig hash"
 
-#: application/controllers/User.php:1907
+#: application/controllers/User.php:1907 application/controllers/User.php:1910
 msgid "The impersonation hash is too old. Please try again."
 msgstr "Imitationshashen är för gammal. Försök igen."
 
-#: application/controllers/User.php:1914
+#: application/controllers/User.php:1914 application/controllers/User.php:1917
 msgid ""
 "You can't impersonate another user while you're not logged in as the source "
 "user"
@@ -4575,15 +4589,15 @@ msgstr ""
 "Du kan inte utge dig för att vara en annan användare när du inte är inloggad "
 "som källanvändaren"
 
-#: application/controllers/User.php:1920
+#: application/controllers/User.php:1920 application/controllers/User.php:1923
 msgid "There was a problem with your session. Please try again."
 msgstr "Det uppstod ett problem med din session. Försök igen."
 
-#: application/controllers/User.php:1927
+#: application/controllers/User.php:1927 application/controllers/User.php:1930
 msgid "The requested user to impersonate does not exist"
 msgstr "Den begärda användaren att utge dig för existerar inte"
 
-#: application/controllers/User.php:1948
+#: application/controllers/User.php:1948 application/controllers/User.php:1951
 msgid ""
 "Could not determine the correct permission level for the clubstation. Try "
 "again after re-login."
@@ -4593,11 +4607,13 @@ msgstr ""
 
 #: application/controllers/User.php:1989 application/controllers/User.php:2001
 #: application/controllers/User.php:2007 application/controllers/User.php:2016
-#: application/controllers/User.php:2024
+#: application/controllers/User.php:2024 application/controllers/User.php:1992
+#: application/controllers/User.php:2004 application/controllers/User.php:2010
+#: application/controllers/User.php:2019 application/controllers/User.php:2027
 msgid "Ups.. Something went wrong. Try to log back in."
 msgstr "Oj.. Något gick fel. Försök logga in igen."
 
-#: application/controllers/User.php:2030
+#: application/controllers/User.php:2030 application/controllers/User.php:2033
 msgid ""
 "The ability to return quickly has been disabled after the security hash "
 "expired. Please log in again."
@@ -4605,7 +4621,7 @@ msgstr ""
 "Möjligheten att återvända snabbt har inaktiverats efter att säkerhetshashen "
 "har gått ut. Logga in igen."
 
-#: application/controllers/User.php:2046
+#: application/controllers/User.php:2046 application/controllers/User.php:2049
 #, php-format
 msgid ""
 "You have been logged out of the account %s. Welcome back, %s, to your "

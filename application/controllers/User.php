@@ -1383,7 +1383,10 @@ class User extends CI_Controller {
 				// process the incoming string
 				$incoming_string = $this->input->cookie(config_item('cookie_prefix') . 'keep_login') ?? $this->input->cookie(config_item('cookie_prefix') . 're_login');
 				$i_str_parts_a = explode(base64_encode($this->config->item('base_url')), $incoming_string);
-				$uid = base64_decode($i_str_parts_a[1]);
+				$uid = base64_decode($i_str_parts_a[1] ?? '');
+				if (!ctype_digit($uid)) {
+					throw new Exception("User ID in the cookie is not a number.");
+				}
 				$a = $i_str_parts_a[0];
 
 				// process the string to compare with

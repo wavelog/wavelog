@@ -18,7 +18,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2027-01-01 12:47+0000\n"
+"POT-Creation-Date: 2027-01-01 17:06+0000\n"
 "PO-Revision-Date: 2026-12-28 10:18+0000\n"
 "Last-Translator: Juan Carlos Reig <ecoalfa5wa@gmail.com>\n"
 "Language-Team: Spanish <https://translate.wavelog.org/projects/wavelog/main-"
@@ -245,9 +245,9 @@ msgstr "Ducting troposférico"
 #: application/controllers/User.php:131 application/controllers/User.php:159
 #: application/controllers/User.php:430 application/controllers/User.php:431
 #: application/controllers/User.php:1243 application/controllers/User.php:1261
-#: application/controllers/User.php:1307 application/controllers/User.php:1562
-#: application/controllers/User.php:1700 application/controllers/User.php:1938
-#: application/controllers/User.php:1954 application/controllers/User.php:1978
+#: application/controllers/User.php:1307 application/controllers/User.php:1565
+#: application/controllers/User.php:1703 application/controllers/User.php:1941
+#: application/controllers/User.php:1957 application/controllers/User.php:1981
 #: application/controllers/User_options.php:8
 #: application/controllers/Usermode.php:14
 #: application/controllers/Version_Dialog.php:15
@@ -1286,7 +1286,7 @@ msgid "Access denied"
 msgstr "Acceso denegado"
 
 #: application/controllers/Contesting.php:1058
-#: application/controllers/User.php:1518
+#: application/controllers/User.php:1521
 msgid "Incorrect username or password!"
 msgstr "¡Nombre de usuario o contraseña incorrectos!"
 
@@ -2058,7 +2058,7 @@ msgid "User not found."
 msgstr "Usador no encontrado."
 
 #: application/controllers/Header_auth.php:114
-#: application/controllers/User.php:1505
+#: application/controllers/User.php:1508
 msgid ""
 "You can't login to a clubstation directly. Use your personal account instead."
 msgstr ""
@@ -3936,7 +3936,7 @@ msgid "Duplicate Station Location:"
 msgstr "Ubicación de estación duplicada:"
 
 #: application/controllers/Station.php:305
-#: application/controllers/User.php:1583 application/controllers/User.php:1854
+#: application/controllers/User.php:1586 application/controllers/User.php:1857
 #, php-format
 msgid "Please check value for grid locator (%s)"
 msgstr "Por favor, verifica el valor del localizador de cuadrícula (%s)"
@@ -4437,22 +4437,22 @@ msgstr ""
 "¡Felicidades! Wavelog se instaló con éxito. Ahora puedes iniciar sesión por "
 "primera vez."
 
-#: application/controllers/User.php:1400
+#: application/controllers/User.php:1403
 msgid "This is not allowed!"
 msgstr "¡Esto no está permitido!"
 
-#: application/controllers/User.php:1437 application/controllers/User.php:1450
+#: application/controllers/User.php:1440 application/controllers/User.php:1453
 msgid "Login failed. Try again."
 msgstr "Error de inicio de sesión. Inténtalo de nuevo."
 
-#: application/controllers/User.php:1458
+#: application/controllers/User.php:1461
 #: application/views/interface_assets/header.php:445
 #: application/views/user/login.php:84
 #: application/views/visitor/layout/header.php:87
 msgid "Login"
 msgstr "Iniciar Sesión"
 
-#: application/controllers/User.php:1508
+#: application/controllers/User.php:1511
 msgid ""
 "Your account is locked, due to too many failed login-attempts. Please reset "
 "your password."
@@ -4460,13 +4460,13 @@ msgstr ""
 "Tu cuenta está bloqueada debido a demasiados intentos fallidos de inicio de "
 "sesión. Por favor, restablece tu contraseña."
 
-#: application/controllers/User.php:1511
+#: application/controllers/User.php:1514
 msgid "Direct login is disabled. Please use the SSO option to log in."
 msgstr ""
 "El inicio de sesión directo está deshabilitado. Por favor, inicie sesión "
 "mediante SSO."
 
-#: application/controllers/User.php:1515
+#: application/controllers/User.php:1518
 msgid ""
 "Sorry. This instance is currently in maintenance mode. If this message "
 "appears unexpectedly or keeps showing up, please contact an administrator. "
@@ -4477,18 +4477,18 @@ msgstr ""
 "administrador. Solo los administradores tienen permiso para iniciar sesión "
 "en este momento."
 
-#: application/controllers/User.php:1542
+#: application/controllers/User.php:1545
 #, php-format
 msgid "User %s logged out."
 msgstr "El usuario %s cerró sesión."
 
-#: application/controllers/User.php:1565
+#: application/controllers/User.php:1568
 #: application/views/oqrs/request_grouped.php:19
 #: application/views/user/modals/first_login_wizard.php:26
 msgid "Station Name"
 msgstr "Nombre de la estación"
 
-#: application/controllers/User.php:1566 application/views/debug/index.php:848
+#: application/controllers/User.php:1569 application/views/debug/index.php:848
 #: application/views/public_search/result.php:17
 #: application/views/station_profile/create.php:60
 #: application/views/station_profile/edit.php:77
@@ -4498,27 +4498,27 @@ msgstr "Nombre de la estación"
 msgid "Station Callsign"
 msgstr "Indicativo de la Estación"
 
-#: application/controllers/User.php:1567
+#: application/controllers/User.php:1570
 #: application/views/station_profile/create.php:82
 #: application/views/station_profile/edit.php:99
 #: application/views/user/modals/first_login_wizard.php:42
 msgid "Station DXCC"
 msgstr "DXCC de la Estación"
 
-#: application/controllers/User.php:1568
+#: application/controllers/User.php:1571
 msgid "Station CQ Zone"
 msgstr "Zona CQ de la estación"
 
-#: application/controllers/User.php:1569
+#: application/controllers/User.php:1572
 msgid "Station ITU Zone"
 msgstr "Zona ITU de la estación"
 
-#: application/controllers/User.php:1570
+#: application/controllers/User.php:1573
 #: application/views/user/modals/first_login_wizard.php:93
 msgid "Station Locator"
 msgstr "Locator de la estación"
 
-#: application/controllers/User.php:1591
+#: application/controllers/User.php:1594
 #, php-format
 msgid ""
 "Station created successfully! Welcome to Wavelog! To complete your station "
@@ -4527,38 +4527,38 @@ msgstr ""
 "¡Estación creada con éxito! ¡Bienvenido a Wavelog! Para completar la "
 "configuración de tu estación, haz clic %saquí%s."
 
-#: application/controllers/User.php:1594
+#: application/controllers/User.php:1597
 msgid "Station setup failed! Please set up your station manually."
 msgstr ""
 "¡La configuración de la estación falló! Por favor, configura tu estación "
 "manualmente."
 
-#: application/controllers/User.php:1611
+#: application/controllers/User.php:1614
 msgid "Password Reset is disabled on the Demo!"
 msgstr ""
 "¡El restablecimiento de contraseña está deshabilitado en la sesión Demo!"
 
-#: application/controllers/User.php:1625
+#: application/controllers/User.php:1628
 msgid "Forgot Password"
 msgstr "Contraseña olvidada"
 
-#: application/controllers/User.php:1675
+#: application/controllers/User.php:1678
 #: application/views/user/modals/more_actions_modal.php:88
 msgid "Email settings are incorrect."
 msgstr "Las configuraciones del correo electrónico están incorrectas."
 
-#: application/controllers/User.php:1679 application/controllers/User.php:1684
+#: application/controllers/User.php:1682 application/controllers/User.php:1687
 msgid "Password Reset Processed."
 msgstr "Restablecimiento de contraseña hecha."
 
-#: application/controllers/User.php:1790
+#: application/controllers/User.php:1793
 #: application/views/user/forgot_password.php:51
 #: application/views/user/reset_password.php:8
 #: application/views/user/reset_password.php:35
 msgid "Reset Password"
 msgstr "Restablecer Contraseña"
 
-#: application/controllers/User.php:1816
+#: application/controllers/User.php:1819
 #, php-format
 msgid ""
 "Couldn't set account to this username. Please try another one than \"%s\"."
@@ -4566,7 +4566,7 @@ msgstr ""
 "No se pudo establecer la cuenta con este nombre de usuario. Por favor, "
 "intenta con otro diferente a \"%s\"."
 
-#: application/controllers/User.php:1831
+#: application/controllers/User.php:1834
 #, php-format
 msgid ""
 "Couldn't set account to this email. Please try another address than \"%s\"."
@@ -4574,7 +4574,7 @@ msgstr ""
 "No se pudo configurar la cuenta con este correo electrónico. Por favor, "
 "intenta con otra dirección que no sea \"%s\"."
 
-#: application/controllers/User.php:1876
+#: application/controllers/User.php:1879
 #, php-format
 msgid ""
 "You currently can't impersonate another user. You need to set %s to %s in "
@@ -4583,7 +4583,7 @@ msgstr ""
 "Actualmente no puedes suplantar a otro usuario. ¡Necesitas establecer %s a "
 "%s en tu config.php!"
 
-#: application/controllers/User.php:1887
+#: application/controllers/User.php:1890
 #: application/views/user/modals/admin_impersonate_modal.php:36
 msgid ""
 "You currently can't impersonate another user. Please change the "
@@ -4592,16 +4592,16 @@ msgstr ""
 "Actualmente no puedes suplantar a otro usuario. ¡Por favor, cambia la "
 "encryption_key en tu archivo config.php primero!"
 
-#: application/controllers/User.php:1894
+#: application/controllers/User.php:1897
 msgid "Invalid Hash"
 msgstr "Hash no válido"
 
-#: application/controllers/User.php:1907
+#: application/controllers/User.php:1910
 msgid "The impersonation hash is too old. Please try again."
 msgstr ""
 "El hash de suplantación es demasiado antiguo. Por favor, inténtalo de nuevo."
 
-#: application/controllers/User.php:1914
+#: application/controllers/User.php:1917
 msgid ""
 "You can't impersonate another user while you're not logged in as the source "
 "user"
@@ -4609,15 +4609,15 @@ msgstr ""
 "No puedes hacerte pasar por otro usuario mientras no hayas iniciado sesión "
 "como el usuario original"
 
-#: application/controllers/User.php:1920
+#: application/controllers/User.php:1923
 msgid "There was a problem with your session. Please try again."
 msgstr "Hubo un problema con tu sesión. Por favor, inténtalo de nuevo."
 
-#: application/controllers/User.php:1927
+#: application/controllers/User.php:1930
 msgid "The requested user to impersonate does not exist"
 msgstr "El usuario solicitado para suplantar no existe"
 
-#: application/controllers/User.php:1948
+#: application/controllers/User.php:1951
 msgid ""
 "Could not determine the correct permission level for the clubstation. Try "
 "again after re-login."
@@ -4625,13 +4625,13 @@ msgstr ""
 "No se pudo determinar el nivel de permiso correcto para la estación del "
 "club. Intenta de nuevo después de volver a iniciar sesión."
 
-#: application/controllers/User.php:1989 application/controllers/User.php:2001
-#: application/controllers/User.php:2007 application/controllers/User.php:2016
-#: application/controllers/User.php:2024
+#: application/controllers/User.php:1992 application/controllers/User.php:2004
+#: application/controllers/User.php:2010 application/controllers/User.php:2019
+#: application/controllers/User.php:2027
 msgid "Ups.. Something went wrong. Try to log back in."
 msgstr "Ups.. Algo salió mal. Intenta volver a iniciar sesión."
 
-#: application/controllers/User.php:2030
+#: application/controllers/User.php:2033
 msgid ""
 "The ability to return quickly has been disabled after the security hash "
 "expired. Please log in again."
@@ -4639,7 +4639,7 @@ msgstr ""
 "La capacidad de regresar rápidamente ha sido desactivada después de que el "
 "hash de seguridad expiró. Por favor, inicia sesión de nuevo."
 
-#: application/controllers/User.php:2046
+#: application/controllers/User.php:2049
 #, php-format
 msgid ""
 "You have been logged out of the account %s. Welcome back, %s, to your "
