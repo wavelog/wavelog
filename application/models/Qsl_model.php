@@ -63,13 +63,33 @@ class Qsl_model extends CI_Model {
 		return $this->db->get()->result();
 	}
 
+	/**
+	 * Whether the user may add or delete QSL cards of a QSO
+	 *
+	 * @param int $qsoid
+	 * @return bool
+	 */
+	function may_change_card($qsoid) {
+		$this->load->model('logbook_model');
+		return $this->logbook_model->check_qso_is_accessible($qsoid) && (clubaccess_qsl() || clubaccess_check(3, $qsoid));
+	}
+
+	/**
+	 * Whether a QSL image file is still linked to a QSO (one card can belong to multiple QSOs)
+	 *
+	 * @param string $filename
+	 * @return bool
+	 */
+	function is_file_in_use($filename) {
+		return $this->db->where('filename', $filename)->count_all_results('qsl_images') > 0;
+	}
+
 	function saveQsl($qsoid, $filename) {
 		// Clean ID
 		$clean_id = $this->security->xss_clean($qsoid);
 
 		// be sure that QSO belongs to user
-		$this->load->model('logbook_model');
-		if (!$this->logbook_model->check_qso_is_accessible($clean_id)) {
+		if (!$this->may_change_card($clean_id)) {
 			return;
 		}
 
@@ -96,10 +116,10 @@ class Qsl_model extends CI_Model {
 				return "No Image"; // Image doesn't belong to user, so return
 			}
 			$image = $this->paths->getUserdataPath('qsl_card', 'p', $row->user_id).'/'.$row->filename;
-			if (file_exists($image)) {
+			$this->db->delete('qsl_images', array('id' => $row->id));
+			if (!$this->is_file_in_use($row->filename) && file_exists($image)) {
 				unlink($image);
 			}
-			$this->db->delete('qsl_images', array('id' => $row->id));
 		}
 	}
 
@@ -108,23 +128,22 @@ class Qsl_model extends CI_Model {
 		$clean_id = $this->security->xss_clean($id);
 
 		// be sure that QSO belongs to user
-		$this->load->model('logbook_model');
 		$this->db->select('qsoid');
 		$this->db->from('qsl_images');
 		$this->db->where('id', $clean_id);
 		$qsoid = $this->db->get()->row()->qsoid;
-		if (!$this->logbook_model->check_qso_is_accessible($qsoid)) {
+		if (!$this->may_change_card($qsoid)) {
 			return;
 		}
 		// We cannot call del_image_for_qso here, since this one only deletes ONE QSL-Card (Multiple QSL-Cards can belong to one QSO)
 		$path = $this->paths->getUserdataPath('qsl_card', 'p');
 		$file = $this->getFilename($clean_id)->row();
 		$filename = basename($file->filename);
-		if (file_exists($path.'/'.$filename)) {
-			unlink($path.'/'.$filename);
-		}
 		// Delete Mode
 		$this->db->delete('qsl_images', array('id' => $clean_id));
+		if (!$this->is_file_in_use($file->filename) && file_exists($path.'/'.$filename)) {
+			unlink($path.'/'.$filename);
+		}
 	}
 
 	/**
@@ -165,8 +184,7 @@ class Qsl_model extends CI_Model {
 		$clean_filename = basename($filename);
 
 		// be sure that QSO belongs to user
-		$this->load->model('logbook_model');
-		if (!$this->logbook_model->check_qso_is_accessible($qsoid)) {
+		if (!$this->may_change_card($qsoid)) {
 			return;
 		}
 

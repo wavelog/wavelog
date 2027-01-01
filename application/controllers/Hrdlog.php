@@ -114,6 +114,8 @@ class Hrdlog extends CI_Controller {
     }
 
     public function mark_hrdlog() {
+		if(!$this->user_model->authorize(2) || !clubaccess_check(9)) { $this->session->set_flashdata('error', __("You're not allowed to do that!")); redirect('dashboard'); }
+
 	    // As far as i did research, this one is ONLY Called by "Mark-QSO" at the UI
 	    $this->load->model('hrdlog_model');
 	    $this->load->model('stations');

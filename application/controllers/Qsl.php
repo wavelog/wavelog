@@ -104,7 +104,7 @@ class Qsl extends CI_Controller {
         $this->load->model('logbook_model');
         $this->load->library('upload_guard');
 
-        if (!$this->logbook_model->check_qso_is_accessible($qsoid)) {
+        if (!$this->Qsl_model->may_change_card($qsoid)) {
             return array('error' => __("You're not allowed to do that!"));
         }
 
@@ -154,7 +154,7 @@ class Qsl extends CI_Controller {
         $this->load->model('logbook_model');
         $this->load->library('upload_guard');
 
-        if (!$this->logbook_model->check_qso_is_accessible($qsoid)) {
+        if (!$this->Qsl_model->may_change_card($qsoid)) {
             return array('error' => __("You're not allowed to do that!"));
         }
 

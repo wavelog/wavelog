@@ -166,7 +166,7 @@ class eqsl extends CI_Controller {
 	 * @return void
 	 */
 	public function export() {
-		if (!$this->user_model->authorize(2)) {
+		if (!$this->user_model->authorize(2) || !clubaccess_check(9)) {
 			$this->session->set_flashdata('error', __("You're not allowed to do that!"));
 			redirect('dashboard');
 		}
@@ -583,7 +583,7 @@ class eqsl extends CI_Controller {
 
 	public function tools() {
 		// Check logged in
-		if (!$this->user_model->authorize(2)) {
+		if (!$this->user_model->authorize(2) || !clubaccess_check(9)) {
 			$this->session->set_flashdata('error', __("You're not allowed to do that!"));
 			redirect('dashboard');
 		}
@@ -598,7 +598,7 @@ class eqsl extends CI_Controller {
 
 	public function download() {
 		// Check logged in
-		if (!$this->user_model->authorize(2)) {
+		if (!$this->user_model->authorize(2) || !clubaccess_check(9)) {
 			$this->session->set_flashdata('error', __("You're not allowed to do that!"));
 			redirect('dashboard');
 		}
@@ -656,7 +656,7 @@ class eqsl extends CI_Controller {
 
 	public function mark_all_sent() {
 		// Check logged in
-		if (!$this->user_model->authorize(2)) {
+		if (!$this->user_model->authorize(2) || !clubaccess_check(9)) {
 			$this->session->set_flashdata('error', __("You're not allowed to do that!"));
 			redirect('dashboard');
 		}

@@ -127,6 +127,8 @@ class Webadif extends CI_Controller {
 	 * Used for ajax-function when selecting log for upload to webADIF consumer
 	 */
 	public function upload_station() {
+		if(!$this->user_model->authorize(2) || !clubaccess_check(9)) { $this->session->set_flashdata('error', __("You're not allowed to do that!")); redirect('dashboard'); }
+
 		$this->setOptions();
 		$postData = $this->input->post();
 		$this->load->model('stations');
@@ -170,6 +172,8 @@ class Webadif extends CI_Controller {
 	 * The rejection markers are deleted, so the next upload picks the QSOs up again.
 	 */
 	public function reset_rejected() {
+		if(!$this->user_model->authorize(2) || !clubaccess_check(9)) { $this->session->set_flashdata('error', __("You're not allowed to do that!")); redirect('dashboard'); }
+
 		$postData = $this->input->post();
 		$this->load->model('stations');
 		if (!isset($postData['station_id']) || !$this->stations->check_station_is_accessible($postData['station_id'])) {
@@ -184,6 +188,8 @@ class Webadif extends CI_Controller {
 	}
 
 	public function mark_webadif() {
+		if(!$this->user_model->authorize(2) || !clubaccess_check(9)) { $this->session->set_flashdata('error', __("You're not allowed to do that!")); redirect('dashboard'); }
+
 		// Set memory limit to unlimited to allow heavy usage
 		ini_set('memory_limit', '-1');
 		$data['page_title'] = __("QO-100 Dx Club Upload");
