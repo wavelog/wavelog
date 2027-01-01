@@ -14,7 +14,7 @@
 <script src="<?php echo $this->paths->cache_buster('/assets/js/jquery-3.3.1.min.js'); ?>"></script>
 <script>
     $(document).ready(function() {
-        let call = "<?php echo $callsign; ?>";
+        let call = <?php echo js_escape($callsign); ?>;
 
         // init some variables
         let qso_window_last_seen = Date.now() - 3600;

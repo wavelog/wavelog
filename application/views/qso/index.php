@@ -930,6 +930,6 @@ if (typeof window.DX_WATERFALL_FIELD_MAP === 'undefined') {
 <?php $this->load->view('qso/components/fav_modal'); ?>
 
 <script>
-	var station_callsign = "<?php echo $station_callsign; ?>";
+	var station_callsign = <?php echo js_escape($station_callsign); ?>;
   window.radioWorkerTopics = <?php echo json_encode($radio_worker_topics ?? []); ?>;
 </script>
