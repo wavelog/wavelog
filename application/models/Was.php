@@ -112,6 +112,14 @@ class was extends CI_Model {
 		return $wasSummary;
 	}
 
+	/**
+	 * Returns the worked count of the award for the given band selection
+	 *
+	 * @param string $band Band name, 'SAT' or 'All'
+	 * @param array $postdata Filter data from the award form
+	 * @param string $location_list Quoted, comma-separated station ids
+	 * @return array Rows with column count
+	 */
 	function getSummaryByBand($band, $postdata, $location_list) {
 		$bindings=[];
 		// DC is combined with MD, so we use CASE to normalize
@@ -126,7 +134,7 @@ class was extends CI_Model {
 
 			$bandslots = $this->bands->get_worked_bands('was');
 
-			$bandslots_list = "'".implode("','",$bandslots)."'";
+			$bandslots_list = $this->bands->band_placeholders($bandslots, $bindings);
 
 			$sql .= " and thcv.col_band in (" . $bandslots_list . ")" .
 				" and (thcv.col_prop_mode !='SAT' or thcv.col_prop_mode is NULL)";
@@ -149,6 +157,14 @@ class was extends CI_Model {
 		return $query->result();
 	}
 
+	/**
+	 * Returns the confirmed count of the award for the given band selection
+	 *
+	 * @param string $band Band name, 'SAT' or 'All'
+	 * @param array $postdata Filter data from the award form
+	 * @param string $location_list Quoted, comma-separated station ids
+	 * @return array Rows with column count
+	 */
 	function getSummaryByBandConfirmed($band, $postdata, $location_list) {
 		$bindings=[];
 		// DC is combined with MD, so we use CASE to normalize
@@ -163,7 +179,7 @@ class was extends CI_Model {
 
 			$bandslots = $this->bands->get_worked_bands('was');
 
-			$bandslots_list = "'".implode("','",$bandslots)."'";
+			$bandslots_list = $this->bands->band_placeholders($bandslots, $bindings);
 
 			$sql .= " and thcv.col_band in (" . $bandslots_list . ")" .
 				" and (thcv.col_prop_mode !='SAT' or thcv.col_prop_mode is NULL)";

@@ -317,6 +317,14 @@ class IOTA extends CI_Model {
 		return $iotaSummary;
 	}
 
+	/**
+	 * Returns the worked count of the award for the given band selection
+	 *
+	 * @param string $band Band name, 'SAT' or 'All'
+	 * @param array $postdata Filter data from the award form
+	 * @param string $location_list Quoted, comma-separated station ids
+	 * @return array Rows with column count
+	 */
 	function getSummaryByBand($band, $postdata, $location_list) {
 		$binding = [];
 
@@ -329,7 +337,7 @@ class IOTA extends CI_Model {
 		} else if ($band == 'All') {
 			$this->load->model('bands');
 			$bandslots = $this->bands->get_worked_bands('iota');
-			$bandslots_list = "'".implode("','",$bandslots)."'";
+			$bandslots_list = $this->bands->band_placeholders($bandslots, $binding);
 			$sql .= " and thcv.col_band in (" . $bandslots_list . ")";
 			$sql .= " and (thcv.col_prop_mode !='SAT' or thcv.col_prop_mode is NULL)";
 		} else {
@@ -350,6 +358,14 @@ class IOTA extends CI_Model {
 		return $query->result();
 	}
 
+	/**
+	 * Returns the confirmed count of the award for the given band selection
+	 *
+	 * @param string $band Band name, 'SAT' or 'All'
+	 * @param array $postdata Filter data from the award form
+	 * @param string $location_list Quoted, comma-separated station ids
+	 * @return array Rows with column count
+	 */
 	function getSummaryByBandConfirmed($band, $postdata, $location_list) {
 		$binding = [];
 
@@ -362,7 +378,7 @@ class IOTA extends CI_Model {
 		} else if ($band == 'All') {
 			$this->load->model('bands');
 			$bandslots = $this->bands->get_worked_bands('iota');
-			$bandslots_list = "'".implode("','",$bandslots)."'";
+			$bandslots_list = $this->bands->band_placeholders($bandslots, $binding);
 			$sql .= " and thcv.col_band in (" . $bandslots_list . ")";
 			$sql .= " and (thcv.col_prop_mode !='SAT' or thcv.col_prop_mode is NULL)";
 		} else {
