@@ -1,5 +1,5 @@
 # WAVELOG PO FILE
-# Copyright (c) 2026 Wavelog by DF2ET, DJ7NT, HB9HIL and LA8AJA.
+# Copyright (c) 2027 Wavelog by DF2ET, DJ7NT, HB9HIL and LA8AJA.
 # This file is distributed under the MIT licence.
 #
 # Luca <lucabennati1996@gmail.com>, 2024, 2025, 2026.
@@ -11,7 +11,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-31 12:26+0000\n"
+"POT-Creation-Date: 2027-01-01 10:33+0000\n"
 "PO-Revision-Date: 2026-12-29 09:17+0000\n"
 "Last-Translator: iv3cvn <ricentis@gmail.com>\n"
 "Language-Team: Italian <https://translate.wavelog.org/projects/wavelog/main-"
@@ -3274,7 +3274,7 @@ msgstr ""
 
 #: application/controllers/Operator.php:30
 #: application/models/Logbook_model.php:163
-#: application/models/Logbook_model.php:1710
+#: application/models/Logbook_model.php:1712
 #: application/views/contesting/logger/components/qso-form.php:44
 #: application/views/qso/index.php:40
 msgid "Invalid callsign"
@@ -5500,20 +5500,24 @@ msgstr "Stazione non accessibile"
 msgid "Realtime upload disabled"
 msgstr "Caricamento in tempo reale disabilitato"
 
-#: application/models/Logbook_model.php:1700
+#: application/models/Logbook_model.php:1692
+msgid "You are not allowed to edit this QSO"
+msgstr ""
+
+#: application/models/Logbook_model.php:1702
 msgid "Station ID not allowed"
 msgstr "ID stazione non consentito"
 
-#: application/models/Logbook_model.php:1705
+#: application/models/Logbook_model.php:1707
 msgid "No Call given"
 msgstr "Nessun nominatio fornito"
 
-#: application/models/Logbook_model.php:1781
-#: application/models/Logbook_model.php:1980
+#: application/models/Logbook_model.php:1783
+#: application/models/Logbook_model.php:1982
 msgid "DXCC has to be Numeric"
 msgstr "DXCC deve essere numerico"
 
-#: application/models/Logbook_model.php:5405
+#: application/models/Logbook_model.php:5407
 #, php-format
 msgid ""
 "Differing station callsign %s while importing QSO with %s for %s: SKIPPED"
@@ -5521,7 +5525,7 @@ msgstr ""
 "Callsign della stazione errato ( %s) durante l'importazione di QSO con %s "
 "per %s: SALTATO"
 
-#: application/models/Logbook_model.php:5413
+#: application/models/Logbook_model.php:5415
 #, php-format
 msgid ""
 "Differing locator %s while importing QSO with %s for station locator %s: "
@@ -5530,7 +5534,7 @@ msgstr ""
 "Locatore diverso %s durante l'importazione del QSO con %s per il locatore "
 "della stazione %s: SALTATO"
 
-#: application/models/Logbook_model.php:5429
+#: application/models/Logbook_model.php:5431
 msgid ""
 "You tried to import a QSO without valid date. This QSO wasn't imported. It's "
 "invalid"
@@ -5538,7 +5542,7 @@ msgstr ""
 "Hai cercato di importare un QSO senza una data valida. Questo QSO non è "
 "stato importato. Non è valido"
 
-#: application/models/Logbook_model.php:5439
+#: application/models/Logbook_model.php:5441
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO without any given CALL. This QSO wasn't "
@@ -5547,7 +5551,7 @@ msgstr ""
 "QSO su %s: Hai cercato di importare un QSO senza alcun CALL specificato. "
 "Questo QSO non è stato importato. Non è valido."
 
-#: application/models/Logbook_model.php:5446
+#: application/models/Logbook_model.php:5448
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid CALL. This QSO wasn't "
@@ -5556,7 +5560,7 @@ msgstr ""
 "QSO su %s: Hai provato a importare un QSO con un CALL non valido. Questo QSO "
 "non è stato importato. L'input non valido è '%s'."
 
-#: application/models/Logbook_model.php:5452
+#: application/models/Logbook_model.php:5454
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid PROP_MODE. This QSO "
@@ -5566,7 +5570,7 @@ msgstr ""
 "(PROP_MODE) non valida. Questo QSO non è stato importato. Il valore non "
 "valido è '%s'."
 
-#: application/models/Logbook_model.php:5458
+#: application/models/Logbook_model.php:5460
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid SAT_MODE. This QSO "
@@ -5576,7 +5580,7 @@ msgstr ""
 "(SAT_MODE) non valida. Questo QSO non è stato importato. Il valore non "
 "valido è '%s'."
 
-#: application/models/Logbook_model.php:5464
+#: application/models/Logbook_model.php:5466
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_GRIDSQUARE. This QSO "
@@ -5586,7 +5590,7 @@ msgstr ""
 "(MY_GRIDSQUARE) non valido. Questo QSO non è stato importato. Il valore non "
 "valido è '%s'."
 
-#: application/models/Logbook_model.php:5470
+#: application/models/Logbook_model.php:5472
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_VUCC_GRIDS. This QSO "
@@ -5596,7 +5600,7 @@ msgstr ""
 "(MY_VUCC_GRIDS) non validi. Questo QSO non è stato importato. Il valore non "
 "valido è '%s'."
 
-#: application/models/Logbook_model.php:5540
+#: application/models/Logbook_model.php:5542
 #, php-format
 msgid ""
 "QSO on %s: Band '%s' is not in the band configuration. This QSO wasn't "
@@ -5605,7 +5609,7 @@ msgstr ""
 "QSO su %s: La banda '%s' non è nella configurazione delle bande. Questo QSO "
 "non è stato importato."
 
-#: application/models/Logbook_model.php:5547
+#: application/models/Logbook_model.php:5549
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO without any given Band. This QSO wasn't "
@@ -5614,63 +5618,63 @@ msgstr ""
 "QSO su %s: Hai provato a importare un QSO senza una banda specificata. "
 "Questo QSO non è stato importato. È non valido"
 
-#: application/models/Logbook_model.php:5805
+#: application/models/Logbook_model.php:5807
 msgid "the qslrdate is invalid (YYYYMMDD)"
 msgstr "La data di ricezione QSL non è valida (AAAAMMGG)"
 
-#: application/models/Logbook_model.php:5816
+#: application/models/Logbook_model.php:5818
 msgid "the qslsdate is invalid (YYYYMMDD)"
 msgstr "La data di invio QSL non è valida (AAAAMMGG)"
 
-#: application/models/Logbook_model.php:5879
+#: application/models/Logbook_model.php:5881
 msgid "the clublog_qso_upload_date is invalid (YYYYMMDD)"
 msgstr "La data di upload Clublog non è valida (AAAAMMGG)"
 
-#: application/models/Logbook_model.php:6225
+#: application/models/Logbook_model.php:6227
 #: application/views/simplefle/index.php:41
 msgid "Duplicate for"
 msgstr "Duplicata"
 
-#: application/models/Logbook_model.php:6292
-#: application/models/Logbook_model.php:6392
+#: application/models/Logbook_model.php:6294
+#: application/models/Logbook_model.php:6394
 msgid "QSO could not be matched"
 msgstr "Impossibile abbinare QSO"
 
-#: application/models/Logbook_model.php:6300
+#: application/models/Logbook_model.php:6302
 msgid "confirmed by LoTW/Clublog/eQSL/Contest"
 msgstr "confermato da LoTW/Clublog/eQSL/Contest"
 
-#: application/models/Logbook_model.php:6306
+#: application/models/Logbook_model.php:6308
 msgid "confirmed by award manager"
 msgstr "confermato dal responsabile del diploma"
 
-#: application/models/Logbook_model.php:6310
+#: application/models/Logbook_model.php:6312
 msgid "confirmed by cross-check of DCL data"
 msgstr "confermato dal controllo incrociato dei dati DCL"
 
-#: application/models/Logbook_model.php:6314
+#: application/models/Logbook_model.php:6316
 msgid "confirmation pending"
 msgstr "Conferma in sospeso"
 
-#: application/models/Logbook_model.php:6317
+#: application/models/Logbook_model.php:6319
 msgid "unconfirmed"
 msgstr "Non confermato"
 
-#: application/models/Logbook_model.php:6320
+#: application/models/Logbook_model.php:6322
 #: application/views/satellite/index.php:82
 #: application/views/satellite/satinfo.php:41
 msgid "unknown"
 msgstr "sconosciuto"
 
-#: application/models/Logbook_model.php:6395
+#: application/models/Logbook_model.php:6397
 msgid "POTA reference already in log"
 msgstr "Riferimento POTA già presente nel registro di stazione"
 
-#: application/models/Logbook_model.php:6398
+#: application/models/Logbook_model.php:6400
 msgid "QSO updated"
 msgstr "QSO aggiornato"
 
-#: application/models/Logbook_model.php:6824
+#: application/models/Logbook_model.php:6826
 #: application/views/activated_gridmap/index.php:109
 #: application/views/activationplanner/index.php:9
 #: application/views/awards/ffma/index.php:42

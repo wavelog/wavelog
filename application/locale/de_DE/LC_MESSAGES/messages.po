@@ -1,5 +1,5 @@
 # WAVELOG PO FILE
-# Copyright (c) 2026 Wavelog by DF2ET, DJ7NT, HB9HIL and LA8AJA.
+# Copyright (c) 2027 Wavelog by DF2ET, DJ7NT, HB9HIL and LA8AJA.
 # This file is distributed under the MIT licence.
 #
 # Fabian Berg <hb9hil@wavelog.org>, 2024.
@@ -26,7 +26,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2026-12-31 12:26+0000\n"
+"POT-Creation-Date: 2027-01-01 10:33+0000\n"
 "PO-Revision-Date: 2026-12-30 13:59+0000\n"
 "Last-Translator: Fabian Franz BSc <franz.fabian.94@gmail.com>\n"
 "Language-Team: German <https://translate.wavelog.org/projects/wavelog/main-"
@@ -3297,7 +3297,7 @@ msgstr ""
 
 #: application/controllers/Operator.php:30
 #: application/models/Logbook_model.php:163
-#: application/models/Logbook_model.php:1710
+#: application/models/Logbook_model.php:1712
 #: application/views/contesting/logger/components/qso-form.php:44
 #: application/views/qso/index.php:40
 msgid "Invalid callsign"
@@ -5526,20 +5526,24 @@ msgstr "Station nicht verfügbar"
 msgid "Realtime upload disabled"
 msgstr "Echtzeit-Upload deaktiviert"
 
-#: application/models/Logbook_model.php:1700
+#: application/models/Logbook_model.php:1692
+msgid "You are not allowed to edit this QSO"
+msgstr ""
+
+#: application/models/Logbook_model.php:1702
 msgid "Station ID not allowed"
 msgstr "Stations ID nicht erlaubt"
 
-#: application/models/Logbook_model.php:1705
+#: application/models/Logbook_model.php:1707
 msgid "No Call given"
 msgstr "Kein Rufzeichen angegeben"
 
-#: application/models/Logbook_model.php:1781
-#: application/models/Logbook_model.php:1980
+#: application/models/Logbook_model.php:1783
+#: application/models/Logbook_model.php:1982
 msgid "DXCC has to be Numeric"
 msgstr "DXCC muss numerisch sein"
 
-#: application/models/Logbook_model.php:5405
+#: application/models/Logbook_model.php:5407
 #, php-format
 msgid ""
 "Differing station callsign %s while importing QSO with %s for %s: SKIPPED"
@@ -5547,7 +5551,7 @@ msgstr ""
 "Abweichendes Stationsrufzeichen %s beim Import des QSO mit %s für %s: "
 "ÜBERSPRUNGEN"
 
-#: application/models/Logbook_model.php:5413
+#: application/models/Logbook_model.php:5415
 #, php-format
 msgid ""
 "Differing locator %s while importing QSO with %s for station locator %s: "
@@ -5556,7 +5560,7 @@ msgstr ""
 "Abweichendes Planquadrat %s beim Import des QSO mit %s für "
 "Stationsplanquadrat %s: ÜBERSPRUNGEN"
 
-#: application/models/Logbook_model.php:5429
+#: application/models/Logbook_model.php:5431
 msgid ""
 "You tried to import a QSO without valid date. This QSO wasn't imported. It's "
 "invalid"
@@ -5564,7 +5568,7 @@ msgstr ""
 "Du hast versucht, ein QSO mit ungültigem Datum zu importieren. Dieses QSO "
 "wurde nicht importiert. Es ist ungültig"
 
-#: application/models/Logbook_model.php:5439
+#: application/models/Logbook_model.php:5441
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO without any given CALL. This QSO wasn't "
@@ -5573,7 +5577,7 @@ msgstr ""
 "QSO bei %s: Du hast versucht, ein QSO ohne jedes Rufzeichen zu importieren. "
 "Dieses QSO wurde nicht importiert. Es ist ungültig."
 
-#: application/models/Logbook_model.php:5446
+#: application/models/Logbook_model.php:5448
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid CALL. This QSO wasn't "
@@ -5582,7 +5586,7 @@ msgstr ""
 "QSO bei %s: Du hast versucht, ein QSO mit einem ungültigen Rufzeichen zu "
 "importieren. Dieses QSO wurde nicht importiert. Der ungültige Wert ist '%s'."
 
-#: application/models/Logbook_model.php:5452
+#: application/models/Logbook_model.php:5454
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid PROP_MODE. This QSO "
@@ -5591,7 +5595,7 @@ msgstr ""
 "QSO in %s: Du hast versucht, ein QSO mit ungültigem PROP_MODE zu "
 "importieren. Dieses QSO wurde nicht importiert. Der ungültige Wert ist: '%s'."
 
-#: application/models/Logbook_model.php:5458
+#: application/models/Logbook_model.php:5460
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid SAT_MODE. This QSO "
@@ -5600,7 +5604,7 @@ msgstr ""
 "QSO in %s: Du hast versucht, ein QSO mit ungültigem SAT_MODE zu importieren. "
 "Dieses QSO wurde nicht importiert. Der ungültige Wert ist: '%s'."
 
-#: application/models/Logbook_model.php:5464
+#: application/models/Logbook_model.php:5466
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_GRIDSQUARE. This QSO "
@@ -5609,7 +5613,7 @@ msgstr ""
 "QSO in %s: Du hast versucht, ein QSO mit ungültigem MY_GRIDSQUARE zu "
 "importieren. Dieses QSO wurde nicht importiert. Der ungültige Wert ist: '%s'."
 
-#: application/models/Logbook_model.php:5470
+#: application/models/Logbook_model.php:5472
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO with an invalid MY_VUCC_GRIDS. This QSO "
@@ -5618,7 +5622,7 @@ msgstr ""
 "QSO in %s: Du hast versucht, ein QSO mit ungültigem MY_VUCC_GRIDS zu "
 "importieren. Dieses QSO wurde nicht importiert. Der ungültige Wert ist: '%s'."
 
-#: application/models/Logbook_model.php:5540
+#: application/models/Logbook_model.php:5542
 #, php-format
 msgid ""
 "QSO on %s: Band '%s' is not in the band configuration. This QSO wasn't "
@@ -5627,7 +5631,7 @@ msgstr ""
 "QSO bei %s: Band '%s' ist nicht in der Bandkonfiguration. Dieses QSO wurde "
 "nicht importiert."
 
-#: application/models/Logbook_model.php:5547
+#: application/models/Logbook_model.php:5549
 #, php-format
 msgid ""
 "QSO on %s: You tried to import a QSO without any given Band. This QSO wasn't "
@@ -5636,63 +5640,63 @@ msgstr ""
 "QSO um %s: Du hast versucht, ein QSO ohne Bandinformationen zu importieren. "
 "Dieses QSO wurde nicht importiert. Es ist ungültig"
 
-#: application/models/Logbook_model.php:5805
+#: application/models/Logbook_model.php:5807
 msgid "the qslrdate is invalid (YYYYMMDD)"
 msgstr "Das (Papier-)QSL-Empfangsdatum hat das falsche Format (JJJJMMDD)"
 
-#: application/models/Logbook_model.php:5816
+#: application/models/Logbook_model.php:5818
 msgid "the qslsdate is invalid (YYYYMMDD)"
 msgstr "Das (Papier-)QSL Sendedatum hat das falsche Format (JJJJMMTT)"
 
-#: application/models/Logbook_model.php:5879
+#: application/models/Logbook_model.php:5881
 msgid "the clublog_qso_upload_date is invalid (YYYYMMDD)"
 msgstr "Das Format des Clublog-Upload-Datums ist falsch (JJJJMMTT)"
 
-#: application/models/Logbook_model.php:6225
+#: application/models/Logbook_model.php:6227
 #: application/views/simplefle/index.php:41
 msgid "Duplicate for"
 msgstr "Doublette zu"
 
-#: application/models/Logbook_model.php:6292
-#: application/models/Logbook_model.php:6392
+#: application/models/Logbook_model.php:6294
+#: application/models/Logbook_model.php:6394
 msgid "QSO could not be matched"
 msgstr "QSO konnte nicht gefunden werden"
 
-#: application/models/Logbook_model.php:6300
+#: application/models/Logbook_model.php:6302
 msgid "confirmed by LoTW/Clublog/eQSL/Contest"
 msgstr "bestätigt durch LoTW/Clublog/eQSL/Contest"
 
-#: application/models/Logbook_model.php:6306
+#: application/models/Logbook_model.php:6308
 msgid "confirmed by award manager"
 msgstr "bestätigt durch Diplommananger"
 
-#: application/models/Logbook_model.php:6310
+#: application/models/Logbook_model.php:6312
 msgid "confirmed by cross-check of DCL data"
 msgstr "bestätigt durch Cross-Check von DCL-Daten"
 
-#: application/models/Logbook_model.php:6314
+#: application/models/Logbook_model.php:6316
 msgid "confirmation pending"
 msgstr "Bestätigung ausstehend"
 
-#: application/models/Logbook_model.php:6317
+#: application/models/Logbook_model.php:6319
 msgid "unconfirmed"
 msgstr "nicht bestätigt"
 
-#: application/models/Logbook_model.php:6320
+#: application/models/Logbook_model.php:6322
 #: application/views/satellite/index.php:82
 #: application/views/satellite/satinfo.php:41
 msgid "unknown"
 msgstr "unbekannt"
 
-#: application/models/Logbook_model.php:6395
+#: application/models/Logbook_model.php:6397
 msgid "POTA reference already in log"
 msgstr "POTA Referenz bereits im Log"
 
-#: application/models/Logbook_model.php:6398
+#: application/models/Logbook_model.php:6400
 msgid "QSO updated"
 msgstr "QSO aktualisiert"
 
-#: application/models/Logbook_model.php:6824
+#: application/models/Logbook_model.php:6826
 #: application/views/activated_gridmap/index.php:109
 #: application/views/activationplanner/index.php:9
 #: application/views/awards/ffma/index.php:42
