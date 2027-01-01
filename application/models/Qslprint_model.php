@@ -114,10 +114,16 @@ class Qslprint_model extends CI_Model {
 		return $query;
 	}
 
+	/**
+	 * Removes a QSO from the QSL print queue (COL_QSL_SENT = N); club members below QSL manager level only for their own QSOs
+	 *
+	 * @param int $id QSO primary key
+	 * @return bool
+	 */
 	function delete_from_qsl_queue($id) {
 		// be sure that QSO belongs to user
 		$this->load->model('logbook_model');
-		if (!$this->logbook_model->check_qso_is_accessible($id)) {
+		if (!$this->logbook_model->check_qso_is_accessible($id) || (!clubaccess_qsl() && !clubaccess_check(3, $id))) {
 			return;
 		}
 
@@ -131,10 +137,16 @@ class Qslprint_model extends CI_Model {
 		return true;
 	}
 
+	/**
+	 * Adds a QSO to the QSL print queue (COL_QSL_SENT = R) and updates its OQRS request; club members below QSL manager level only for their own QSOs
+	 *
+	 * @param int $id QSO primary key
+	 * @return bool
+	 */
 	function add_qso_to_print_queue($id) {
 		// be sure that QSO belongs to user
 		$this->load->model('logbook_model');
-		if (!$this->logbook_model->check_qso_is_accessible($id)) {
+		if (!$this->logbook_model->check_qso_is_accessible($id) || (!clubaccess_qsl() && !clubaccess_check(3, $id))) {
 			return;
 		}
 

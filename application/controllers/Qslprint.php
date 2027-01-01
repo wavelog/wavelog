@@ -144,6 +144,11 @@ class QSLPrint extends CI_Controller {
 		exit;
 	}
 
+	/**
+	 * Marks the queued QSLs (COL_QSL_SENT R or Q) of one or of all station profiles of the user as sent
+	 *
+	 * @return void
+	 */
 	function qsl_printed() {
 
 		if ($this->uri->segment(3) == 'all') {
@@ -153,7 +158,7 @@ class QSLPrint extends CI_Controller {
 		}
 
 		$this->load->model('qslprint_model');
-		if(!$this->user_model->authorize(2)) { $this->session->set_flashdata('error', __("You're not allowed to do that!")); redirect('dashboard'); }
+		if(!$this->user_model->authorize(2) || !clubaccess_qsl()) { $this->session->set_flashdata('error', __("You're not allowed to do that!")); redirect('dashboard'); }
 
 			// Update Logbook to Mark Paper Card Sent
 
