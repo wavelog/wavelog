@@ -324,7 +324,7 @@ class Station_resource extends Api_v2_resource {
 			case 'callsign':
 				return str_replace('Ø', '0', trim(xss_clean(strtoupper((string) $value))));
 			case 'pota':
-				return preg_replace('/\s+/', '', xss_clean(strtoupper((string) $value)));
+				return xss_clean(preg_replace('/\s+/', '', strtoupper((string) $value)));
 			case 'int_or_null':
 				return is_numeric($value) ? (int) $value : null;
 			case 'power':

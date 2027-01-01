@@ -64,40 +64,40 @@
                             <td><?php echo $loc->station_active ? 'Yes' : 'No' ?></td>
                             <td><?php echo $loc->qso_total; ?></td>
 			<?php if (!($cd_p_level == 3) && !($cd_p_level == 6) && !($cd_p_level == 5)) { // ClubOfficer (9) and normal User can click on a link, while ClubOfficer (ADIF) (3,6) can only see. ?>
-                            <td><a href="<?php echo site_url('station/edit')."/".$loc->station_id; ?>"><?php echo $loc->station_profile_name; ?></a></td>
+                            <td><a href="<?php echo site_url('station/edit')."/".$loc->station_id; ?>"><?php echo html_escape($loc->station_profile_name); ?></a></td>
 			<?php } else { ?>
-                            <td><?php echo $loc->station_profile_name; ?></td>
+                            <td><?php echo html_escape($loc->station_profile_name); ?></td>
 			<?php } ?>
-                            <td><?php echo $loc->station_callsign; ?></td>
-                            <td><?php echo $loc->station_gridsquare; ?></td>
-                            <td><?php echo $loc->station_city; ?></td>
+                            <td><?php echo html_escape($loc->station_callsign); ?></td>
+                            <td><?php echo html_escape($loc->station_gridsquare); ?></td>
+                            <td><?php echo html_escape($loc->station_city); ?></td>
                             <td><?php echo ucwords(strtolower($loc->dxccname), "- (/") . ($loc->dxccprefix ? ' (' . $loc->dxccprefix . ') ' : ''); ?>
                             <?php if (isset($loc->end)) {
                                echo '<span class="badge text-bg-danger">'.__("Deleted DXCC").'</span>';
                             } ?>
                             </td>
-                            <td><?php echo $loc->station_iota; ?></td>
-                            <td><?php echo $loc->station_sota; ?></td>
-                            <td><?php echo $loc->station_power; ?></td>
-                            <td><?php echo $loc->station_cnty; ?></td>
-                            <td><?php echo $loc->station_cq; ?></td>
-                            <td><?php echo $loc->station_itu; ?></td>
-                            <td><?php echo $loc->state; ?></td>
-                            <td><?php echo $loc->station_wwff; ?></td>
-                            <td><?php echo $loc->station_pota; ?></td>
-                            <td><?php echo $loc->station_sig; ?></td>
-                            <td><?php echo $loc->station_sig_info; ?></td>
-                            <td><?php echo $loc->eqslqthnickname; ?></td>
-                            <td><?php echo $loc->eqsl_default_qslmsg; ?></td>
+                            <td><?php echo html_escape($loc->station_iota); ?></td>
+                            <td><?php echo html_escape($loc->station_sota); ?></td>
+                            <td><?php echo html_escape($loc->station_power); ?></td>
+                            <td><?php echo html_escape($loc->station_cnty); ?></td>
+                            <td><?php echo html_escape($loc->station_cq); ?></td>
+                            <td><?php echo html_escape($loc->station_itu); ?></td>
+                            <td><?php echo html_escape($loc->state); ?></td>
+                            <td><?php echo html_escape($loc->station_wwff); ?></td>
+                            <td><?php echo html_escape($loc->station_pota); ?></td>
+                            <td><?php echo html_escape($loc->station_sig); ?></td>
+                            <td><?php echo html_escape($loc->station_sig_info); ?></td>
+                            <td><?php echo html_escape($loc->eqslqthnickname); ?></td>
+                            <td><?php echo html_escape($loc->eqsl_default_qslmsg); ?></td>
                             <td><?php echo $qrzr; ?></td>
                             <td><?php echo $loc->oqrs ? 'Yes' : 'No'; ?></td>
-                            <td><?php echo $loc->oqrs_text; ?></td>
+                            <td><?php echo html_escape($loc->oqrs_text); ?></td>
                             <td><?php echo $loc->oqrs_email ? 'Yes' : 'No' ?></td>
                             <td><?php echo $loc->webadifrealtime ? 'Yes' : 'No' ?></td>
                             <td><?php echo $loc->clublogrealtime ? 'Yes' : 'No' ?></td>
                             <td><?php echo $loc->clublogignore ? 'Yes' : 'No' ?></td>
                             <td><?php echo $hrdr; ?></td>
-                            <td><?php echo $loc->hrdlog_username; ?></td>
+                            <td><?php echo html_escape($loc->hrdlog_username); ?></td>
                             <td><?php echo $loc->creation_date; ?></td>
                             <td><?php echo $loc->last_modified; ?></td>
                         </tr>

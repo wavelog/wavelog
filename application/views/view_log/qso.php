@@ -623,19 +623,19 @@
                     </tr>
                     <tr>
                         <th scope="row"><?= __("Station") . ' ' . __("Name"); ?></th>
-                        <td><?php echo $row->station_profile_name; ?></td>
+                        <td><?php echo html_escape($row->station_profile_name); ?></td>
                     </tr>
                     <?php if (!empty($row->station_gridsquare)) { ?>
                     <tr>
                         <th scope="row"><?= __("Station") . ' ' . __("Gridsquare"); ?></th>
-                        <td><?php echo $row->station_gridsquare; ?></td>
+                        <td><?php echo html_escape($row->station_gridsquare); ?></td>
                     </tr>
                     <?php } ?>
 
                     <?php if($row->station_city) { ?>
                     <tr>
                         <th scope="row"><?= __("Station") . ' ' . __("City"); ?></th>
-                        <td><?php echo $row->station_city; ?></td>
+                        <td><?php echo html_escape($row->station_city); ?></td>
                     </tr>
                     <?php } ?>
 
@@ -670,40 +670,40 @@
                     <?php if($row->station_iota) { ?>
                     <tr>
                         <th scope="row"><?= __("Station") . ' ' . __("IOTA Reference"); ?></th>
-                        <td><?php echo $row->station_iota; ?></td>
+                        <td><?php echo html_escape($row->station_iota); ?></td>
                     </tr>
                     <?php } ?>
 
                     <?php if($row->station_sota) { ?>
                     <tr>
                         <th scope="row"><?= __("Station") . ' ' . __("SOTA Reference"); ?></th>
-                        <td><?php echo $row->station_sota; ?></td>
+                        <td><?php echo html_escape($row->station_sota); ?></td>
                     </tr>
                     <?php } ?>
 
                     <?php if($row->station_wwff) { ?>
                     <tr>
                         <th scope="row"><?= __("Station") . ' ' . __("WWFF Reference"); ?></th>
-                        <td><?php echo $row->station_wwff; ?></td>
+                        <td><?php echo html_escape($row->station_wwff); ?></td>
                     </tr>
                     <?php } ?>
 
                     <?php if($row->station_pota) { ?>
                     <tr>
                         <th scope="row"><?= __("Station") . ' ' . __("POTA Reference(s)"); ?></th>
-                        <td><?php echo $row->station_pota; ?></td>
+                        <td><?php echo html_escape($row->station_pota); ?></td>
                     </tr>
                     <?php } ?>
 
                     <?php if($row->station_sig) { ?>
                     <tr>
                         <th scope="row"><?= __("Station") . ' ' . __("SIG"); ?></th>
-                        <td><?php echo $row->station_sig; ?></td>
+                        <td><?php echo html_escape($row->station_sig); ?></td>
                     </tr>
 
                     <tr>
                         <th scope="row"><?= __("Station") . ' ' . __("SIG Info"); ?></th>
-                        <td><?php echo $row->station_sig_info; ?></td>
+                        <td><?php echo html_escape($row->station_sig_info); ?></td>
                     </tr>
                     <?php } ?>
             </table>
