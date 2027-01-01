@@ -2,7 +2,7 @@
 
 if ($qsocount > 0) {
 $count = 0;
-echo '<br />' . sprintf(__("Log search result for %s"), strtoupper($callsign)) . ':<br />';
+echo '<br />' . sprintf(__("Log search result for %s"), html_escape(strtoupper($callsign))) . ':<br />';
 echo '
     <table style="width:100%" class="result-table table-sm table table-bordered table-hover table-striped table-condensed text-center">
 	    <thead>
@@ -26,7 +26,7 @@ foreach ($result as $mode => $value) {
 	echo '</tr>';
 }
 echo '</tbody></table>';
-echo strtoupper($callsign) . ' ' . sprintf(
+echo html_escape(strtoupper($callsign)) . ' ' . sprintf(
     _ngettext('has %d band slot', 'has %d band slots', intval($count)),
     intval($count)
 ) . ' ' . sprintf(

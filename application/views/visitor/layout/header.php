@@ -50,7 +50,7 @@
 
 	<?php
 		if (!empty($slug)) {
-			echo '<a class="navbar-brand" href="' . site_url('visitor/'.$slug) .'"><img class="headerLogo" src="' . $this->paths->cache_buster('/assets/logo/' . $this->optionslib->get_logo('header_logo') . '.png') . '" alt="Logo"/></a>';
+			echo '<a class="navbar-brand" href="' . site_url('visitor/'.rawurlencode($slug)) .'"><img class="headerLogo" src="' . $this->paths->cache_buster('/assets/logo/' . $this->optionslib->get_logo('header_logo') . '.png') . '" alt="Logo"/></a>';
 		} else {
 			echo '<a class="navbar-brand" href="' . site_url() .'"><img src="' . $this->paths->cache_buster('/assets/logo/' . $this->optionslib->get_logo('header_logo') . '.png') . '" alt="Logo" style="width:50px; height:50px;" /></a>';
 		}
@@ -65,13 +65,13 @@
 			$public_maps_option = $this->optionslib->get_option('public_maps') ?? 'true';
 			if ($public_maps_option == 'true') { ?>
 				<li class="nav-item">
-					<a class="nav-link" href="<?php echo site_url('visitor/satellites/'.$slug);?>"><?= __("Gridsquares"); ?></a>
+					<a class="nav-link" href="<?php echo site_url('visitor/satellites/'.rawurlencode($slug));?>"><?= __("Gridsquares"); ?></a>
 				</li>
 		<?php }
 			if ($oqrs_enabled && !$disable_oqrs) {
 			?>
 			<li class="nav-item">
-				<a class="nav-link" href="<?php echo site_url('oqrs/'.$slug);?>"><?= __("OQRS"); ?></a>
+				<a class="nav-link" href="<?php echo site_url('oqrs/'.rawurlencode($slug));?>"><?= __("OQRS"); ?></a>
 			</li>
 			<?php }
 		} ?>
@@ -92,8 +92,8 @@
 			<?php if (!empty($slug)) {
 				if ($public_search_enabled) { ?>
 					<form method="post" name="searchForm" action="<?php echo site_url('visitor/search'); ?>" onsubmit="return validateForm()" class="d-flex align-items-center">
-						<input class="form-control me-sm-2" id="searchcall" type="search" name="callsign" placeholder="<?= __("Search Callsign"); ?>" <?php if (isset($callsign) && $callsign != '') { echo 'value="'.strtoupper($callsign).'"'; } ?> aria-label="Search" data-toogle="tooltip" data-bs-placement="bottom" title="<?= __("Please enter a callsign!"); ?>">
-						<input type="hidden" name="public_slug" value="<?php echo $slug; ?>">
+						<input class="form-control me-sm-2" id="searchcall" type="search" name="callsign" placeholder="<?= __("Search Callsign"); ?>" <?php if (isset($callsign) && $callsign != '') { echo 'value="'.html_escape(strtoupper($callsign)).'"'; } ?> aria-label="Search" data-toogle="tooltip" data-bs-placement="bottom" title="<?= __("Please enter a callsign!"); ?>">
+						<input type="hidden" name="public_slug" value="<?php echo html_escape($slug); ?>">
 						<button title="<?= __("Search"); ?>" class="btn btn-outline-success my-2 my-sm-0" type="submit"><i class="fas fa-search"></i>
 							<div class="d-inline d-lg-none" style="padding-left: 10px"><?= __("Search"); ?></div>
 						</button>

@@ -70,7 +70,7 @@ if ($lang_code !== 'en' && file_exists(FCPATH . "assets/json/datatables_language
         <?php } ?>
 
         <?php if(isset($slug)) { ?>
-        var qso_loc = '<?php echo site_url('visitor/map/'.$slug.'/'.$this->uri->segment(3));?>';
+        var qso_loc = '<?php echo site_url('visitor/map/'.rawurlencode($slug).'/'.$this->uri->segment(3));?>';
         <?php } ?>
         var q_zoom = 3;
 
