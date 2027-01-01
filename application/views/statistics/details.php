@@ -1,4 +1,4 @@
-<h5><?= __("Filtering on"); ?> <?php echo $filter; ?></h5>
+<h5><?= __("Filtering on"); ?> <?php echo html_escape($filter); ?></h5>
 
 <?php
 $data['ispopup'] = $ispopup ?? '';

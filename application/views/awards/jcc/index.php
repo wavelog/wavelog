@@ -108,11 +108,11 @@
                                             <option value="All" <?php if (($postdata['mode'] ?? 'All') == 'All') echo ' selected'; ?>><?= __("All"); ?></option>
                                             <?php
                                             foreach ($modes as $mode) {
-												echo '<option value="' . $mode . '"';
+												echo '<option value="' . html_escape($mode) . '"';
 												if (($postdata['mode'] ?? 'All') == $mode) {
 													echo ' selected';
 												}
-												echo '>' . $mode . '</option>' . "\n";
+												echo '>' . html_escape($mode) . '</option>' . "\n";
 											}
                                             ?>
                                         </select>

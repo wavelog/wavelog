@@ -656,7 +656,7 @@ function totalBandQsos() {
 					var $row = $('<tr></tr>');
 
 					var $iterator = $('<td></td>').html(i++);
-					var $type = $('<td></td>').html(row.band);
+					var $type = $('<td></td>').text(row.band);
 					var $content = $('<td></td>').html(row.count);
 
 					$row.append($iterator, $type, $content);
@@ -799,7 +799,7 @@ function totalOperatorQsos() {
 					var $row = $('<tr></tr>');
 
 					var $iterator = $('<td></td>').html(i++);
-					var $type = $('<td class="callsign"></td>').html(row.operator);
+					var $type = $('<td class="callsign"></td>').text(row.operator);
 					var $content = $('<td></td>').html(row.count);
 
 					$row.append($iterator, $type, $content);
@@ -945,8 +945,8 @@ function totalSatQsos() {
                     var $row = $('<tr></tr>');
 
                     var $iterator = $('<td></td>').html(i++);
-                    var $type = $('<td></td>').html(row.sat);
-                    var $content = '<td><a href="javascript:displaySatQsos(\''+row.sat+'\')">'+row.count+'</a></td>';
+                    var $type = $('<td></td>').text(row.sat);
+                    var $content = $('<td></td>').append($('<a></a>').attr('href', 'javascript:displaySatQsos(' + encodeURIComponent(JSON.stringify(row.sat)) + ')').text(row.count));
 
                     $row.append($iterator, $type, $content);
 

@@ -5,7 +5,7 @@ if ($qsoarray) {
             <thead>';
                     echo '<tr><th></th>';
                     foreach($bands as $band) {
-                        echo '<th>' . $band . '</th>';
+                        echo '<th>' . html_escape($band) . '</th>';
                     }
                     echo '<th>'.__("Total").'</th>';
                     echo '</tr>
@@ -13,7 +13,7 @@ if ($qsoarray) {
             <tbody>';
     foreach ($qsoarray as $mode => $value) {
         echo '<tr>
-                <th>'. $mode .'</th>';
+                <th>'. html_escape($mode) .'</th>';
         foreach ($value as $key => $val) {
             echo '<td>' . $val . '</td>';
         }

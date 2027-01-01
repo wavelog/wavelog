@@ -24,7 +24,7 @@
 										<option value="All" <?php if ($this->input->post('mode') == "All" || $this->input->method() !== 'post') echo ' selected'; ?> ><?= __("All") ?></option>
 										<?php
 										foreach($modes as $mode){
-												echo '<option value="' . $mode . '">' . $mode . '</option>'."\n";
+												echo '<option value="' . html_escape($mode) . '">' . html_escape($mode) . '</option>'."\n";
 										}
 										?>
 									</select>

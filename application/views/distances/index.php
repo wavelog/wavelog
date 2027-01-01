@@ -67,7 +67,7 @@
             <select class="form-select my-1 me-sm-2 w-auto" id="distplot_mode">
                 <option value="All"><?= __("All"); ?></option>
                 <?php foreach ($modes as $mode) {
-                    echo '<option value="' . $mode . '">' . strtoupper($mode) . '</option>' . "\n";
+                    echo '<option value="' . html_escape($mode) . '">' . html_escape(strtoupper($mode)) . '</option>' . "\n";
                 } ?>
             </select>
             <button id="plot" type="button" name="plot" class="btn btn-primary ld-ext-right ld-ext-right-plot" onclick="distPlot(this.form)"><?= __("Show")?><div class="ld ld-ring ld-spin"></div></button>
