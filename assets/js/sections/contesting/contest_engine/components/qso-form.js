@@ -811,7 +811,7 @@ class QsoFormComponent {
 				style ? `style="${style}"` : '',
 				title ? `title="${title}"` : '',
 			].filter(Boolean).join(' ');
-			return `<td${attrs ? ' ' + attrs : ''}>${editMode ? edit : display}</td>`;
+			return `<td${attrs ? ' ' + attrs : ''}>${editMode ? edit : this._esc(display)}</td>`;
 		}).join('\n\t\t\t');
 	}
 
