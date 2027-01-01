@@ -453,7 +453,7 @@ function displaySavedLayouts(layouts, windowManager) {
         const nameBtn = document.createElement('button');
         nameBtn.className = 'btn btn-sm btn-link text-start flex-grow-1 text-decoration-none';
         const defaultBadge = layout.is_default ? '<span class="badge bg-warning text-dark ms-2">' + lang_layout_default_name + '</span>' : '';
-        nameBtn.innerHTML = `<i class="fas fa-layer-group"></i> ${layout.name}${defaultBadge}`;
+        nameBtn.innerHTML = `<i class="fas fa-layer-group"></i> ${escapeHtml(layout.name)}${defaultBadge}`;
         nameBtn.onclick = function () {
             loadUserLayout(windowManager, layout.name);
         };
