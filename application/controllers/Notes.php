@@ -371,7 +371,7 @@ class Notes extends CI_Controller {
             $core = strtoupper($this->callbook->get_plaincall($title));
             // Only fail if prefix or suffix is present
             if (strtoupper($title) <> $core) {
-                $this->form_validation->set_message('contacts_title_unique', sprintf(__("Contacts note title must be a callsign only, without prefix/suffix. Suggested: %s"), $core));
+                $this->form_validation->set_message('contacts_title_unique', sprintf(__("Contacts note title must be a callsign only, without prefix/suffix. Suggested: %s"), html_escape($core)));
                 return FALSE;
             }
 			// Check for existing note with the same title
@@ -394,7 +394,7 @@ class Notes extends CI_Controller {
             $core = strtoupper($this->callbook->get_plaincall($title));
 			// Only fail if prefix or suffix is present
             if (strtoupper($title) <> $core) {
-                $this->form_validation->set_message('contacts_title_unique_edit', sprintf(__("Contacts note title must be a callsign only, without prefix/suffix. Suggested: %s"),$core));
+                $this->form_validation->set_message('contacts_title_unique_edit', sprintf(__("Contacts note title must be a callsign only, without prefix/suffix. Suggested: %s"), html_escape($core)));
                 return FALSE;
             }
 

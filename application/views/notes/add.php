@@ -32,7 +32,7 @@
       <input type="text" name="title" class="form-control <?= (($selected_category ?? '') === 'Contacts') ? 'callsign' : '' ?>" id="inputTitle" value="<?php
       // Priority: suggested_title > POST value > prefill_title > ''
       if (isset($suggested_title) && $suggested_title) {
-        echo $suggested_title;
+        echo html_escape($suggested_title);
       } elseif (set_value('title')) {
         echo set_value('title');
       } elseif (isset($prefill_title) && $prefill_title) {

@@ -840,7 +840,7 @@ class QSO extends CI_Controller {
 			if ($this->qra->validate_grid($grid, 'grid')) {
 				return true;
 			} else {
-				$this->form_validation->set_message('check_locator', sprintf(__("Please check value for gridsquare (%s)"), strtoupper($grid)));
+				$this->form_validation->set_message('check_locator', sprintf(__("Please check value for gridsquare (%s)"), html_escape(strtoupper($grid))));
 				return false;
 			}
 			break;
@@ -852,7 +852,7 @@ class QSO extends CI_Controller {
 			if ($this->qra->validate_grid($grid, 'vucc')) {
 				return true;
 			} else {
-				$this->form_validation->set_message('check_locator', sprintf(__("Please check value for VUCC gridsquare (%s)"), strtoupper($grid)));
+				$this->form_validation->set_message('check_locator', sprintf(__("Please check value for VUCC gridsquare (%s)"), html_escape(strtoupper($grid))));
 				return false;
 			}
 			break;
@@ -863,7 +863,7 @@ class QSO extends CI_Controller {
 			if ($this->qra->validate_grid($grid, 'any')) {
 				return true;
 			} else {
-				$this->form_validation->set_message('check_locator', sprintf(__("Please check value for gridsquare (%s)"), strtoupper($grid)));
+				$this->form_validation->set_message('check_locator', sprintf(__("Please check value for gridsquare (%s)"), html_escape(strtoupper($grid))));
 				return false;
 			}
 			break;
