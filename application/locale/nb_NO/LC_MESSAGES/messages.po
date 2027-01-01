@@ -251,6 +251,7 @@ msgstr "Troposfærisk kanalisering"
 #: application/controllers/User.php:1308 application/controllers/User.php:1566
 #: application/controllers/User.php:1704 application/controllers/User.php:1942
 #: application/controllers/User.php:1958 application/controllers/User.php:1982
+#: application/controllers/Hrdlog.php:58
 msgid "You're not allowed to do that!"
 msgstr "Du har ikke lov til å gjøre det!"
 
@@ -2086,10 +2087,11 @@ msgid "SSO Config Error. Check error log."
 msgstr "SSO-konfigurasjonsfeil. Sjekk feilloggen."
 
 #: application/controllers/Hrdlog.php:74 application/controllers/Hrdlog.php:75
+#: application/controllers/Hrdlog.php:79 application/controllers/Hrdlog.php:80
 msgid "HRD Log upload for this station is disabled."
 msgstr "HRD Log-opplasting er deaktivert for denne stasjonen."
 
-#: application/controllers/Hrdlog.php:97
+#: application/controllers/Hrdlog.php:97 application/controllers/Hrdlog.php:102
 #, php-format
 msgid "%d QSO is now uploaded to HRDlog"
 msgid_plural "%d QSOs are now uploaded to HRDlog"
@@ -2097,6 +2099,7 @@ msgstr[0] "%d QSOer nå lastet opp til HRDlog"
 msgstr[1] "%d QSOer er nå lastet opp til HRDlog"
 
 #: application/controllers/Hrdlog.php:102
+#: application/controllers/Hrdlog.php:107
 msgid "No QSOs found to upload."
 msgstr "Ingen QSOer funnet for opplasting."
 

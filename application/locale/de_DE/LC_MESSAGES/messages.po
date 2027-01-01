@@ -268,7 +268,7 @@ msgstr "troposphärisches Ducting"
 #: application/controllers/User.php:1262 application/controllers/User.php:1308
 #: application/controllers/User.php:1566 application/controllers/User.php:1704
 #: application/controllers/User.php:1942 application/controllers/User.php:1958
-#: application/controllers/User.php:1982
+#: application/controllers/User.php:1982 application/controllers/Hrdlog.php:58
 msgid "You're not allowed to do that!"
 msgstr "Das ist Dir nicht gestattet!"
 
@@ -2116,10 +2116,11 @@ msgid "SSO Config Error. Check error log."
 msgstr "SSO-Konfigurationsfehler. Prüfe Fehlerprotokoll."
 
 #: application/controllers/Hrdlog.php:74 application/controllers/Hrdlog.php:75
+#: application/controllers/Hrdlog.php:79 application/controllers/Hrdlog.php:80
 msgid "HRD Log upload for this station is disabled."
 msgstr "HRDLog-Upload für diese Station ist deaktiviert."
 
-#: application/controllers/Hrdlog.php:97
+#: application/controllers/Hrdlog.php:97 application/controllers/Hrdlog.php:102
 #, php-format
 msgid "%d QSO is now uploaded to HRDlog"
 msgid_plural "%d QSOs are now uploaded to HRDlog"
@@ -2127,6 +2128,7 @@ msgstr[0] "%d QSO wurde zu HRDlog hochgeladen"
 msgstr[1] "%d QSOs wurden zu HRDlog hochgeladen"
 
 #: application/controllers/Hrdlog.php:102
+#: application/controllers/Hrdlog.php:107
 msgid "No QSOs found to upload."
 msgstr "Keine QSOs zum hochladen gefunden."
 

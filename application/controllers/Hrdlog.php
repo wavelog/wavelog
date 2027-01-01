@@ -55,6 +55,8 @@ class Hrdlog extends CI_Controller {
      * Used for ajax-function when selecting log for upload to hrdlog
      */
     public function upload_station() {
+		if(!$this->user_model->authorize(2) || !clubaccess_check(9)) { $this->session->set_flashdata('error', __("You're not allowed to do that!")); redirect('dashboard'); }
+
 	    if (!($this->config->item('disable_manual_hrdlog'))) {
 			$this->load->model('stations');
 			$this->load->model('Hrdlog_model');
@@ -62,6 +64,9 @@ class Hrdlog extends CI_Controller {
 		    $this->Hrdlog_model->setOptions();
 
 		    $postData = $this->input->post();
+			if (!$this->stations->check_station_is_accessible($postData['station_id'] ?? 0)) {
+				return;
+			}
 
 		    $this->load->model('logbook_model');
 

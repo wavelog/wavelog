@@ -118,7 +118,7 @@ class Qrz extends CI_Controller {
 	 * Function gets all QSOs from given station_id, that are not previously uploaded to qrz.
 	 * Adif is build for each qso, and then uploaded in parallel (curl_multi, sliding window)
 	 */
-	function mass_upload_qsos($station_id, $qrz_api_key, $trusted = false) {
+	private function mass_upload_qsos($station_id, $qrz_api_key, $trusted = false) {
 		$i = 0;
 		$data['qsos'] = $this->logbook_model->get_qrz_qsos($station_id, $trusted);
 		$errormessages=array();
@@ -456,7 +456,7 @@ class Qrz extends CI_Controller {
 		}
 	}
 
-	function mass_download_qsos($qrz_api_key = '', $lastqrz = '1900-01-01', $station_ids = '', $trusted = false) {
+	private function mass_download_qsos($qrz_api_key = '', $lastqrz = '1900-01-01', $station_ids = '', $trusted = false) {
 		$config['upload_path'] = './uploads/';
 		$file = $config['upload_path'] . 'qrzcom_download_report_'.md5($qrz_api_key).'.adi';
 		if (file_exists($file) && ! is_writable($file)) {
