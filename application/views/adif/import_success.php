@@ -45,7 +45,7 @@
     <!-- List imported contest data -->
     <ul class="text-start d-inline-block">
     <?php foreach ($imported_contests as $contestid => $qsocount) { ?>
-      <li><?php echo $contestid . ' (' . $qsocount . ' '. ($qsocount == 1 ? 'QSO' : 'QSOs')  .')'; ?></li>
+      <li><?php echo html_escape($contestid) . ' (' . $qsocount . ' '. ($qsocount == 1 ? 'QSO' : 'QSOs')  .')'; ?></li>
     <?php } ?>
     </ul>
     <?php } ?>
