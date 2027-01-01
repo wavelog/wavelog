@@ -42,9 +42,9 @@ $custom_date_format = $this->session->userdata('user_date_format');
 						<?php $timestamp = strtotime($qso['date']); ?>
 						<td><?php echo date($custom_date_format, $timestamp) ?></td>
 						<td><?php echo date('H:i', $timestamp); ?></td>
-						<td><a id="edit_qso" href="javascript:displayQso(<?php echo $qso['qsoid']; ?>)"><?php echo $qso['call']; ?></a></td>
-						<td><?php echo $qso['mode']; ?></td>
-						<td><?php echo $qso['submode']; ?></td>
+						<td><a id="edit_qso" href="javascript:displayQso(<?php echo $qso['qsoid']; ?>)"><?php echo html_escape($qso['call']); ?></a></td>
+						<td><?php echo html_escape($qso['mode']); ?></td>
+						<td><?php echo html_escape($qso['submode']); ?></td>
 						<td><?php echo $qso['status']; ?></td>
 					</tr>
 					<?php } ?>

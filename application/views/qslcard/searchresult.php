@@ -118,7 +118,7 @@
 				case 'Mode':    echo '<td>'; echo html_escape($row->COL_SUBMODE==null?$row->COL_MODE:$row->COL_SUBMODE); break;
 				case 'RSTS':    echo '<td>' . html_escape($row->COL_RST_SENT); if ($row->COL_STX) { echo '<span class="badge text-bg-light">'; printf("%03d", $row->COL_STX); echo '</span>';} if ($row->COL_STX_STRING) { echo '<span class="badge text-bg-light">' . html_escape($row->COL_STX_STRING) . '</span>';}; break;
 				case 'RSTR':    echo '<td>' . html_escape($row->COL_RST_RCVD); if ($row->COL_SRX) { echo '<span class="badge text-bg-light">'; printf("%03d", $row->COL_SRX); echo '</span>';} if ($row->COL_SRX_STRING) { echo '<span class="badge text-bg-light">' . html_escape($row->COL_SRX_STRING) . '</span>';}; break;
-				case 'Country': echo '<td>' . ucwords(strtolower(($row->COL_COUNTRY)));; break;
+				case 'Country': echo '<td>' . html_escape(ucwords(strtolower(($row->COL_COUNTRY))));; break;
 				case 'IOTA':    echo '<td>' . html_escape($row->COL_IOTA); break;
 				case 'SOTA':    echo '<td>' . html_escape($row->COL_SOTA_REF); break;
 				case 'DOK':    $dok = $row->COL_DARC_DOK ?? ''; echo '<td>' . (preg_match('/^[A-Y]\d{2}$/', $dok) ? '<a href="https://www.darc.de/' . $dok . '" target="_blank">' . $dok . '</a>' : (preg_match('/^Z\d{2}$/', $dok) ? '<a href="https://' . $dok . '.vfdb.org" target="_blank">' . $dok . '</a>' : html_escape($dok))); break;
@@ -135,7 +135,7 @@
 				case 'Mode':    echo '<td>'; echo html_escape($row->COL_SUBMODE==null?$row->COL_MODE:$row->COL_SUBMODE); break;
 				case 'RSTS':    echo '<td>' . html_escape($row->COL_RST_SENT); if ($row->COL_STX) { echo '<span class="badge text-bg-light">'; printf("%03d", $row->COL_STX); echo '</span>';} if ($row->COL_STX_STRING) { echo '<span class="badge text-bg-light">' . html_escape($row->COL_STX_STRING) . '</span>';}; break;
 				case 'RSTR':    echo '<td>' . html_escape($row->COL_RST_RCVD); if ($row->COL_SRX) { echo '<span class="badge text-bg-light">'; printf("%03d", $row->COL_SRX); echo '</span>';} if ($row->COL_SRX_STRING) { echo '<span class="badge text-bg-light">' . html_escape($row->COL_SRX_STRING) . '</span>';}; break;
-				case 'Country': echo '<td>' . ucwords(strtolower(($row->COL_COUNTRY)));; break;
+				case 'Country': echo '<td>' . html_escape(ucwords(strtolower(($row->COL_COUNTRY))));; break;
 				case 'IOTA':    echo '<td>' . html_escape($row->COL_IOTA); break;
 				case 'SOTA':    echo '<td>' . html_escape($row->COL_SOTA_REF); break;
 				case 'DOK':    $dok = $row->COL_DARC_DOK ?? ''; echo '<td>' . (preg_match('/^[A-Y]\d{2}$/', $dok) ? '<a href="https://www.darc.de/' . $dok . '" target="_blank">' . $dok . '</a>' : (preg_match('/^Z\d{2}$/', $dok) ? '<a href="https://' . $dok . '.vfdb.org" target="_blank">' . $dok . '</a>' : html_escape($dok))); break;
@@ -153,7 +153,7 @@
 				case 'Mode':    echo '<td>'; echo html_escape($row->COL_SUBMODE==null?$row->COL_MODE:$row->COL_SUBMODE); break;
 				case 'RSTS':    echo '<td>' . html_escape($row->COL_RST_SENT); if ($row->COL_STX) { echo '<span class="badge text-bg-light">'; printf("%03d", $row->COL_STX); echo '</span>';} if ($row->COL_STX_STRING) { echo '<span class="badge text-bg-light">' . html_escape($row->COL_STX_STRING) . '</span>';}; break;
 				case 'RSTR':    echo '<td>' . html_escape($row->COL_RST_RCVD); if ($row->COL_SRX) { echo '<span class="badge text-bg-light">'; printf("%03d", $row->COL_SRX); echo '</span>';} if ($row->COL_SRX_STRING) { echo '<span class="badge text-bg-light">' . html_escape($row->COL_SRX_STRING) . '</span>';}; break;
-				case 'Country': echo '<td>' . ucwords(strtolower(($row->COL_COUNTRY)));; break;
+				case 'Country': echo '<td>' . html_escape(ucwords(strtolower(($row->COL_COUNTRY))));; break;
 				case 'IOTA':    echo '<td>' . html_escape($row->COL_IOTA); break;
 				case 'SOTA':    echo '<td>' . html_escape($row->COL_SOTA_REF); break;
 				case 'DOK':    $dok = $row->COL_DARC_DOK ?? ''; echo '<td>' . (preg_match('/^[A-Y]\d{2}$/', $dok) ? '<a href="https://www.darc.de/' . $dok . '" target="_blank">' . $dok . '</a>' : (preg_match('/^Z\d{2}$/', $dok) ? '<a href="https://' . $dok . '.vfdb.org" target="_blank">' . $dok . '</a>' : html_escape($dok))); break;
@@ -170,7 +170,7 @@
 				case 'Mode':    echo '<td>'; echo html_escape($row->COL_SUBMODE==null?$row->COL_MODE:$row->COL_SUBMODE); break;
 				case 'RSTS':    echo '<td>' . html_escape($row->COL_RST_SENT); if ($row->COL_STX) { echo '<span class="badge text-bg-light">'; printf("%03d", $row->COL_STX); echo '</span>';} if ($row->COL_STX_STRING) { echo '<span class="badge text-bg-light">' . html_escape($row->COL_STX_STRING) . '</span>';}; break;
 				case 'RSTR':    echo '<td>' . html_escape($row->COL_RST_RCVD); if ($row->COL_SRX) { echo '<span class="badge text-bg-light">'; printf("%03d", $row->COL_SRX); echo '</span>';} if ($row->COL_SRX_STRING) { echo '<span class="badge text-bg-light">' . html_escape($row->COL_SRX_STRING) . '</span>';}; break;
-				case 'Country': echo '<td>' . ucwords(strtolower(($row->COL_COUNTRY)));; break;
+				case 'Country': echo '<td>' . html_escape(ucwords(strtolower(($row->COL_COUNTRY))));; break;
 				case 'IOTA':    echo '<td>' . html_escape($row->COL_IOTA); break;
 				case 'SOTA':    echo '<td>' . html_escape($row->COL_SOTA_REF); break;
 				case 'DOK':    $dok = $row->COL_DARC_DOK ?? ''; echo '<td>' . (preg_match('/^[A-Y]\d{2}$/', $dok) ? '<a href="https://www.darc.de/' . $dok . '" target="_blank">' . $dok . '</a>' : (preg_match('/^Z\d{2}$/', $dok) ? '<a href="https://' . $dok . '.vfdb.org" target="_blank">' . $dok . '</a>' : html_escape($dok))); break;
@@ -187,7 +187,7 @@
 				case 'Mode':    echo '<td>'; echo html_escape($row->COL_SUBMODE==null?$row->COL_MODE:$row->COL_SUBMODE); break;
 				case 'RSTS':    echo '<td>' . html_escape($row->COL_RST_SENT); if ($row->COL_STX) { echo '<span class="badge text-bg-light">'; printf("%03d", $row->COL_STX); echo '</span>';} if ($row->COL_STX_STRING) { echo '<span class="badge text-bg-light">' . html_escape($row->COL_STX_STRING) . '</span>';}; break;
 				case 'RSTR':    echo '<td>' . html_escape($row->COL_RST_RCVD); if ($row->COL_SRX) { echo '<span class="badge text-bg-light">'; printf("%03d", $row->COL_SRX); echo '</span>';} if ($row->COL_SRX_STRING) { echo '<span class="badge text-bg-light">' . html_escape($row->COL_SRX_STRING) . '</span>';}; break;
-				case 'Country': echo '<td>' . ucwords(strtolower(($row->COL_COUNTRY)));; break;
+				case 'Country': echo '<td>' . html_escape(ucwords(strtolower(($row->COL_COUNTRY))));; break;
 				case 'IOTA':    echo '<td>' . html_escape($row->COL_IOTA); break;
 				case 'SOTA':    echo '<td>' . html_escape($row->COL_SOTA_REF); break;
 				case 'DOK':    $dok = $row->COL_DARC_DOK ?? ''; echo '<td>' . (preg_match('/^[A-Y]\d{2}$/', $dok) ? '<a href="https://www.darc.de/' . $dok . '" target="_blank">' . $dok . '</a>' : (preg_match('/^Z\d{2}$/', $dok) ? '<a href="https://' . $dok . '.vfdb.org" target="_blank">' . $dok . '</a>' : html_escape($dok))); break;
