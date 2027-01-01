@@ -1970,6 +1970,10 @@ $("#callsign").on("focusout", function () {
 					return;
 				}
 
+				// Callbook fields are written by third parties: escape them and only allow web links
+				Object.keys(result).filter(k => k === 'image' || k.startsWith('profile_')).forEach(k => result[k] = escapeHtml(result[k]));
+				if (!/^https?:\/\//i.test(result.profile_url)) result.profile_url = '';
+
 				$('#callsign-image-content').html('<img class="callsign-image-pic" href="' + result.image + '" data-fancybox="images" src="' + result.image + '" style="cursor: pointer;">');
 
 				// Store which callsign this profile data belongs to
