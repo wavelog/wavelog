@@ -179,15 +179,15 @@
 				<?php echo $row->station_id;?><br>
 			</td>
 			<td>
-				<?php echo $row->station_profile_name;?><br>
+				<?php echo html_escape($row->station_profile_name);?><br>
 			</td>
-			<td class="callsign"><?php echo $row->station_callsign;?></td>
+			<td class="callsign"><?php echo html_escape($row->station_callsign);?></td>
 			<td><?php echo $row->station_country == '' ? __("Please select one") : $row->station_country; if ($row->dxcc_end != NULL) { echo ' <span class="badge bg-danger">'.__("Deleted DXCC").'</span>'; } ?></td>
-			<td><?php echo $row->station_gridsquare;?></td>
+			<td><?php echo html_escape($row->station_gridsquare);?></td>
 			<td></td>
 			<td>
 				<?php if($row->station_active != 1) { ?>
-					<a href="<?php echo site_url('station/set_active/').$current_active."/".$row->station_id; ?>" class="btn btn-outline-secondary btn-sm" onclick="return confirm('<?= sprintf(__("Are you sure you want to make the station profile %s the active station?"), $row->station_profile_name); ?>');"><?= __("Set Active"); ?></a>
+					<a href="<?php echo site_url('station/set_active/').$current_active."/".$row->station_id; ?>" class="btn btn-outline-secondary btn-sm" onclick="return confirm(<?= htmlspecialchars(json_encode(sprintf(__("Are you sure you want to make the station profile %s the active station?"), $row->station_profile_name)), ENT_QUOTES, 'UTF-8'); ?>);"><?= __("Set Active"); ?></a>
 				<?php } else { ?>
 					<span class="badge bg-success"><?= __("Active Station"); ?></span>
 				<?php } ?>

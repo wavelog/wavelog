@@ -592,7 +592,7 @@ function getDistance($distance) {
 
                     <?php if(isset($row->station_callsign)) { ?>
                         <td>
-                            <span class="badge text-bg-light callsign"><?php echo strtoupper($row->station_callsign); ?></span>
+                            <span class="badge text-bg-light callsign"><?php echo html_escape(strtoupper($row->station_callsign)); ?></span>
                         </td>
                     <?php } else { ?>
 			<td></td>

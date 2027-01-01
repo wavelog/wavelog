@@ -48,8 +48,8 @@
                 foreach ($station_profile->result() as $station) {      // Fills the table with the data
                    if ($station->notcount != null) {
                        echo '<tr>';
-                           echo '<td>' . $station->station_profile_name . '</td>';
-                           echo '<td><span class="callsign">' . $station->station_callsign . '</span></td>';
+                           echo '<td>' . html_escape($station->station_profile_name) . '</td>';
+                           echo '<td><span class="callsign">' . html_escape($station->station_callsign) . '</span></td>';
                            echo '<td id ="notcount'.$station->station_id.'">' . $station->notcount . '</td>';
                            echo '<td id ="totcount'.$station->station_id.'">' . $station->totcount . '</td>';
                            echo '<td><button id="webadifUpload" type="button" name="webadifUpload" class="btn btn-primary btn-sm ld-ext-right ld-ext-right-'.$station->station_id.'" onclick="ExportWebADIF('. $station->station_id .')"><i class="fas fa-cloud-upload-alt"></i> ' . __("Upload") . '<div class="ld ld-ring ld-spin"></div></button></td>';
@@ -98,7 +98,7 @@
 					<select name="station_profile" class="form-select mb-4 me-sm-4 callsign" style="width: 30%;">
 						<option value="0"><?= __("Select Station Location"); ?></option>
 						<?php foreach ($station_profiles->result() as $station) { ?>
-							<option value="<?php echo $station->station_id; ?>">Callsign: <?php echo $station->station_callsign; ?> (<?php echo $station->station_profile_name; ?>)</option>
+							<option value="<?php echo $station->station_id; ?>">Callsign: <?php echo html_escape($station->station_callsign); ?> (<?php echo html_escape($station->station_profile_name); ?>)</option>
 						<?php } ?>
 					</select>
 					<p><span class="badge text-bg-warning"><?= __("Warning"); ?></span> <?= __("If a date range is not selected then all QSOs will be marked!"); ?></p>

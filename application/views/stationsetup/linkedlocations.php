@@ -14,7 +14,7 @@
 	<select name="SelectedStationLocation" class="form-select" id="StationLocationSelect" aria-describedby="StationLocationSelectHelp">
 		<?php foreach ($station_locations_list->result() as $row) {
 			if (!in_array($row->station_id, $linked_stations)) { ?>
-			<option value="<?php echo $row->station_id;?>"><?php echo $row->station_profile_name;?> (<?= __("Callsign"); ?>: <?php echo $row->station_callsign;?> <?= __("DXCC"); ?>: <?php echo $row->station_country; if ($row->dxcc_end != NULL) { echo ' ('.__("Deleted DXCC").')'; } ?>)</option>
+			<option value="<?php echo $row->station_id;?>"><?php echo html_escape($row->station_profile_name);?> (<?= __("Callsign"); ?>: <?php echo html_escape($row->station_callsign);?> <?= __("DXCC"); ?>: <?php echo $row->station_country; if ($row->dxcc_end != NULL) { echo ' ('.__("Deleted DXCC").')'; } ?>)</option>
 			<?php } ?>
 		<?php } ?>
 	</select>
@@ -40,8 +40,8 @@
 				foreach ($station_locations_linked->result() as $row) {
 		?>
 		<tr id="locationid_<?php echo $row->station_id; ?>">
-			<td style="text-align: center; vertical-align: middle;"><?php echo $row->station_profile_name;?></td>
-			<td style="text-align: center; vertical-align: middle;"><?php echo $row->station_callsign;?></td>
+			<td style="text-align: center; vertical-align: middle;"><?php echo html_escape($row->station_profile_name);?></td>
+			<td style="text-align: center; vertical-align: middle;"><?php echo html_escape($row->station_callsign);?></td>
 			<td style="text-align: center; vertical-align: middle;"><?php echo $row->station_country; if ($row->end != NULL) { echo ' <span class="badge text-bg-danger">'.__("Deleted DXCC").'</span>'; } ?></td>
 			<td style="text-align: center; vertical-align: middle;"><button class="btn btn-sm btn-danger unlinkbutton" onclick="unLinkLocations('<?php echo $station_logbook_details->logbook_id; ?>','<?php echo $row->station_id;?>')"><i class="fas fa-unlink"></i></button>
 		</tr>

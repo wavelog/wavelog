@@ -103,7 +103,7 @@
 									<option value="<?php echo $station->station_id; ?>" <?php if ($station->station_id == $this->stations->find_active()) {
 																							echo 'selected';
 																						} ?>>
-										<?php echo $station->station_callsign . " (" . $station->station_profile_name . ")"; ?>
+										<?php echo html_escape($station->station_callsign) . " (" . html_escape($station->station_profile_name) . ")"; ?>
 									</option>
 								<?php } } ?>
 							</select>

@@ -108,7 +108,7 @@
 									<?php if ($station_profile !== FALSE) {
 									foreach ($station_profile->result() as $station) { ?>
 										<option value="<?php echo $station->station_id; ?>"<?php if ($station->station_id == $active_station_id) { echo " selected =\"selected\""; } ?>>
-										<?= __("Callsign") . ": " ?><?php echo $station->station_callsign; ?> (<?php echo $station->station_profile_name; ?>)</option>
+										<?= __("Callsign") . ": " ?><?php echo html_escape($station->station_callsign); ?> (<?php echo html_escape($station->station_profile_name); ?>)</option>
 									<?php } } ?>
 								</select>
 
@@ -282,7 +282,7 @@
 												<?php if ($station->station_id == $this->stations->find_active()) {
 													echo " selected =\"selected\"";
 												} ?>>
-												<?= __("Callsign") . ": " ?><?php echo $station->station_callsign; ?> (<?php echo $station->station_profile_name; ?>)
+												<?= __("Callsign") . ": " ?><?php echo html_escape($station->station_callsign); ?> (<?php echo html_escape($station->station_profile_name); ?>)
 											</option>
 										<?php } } ?>
 									</select>

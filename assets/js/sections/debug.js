@@ -41,7 +41,7 @@ function updateCallsign(item) {
 		text.lastIndexOf("(") + 1,
 		text.lastIndexOf(")") - text.lastIndexOf("(") - 1
 	);
-	document.getElementById("station_call").innerHTML = call;
+	document.getElementById("station_call").textContent = call;
 }
 
 function version_check(callback) {

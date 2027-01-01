@@ -885,12 +885,12 @@
                                 <tbody>
                                     <?php
                                     foreach ($calls_wo_sid as $call) {
-                                        echo '<tr><td><div id="station_call">' . $call['COL_STATION_CALLSIGN'] . '</div></td><td><select name="station_profile" id="station_profile" onChange="updateCallsign(this)">';
+                                        echo '<tr><td><div id="station_call">' . html_escape($call['COL_STATION_CALLSIGN']) . '</div></td><td><select name="station_profile" id="station_profile" onChange="updateCallsign(this)">';
                                         $options = '';
                                         foreach ($stations->result() as $station) {
-                                            $options .= '<option value=' . $station->station_id . '>' . $station->station_profile_name . ' (' . $station->station_callsign . ')</option>';
+                                            $options .= '<option value=' . $station->station_id . '>' . html_escape($station->station_profile_name) . ' (' . html_escape($station->station_callsign) . ')</option>';
                                         }
-                                        echo $options . '</select></td><td><button class="btn btn-warning" onClick="reassign(\'' . $call['COL_STATION_CALLSIGN'] . '\',$(\'#station_profile option:selected\').val());"><i class="fas fa-sync"></i> ' . __("Reassign") . '</a></button></td></tr>';
+                                        echo $options . '</select></td><td><button class="btn btn-warning" onClick="reassign(' . html_escape(js_escape($call['COL_STATION_CALLSIGN'])) . ',$(\'#station_profile option:selected\').val());"><i class="fas fa-sync"></i> ' . __("Reassign") . '</a></button></td></tr>';
                                     } ?>
                                 </tbody>
                             </table>

@@ -29,7 +29,7 @@
 				<select id="station_id" name="station_profile" class="form-select form-select-sm mb-3 w-auto">
 					<option value="All"><?= __("All"); ?></option>
 					<?php if($station_profile !== FALSE) { foreach ($station_profile->result() as $station) { ?>
-						<option value="<?php echo $station->station_id; ?>"><?= __("Callsign"); ?>: <?php echo $station->station_callsign; ?> (<?php echo $station->station_profile_name; ?>)</option>
+						<option value="<?php echo $station->station_id; ?>"><?= __("Callsign"); ?>: <?php echo html_escape($station->station_callsign); ?> (<?php echo html_escape($station->station_profile_name); ?>)</option>
 					<?php } } ?>
 				</select>
 				<div class="col-sm-2">

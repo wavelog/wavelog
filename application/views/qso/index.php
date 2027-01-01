@@ -144,7 +144,7 @@ if (typeof window.DX_WATERFALL_FIELD_MAP === 'undefined') {
 				   	  if ($stations !== FALSE) {
                       foreach ($stations->result() as $stationrow) {
                 ?>
-                <option value="<?php echo $stationrow->station_id; ?>" <?php if($active_station_profile == $stationrow->station_id) { echo "selected=\"selected\""; $power = $stationrow->station_power; $station_callsign = $stationrow->station_callsign; } ?>><?php echo $stationrow->station_profile_name; ?></option>
+                <option value="<?php echo $stationrow->station_id; ?>" <?php if($active_station_profile == $stationrow->station_id) { echo "selected=\"selected\""; $power = $stationrow->station_power; $station_callsign = $stationrow->station_callsign; } ?>><?php echo html_escape($stationrow->station_profile_name); ?></option>
                 <?php } } ?>
               </select>
             </div>
@@ -407,7 +407,7 @@ if (typeof window.DX_WATERFALL_FIELD_MAP === 'undefined') {
 				   if ($stations !== FALSE) {
                       foreach ($stations->result() as $stationrow) {
                 ?>
-                <option value="<?php echo $stationrow->station_id; ?>" <?php if($active_station_profile == $stationrow->station_id) { echo "selected=\"selected\""; $power = $stationrow->station_power; $station_callsign = $stationrow->station_callsign; } ?>><?php echo $stationrow->station_profile_name; ?></option>
+                <option value="<?php echo $stationrow->station_id; ?>" <?php if($active_station_profile == $stationrow->station_id) { echo "selected=\"selected\""; $power = $stationrow->station_power; $station_callsign = $stationrow->station_callsign; } ?>><?php echo html_escape($stationrow->station_profile_name); ?></option>
                 <?php } ?>
               </select>
             </div>

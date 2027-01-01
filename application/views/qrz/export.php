@@ -46,8 +46,8 @@
                 <tbody>';
                 foreach ($station_profile->result() as $station) {      // Fills the table with the data
                 echo '<tr>';
-                    echo '<td>' . $station->station_profile_name . '</td>';
-                    echo '<td><span class="callsign">' . $station->station_callsign . '</span></td>';
+                    echo '<td>' . html_escape($station->station_profile_name) . '</td>';
+                    echo '<td><span class="callsign">' . html_escape($station->station_callsign) . '</span></td>';
                     echo '<td id ="modcount'.$station->station_id.'">' . $station->modcount . '</td>';
                     echo '<td id ="notcount'.$station->station_id.'">' . $station->notcount . '</td>';
                     echo '<td id ="totcount'.$station->station_id.'">' . $station->totcount . '</td>';
@@ -90,7 +90,7 @@
 					<select name="station_profile" class="form-select mb-4 me-sm-4 callsign" style="width: 30%;">
 						<option disabled value="0"><?= __("Select Station Location"); ?></option>
 						<?php foreach ($station_profiles->result() as $station) { ?>
-							<option <?php if ($station->station_active) { echo "selected "; } ?>value="<?php echo $station->station_id; ?>">Callsign: <?php echo $station->station_callsign; ?> (<?php echo $station->station_profile_name; ?>)</option>
+							<option <?php if ($station->station_active) { echo "selected "; } ?>value="<?php echo $station->station_id; ?>">Callsign: <?php echo html_escape($station->station_callsign); ?> (<?php echo html_escape($station->station_profile_name); ?>)</option>
 						<?php } ?>
 					</select>
 					<p><span class="badge text-bg-warning"><?= __("Warning"); ?></span> <?= __("If a date range is not selected then all QSOs will be marked!"); ?></p>

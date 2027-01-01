@@ -33,7 +33,7 @@ if ($results) { ?>
                 <?php if($row->COL_SAT_NAME != null) { echo html_escape($row->COL_SAT_NAME); } else { echo html_escape(strtolower($row->COL_BAND)); } ?>
             </td>
             <td>
-                <?php echo $row->station_callsign; ?>
+                <?php echo html_escape($row->station_callsign); ?>
             </td>
             </tr>
             <?php $i++; } ?>

@@ -62,8 +62,8 @@ if ($qsos->result() != NULL) {
 		} else { echo $this->frequency->qrg_conversion($qsl->COL_FREQ); }; echo '</td>';
 		echo '<td style=\'text-align: center\'>' . html_escape($qsl->COL_RST_SENT) . '</td>';
 		echo '<td style=\'text-align: center\'>' . html_escape($qsl->COL_RST_RCVD) . '</td>';
-		echo '<td style=\'text-align: center\'><span class="badge text-bg-light">' . $qsl->station_callsign . '</span></td>';
-		echo '<td style=\'text-align: center\'>' . $qsl->station_profile_name . '</span></td>';
+		echo '<td style=\'text-align: center\'><span class="badge text-bg-light">' . html_escape($qsl->station_callsign) . '</span></td>';
+		echo '<td style=\'text-align: center\'>' . html_escape($qsl->station_profile_name) . '</span></td>';
 		echo '<td style=\'text-align: center\'><span class="callsign">' . html_escape($qsl->COL_QSL_VIA) . '</span></td>';
 		echo '<td style=\'text-align: center\'>'; echo_qsl_sent_via($qsl->COL_QSL_SENT_VIA); echo '</td>';
 		echo '<td style=\'text-align: center; white-space: nowrap;\'>';

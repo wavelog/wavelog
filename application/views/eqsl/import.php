@@ -39,7 +39,7 @@
 						if ($station->eqslqthnickname) { ?>
 							<option value="<?php echo $station->station_id; ?>" <?php if ($station->station_id == $this->stations->find_active()) {
 																					echo " selected =\"selected\"";
-																				} ?>><?= __("Callsign"); ?>: <?php echo $station->station_callsign; ?> (<?php echo $station->station_profile_name . ") eQSL: " . $station->eqslqthnickname; ?></option>
+																				} ?>><?= __("Callsign"); ?>: <?php echo html_escape($station->station_callsign); ?> (<?php echo html_escape($station->station_profile_name) . ") eQSL: " . html_escape($station->eqslqthnickname); ?></option>
 					<?php }
 					} ?>
 				</select>

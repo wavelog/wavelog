@@ -3,7 +3,7 @@ var lang_oqrs_invalid_date = "<?= __("Please enter a valid date."); ?>"; </scrip
 
 <?php if ($qslinfo != '') {
     echo '<br />QSL information <br /><br />';
-    echo $qslinfo;
+    echo html_escape($qslinfo);
     echo '<br />';
 }
 ?>

@@ -139,7 +139,7 @@ class Dcl extends CI_Controller {
 				// Nothing to upload
 				if(empty($data['qsos']->result())){
 					if ($this->user_model->authorize(2)) {	// Only be verbose if we have a session
-						echo $station_profile->station_callsign." (".$station_profile->station_profile_name."): ".__("No QSOs to upload.")."<br>";
+						echo html_escape($station_profile->station_callsign)." (".html_escape($station_profile->station_profile_name)."): ".__("No QSOs to upload.")."<br>";
 					}
 					continue;
 				}
@@ -186,7 +186,7 @@ class Dcl extends CI_Controller {
 				$httpcode = curl_getinfo($ch, CURLINFO_HTTP_CODE);
 
 				if(curl_errno($ch)){
-					echo $station_profile->station_callsign." (".$station_profile->station_profile_name."): ".__("Upload Failed")." - ".curl_strerror(curl_errno($ch))." (".curl_errno($ch).")<br>";
+					echo html_escape($station_profile->station_callsign)." (".html_escape($station_profile->station_profile_name)."): ".__("Upload Failed")." - ".curl_strerror(curl_errno($ch))." (".curl_errno($ch).")<br>";
 					if (curl_errno($ch) == 28) {  // break on timeout
 						echo __("Timeout reached. Stopping subsequent uploads.")."<br>";
 						break;
@@ -198,10 +198,10 @@ class Dcl extends CI_Controller {
 				$pos = ($httpcode == 200);
 
 				if ($pos === false) {
-					echo $station_profile->station_callsign." (".$station_profile->station_profile_name."): ".__("Upload Failed")." - Errorcode: ".$httpcode."<br>";
+					echo html_escape($station_profile->station_callsign)." (".html_escape($station_profile->station_profile_name)."): ".__("Upload Failed")." - Errorcode: ".$httpcode."<br>";
 					continue;
 				} else {
-					echo $station_profile->station_callsign." (".$station_profile->station_profile_name."): ".__("Upload Successful")." ".count($qso_id_array)." QSOs<br>";
+					echo html_escape($station_profile->station_callsign)." (".html_escape($station_profile->station_profile_name)."): ".__("Upload Successful")." ".count($qso_id_array)." QSOs<br>";
 					// Mark QSOs as Sent
 					foreach ($qso_id_array as $qso_number) {
 						// todo: uncomment when ready

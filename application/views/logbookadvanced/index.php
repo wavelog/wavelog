@@ -877,7 +877,7 @@ $options = json_decode($options);
 						<option value="<?php echo $station->station_id; ?>" <?php if ($station->station_id == $active_station_id) {
 							echo " selected =\"selected\""; } ?>>
 						<?= __("Callsign: ") . " " ?>
-						<span class="callsign"><?php echo strtoupper($station->station_callsign); ?></span> (<?php echo $station->station_profile_name; ?>)
+						<span class="callsign"><?php echo html_escape(strtoupper($station->station_callsign)); ?></span> (<?php echo html_escape($station->station_profile_name); ?>)
 						</option>
 					<?php } } ?>
 				</select>

@@ -87,7 +87,7 @@ if ($count == 0) { ?>
 					<td><?php echo htmlspecialchars($row->COL_RST_SENT ?? ''); ?></td>
 					<td><?php echo htmlspecialchars($row->COL_RST_RCVD ?? ''); ?></td>
 					<td><?php echo $qsl; ?></td>
-					<td><?php echo $row->station_profile_name; ?></td>
+					<td><?php echo html_escape($row->station_profile_name); ?></td>
 				</tr>
 			<?php endforeach; ?>
 		</tbody>

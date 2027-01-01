@@ -1053,7 +1053,7 @@ class Logbook extends CI_Controller {
 						$html .= "\">&#9660;</span>";
 						$html .= "</td>";
 					}
-					$html .= "<td><span class=\"badge bg-info\">".$row->station_callsign."</span></td>";
+					$html .= "<td><span class=\"badge bg-info\">".html_escape($row->station_callsign)."</span></td>";
 				$html .= "</tr>";
 			}
 			$html .= "</table>";

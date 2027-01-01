@@ -14,7 +14,7 @@
 
                 <?php
 				if ($global_oqrs_text) {
-					echo $global_oqrs_text;
+					echo html_escape($global_oqrs_text);
 					echo '<br /><br />';
 				}
 				if (($widget_call ?? false) == true) {
@@ -54,7 +54,7 @@
 								<label class="my-1 me-2" for="station"><?= __("Select station"); ?>: </label>
 								<select id="station" class="form-select w-auto my-1 me-sm-2" name="station">
 									<?php foreach($stations->result() as $station) {
-												echo '<option value="' . $station->station_id . '">' . $station->station_profile_name . ' - ' . $station->station_callsign . '</option>'."\n";
+												echo '<option value="' . $station->station_id . '">' . html_escape($station->station_profile_name) . ' - ' . html_escape($station->station_callsign) . '</option>'."\n";
 											} ?>
 								</select>
 								<button id="button1id" type="button" onclick="loadStationInfo();" name="button1id" class="btn btn-sm btn-primary"> <?= __("Proceed"); ?></button>

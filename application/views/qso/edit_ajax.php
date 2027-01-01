@@ -650,7 +650,7 @@
                                         <label for="inputStationProfile"><?= __("Change Station Profile"); ?></label>
                                         <select id="stationProfile" class="form-select" name="station_profile">
                                             <?php if ($my_stations !== FALSE) { foreach ($my_stations->result() as $stationrow) { ?>
-                                                <option value="<?= $stationrow->station_id; ?>" <?php if ($qso->station_id == $stationrow->station_id) echo "selected=\"selected\""; ?>><?= $stationrow->station_profile_name; ?></option>
+                                                <option value="<?= $stationrow->station_id; ?>" <?php if ($qso->station_id == $stationrow->station_id) echo "selected=\"selected\""; ?>><?= html_escape($stationrow->station_profile_name); ?></option>
                                             <?php } } ?>
                                         </select>
                                     </div>
