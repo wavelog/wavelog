@@ -21,13 +21,13 @@ foreach ($result as $key => $val) {
 	$tdClass = '';
 	$content = $val;
 	$qslParam = ($val == 'W' || $val == '-') ? '' : ",\"$val\"";
-	$linkinfo = "<a href='javascript:displayContacts(".js_escape(strtoupper($callsign)).",\"SAT\",\"$key\",\"All\",\"All\",\"SAT\"$qslParam)'>$val</a>";
+	$linkinfo = "<a href='javascript:displayContacts(".js_escape(strtoupper($callsign)).",\"SAT\",".js_escape((string) $key).",\"All\",\"All\",\"SAT\"$qslParam)'>$val</a>";
 	if ($val == 'W') {
 		$content = "<div class='bg-danger awardsBgDanger'>$linkinfo</div>";
 	} elseif ($val != '-') {
 		$content = "<div class='bg-success awardsBgSuccess'>$linkinfo</div>";
 	}
-	echo "<td $tdClass><b>$key</b><br />$content</td>";
+	echo "<td $tdClass><b>".html_escape($key)."</b><br />$content</td>";
 	if ($i % 10 == 0) {
 		echo "</tr><tr>";
 	}
