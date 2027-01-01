@@ -20,13 +20,6 @@
         mapPrefs: <?php echo json_encode($map_prefs ?? ['nightshadow' => true, 'pathline' => true, 'station' => true, 'autofit' => true, 'grid' => true]); ?>
     };
 
-    // Decode HTML entities produced by the gettext encoder for use in JS string contexts
-    function decodeHtml(html) {
-        const txt = document.createElement('textarea');
-        txt.innerHTML = html;
-        return txt.value;
-    }
-
     // Language
     let lang_really_end_contest = decodeHtml("<?= __("Are you sure you want to end the contest?"); ?>");
     let lang_layout_reset_default = decodeHtml("<?= __("Layout reset to default!"); ?>");

@@ -65,6 +65,7 @@
         } ?>
     </title>
 
+    <script src="<?php echo $this->paths->cache_buster('/assets/js/sections/html_helpers.js'); ?>"></script>
     <?php if ($this->session->userdata('isWinkeyEnabled')): ?>
     <script src="<?php echo $this->paths->cache_buster('/assets/js/jquery-3.3.1.min.js'); ?>"></script>
     <?php endif; ?>
