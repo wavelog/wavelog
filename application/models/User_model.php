@@ -1143,8 +1143,8 @@ class User_Model extends CI_Model {
 
 		$uid = base64_encode($user_id);
 
-		// Create a long string out of the client data
-		$client_string = $client_browser . $client_lang . $uid;
+		// The separator must not be part of the base64 alphabet, otherwise characters can be shifted between the fields
+		$client_string = $client_browser . '.' . $client_lang . '.' . $uid;
 
 		// Now we load the Encryption Lib
 		if (!$this->load->is_loaded('encryption')) {
