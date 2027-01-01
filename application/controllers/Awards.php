@@ -790,8 +790,8 @@ class Awards extends CI_Controller {
 		$data['type'] = $type;
 
 		// Render Page
-		$data['page_title'] = "VUCC - " .$band . " Band";
-		$data['filter'] = "band ".$band;
+		$data['page_title'] = "VUCC - " . html_escape($band) . " Band";
+		$data['filter'] = "band " . html_escape($band);
 		$data['band'] = $band;
 		$this->load->view('interface_assets/header', $data);
 		$this->load->view('awards/vucc/band');
@@ -807,7 +807,7 @@ class Awards extends CI_Controller {
 
 		// Render Page
 		$data['page_title'] = __("Log View - VUCC");
-		$data['filter'] = "vucc " . $gridsquare . " and band ".$band;
+		$data['filter'] = "vucc " . html_escape($gridsquare) . " and band " . html_escape($band);
 		$this->load->view('awards/details', $data);
 	}
 
@@ -858,21 +858,21 @@ class Awards extends CI_Controller {
 
 		// Render Page
 		$data['page_title'] = __("Log View")." - " . $type;
-		$data['filter'] = (($type != $band) ? $type : '')." ".$searchphrase." ".__("and")." ";
-		$data['filter'] .= ($band == 'All' ? lcfirst(__("Every band (w/o SAT)")) : __("band")." ".$band);
+		$data['filter'] = (($type != $band) ? html_escape($type) : '')." ".html_escape($searchphrase)." ".__("and")." ";
+		$data['filter'] .= ($band == 'All' ? lcfirst(__("Every band (w/o SAT)")) : __("band")." ".html_escape($band));
 		if ($band == 'SAT') {
 			if ($sat != 'All' && $sat != null) {
-				$data['filter'] .= __(" and satellite ").$sat;
+				$data['filter'] .= __(" and satellite ").html_escape($sat);
 			}
 			if ($orbit != 'All' && $orbit != null) {
-				$data['filter'] .= __(" and orbit type ").$orbit;
+				$data['filter'] .= __(" and orbit type ").html_escape($orbit);
 			}
 		}
 		if ($propagation != '' && $propagation != null) {
-			$data['filter'] .= __(" and propagation ").$propagation;
+			$data['filter'] .= __(" and propagation ").html_escape($propagation);
 		}
 		if ($mode != null && strtolower($mode) != 'all') {
-			$data['filter'] .= __(" and mode ").strtoupper($mode);
+			$data['filter'] .= __(" and mode ").html_escape(strtoupper($mode));
 		}
 		if (!empty($qsltype)) {
 			$data['filter'] .= __(" and ").implode('/', $qsltype);
@@ -1655,7 +1655,7 @@ class Awards extends CI_Controller {
         // Render Page
         $data['page_title'] = __("Log View - Counties");
         // $county may arrive bare (map click) or "STATE,COUNTY"-prefixed (state list dialog)
-        $data['filter'] = "county " . $this->counties->bare_county($county) . ", " . $state;
+        $data['filter'] = "county " . html_escape($this->counties->bare_county($county)) . ", " . html_escape($state);
         $this->load->view('awards/details', $data);
     }
 

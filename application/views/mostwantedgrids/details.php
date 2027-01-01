@@ -4,7 +4,7 @@
 		$custom_date_format = $this->config->item('qso_date_format');
 	}
 ?>
-<h5><?= sprintf(__("Last %s Activations of %s"), $count, $gridsquare); ?></h5>
+<h5><?= sprintf(__("Last %s Activations of %s"), $count, html_escape($gridsquare)); ?></h5>
 
 <p><?= sprintf(__("Grid is contained in %s%% of all logs on %s"), $grid_percentage, '<a href="https://gridmaster.fr" target="_blank">gridmaster.fr</a>'); ?></p>
 <div class="table-responsive">

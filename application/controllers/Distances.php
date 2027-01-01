@@ -85,7 +85,7 @@ class Distances extends CI_Controller {
 
 		// Render Page
 		$data['page_title'] = "Log View - " . $distance;
-		$data['filter'] = __("QSOs with") . " " . $distance . " " . __("and band"). " " . $band. " " . __("and propagation"). " " . $propagation;
+		$data['filter'] = __("QSOs with") . " " . html_escape($distance) . " " . __("and band"). " " . html_escape($band). " " . __("and propagation"). " " . html_escape($propagation);
 		$this->load->view('awards/details', $data);
 	}
 }
