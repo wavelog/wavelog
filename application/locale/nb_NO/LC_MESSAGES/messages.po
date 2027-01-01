@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
 "POT-Creation-Date: 2027-01-01 12:47+0000\n"
-"PO-Revision-Date: 2027-01-01 17:18+0000\n"
+"PO-Revision-Date: 2027-01-01 17:32+0000\n"
 "Last-Translator: Andreas Kristiansen <andreask1979@gmail.com>\n"
 "Language-Team: Norwegian Bokmål <https://translate.wavelog.org/projects/"
 "wavelog/main-translation/nb/>\n"
@@ -3039,36 +3039,38 @@ msgstr "Du har ikke angitt ARRL LoTW-påloggingsopplysninger!"
 
 #: application/controllers/Lotw.php:737
 msgid "No QSOs in log. LoTW download skipped."
-msgstr ""
+msgstr "Ingen QSO-er i loggen. Nedlasting fra LoTW ble hoppet over."
 
 #: application/controllers/Lotw.php:756
 #, php-format
 msgid "LoTW download failed for user %s: %s (%s)."
-msgstr ""
+msgstr "LoTW-nedlasting mislyktes for brukeren %s: %s (%s)."
 
 #: application/controllers/Lotw.php:759
 #, php-format
 msgid "LoTW download failed for user %s: unexpected HTTP status %s."
-msgstr ""
+msgstr "LoTW-nedlasting mislyktes for brukeren %s: uventet HTTP-status %s."
 
 #: application/controllers/Lotw.php:763
 #, php-format
 msgid "LoTW download failed for user %s: Username/password incorrect"
-msgstr ""
+msgstr "LoTW-nedlasting mislyktes for brukeren %s: Brukernavn/passord er feil"
 
 #: application/controllers/Lotw.php:772
 #, php-format
 msgid "LoTW download hit a rate limit for user %s"
-msgstr ""
+msgstr "LoTW-nedlasting traff en forespørselsgrense for brukeren %s"
 
 #: application/controllers/Lotw.php:777
 #, php-format
 msgid "Downloaded LoTW report for user %s is invalid. Check your credentials."
 msgstr ""
+"Den nedlastede LoTW-rapporten for brukeren %s er ugyldig. Kontroller "
+"påloggingsopplysningene dine."
 
 #: application/controllers/Lotw.php:908
 msgid "No LoTW User details found to carry out matches."
-msgstr ""
+msgstr "Fant ingen LoTW-brukeropplysninger, så matching kan ikke utføres."
 
 #: application/controllers/Lotw.php:972
 msgid "Connection to LoTW failed."
@@ -3147,7 +3149,7 @@ msgstr "VUCC-lokatorrutedata er ikke tilgjengelig."
 #: application/controllers/Mostwantedgrids.php:12
 #: application/views/debug/index.php:821
 msgid "Most Wanted Grids (Satellite)"
-msgstr ""
+msgstr "Mest ettertraktede ruter (satellitt)"
 
 #: application/controllers/Mostwantedgrids.php:38
 msgid "Most wanted grid table is empty. Please update the table first."
