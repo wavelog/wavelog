@@ -154,3 +154,27 @@ if (!function_exists('clubaccess_qsl')) {
 		return $user_level == 5 || $user_level >= 9;
 	}
 }
+
+/**
+ * Operator callsign a restricted club member is locked to, null when free.
+ *
+ * Members below officer level impersonating a clubstation may only act under
+ * their own account callsign. cd_src_call is written server-side when the
+ * impersonation starts; the session's operator_callsign is user-writable
+ * (operator dialog, QSO form) and therefore no proof of identity.
+ *
+ * @return string|null Uppercase account callsign, or null for normal users, officers, admins, direct club logins
+ */
+if (!function_exists('club_locked_operator')) {
+	function club_locked_operator() {
+
+		$CI =& get_instance();
+
+		if (!($CI->config->item('special_callsign') ?? false) || !($CI->session->userdata('clubstation') ?? 0) || (int) $CI->session->userdata('cd_p_level') >= 9) {
+			return null;
+		}
+
+		$call = strtoupper(trim((string) $CI->session->userdata('cd_src_call')));
+		return $call === '' ? null : $call;
+	}
+}

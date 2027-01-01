@@ -1688,7 +1688,9 @@ class Logbook_model extends CI_Model {
 	function edit() {
 		$retvals=[];
 		$retvals['success']=false;
-		$qso = $this->get_qso($this->input->post('id'))->row();
+		$id = $this->input->post('id');
+		if (!$this->check_qso_is_accessible($id) || !clubaccess_check(3, $id)) { $retvals['detail']=__('You are not allowed to edit this QSO'); return $retvals; }
+		$qso = $this->get_qso($id)->row();
 
 		$entity = $this->get_entity($this->input->post('dxcc_id'));
 		$stationId = $this->input->post('station_profile');
@@ -2385,7 +2387,7 @@ class Logbook_model extends CI_Model {
 
 	// Set Paper to received
 	function paperqsl_update($qso_id, $method) {
-		if ($this->check_qso_is_accessible($qso_id)) {
+		if ($this->check_qso_is_accessible($qso_id) && (clubaccess_qsl() || clubaccess_check(3, $qso_id))) {
 
 			$data = array(
 				'COL_QSLRDATE' => date('Y-m-d H:i:s'),
@@ -2410,7 +2412,7 @@ class Logbook_model extends CI_Model {
 
 	// Set Paper to sent
 	function paperqsl_update_sent($qso_id, $method) {
-		if ($this->check_qso_is_accessible($qso_id)) {
+		if ($this->check_qso_is_accessible($qso_id) && (clubaccess_qsl() || clubaccess_check(3, $qso_id))) {
 			if ($method != '') {
 				$data = array(
 					'COL_QSLSDATE' => date('Y-m-d H:i:s'),
@@ -2441,7 +2443,7 @@ class Logbook_model extends CI_Model {
 
 	// Set Paper to requested
 	function paperqsl_requested($qso_id, $method) {
-		if ($this->check_qso_is_accessible($qso_id)) {
+		if ($this->check_qso_is_accessible($qso_id) && (clubaccess_qsl() || clubaccess_check(3, $qso_id))) {
 
 			$data = array(
 				'COL_QSLSDATE' => date('Y-m-d H:i:s'),
@@ -2468,7 +2470,7 @@ class Logbook_model extends CI_Model {
 
 
 	function paperqsl_ignore($qso_id, $method) {
-		if ($this->check_qso_is_accessible($qso_id)) {
+		if ($this->check_qso_is_accessible($qso_id) && (clubaccess_qsl() || clubaccess_check(3, $qso_id))) {
 
 			$data = array(
 				'COL_QSLSDATE' => date('Y-m-d H:i:s'),
@@ -4974,7 +4976,7 @@ class Logbook_model extends CI_Model {
 	 *                          session user; pass an explicit id for the REST API.
 	 */
 	function delete($id, $user_id = null) {
-		if ($this->check_qso_is_accessible($id, $user_id)) {
+		if ($this->check_qso_is_accessible($id, $user_id) && clubaccess_check(3, $id)) {
 			// Get callsign before deleting for cache invalidation. Accessibility
 			// was just verified, so read it trusted (works without a session too).
 			$qso = $this->get_qso($id, true);

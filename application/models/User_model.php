@@ -622,7 +622,7 @@ class User_Model extends CI_Model {
 			'user_email'		 			=> $u->user_email,
 			'user_type'		 				=> $u->user_type,
 			'user_callsign'		 			=> $u->user_callsign,
-			'operator_callsign'	 			=> ((($sess['operator_callsign'] ?? '') == '') ? $u->user_callsign : $sess['operator_callsign']),
+			'operator_callsign'	 			=> club_locked_operator() ?? ((($sess['operator_callsign'] ?? '') == '') ? $u->user_callsign : $sess['operator_callsign']),
 			'user_locator'		 			=> $u->user_locator,
 			'user_lotw_name'	 			=> $u->user_lotw_name,
 			'user_clublog_name'	 			=> $u->user_clublog_name ?? '',
