@@ -26,7 +26,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2027-01-01 17:55+0000\n"
+"POT-Creation-Date: 2027-01-01 18:03+0000\n"
 "PO-Revision-Date: 2026-12-30 13:59+0000\n"
 "Last-Translator: Fabian Franz BSc <franz.fabian.94@gmail.com>\n"
 "Language-Team: German <https://translate.wavelog.org/projects/wavelog/main-"
@@ -199,7 +199,7 @@ msgstr "troposphärisches Ducting"
 #: application/controllers/Eqsl.php:660
 #: application/controllers/Generic_qsl.php:11
 #: application/controllers/Gridmap.php:8 application/controllers/Hamsat.php:12
-#: application/controllers/Hrdlog.php:40
+#: application/controllers/Hrdlog.php:40 application/controllers/Hrdlog.php:58
 #: application/controllers/Kmlexport.php:17
 #: application/controllers/Kmlexport.php:32
 #: application/controllers/Labeldesigner.php:14
@@ -2094,18 +2094,18 @@ msgstr "Etwas ist schiefgelaufen. Überprüfe das Fehlerprotokoll."
 msgid "SSO Config Error. Check error log."
 msgstr "SSO-Konfigurationsfehler. Prüfe Fehlerprotokoll."
 
-#: application/controllers/Hrdlog.php:74 application/controllers/Hrdlog.php:75
+#: application/controllers/Hrdlog.php:79 application/controllers/Hrdlog.php:80
 msgid "HRD Log upload for this station is disabled."
 msgstr "HRDLog-Upload für diese Station ist deaktiviert."
 
-#: application/controllers/Hrdlog.php:97
+#: application/controllers/Hrdlog.php:102
 #, php-format
 msgid "%d QSO is now uploaded to HRDlog"
 msgid_plural "%d QSOs are now uploaded to HRDlog"
 msgstr[0] "%d QSO wurde zu HRDlog hochgeladen"
 msgstr[1] "%d QSOs wurden zu HRDlog hochgeladen"
 
-#: application/controllers/Hrdlog.php:102
+#: application/controllers/Hrdlog.php:107
 msgid "No QSOs found to upload."
 msgstr "Keine QSOs zum hochladen gefunden."
 
