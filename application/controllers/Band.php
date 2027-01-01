@@ -6,11 +6,19 @@
 
 class Band extends CI_Controller {
 
+	/**
+	 * Loads helpers and the bands model, then checks the access level: administrators only for
+	 * create, edit, saveupdatedband and delete (they change the installation-wide band list),
+	 * every user for the own band settings.
+	 *
+	 * @return void
+	 */
 	function __construct() {
 		parent::__construct();
 		$this->load->helper(array('form', 'url'));
 
-		if (!$this->user_model->authorize(2) || !clubaccess_check(9)) {
+		$level = in_array(strtolower($this->router->method), ['create', 'edit', 'saveupdatedband', 'delete'], true) ? 99 : 2;
+		if (!$this->user_model->authorize($level) || !clubaccess_check(9)) {
 			$this->session->set_flashdata('error', __("You're not allowed to do that!"));
 			redirect('dashboard');
 		}
