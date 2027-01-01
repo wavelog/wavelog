@@ -637,8 +637,8 @@ function linkLocations() {
 				$("#StationLocationSelect").find('[value="'+ locationid +'"]').remove();
 				// add to table
 				$('#station_logbooks_linked_table').append($('<tr id="locationid_'+locationid+'">')
-					.append($('<td style="text-align: center; vertical-align: middle;">').append(jdata.locationdata[0].station_profile_name))
-					.append($('<td style="text-align: center; vertical-align: middle;">').append(jdata.locationdata[0].station_callsign))
+					.append($('<td style="text-align: center; vertical-align: middle;">').append(escapeHtml(jdata.locationdata[0].station_profile_name)))
+					.append($('<td style="text-align: center; vertical-align: middle;">').append(escapeHtml(jdata.locationdata[0].station_callsign)))
 					.append($('<td style="text-align: center; vertical-align: middle;">').append(jdata.locationdata[0].station_country+(jdata.locationdata[0].dxcc_end == null ? '' : ' <span class="badge bg-danger">Deleted DXCC</span>')))
 					.append($('<td style="text-align: center; vertical-align: middle;">').append('<button class="btn btn-sm btn-danger unlinkbutton" onclick="unLinkLocations('+containerid+','+locationid+');"><i class="fas fa-unlink"></i></button>'))
 				)
@@ -670,7 +670,7 @@ function unLinkLocations(containerid, locationid) {
 				let cells = row.find('td');
 				var items = [];
 				items.push(
-					'<option value="' + locationid + '">' + cells.eq(0).text() + ' (Callsign: ' + cells.eq(1).text() + ' DXCC: ' + cells.eq(2).text() + ')</option>'
+					'<option value="' + locationid + '">' + escapeHtml(cells.eq(0).text()) + ' (Callsign: ' + escapeHtml(cells.eq(1).text()) + ' DXCC: ' + escapeHtml(cells.eq(2).text()) + ')</option>'
 				);
 				$('#StationLocationSelect').append(items.join( "" ));
 				$('#locationid_'+locationid).remove();

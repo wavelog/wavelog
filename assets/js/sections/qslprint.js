@@ -67,8 +67,10 @@ function addQsoToPrintQueue(id) {
 					if (qsoDialogInstance) {
                         qsoDialogInstance.close();
                     }
+                    // .text() returns the unescaped cell content, so escape it again
+                    const cell = (n) => escapeHtml($("#qsolist_"+id).find("td:eq("+n+")").text());
                     let callSign = $("#qsolist_"+id).find("td:eq(0)").text();
-                    let formattedCallSign = callSign.toUpperCase();
+                    let formattedCallSign = escapeHtml(callSign.toUpperCase());
                     let searchCallSign = formattedCallSign;
                     let line = '<tr id="qslprint_'+id+'">';
 					let freq_or_band = $('#frequency_or_band').val();
@@ -91,28 +93,28 @@ function addQsoToPrintQueue(id) {
                     line += '</a>';
                     line += '</span></span>';
                     line += '</td>';
-					line += '<td style=\'text-align: center\'>'+$("#qsolist_"+id).find("td:eq(1)").text()+'</td>';
-					line += '<td style=\'text-align: center\'>'+$("#qsolist_"+id).find("td:eq(2)").text()+'</td>';
-					line += '<td style=\'text-align: center\'>'+$("#qsolist_"+id).find("td:eq(3)").text()+'</td>';
+					line += '<td style=\'text-align: center\'>'+cell(1)+'</td>';
+					line += '<td style=\'text-align: center\'>'+cell(2)+'</td>';
+					line += '<td style=\'text-align: center\'>'+cell(3)+'</td>';
 					if (freq_or_band === 'band') {
-						line += '<td class=\'col-band\' style=\'text-align: center\'>'+$("#qsolist_"+id).find("td:eq(4)").text()+'</td>';
-						line += '<td class=\'col-freq\' style=\'text-align: center; display:none;\'>'+$("#qsolist_"+id).find("td:eq(5)").text()+'</td>';
+						line += '<td class=\'col-band\' style=\'text-align: center\'>'+cell(4)+'</td>';
+						line += '<td class=\'col-freq\' style=\'text-align: center; display:none;\'>'+cell(5)+'</td>';
 					} else if (freq_or_band === 'frequency') {
-						line += '<td class=\'col-band\' style=\'text-align: center; display:none;\'>'+$("#qsolist_"+id).find("td:eq(4)").text()+'</td>';
-						line += '<td class=\'col-freq\' style=\'text-align: center\'>'+$("#qsolist_"+id).find("td:eq(5)").text()+'</td>';
+						line += '<td class=\'col-band\' style=\'text-align: center; display:none;\'>'+cell(4)+'</td>';
+						line += '<td class=\'col-freq\' style=\'text-align: center\'>'+cell(5)+'</td>';
 					} else {
-						line += '<td class=\'col-band\' style=\'text-align: center\'>'+$("#qsolist_"+id).find("td:eq(4)").text()+'</td>';
-						line += '<td class=\'col-freq\' style=\'text-align: center\'>'+$("#qsolist_"+id).find("td:eq(5)").text()+'</td>';
+						line += '<td class=\'col-band\' style=\'text-align: center\'>'+cell(4)+'</td>';
+						line += '<td class=\'col-freq\' style=\'text-align: center\'>'+cell(5)+'</td>';
 					}
-					line += '<td style=\'text-align: center\'>'+$("#qsolist_"+id).find("td:eq(6)").text()+'</td>';
-					line += '<td style=\'text-align: center\'>'+$("#qsolist_"+id).find("td:eq(7)").text()+'</td>';
-					line += '<td style=\'text-align: center\'>'+$("#qsolist_"+id).find("td:eq(10)").text()+'</td>';
-					line += '<td style=\'text-align: center\'><span class="badge text-bg-light">'+$("#qsolist_"+id).find("td:eq(8)").text()+'</span></td>';
-					line += '<td style=\'text-align: center\'>'+$("#qsolist_"+id).find("td:eq(9)").text()+'</td>';
-					line += '<td style=\'text-align: center\'>'+$("#qsolist_"+id).find("td:eq(11)").text()+'</td>';
+					line += '<td style=\'text-align: center\'>'+cell(6)+'</td>';
+					line += '<td style=\'text-align: center\'>'+cell(7)+'</td>';
+					line += '<td style=\'text-align: center\'>'+cell(10)+'</td>';
+					line += '<td style=\'text-align: center\'><span class="badge text-bg-light">'+cell(8)+'</span></td>';
+					line += '<td style=\'text-align: center\'>'+cell(9)+'</td>';
+					line += '<td style=\'text-align: center\'>'+cell(11)+'</td>';
 					let prev_qsl_html = $("#qsolist_"+id).find("td:eq(12)").html();
 					line += '<td style=\'text-align: center; white-space: nowrap;\'>'+prev_qsl_html+'</td>';
-					line += '<td style=\'text-align: center; white-space: nowrap;\'><div class="d-inline-flex align-items-center gap-1"><button onclick="mark_qsl_sent('+id+', \'B\')" class="btn btn-sm btn-success" data-bs-toggle="tooltip" data-bs-title="'+lang_qslprint_action_mark+'"><i class="fa fa-check"></i></button><button onclick="deleteFromQslQueue('+id+')" class="btn btn-sm btn-danger" data-bs-toggle="tooltip" data-bs-title="'+lang_qslprint_action_remove+'"><i class="fas fa-trash-alt"></i></button><button onclick="openQsoList(\''+$("#qsolist_"+id).find("td:eq(0)").text()+'\')" class="btn btn-sm btn-success" data-bs-toggle="tooltip" data-bs-title="'+lang_qslprint_action_qsolist+'"><i class="fas fa-search"></i></button></div></td>';
+					line += '<td style=\'text-align: center; white-space: nowrap;\'><div class="d-inline-flex align-items-center gap-1"><button onclick="mark_qsl_sent('+id+', \'B\')" class="btn btn-sm btn-success" data-bs-toggle="tooltip" data-bs-title="'+lang_qslprint_action_mark+'"><i class="fa fa-check"></i></button><button onclick="deleteFromQslQueue('+id+')" class="btn btn-sm btn-danger" data-bs-toggle="tooltip" data-bs-title="'+lang_qslprint_action_remove+'"><i class="fas fa-trash-alt"></i></button><button onclick="openQsoList('+escapeHtml(JSON.stringify(callSign))+')" class="btn btn-sm btn-success" data-bs-toggle="tooltip" data-bs-title="'+lang_qslprint_action_qsolist+'"><i class="fas fa-search"></i></button></div></td>';
                     line += '</tr>';
                     if ($.fn.dataTable.isDataTable('#qslprint_table')) {
                         $('#qslprint_table').DataTable().row.add($(line)).draw(false);
@@ -194,7 +196,8 @@ function initQslprintTable() {
 						});
 					} else {
 						column.data().unique().sort().each(function (d) {
-							select.append('<option value="' + d + '">' + d + '</option>');
+							// d is cell HTML: only quotes can still break out of the attribute
+							select.append('<option value="' + d.replace(/"/g, '&quot;') + '">' + d + '</option>');
 						});
 					}
 					// Reflect any stateSave-restored column search back into the dropdown
