@@ -193,7 +193,7 @@
 			$user_gridsquare = $this->config->item('locator') ?? 'JJ00';
 		}
 	?>
-	var user_gridsquare = '<?php echo $user_gridsquare; ?>';
+	var user_gridsquare = <?php echo js_escape($user_gridsquare); ?>;
 </script>
 
 <link rel="stylesheet" type="text/css" href="<?php echo $this->paths->cache_buster('/assets/css/bandmap_list.css'); ?>" />

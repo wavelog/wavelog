@@ -243,7 +243,7 @@
 			echo "var jslayer = \"" . $layer . "\";\n";
 			echo "var jsattribution ='" . $attribution . "';";
 			if ($visitor == false) {
-				echo "var homegrid = \"" . strtoupper($homegrid[0]) . "\";\n";
+				echo "var homegrid = " . js_escape(strtoupper($homegrid[0])) . ";\n";
 			}
 
 			echo "var gridsquares_gridsquares = \"" . $gridsquares_gridsquares . "\";\n";

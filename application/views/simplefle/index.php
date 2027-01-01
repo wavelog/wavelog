@@ -115,13 +115,13 @@
 					<div class="col-xs-12 col-lg-6">
 						<div class="mb-3">
 							<label for="operator"><?= __("Operator"); ?> <span class="text-muted input-example"><?= __("e.g. OK2CQR"); ?></span></label>
-							<input type="text" class="form-control text-uppercase callsign" id="operator" value="<?php echo $this->session->userdata('operator_callsign'); ?>">
+							<input type="text" class="form-control text-uppercase callsign" id="operator" value="<?php echo html_escape($this->session->userdata('operator_callsign')); ?>">
 							<div class="alert alert-danger" role="alert" id="warningOperatorField" style="display: none"> </div>
 							<small class="form-text text-muted"><?= __("This is callsign of the operator. Without any pre- or suffixes."); ?></small>
 						</div>
 					</div>
 					<?php } else { ?>
-					<input type="hidden" id="operator" value="<?php echo $this->session->userdata('operator_callsign'); ?>">
+					<input type="hidden" id="operator" value="<?php echo html_escape($this->session->userdata('operator_callsign')); ?>">
 					<?php } ?>
 				</div>
 			</div>

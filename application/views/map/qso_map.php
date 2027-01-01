@@ -1,7 +1,7 @@
 <script>
 	// Pass supported DXCC list from PHP to JavaScript
 	const supportedDxccs = <?php echo json_encode(array_keys($supported_dxccs)); ?>;
-	const homegrid = "<?php echo strtoupper($homegrid[0]); ?>";
+	const homegrid = <?php echo js_escape(strtoupper($homegrid[0])); ?>;
 	let lang_gen_hamradio_cq_zones = '<?= _pgettext("Map Options", "CQ Zones"); ?>';
     let lang_gen_hamradio_itu_zones = '<?= _pgettext("Map Options", "ITU Zones"); ?>';
 	let lang_gen_hamradio_gridsquares = '<?= _pgettext("Map Options", "Gridsquares"); ?>';

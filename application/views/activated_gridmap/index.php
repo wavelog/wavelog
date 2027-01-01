@@ -122,7 +122,7 @@ var visitor = false;
 <?php
 	echo 'var jslayer ="' . $layer .'";';
 	echo "var jsattribution ='" . $attribution . "';";
-	echo "var homegrid ='" . strtoupper($homegrid[0]) . "';";
+	echo "var homegrid =" . js_escape(strtoupper($homegrid[0])) . ";";
 
 	echo 'var gridsquares_gridsquares = "' . $gridsquares_gridsquares . '";';
 	echo 'var gridsquares_gridsquares_confirmed = "' . $gridsquares_gridsquares_confirmed . '";';

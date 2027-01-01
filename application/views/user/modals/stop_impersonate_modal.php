@@ -6,7 +6,7 @@
             </div>
             <form action="<?= site_url('user/stop_impersonate'); ?>" method="post">
                 <div class="modal-body" style="text-align: center !important;">
-                    <p><?= sprintf(__("Are you sure you want to switch back to %s?"), $this->session->userdata('cd_src_call')); ?></p>
+                    <p><?= sprintf(__("Are you sure you want to switch back to %s?"), html_escape($this->session->userdata('cd_src_call'))); ?></p>
                     <input type="hidden" name="stopImpersonate" value="1">
                 </div>
                 <div class="modal-footer">

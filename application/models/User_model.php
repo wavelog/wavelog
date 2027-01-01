@@ -668,8 +668,9 @@ class User_Model extends CI_Model {
 			'user_dashboard_show_lotw' 		=> $user_options['dashboard']['show_lotw']['boolean'] ?? '1',
 			'user_qso_db_search_priority' 	=> $user_options['qso_db_search_priority']['enable']['boolean'] ?? 'Y',
 			'user_dxwaterfall_enable' 		=> $user_options['dxwaterfall']['enable']['boolean'] ?? 'N',
-			'user_date_format' 				=> $u->user_date_format,
-			'user_stylesheet' 				=> $u->user_stylesheet,
+			// Both are printed on nearly every page; date() would turn \< into <
+			'user_date_format' 				=> preg_replace('/[^A-Za-z.,:\/ -]/', '', $u->user_date_format ?? '') ?: null,
+			'user_stylesheet' 				=> preg_replace('/[<>"\']/', '', $u->user_stylesheet ?? '') ?: null,
 			'user_qth_lookup' 				=> isset($u->user_qth_lookup) ? $u->user_qth_lookup : 0,
 			'user_sota_lookup' 				=> isset($u->user_sota_lookup) ? $u->user_sota_lookup : 0,
 			'user_wwff_lookup' 				=> isset($u->user_wwff_lookup) ? $u->user_wwff_lookup : 0,

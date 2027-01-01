@@ -458,7 +458,7 @@ if (typeof window.DX_WATERFALL_FIELD_MAP === 'undefined') {
             <?php if (clubaccess_check(9)) { ?>
             <div class="mb-3">
               <label for="operator_callsign"><?= __("Operator Callsign"); ?></label>
-              <input type="text" class="form-control" id="operator_callsign" name="operator_callsign" value="<?php if ($this->session->userdata('operator_callsign')) { echo $this->session->userdata('operator_callsign'); } ?>" />
+              <input type="text" class="form-control" id="operator_callsign" name="operator_callsign" value="<?php if ($this->session->userdata('operator_callsign')) { echo html_escape($this->session->userdata('operator_callsign')); } ?>" />
             </div>
             <?php } ?>
 

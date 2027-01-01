@@ -12,7 +12,7 @@
 	      <div class="card-body">
     <p><?= __("This data comes from"); ?> <a target="_blank" href="https://hams.at/">https://hams.at/</a>.
     <script type="text/javascript">
-       var workable_preset = <?php echo $user_hamsat_workable_only; ?>;
+       var workable_preset = <?php echo (int)$user_hamsat_workable_only; ?>;
        var feed_key_set = <?php echo strlen($user_hamsat_key); ?>;
        var lang_qrz_lookup = "<?= __("Lookup on QRZ.com"); ?>";
        var lang_last_lotw_upload = "<?= __("LoTW User. Days since last upload: "); ?>";

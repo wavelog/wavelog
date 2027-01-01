@@ -115,9 +115,9 @@
                                 <?php foreach ($this->session->userdata('available_clubstations') as $clubstation) { ?>  
                                     <li>  
                                         <a class="dropdown-item" href="#"   
-                                        onclick="clubswitch_modal('<?php echo $clubstation->user_id; ?>', '<?php echo $clubstation->user_callsign; ?>'); $('#firstLoginWizardModal').modal('hide'); return false;"  
-                                        title="<?= sprintf(__("Switch to %s"), $clubstation->user_callsign); ?>">  
-                                            <?php echo $clubstation->user_callsign; ?>  
+                                        onclick="clubswitch_modal('<?php echo $clubstation->user_id; ?>', <?php echo html_escape(js_escape($clubstation->user_callsign)); ?>); $('#firstLoginWizardModal').modal('hide'); return false;"  
+                                        title="<?= sprintf(__("Switch to %s"), html_escape($clubstation->user_callsign)); ?>">  
+                                            <?php echo html_escape($clubstation->user_callsign); ?>  
                                         </a>  
                                     </li>  
                                 <?php } ?>  
@@ -129,9 +129,9 @@
                         <!-- Only show button, if only one clubstation -->
                         <?php foreach ($this->session->userdata('available_clubstations') as $clubstation) { ?>  
                                 <a class="btn btn-secondary" href="#"   
-                                onclick="clubswitch_modal('<?php echo $clubstation->user_id; ?>', '<?php echo $clubstation->user_callsign; ?>'); $('#firstLoginWizardModal').modal('hide'); return false;"  
-                                title="<?= sprintf(__("Switch to %s"), $clubstation->user_callsign); ?>">  
-                                    <?= __("Skip and Open Clubstation"); ?> <?php echo $clubstation->user_callsign; ?>  
+                                onclick="clubswitch_modal('<?php echo $clubstation->user_id; ?>', <?php echo html_escape(js_escape($clubstation->user_callsign)); ?>); $('#firstLoginWizardModal').modal('hide'); return false;"  
+                                title="<?= sprintf(__("Switch to %s"), html_escape($clubstation->user_callsign)); ?>">  
+                                    <?= __("Skip and Open Clubstation"); ?> <?php echo html_escape($clubstation->user_callsign); ?>  
                                 </a>  
                         <?php } ?>  
 
