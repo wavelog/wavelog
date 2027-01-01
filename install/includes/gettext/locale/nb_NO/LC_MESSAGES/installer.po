@@ -4,20 +4,21 @@
 #
 # Fabian Berg <fabian.berg@hb9hil.org>, 2026.
 # Lars Granheim <lb3qj.lars@gmail.com>, 2026.
+# Andreas Kristiansen <andreask1979@gmail.com>, 2027.
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
 "POT-Creation-Date: 2026-12-29 09:55+0000\n"
-"PO-Revision-Date: 2026-09-26 20:03+0000\n"
-"Last-Translator: Lars Granheim <lb3qj.lars@gmail.com>\n"
+"PO-Revision-Date: 2027-01-01 17:06+0000\n"
+"Last-Translator: Andreas Kristiansen <andreask1979@gmail.com>\n"
 "Language-Team: Norwegian Bokmål <https://translate.wavelog.org/projects/"
-"wavelog/installer/nb_NO/>\n"
+"wavelog/installer/nb/>\n"
 "Language: nb_NO\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: install/includes/install_config/install_lib.php:123
 msgid "not detected"
@@ -272,11 +273,11 @@ msgid ""
 "the changes described in the Wiki before continuing."
 msgstr ""
 "Siden du bruker nginx som webserver, må du sørge for at du har gjort "
-"endringene som er beskrevet i Wiki før du fortsetter."
+"endringene som er beskrevet i wikien før du fortsetter."
 
 #: install/index.php:277
 msgid "Folder Write Permissions"
-msgstr "Mappe skrive rettigheter"
+msgstr "Mappens skriverettigheter"
 
 #: install/index.php:283 install/index.php:294 install/index.php:305
 #: install/index.php:316 install/index.php:327 install/index.php:338
@@ -304,7 +305,7 @@ msgstr ""
 msgid ""
 "After that, you have to restart your webserver and start the installer again."
 msgstr ""
-"Deretter må du starte webserveren din på nytt og kjøre "
+"Deretter må du starte webserveren din på nytt, og kjøre "
 "installasjonsprogrammet om igjen."
 
 #: install/index.php:365
@@ -313,7 +314,7 @@ msgid ""
 "In case of failed 'Folder Write Permissions' check out our Wiki <a href='%s' "
 "target='_blank'>here</a>."
 msgstr ""
-"Dersom 'Skrivetillatelser på mapper' har feilet, se Wiki <a href='%s' "
+"Dersom 'Skrivetillatelser på mapper' har feilet, se wikien <a href='%s' "
 "target='_blank'>her</a>."
 
 #: install/index.php:371
@@ -371,6 +372,13 @@ msgid ""
 "the Call Locator; QRZCALL.EU needs a Data or Extra subscription on %s. "
 "HamQTH does not always provide the locator information."
 msgstr ""
+"Denne konfigurasjonen er valgfri. Kallesignaloppslaget vil være tilgjengelig "
+"for alle brukere av denne installasjonen. Du kan velge mellom QRZ.com, "
+"HamQTH, QRZCQ, QRZ.ru, QRZCALL.EU og HamDB. HamDB krever verken konto eller "
+"API-nøkkel. HamQTH fungerer også uten brukernavn og passord, men du trenger "
+"påloggingsinformasjon for de andre leverandørene. QRZ.com krever et XML-"
+"abonnement for kallesignalets lokator; QRZCALL.EU krever et data- eller "
+"extra-abonnement på %s. HamQTH oppgir ikke alltid lokatorinformasjon."
 
 #: install/index.php:416 install/index.php:517 install/index.php:969
 msgid "Username"
@@ -411,11 +419,11 @@ msgstr "API-token"
 
 #: install/index.php:453
 msgid "Generate a Personal Access Token at"
-msgstr "Generer en personlig tilgangstoken på"
+msgstr "Generer et personlig tilgangstoken her"
 
 #: install/index.php:455
 msgid "Requires a Data or Extra subscription."
-msgstr "Krever et Data- eller Ekstra-abonnement."
+msgstr "Krever et data- eller ekstra-abonnement."
 
 #: install/index.php:458 install/index.php:463
 msgid "Advanced Settings"
