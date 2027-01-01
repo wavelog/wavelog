@@ -23,6 +23,11 @@ class Sig extends CI_Model {
 		return $this->db->get($this->config->item('table_name'));
 	}
 
+    /**
+     * Returns the worked SIG types with their QSO and reference counts
+     *
+     * @return array Rows with col_sig, qsos and refs, or null when the logbook has no stations
+     */
     function get_all_sig_types() {
 		$CI =& get_instance();
 		$CI->load->model('logbooks_model');
@@ -38,7 +43,8 @@ class Sig extends CI_Model {
 
 		$bandslots = $this->bands->get_worked_bands('sig');
 
-		$bandslots_list = "'".implode("','",$bandslots)."'";
+		$bindings = [];
+		$bandslots_list = $this->bands->band_placeholders($bandslots, $bindings);
 
         $sql = "select col_sig, count(*) qsos, count(distinct col_sig_info) refs from " . $this->config->item('table_name') .
                 " where col_sig <> ''" .
@@ -46,7 +52,7 @@ class Sig extends CI_Model {
 				" and col_band in (" . $bandslots_list . ")" .
                 " group by col_sig";
 
-        $query = $this->db->query($sql);
+        $query = $this->db->query($sql, $bindings);
 
         return $query->result();
     }

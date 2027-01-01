@@ -104,6 +104,18 @@ class Bands extends CI_Model {
 		return $bands;
 	}
 
+	/**
+	 * Binds the given band names for an IN clause and returns the matching placeholders
+	 *
+	 * @param array $bands Band names
+	 * @param array &$bindings Bindings of the surrounding query, appended in place
+	 * @return string Comma-separated placeholders, at least one
+	 */
+	function band_placeholders($bands, &$bindings) {
+		$bindings = array_merge($bindings, $bands ?: ['']);
+		return implode(',', array_fill(0, max(1, count($bands)), '?'));
+	}
+
 	function get_user_bands_for_qso_entry($includeall = false) {
 		$sql = "
 			SELECT bands.band, bands.bandgroup
