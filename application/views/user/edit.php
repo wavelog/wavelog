@@ -181,6 +181,9 @@
 										</label>
 										<?php if ($idp_locked('user_callsign')) { ?>
 											<input class="form-control-plaintext fw-bold uppercase" name="user_callsign" value="<?= htmlspecialchars($user_callsign ?? '') ?>" readonly/>
+										<?php } elseif ($callsign_locked ?? false) { ?>
+											<input class="form-control-plaintext fw-bold uppercase" name="user_callsign" value="<?= html_escape($user_callsign ?? '') ?>" readonly/>
+											<small class="form-text text-muted"><?= __("You are a member of a clubstation. Only an administrator can change your callsign."); ?></small>
 										<?php } else { ?>
 											<input class="form-control uppercase" type="text" name="user_callsign" pattern="^\S+$" value="<?php if(isset($user_callsign)) { echo html_escape($user_callsign); } ?>" />
 											<?php if(isset($callsign_error)) { echo "<small class=\"badge bg-danger\">".$callsign_error."</small>"; } ?>

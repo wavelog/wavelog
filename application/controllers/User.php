@@ -456,6 +456,7 @@ class User extends CI_Controller {
 
 		$data['user_form_action'] = site_url('user/edit')."/".$this->uri->segment(3);
 		$data['clubstation'] = ($query->row()->clubstation == 1) ? true : false;
+		$data['callsign_locked'] = $this->user_model->callsign_locked($this->uri->segment(3));
 		$data['bands'] = $this->bands->get_user_bands();
 
 		// Get themes list

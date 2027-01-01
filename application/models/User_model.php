@@ -361,6 +361,22 @@ class User_Model extends CI_Model {
 		}
 	}
 
+	/**
+	 * Whether the current user may not change the callsign of an account.
+	 *
+	 * The account callsign decides which QSOs of a clubstation belong to a
+	 * member, so only admins may change it for club members.
+	 *
+	 * @param int $user_id
+	 *
+	 * @return bool
+	 */
+	function callsign_locked($user_id) {
+		return $this->config->item('special_callsign')
+			&& $this->session->userdata('user_type') != 99
+			&& !empty($this->get_clubstations($user_id));
+	}
+
 	// FUNCTION: bool edit()
 	// Edit a user
 	function edit($fields) {
@@ -404,6 +420,10 @@ class User_Model extends CI_Model {
 					'user_language' => xss_clean($fields['user_language']),
 					'winkey' => xss_clean($fields['user_winkey']),
 				);
+
+				if ($this->callsign_locked($fields['id'])) {
+					unset($data['user_callsign']);
+				}
 
 				// Hard limit safety check for last (recent) QSO count settings
 				$dashboard_last_qso_count = xss_clean($fields['user_dashboard_last_qso_count']);
