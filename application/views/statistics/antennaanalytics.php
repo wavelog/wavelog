@@ -99,7 +99,7 @@
 							<h4 id="azimuthal_peak"><?= __("Azimuth"); ?></h4>
 							<div id="azimuthal_center" style="text-align:center; margin: 0 0 6px;"></div>
 							<i style="background:rgba(54,162,235,0.35); border:1px solid rgba(54,162,235,1);"></i><span><?= __("QSOs per degree of azimuth"); ?></span><br>
-							<i style="background:none; height:0; border-top:2px dashed rgba(255,255,255,0.7); margin-top:8px;"></i><span><?= __("25 / 50 / 75 % of peak"); ?></span><br>
+							<i style="background:none; height:0; border-top:2px dashed rgba(255,255,255,0.7); margin-top:8px;"></i><span><?= /* xgettext:no-php-format */ __("25 / 50 / 75 % of peak"); ?></span><br>
 							<i class="rounded-circle" style="background:rgba(54,162,235,1); width:12px; height:12px; margin-top:3px;"></i><span><?= __("Marker every 5°"); ?></span><br>
 							<i class="rounded-circle" style="background:#dc3545; width:12px; height:12px; margin-top:3px;"></i><span><?= __("Station location"); ?></span>
 						</div>
