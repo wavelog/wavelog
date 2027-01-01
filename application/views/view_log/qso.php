@@ -364,7 +364,7 @@
                             foreach ($pota_refs as $pota_ref) {
                                 $pota_ref = trim($pota_ref);
                                 if (!empty($pota_ref)) {
-                                    $link_output .= '<a href="https://pota.app/#/park/' . $pota_ref . '" target="_blank">' . $pota_ref . '</a>, ';
+                                    $link_output .= '<a href="https://pota.app/#/park/' . html_escape($pota_ref) . '" target="_blank">' . html_escape($pota_ref) . '</a>, ';
                                 }
                             }
 
