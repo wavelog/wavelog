@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
 "POT-Creation-Date: 2027-01-01 12:47+0000\n"
-"PO-Revision-Date: 2027-01-01 17:06+0000\n"
+"PO-Revision-Date: 2027-01-01 17:18+0000\n"
 "Last-Translator: Andreas Kristiansen <andreask1979@gmail.com>\n"
 "Language-Team: Norwegian Bokmål <https://translate.wavelog.org/projects/"
 "wavelog/main-translation/nb/>\n"
@@ -2212,17 +2212,17 @@ msgstr "Opprett papirtype"
 #: application/controllers/Labels.php:118
 #: application/controllers/Labels.php:599
 msgid "Paper Name"
-msgstr ""
+msgstr "Papirnavn"
 
 #: application/controllers/Labels.php:119
 #: application/controllers/Labels.php:600
 msgid "Paper Width"
-msgstr ""
+msgstr "Papirbredde"
 
 #: application/controllers/Labels.php:120
 #: application/controllers/Labels.php:601
 msgid "Paper Height"
-msgstr ""
+msgstr "Papirhøyde"
 
 #: application/controllers/Labels.php:131
 #: application/controllers/Labels.php:609
@@ -2230,16 +2230,18 @@ msgid ""
 "Your paper could not be saved. Remember that it can't have the same name as "
 "existing paper types."
 msgstr ""
+"Papirtypen kunne ikke lagres. Husk at den ikke kan ha samme navn som en "
+"eksisterende papirtype."
 
 #: application/controllers/Labels.php:144
 #: application/controllers/Qslpostcard.php:290
 msgid "No QSOs were selected"
-msgstr ""
+msgstr "Ingen QSO-er ble valgt"
 
 #: application/controllers/Labels.php:230
 #: application/controllers/Labels.php:366
 msgid "0 QSOs found for print!"
-msgstr ""
+msgstr "0 QSO-er funnet for utskrift!"
 
 #: application/controllers/Labels.php:237
 #: application/controllers/Labels.php:244
@@ -2249,46 +2251,50 @@ msgid ""
 "Something went wrong! The label could not be generated. Check label size and "
 "font size."
 msgstr ""
+"Noe gikk galt! Etiketten kunne ikke genereres. Kontroller etikettstørrelsen "
+"og skriftstørrelsen."
 
 #: application/controllers/Labels.php:325
 #: application/controllers/Labels.php:328
 msgid "You need to create a label and set it to be used for print."
-msgstr ""
+msgstr "Du må opprette en etikett og velge at den skal brukes til utskrift."
 
 #: application/controllers/Labels.php:523
 msgid "Edit Label"
-msgstr ""
+msgstr "Rediger etikett"
 
 #: application/controllers/Labels.php:552
 msgid "Label was saved."
-msgstr ""
+msgstr "Etiketten ble lagret."
 
 #: application/controllers/Labels.php:560
 msgid "Label was deleted."
-msgstr ""
+msgstr "Etiketten ble slettet."
 
 #: application/controllers/Labels.php:588
 msgid "Edit Paper"
-msgstr ""
+msgstr "Rediger papirtype"
 
 #: application/controllers/Labels.php:613
 msgid "Paper was saved."
-msgstr ""
+msgstr "Papirtypen ble lagret."
 
 #: application/controllers/Labels.php:626
 msgid "Paper was deleted."
-msgstr ""
+msgstr "Papirtypen ble slettet."
 
 #: application/controllers/Logbook.php:38
 msgid ""
 "No logbooks were found. You need to define a logbook under Station Logbooks! "
 "Do it here:"
 msgstr ""
+"Ingen loggbøker ble funnet. Du må opprette en loggbok under "
+"Stasjonsloggbøker! Gjør det her:"
 
 #: application/controllers/Logbook.php:38
 #: application/views/stationsetup/stationsetup.php:31
 msgid "Station Logbooks"
-msgstr ""
+msgstr "Stasjonsloggbøker"
 
 #: application/controllers/Logbook.php:59
 #: application/views/interface_assets/header.php:120
@@ -3025,7 +3031,7 @@ msgstr "LoTW ADIF-informasjon"
 
 #: application/controllers/Lotw.php:682
 msgid "Downloaded LoTW report contains no matches."
-msgstr ""
+msgstr "Den nedlastede LoTW-rapporten inneholder ingen treff."
 
 #: application/controllers/Lotw.php:729 application/controllers/Lotw.php:1032
 msgid "You have not defined your ARRL LoTW credentials!"
