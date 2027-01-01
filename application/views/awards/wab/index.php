@@ -72,7 +72,7 @@
 												<?php
 												foreach($modes as $mode){
 													if ($mode->submode ?? '' == '') {
-														echo '<option value="' . $mode . '">' . strtoupper($mode) . '</option>'."\n";
+														echo '<option value="' . html_escape($mode) . '">' . html_escape(strtoupper($mode)) . '</option>'."\n";
 													}
 												}
 												?>

@@ -5,24 +5,24 @@ if ($qsoarray) {
             <thead>';
                     echo '<tr><th></th>';
                     foreach($modes as $mode) {
-                        echo '<th>' . $mode . '</th>';
+                        echo '<th>' . html_escape($mode) . '</th>';
                     }
                     echo '<th>'.__("Total").'</th>';
                     echo '</tr>
             </thead>
             <tbody>';
 	foreach ($qsoarray as $sat => $mode) {
-        	echo '<tr><th>'. $sat .'</th>';
+        	echo '<tr><th>'. html_escape($sat) .'</th>';
 		foreach ($mode as $cmode => $singlemode) {
 			echo '<td>';
 			if (($singlemode ?? '-') != '-') { 
-				echo "<a href=\"javascript:displaySatQsos('".$sat."','".$cmode."')\">".$singlemode."</a>"; 
+				echo "<a href='javascript:displaySatQsos(".js_escape($sat).",".js_escape($cmode).")'>".$singlemode."</a>"; 
 			} else {
 				echo '-';
 			}
 			echo '</td>';
 		}
-        	echo "<th><a href=\"javascript:displaySatQsos('".$sat."');\">".$sattotal[$sat] . '</a></th>';
+        	echo "<th><a href='javascript:displaySatQsos(".js_escape($sat).");'>".$sattotal[$sat] . '</a></th>';
 		echo '</tr>';
 	}
     echo '</tbody><tfoot><tr><th>'.__("Total").'</th>';

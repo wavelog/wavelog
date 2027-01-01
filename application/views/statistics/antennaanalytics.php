@@ -46,9 +46,9 @@
 										<option value="All" <?php if ($this->input->post('mode') == "All" || $this->input->method() !== 'post') echo ' selected'; ?> ><?= __("All") ?></option>
 										<?php
 										foreach($modes as $mode){
-												echo '<option value="' . $mode . '"';
+												echo '<option value="' . html_escape($mode) . '"';
 												if ($this->input->post('mode') == $mode) echo ' selected';
-												echo '>' . $mode . '</option>'."\n";
+												echo '>' . html_escape($mode) . '</option>'."\n";
 										}
 										?>
 									</select>
@@ -60,9 +60,9 @@
 											<option value="All" <?php if ($this->input->post('sat') == "All" || $this->input->method() !== 'post') echo ' selected'; ?> ><?= __("All") ?></option>
 											<?php
 											foreach($sats as $sat){
-													echo '<option value="' . $sat . '"';
+													echo '<option value="' . html_escape($sat) . '"';
 													if ($this->input->post('sat') == $sat) echo ' selected';
-													echo '>' . $sat . '</option>'."\n";
+													echo '>' . html_escape($sat) . '</option>'."\n";
 											}
 											?>
 										</select>
@@ -116,9 +116,9 @@
 								<option value="All" <?php if ($this->input->post('sat') == "All" || $this->input->method() !== 'post') echo ' selected'; ?> ><?= __("All") ?></option>
 								<?php
 								foreach($sats as $sat){
-										echo '<option value="' . $sat . '"';
+										echo '<option value="' . html_escape($sat) . '"';
 										if ($this->input->post('sat') == $sat) echo ' selected';
-										echo '>' . $sat . '</option>'."\n";
+										echo '>' . html_escape($sat) . '</option>'."\n";
 								}
 								?>
 							</select>

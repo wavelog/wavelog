@@ -146,6 +146,7 @@ if (!function_exists('js_escape')) {
 	function js_escape($var) {
 		$json = json_encode($var, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP | JSON_INVALID_UTF8_SUBSTITUTE);
 
-		return ($json === false) ? '""' : $json;
+		// Browsers percent-decode javascript: URLs, so %22 would end the string
+		return ($json === false) ? '""' : str_replace('%', '\u0025', $json);
 	}
 }

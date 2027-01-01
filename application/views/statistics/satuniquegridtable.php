@@ -5,14 +5,14 @@ if ($qsoarray) {
             <thead>';
                     echo '<tr><th></th>';
                     foreach($modes as $mode) {
-                        echo '<th>' . $mode . '</th>';
+                        echo '<th>' . html_escape($mode) . '</th>';
                     }
                     echo '<th>'.__("Total").'</th>';
                     echo '</tr>
             </thead>
             <tbody>';
 	foreach ($qsoarray as $sat => $mode) {
-        	echo '<tr><th>'. $sat .'</th>';
+        	echo '<tr><th>'. html_escape($sat) .'</th>';
 		foreach ($mode as $singlemode) {
 			echo '<td>'.$singlemode.'</td>';
 		}

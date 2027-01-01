@@ -59,7 +59,7 @@ function totalContinentQsos(data) {
                     var $row = $('<tr></tr>');
 
                     var $iterator = $('<td></td>').html(i++);
-                    var $type = $('<td></td>').html(row.cont);
+                    var $type = $('<td></td>').text(row.cont);
                     var $content = $('<td></td>').html(row.count);
 
                     $row.append($iterator, $type, $content);
