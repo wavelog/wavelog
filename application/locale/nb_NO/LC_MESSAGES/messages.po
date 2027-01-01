@@ -4,12 +4,13 @@
 #
 # Fabian Berg <fabian.berg@hb9hil.org>, 2026.
 # Lars Granheim <lb3qj.lars@gmail.com>, 2026.
+# Andreas Kristiansen <andreask1979@gmail.com>, 2027.
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
 "POT-Creation-Date: 2027-01-01 12:47+0000\n"
-"PO-Revision-Date: 2026-12-30 13:59+0000\n"
-"Last-Translator: Lars Granheim <lb3qj.lars@gmail.com>\n"
+"PO-Revision-Date: 2027-01-01 17:06+0000\n"
+"Last-Translator: Andreas Kristiansen <andreask1979@gmail.com>\n"
 "Language-Team: Norwegian Bokmål <https://translate.wavelog.org/projects/"
 "wavelog/main-translation/nb/>\n"
 "Language: nb_NO\n"
@@ -37,7 +38,7 @@ msgstr "Aurora-E"
 #: application/config/adif_propmodes.php:10
 msgctxt "Propagation Mode"
 msgid "Back scatter"
-msgstr ""
+msgstr "Back scatter"
 
 #: application/config/adif_propmodes.php:11
 msgctxt "Propagation Mode"
@@ -47,7 +48,7 @@ msgstr "EchoLink"
 #: application/config/adif_propmodes.php:12
 msgctxt "Propagation Mode"
 msgid "Earth-Moon-Earth"
-msgstr ""
+msgstr "Earth-Moon-Earth"
 
 #: application/config/adif_propmodes.php:13
 msgctxt "Propagation Mode"
@@ -57,7 +58,7 @@ msgstr "Sporadisk E"
 #: application/config/adif_propmodes.php:14
 msgctxt "Propagation Mode"
 msgid "Field Aligned Irregularities"
-msgstr ""
+msgstr "Field Aligned Irregularities"
 
 #: application/config/adif_propmodes.php:15
 msgctxt "Propagation Mode"
@@ -351,12 +352,12 @@ msgstr "Aktiveringsplanlegger"
 #: application/views/activators/index.php:10
 #: application/views/interface_assets/header.php:174
 msgid "Gridsquare Activators"
-msgstr ""
+msgstr "Ruteaktivatorer"
 
 #: application/controllers/Activatorsmap.php:16
 #: application/views/activators/index.php:2
 msgid "Activators Map"
-msgstr ""
+msgstr "Aktivatorkart"
 
 #: application/controllers/Adif.php:60 application/controllers/Adif.php:72
 msgid "You're not allowed to access this functionality!"
@@ -479,11 +480,11 @@ msgstr "API-nøkkel %s har blitt slettet"
 
 #: application/controllers/Api_token.php:36
 msgid "Please provide a token name"
-msgstr ""
+msgstr "Oppgi et navn på tokenet"
 
 #: application/controllers/Api_token.php:45
 msgid "Please select at least one scope"
-msgstr ""
+msgstr "Velg minst ett tilgangsområde"
 
 #: application/controllers/Api_token.php:67
 msgid "API Token generated"
@@ -1149,7 +1150,7 @@ msgstr "Clublog QSL-import"
 
 #: application/controllers/Clublog.php:249
 msgid "No Club Log credentials provided."
-msgstr ""
+msgstr "Ingen påloggingsinformasjon for Club Log er oppgitt."
 
 #: application/controllers/Contest_admin.php:42
 msgid "Contests Administration"
@@ -1584,17 +1585,17 @@ msgstr "Hvert bånd"
 #: application/controllers/Countychecker.php:73
 #: application/views/dbtools/index.php:156
 msgid "Gridsquare County checker"
-msgstr ""
+msgstr "Fylkessjekk for lokatorruter"
 
 #: application/controllers/Countychecker.php:500
 msgid "Invalid request"
-msgstr ""
+msgstr "Ugyldig forespørsel"
 
 #: application/controllers/Countychecker.php:577
 #: application/controllers/Wabtool.php:174
 #: application/controllers/Zonechecker.php:202
 msgid "Invalid gridsquare"
-msgstr ""
+msgstr "Ugyldig lokatorrute"
 
 #: application/controllers/Cron.php:37
 #: application/views/interface_assets/header.php:373
@@ -1810,7 +1811,7 @@ msgstr "Ingen data å migrere"
 
 #: application/controllers/Debug.php:198 application/controllers/Debug.php:203
 msgid "No migration possible"
-msgstr ""
+msgstr "Migrering er ikke mulig"
 
 #: application/controllers/Debug.php:268
 msgid "Wavelog was updated successfully!"
@@ -1896,7 +1897,7 @@ msgstr "Du har ikke angitt eQSL.cc-påloggingsinformasjonen din!"
 
 #: application/controllers/Eqsl.php:141
 msgid "Please chose a Station Location"
-msgstr ""
+msgstr "Velg en stasjonsplassering"
 
 #: application/controllers/Eqsl.php:145
 msgid "eQSL Import"
@@ -1937,7 +1938,7 @@ msgstr "Kunne ikke hente bildedata fra eQSL"
 
 #: application/controllers/Eqsl.php:397
 msgid "Check credentials. Login to eQSL denied"
-msgstr ""
+msgstr "Kontroller påloggingsinformasjonen. Pålogging til eQSL ble avvist"
 
 #: application/controllers/Eqsl.php:399 application/controllers/Eqsl.php:419
 msgid "eQSL image not available"
@@ -2028,43 +2029,47 @@ msgstr "SSO-autentisering er deaktivert. Sjekk konfigurasjonen din."
 
 #: application/controllers/Header_auth.php:92
 msgid "Sorry. This instance is currently in maintenance mode."
-msgstr ""
+msgstr "Beklager. Denne installasjonen er for øyeblikket i vedlikeholdsmodus."
 
 #: application/controllers/Header_auth.php:99
 msgid "User not found."
-msgstr ""
+msgstr "Brukeren ble ikke funnet."
 
 #: application/controllers/Header_auth.php:114
 #: application/controllers/User.php:1505
 msgid ""
 "You can't login to a clubstation directly. Use your personal account instead."
 msgstr ""
+"Du kan ikke logge inn direkte på en klubbstasjon. Bruk din personlige konto "
+"i stedet."
 
 #: application/controllers/Header_auth.php:119
 msgid ""
 "Sorry. This instance is currently in maintenance mode. Only administrators "
 "are currently allowed to log in."
 msgstr ""
+"Beklager. Denne installasjonen er for øyeblikket i vedlikeholdsmodus. Kun "
+"administratorer kan logge inn nå."
 
 #: application/controllers/Header_auth.php:368
 #: application/controllers/Header_auth.php:372
 msgid "Something went terribly wrong. Check the error log."
-msgstr ""
+msgstr "Noe gikk fryktelig galt. Sjekk feilloggen."
 
 #: application/controllers/Header_auth.php:448
 msgid "SSO Config Error. Check error log."
-msgstr ""
+msgstr "SSO-konfigurasjonsfeil. Sjekk feilloggen."
 
 #: application/controllers/Hrdlog.php:74 application/controllers/Hrdlog.php:75
 msgid "HRD Log upload for this station is disabled."
-msgstr ""
+msgstr "HRD Log-opplasting er deaktivert for denne stasjonen."
 
 #: application/controllers/Hrdlog.php:97
 #, php-format
 msgid "%d QSO is now uploaded to HRDlog"
 msgid_plural "%d QSOs are now uploaded to HRDlog"
-msgstr[0] "%d QSO er nå lastet opp til HRDlog"
-msgstr[1] "%d QSO-er er nå lastet opp til HRDlog"
+msgstr[0] "%d QSOer nå lastet opp til HRDlog"
+msgstr[1] "%d QSOer er nå lastet opp til HRDlog"
 
 #: application/controllers/Hrdlog.php:102
 msgid "No QSOs found to upload."
@@ -2115,46 +2120,48 @@ msgstr "Du må tilordne en paper type til etiketten før utskrift"
 #: application/controllers/Labeldesigner.php:149
 #: application/controllers/Qslpostcard.php:207
 msgid "No QSOs returned by get_sample_qsos()"
-msgstr ""
+msgstr "Ingen QSO-er returnert av get_sample_qsos()"
 
 #: application/controllers/Labeldesigner.php:156
 #: application/controllers/Qslpostcard.php:217
 msgid "PDF file was not created"
-msgstr ""
+msgstr "PDF-filen ble ikke opprettet"
 
 #: application/controllers/Labeldesigner.php:165
 msgid "Label PDF failed: "
-msgstr ""
+msgstr "Oppretting av etikett-PDF mislyktes: "
 
 #: application/controllers/Labeldesigner.php:180
 msgid ""
 "The label type of this template no longer exists. Please select another one "
 "before exporting."
 msgstr ""
+"Etikettypen for denne malen finnes ikke lenger. Velg en annen før du "
+"eksporterer."
 
 #: application/controllers/Labels.php:39 application/views/labels/index.php:31
 msgid "QSL Card Labels"
-msgstr ""
+msgstr "Etiketter for QSL-kort"
 
 #: application/controllers/Labels.php:70
 msgid "Create Label Type"
-msgstr ""
+msgstr "Opprett etikettype"
 
 #: application/controllers/Labels.php:77 application/controllers/Labels.php:534
 #: application/views/labels/create.php:22 application/views/labels/edit.php:22
 msgid "Label Name"
-msgstr ""
+msgstr "Etikettnavn"
 
 #: application/controllers/Labels.php:78 application/controllers/Labels.php:535
 #: application/views/labels/create.php:28 application/views/labels/edit.php:28
 #: application/views/labels/index.php:78
 msgid "Paper Type"
-msgstr ""
+msgstr "Papirtype"
 
 #: application/controllers/Labels.php:79 application/controllers/Labels.php:536
 #: application/views/labels/index.php:44 application/views/labels/index.php:79
 msgid "Measurement"
-msgstr ""
+msgstr "Måleenhet"
 
 #: application/controllers/Labels.php:80 application/controllers/Labels.php:537
 msgid "Top Margin"
