@@ -40,7 +40,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: translations@wavelog.org\n"
-"POT-Creation-Date: 2027-01-01 19:07+0000\n"
+"POT-Creation-Date: 2027-01-01 19:36+0000\n"
 "PO-Revision-Date: 2026-12-30 13:59+0000\n"
 "Last-Translator: \"Xu, Zefan (BI1GHZ)\" <ceba_robot@outlook.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://"
@@ -212,6 +212,7 @@ msgstr "对流层波导传播"
 #: application/controllers/Generic_qsl.php:11
 #: application/controllers/Gridmap.php:8 application/controllers/Hamsat.php:12
 #: application/controllers/Hrdlog.php:40 application/controllers/Hrdlog.php:58
+#: application/controllers/Hrdlog.php:117
 #: application/controllers/Kmlexport.php:17
 #: application/controllers/Kmlexport.php:32
 #: application/controllers/Labeldesigner.php:14
@@ -230,10 +231,11 @@ msgstr "对流层波导传播"
 #: application/controllers/Options.php:13 application/controllers/Oqrs.php:12
 #: application/controllers/Oqrs.php:459 application/controllers/Qrbcalc.php:12
 #: application/controllers/Qrz.php:28 application/controllers/Qrz.php:296
-#: application/controllers/Qrz.php:319 application/controllers/Qrz.php:383
-#: application/controllers/Qsl.php:11 application/controllers/Qsl.php:12
-#: application/controllers/Qsl.php:73 application/controllers/Qsl.php:80
-#: application/controllers/Qsl.php:108 application/controllers/Qsl.php:158
+#: application/controllers/Qrz.php:319 application/controllers/Qrz.php:360
+#: application/controllers/Qrz.php:385 application/controllers/Qsl.php:11
+#: application/controllers/Qsl.php:12 application/controllers/Qsl.php:73
+#: application/controllers/Qsl.php:80 application/controllers/Qsl.php:108
+#: application/controllers/Qsl.php:158
 #: application/controllers/Qslpostcard.php:15
 #: application/controllers/Qslprint.php:22
 #: application/controllers/Qslprint.php:161 application/controllers/Qso.php:7
@@ -275,6 +277,9 @@ msgstr "对流层波导传播"
 #: application/controllers/Wabtool.php:30
 #: application/controllers/Webadif.php:10
 #: application/controllers/Webadif.php:103
+#: application/controllers/Webadif.php:130
+#: application/controllers/Webadif.php:175
+#: application/controllers/Webadif.php:191
 #: application/controllers/Zonechecker.php:16
 #: application/models/Club_model.php:85
 msgid "You're not allowed to do that!"
@@ -3486,11 +3491,11 @@ msgstr "负数纬度表示南纬，负数经度表示西经。"
 msgid "QRZ Logbook"
 msgstr "QRZ 日志簿"
 
-#: application/controllers/Qrz.php:385
+#: application/controllers/Qrz.php:387
 msgid "QRZ QSL Import"
 msgstr "QRZ QSL 导入"
 
-#: application/controllers/Qrz.php:446
+#: application/controllers/Qrz.php:448
 msgid "QRZ ADIF Information"
 msgstr "QRZ ADIF 信息"
 
@@ -4589,12 +4594,12 @@ msgid "No QSOs selected"
 msgstr "未选择任何 QSO"
 
 #: application/controllers/Webadif.php:108
-#: application/controllers/Webadif.php:189
+#: application/controllers/Webadif.php:195
 #: application/views/interface_assets/header.php:607
 msgid "QO-100 Dx Club Upload"
 msgstr "QO-100 Dx Club 上传"
 
-#: application/controllers/Webadif.php:183
+#: application/controllers/Webadif.php:187
 msgid ""
 "Rejected QSOs were reset. They will be picked up again by the next upload."
 msgstr "已重置被拒绝的 QSO 。下次上传时将再次处理。"
