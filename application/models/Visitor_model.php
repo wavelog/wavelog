@@ -72,20 +72,22 @@ class Visitor_model extends CI_Model {
 	}
 
 	/**
-	 * Returns the newest QSO time, filtered by the export-map band option stored for the slug's owner
+	 * Returns the newest QSO time of the logbook's stations, filtered by its export-map band option
 	 *
 	 * @param string $slug Public slug of the logbook
 	 * @return CI_DB_result Single row with column lastqso (NULL when no QSO matches)
 	 */
 	function getlastqsodate ($slug) {
 		$this->load->model('stationsetup_model');
-        $logbook_id = $this->stationsetup_model->public_slug_exists_logbook_id($slug);
+        	$logbook_id = $this->stationsetup_model->public_slug_exists_logbook_id($slug);
 		$userid = $this->stationsetup_model->public_slug_exists_userid($slug);
 		$band = $this->user_options_model->get_options('ExportMapOptions',array('option_name'=>'band','option_key'=>$slug), $userid)->row()->option_value ?? '';
 
 		$bindings = [];
 		$sql = "select max(col_time_on) lastqso from " . $this->config->item('table_name') .
-		" join station_profile on station_profile.station_id = " . $this->config->item('table_name') . ".station_id where 1 = 1";
+		" join station_profile on station_profile.station_id = " . $this->config->item('table_name') . ".station_id" .
+		" where " . $this->config->item('table_name') . ".station_id in (select station_location_id from station_logbooks_relationship where station_logbook_id = ?)";
+		$bindings[] = $logbook_id;
 
 		if ($band != '') {
 			if ($band == 'SAT') {
