@@ -14,7 +14,7 @@ function edi_selected($reg1testsettings, $key, $value, $default = '') {
 		<a href="<?php echo site_url('contesting') ?>" class="btn btn-sm btn-secondary">
 			<i class="fas fa-arrow-left me-1"></i><?= __("Contest Management") ?>
 		</a>
-		<h2 class="mb-0"><?php echo htmlspecialchars($page_title) ?></h2>
+		<h2 class="mb-0"><?php echo $page_title ?></h2>
 	</div>
 
 	<p class="text-muted">

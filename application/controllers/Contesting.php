@@ -131,7 +131,7 @@ class Contesting extends CI_Controller {
 		$session_operators = $this->contesting_model->get_session_operators($contest_session_id);
 
 		$effective_name = !empty($session_info['custom_name']) ? $session_info['custom_name'] : $session_info['contest_name'];
-		$data['page_title']         = sprintf(__("CBR Export: %s"), $effective_name) . ($session_info['comment'] != '' ? ' - '. $session_info['comment'] : '');
+		$data['page_title']         = html_escape(sprintf(__("CBR Export: %s"), $effective_name) . ($session_info['comment'] != '' ? ' - '. $session_info['comment'] : ''));
 		$data['session_info']       = $session_info;
 		$data['cabrillo']           = $cabrillo;
 		$data['qso_count']          = $this->contesting_model->get_session_qso_count($contest_session_id);
@@ -164,7 +164,7 @@ class Contesting extends CI_Controller {
 		$session_bands = $this->contesting_model->get_session_bands($contest_session_id);
 
 		$effective_name = !empty($session_info['custom_name']) ? $session_info['custom_name'] : $session_info['contest_name'];
-		$data['page_title']         = sprintf(__("Export: %s"), $effective_name) . ($session_info['comment'] != '' ? ' - '. $session_info['comment'] : '');
+		$data['page_title']         = html_escape(sprintf(__("Export: %s"), $effective_name) . ($session_info['comment'] != '' ? ' - '. $session_info['comment'] : ''));
 		$data['session_info']       = $session_info;
 		$data['reg1test']           = $reg1test;
 		$data['bands']				= $session_bands;
