@@ -133,9 +133,9 @@ class API_Model extends CI_Model {
 					return $status = "Key Disabled";
 				}
 			}
-		} else {
-			return $status = "No Key Found";
 		}
+
+		return $status = "No Key Found";
 	}
 
 	/**
