@@ -966,7 +966,7 @@ class Logbookadvanced_model extends CI_Model {
 			$sql = "UPDATE " . $this->config->item('table_name') ."
 				JOIN station_profile ON " . $this->config->item('table_name') . ".station_id = station_profile.station_id
 				SET
-				COL_QSLRDATE = CURRENT_TIMESTAMP,
+				COL_QSLRDATE = ?,
 				COL_QSL_RCVD = ?,
 				COL_QSL_RCVD_VIA = ?,
 				COL_CLUBLOG_QSO_UPLOAD_STATUS = CASE
@@ -979,6 +979,7 @@ class Logbookadvanced_model extends CI_Model {
 				END
 				WHERE " . $this->config->item('table_name') . ".COL_PRIMARY_KEY IN (".implode(',', $sanitized_ids).")
 				AND station_profile.user_id = ?";
+			$binding[] = $sent === 'Y' ? date('Y-m-d H:i:s') : null; // 'N' (Not Received) must not carry a received date
 			$binding[] = $sent;
 			$binding[] = $method;
 			$binding[] = $user_id;
@@ -1445,85 +1446,85 @@ class Logbookadvanced_model extends CI_Model {
 		} else if ($column == 'COL_LOTW_QSL_SENT') {
 
 			$sql = "UPDATE ".$this->config->item('table_name')." JOIN station_profile ON ". $this->config->item('table_name').".station_id = station_profile.station_id" .
-			" SET " . $this->config->item('table_name').".COL_LOTW_QSL_SENT = ?, " . $this->config->item('table_name').".COL_LOTW_QSLSDATE = now()" .
+			" SET " . $this->config->item('table_name').".COL_LOTW_QSL_SENT = ?, " . $this->config->item('table_name').".COL_LOTW_QSLSDATE = IF(? = 'N', NULL, now())" . // 'N' never carries a date
 			" WHERE " . $this->config->item('table_name').".col_primary_key in ? and station_profile.user_id = ?";
 
-			$query = $this->db->query($sql, array($value, json_decode($ids, true), $this->session->userdata('user_id')));
+			$query = $this->db->query($sql, array($value, $value, json_decode($ids, true), $this->session->userdata('user_id')));
 		} else if ($column == 'COL_LOTW_QSL_RCVD') {
 
 			$sql = "UPDATE ".$this->config->item('table_name')." JOIN station_profile ON ". $this->config->item('table_name').".station_id = station_profile.station_id" .
-			" SET " . $this->config->item('table_name').".COL_LOTW_QSL_RCVD = ?, " . $this->config->item('table_name').".COL_LOTW_QSLRDATE = now()" .
+			" SET " . $this->config->item('table_name').".COL_LOTW_QSL_RCVD = ?, " . $this->config->item('table_name').".COL_LOTW_QSLRDATE = IF(? = 'N', NULL, now())" .
 			" WHERE " . $this->config->item('table_name').".col_primary_key in ? and station_profile.user_id = ?";
 
-			$query = $this->db->query($sql, array($value, json_decode($ids, true), $this->session->userdata('user_id')));
+			$query = $this->db->query($sql, array($value, $value, json_decode($ids, true), $this->session->userdata('user_id')));
 		} else if ($column == 'COL_DCL_QSL_SENT') {
 			$skipqrzupdate = true;
 
 			$sql = "UPDATE ".$this->config->item('table_name')." JOIN station_profile ON ". $this->config->item('table_name').".station_id = station_profile.station_id" .
-			" SET " . $this->config->item('table_name').".COL_DCL_QSL_SENT = ?, " . $this->config->item('table_name').".COL_DCL_QSLSDATE = now()" .
+			" SET " . $this->config->item('table_name').".COL_DCL_QSL_SENT = ?, " . $this->config->item('table_name').".COL_DCL_QSLSDATE = IF(? = 'N', NULL, now())" .
 			" WHERE " . $this->config->item('table_name').".col_primary_key in ? and station_profile.user_id = ?";
 
-			$query = $this->db->query($sql, array($value, json_decode($ids, true), $this->session->userdata('user_id')));
+			$query = $this->db->query($sql, array($value, $value, json_decode($ids, true), $this->session->userdata('user_id')));
 		} else if ($column == 'COL_DCL_QSL_RCVD') {
 			$skipqrzupdate = true;
 
 			$sql = "UPDATE ".$this->config->item('table_name')." JOIN station_profile ON ". $this->config->item('table_name').".station_id = station_profile.station_id" .
-			" SET " . $this->config->item('table_name').".COL_DCL_QSL_RCVD = ?, " . $this->config->item('table_name').".COL_DCL_QSLRDATE = now()" .
+			" SET " . $this->config->item('table_name').".COL_DCL_QSL_RCVD = ?, " . $this->config->item('table_name').".COL_DCL_QSLRDATE = IF(? = 'N', NULL, now())" .
 			" WHERE " . $this->config->item('table_name').".col_primary_key in ? and station_profile.user_id = ?";
 
-			$query = $this->db->query($sql, array($value, json_decode($ids, true), $this->session->userdata('user_id')));
+			$query = $this->db->query($sql, array($value, $value, json_decode($ids, true), $this->session->userdata('user_id')));
 
 		} else if ($column == 'COL_QRZCOM_QSO_UPLOAD_STATUS') {
 			$skipqrzupdate = true;
 
 			$sql = "UPDATE ".$this->config->item('table_name')." JOIN station_profile ON ". $this->config->item('table_name').".station_id = station_profile.station_id" .
-			" SET " . $this->config->item('table_name').".COL_QRZCOM_QSO_UPLOAD_STATUS = ?, " . $this->config->item('table_name').".COL_QRZCOM_QSO_UPLOAD_DATE = now()" .
+			" SET " . $this->config->item('table_name').".COL_QRZCOM_QSO_UPLOAD_STATUS = ?, " . $this->config->item('table_name').".COL_QRZCOM_QSO_UPLOAD_DATE = IF(? = 'N', NULL, now())" .
 			" WHERE " . $this->config->item('table_name').".col_primary_key in ? and station_profile.user_id = ?";
 
-			$query = $this->db->query($sql, array($value, json_decode($ids, true), $this->session->userdata('user_id')));
+			$query = $this->db->query($sql, array($value, $value, json_decode($ids, true), $this->session->userdata('user_id')));
 		} else if ($column == 'COL_QRZCOM_QSO_DOWNLOAD_STATUS') {
 			$skipqrzupdate = true;
 
 			$sql = "UPDATE ".$this->config->item('table_name')." JOIN station_profile ON ". $this->config->item('table_name').".station_id = station_profile.station_id" .
-			" SET " . $this->config->item('table_name').".COL_QRZCOM_QSO_DOWNLOAD_STATUS = ?, " . $this->config->item('table_name').".COL_QRZCOM_QSO_DOWNLOAD_DATE = now()" .
+			" SET " . $this->config->item('table_name').".COL_QRZCOM_QSO_DOWNLOAD_STATUS = ?, " . $this->config->item('table_name').".COL_QRZCOM_QSO_DOWNLOAD_DATE = IF(? = 'N', NULL, now())" .
 			" WHERE " . $this->config->item('table_name').".col_primary_key in ? and station_profile.user_id = ?";
 
-			$query = $this->db->query($sql, array($value, json_decode($ids, true), $this->session->userdata('user_id')));
+			$query = $this->db->query($sql, array($value, $value, json_decode($ids, true), $this->session->userdata('user_id')));
 
 		} else if ($column == 'COL_EQSL_QSL_SENT') {
 			$skipqrzupdate = true;
 
 			$sql = "UPDATE ".$this->config->item('table_name')." JOIN station_profile ON ". $this->config->item('table_name').".station_id = station_profile.station_id" .
-			" SET " . $this->config->item('table_name').".COL_EQSL_QSL_SENT = ?, " . $this->config->item('table_name').".COL_EQSL_QSLSDATE = now()" .
+			" SET " . $this->config->item('table_name').".COL_EQSL_QSL_SENT = ?, " . $this->config->item('table_name').".COL_EQSL_QSLSDATE = IF(? = 'N', NULL, now())" .
 			" WHERE " . $this->config->item('table_name').".col_primary_key in ? and station_profile.user_id = ?";
 
-			$query = $this->db->query($sql, array($value, json_decode($ids, true), $this->session->userdata('user_id')));
+			$query = $this->db->query($sql, array($value, $value, json_decode($ids, true), $this->session->userdata('user_id')));
 		} else if ($column == 'COL_EQSL_QSL_RCVD') {
 			$skipqrzupdate = true;
 
 			$sql = "UPDATE ".$this->config->item('table_name')." JOIN station_profile ON ". $this->config->item('table_name').".station_id = station_profile.station_id" .
-			" SET " . $this->config->item('table_name').".COL_EQSL_QSL_RCVD = ?, " . $this->config->item('table_name').".COL_EQSL_QSLRDATE = now()" .
+			" SET " . $this->config->item('table_name').".COL_EQSL_QSL_RCVD = ?, " . $this->config->item('table_name').".COL_EQSL_QSLRDATE = IF(? = 'N', NULL, now())" .
 			" WHERE " . $this->config->item('table_name').".col_primary_key in ? and station_profile.user_id = ?";
 
-			$query = $this->db->query($sql, array($value, json_decode($ids, true), $this->session->userdata('user_id')));
+			$query = $this->db->query($sql, array($value, $value, json_decode($ids, true), $this->session->userdata('user_id')));
 
 		} else if ($column == 'COL_CLUBLOG_QSO_DOWNLOAD_STATUS') {
 			$skipqrzupdate = true;
 
 			$sql = "UPDATE ".$this->config->item('table_name')." JOIN station_profile ON ". $this->config->item('table_name').".station_id = station_profile.station_id" .
-			" SET " . $this->config->item('table_name').".COL_CLUBLOG_QSO_DOWNLOAD_STATUS = ?, " . $this->config->item('table_name').".COL_CLUBLOG_QSO_DOWNLOAD_DATE = now()" .
+			" SET " . $this->config->item('table_name').".COL_CLUBLOG_QSO_DOWNLOAD_STATUS = ?, " . $this->config->item('table_name').".COL_CLUBLOG_QSO_DOWNLOAD_DATE = IF(? = 'N', NULL, now())" .
 			" WHERE " . $this->config->item('table_name').".col_primary_key in ? and station_profile.user_id = ?";
 
-			$query = $this->db->query($sql, array($value, json_decode($ids, true), $this->session->userdata('user_id')));
+			$query = $this->db->query($sql, array($value, $value, json_decode($ids, true), $this->session->userdata('user_id')));
 
 		} else if ($column == 'COL_CLUBLOG_QSO_UPLOAD_STATUS') {
 			$skipqrzupdate = true;
 
 			$sql = "UPDATE ".$this->config->item('table_name')." JOIN station_profile ON ". $this->config->item('table_name').".station_id = station_profile.station_id" .
-			" SET " . $this->config->item('table_name').".COL_CLUBLOG_QSO_UPLOAD_STATUS = ?, " . $this->config->item('table_name').".COL_CLUBLOG_QSO_UPLOAD_DATE = now()" .
+			" SET " . $this->config->item('table_name').".COL_CLUBLOG_QSO_UPLOAD_STATUS = ?, " . $this->config->item('table_name').".COL_CLUBLOG_QSO_UPLOAD_DATE = IF(? = 'N', NULL, now())" .
 			" WHERE " . $this->config->item('table_name').".col_primary_key in ? and station_profile.user_id = ?";
 
-			$query = $this->db->query($sql, array($value, json_decode($ids, true), $this->session->userdata('user_id')));
+			$query = $this->db->query($sql, array($value, $value, json_decode($ids, true), $this->session->userdata('user_id')));
 
 		} else if ($column == 'COL_QSLMSG') {
 

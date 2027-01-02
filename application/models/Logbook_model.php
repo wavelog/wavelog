@@ -1909,7 +1909,7 @@ class Logbook_model extends CI_Model {
 			$lotwrdate = $qso->COL_LOTW_QSLRDATE;
 		}
 
-		if ($qrz_sent == 'N' && $qso->COL_QRZCOM_QSO_UPLOAD_STATUS != $qrz_sent) {
+		if ($qrz_sent == 'N') { // 'N' never carries a date; the former "&& status != N" guard stamped now() on the 2nd edit of a never-uploaded QSO
 			$qrzsdate = null;
 		} elseif (!$qso->COL_QRZCOM_QSO_UPLOAD_DATE || $qso->COL_QRZCOM_QSO_UPLOAD_STATUS != $qrz_sent) {
 			$qrzsdate = date('Y-m-d H:i:s');
@@ -1917,7 +1917,7 @@ class Logbook_model extends CI_Model {
 			$qrzsdate = $qso->COL_QRZCOM_QSO_UPLOAD_DATE;
 		}
 
-		if ($qrz_rcvd == 'N' && $qso->COL_QRZCOM_QSO_DOWNLOAD_STATUS != $qrz_rcvd) {
+		if ($qrz_rcvd == 'N') {
 			$qrzrdate = null;
 		} elseif (!$qso->COL_QRZCOM_QSO_DOWNLOAD_DATE || $qso->COL_QRZCOM_QSO_DOWNLOAD_STATUS != $qrz_rcvd) {
 			$qrzrdate = date('Y-m-d H:i:s');
@@ -1925,7 +1925,7 @@ class Logbook_model extends CI_Model {
 			$qrzrdate = $qso->COL_QRZCOM_QSO_DOWNLOAD_DATE;
 		}
 
-		if ($clublog_sent == 'N' && $qso->COL_CLUBLOG_QSO_UPLOAD_STATUS != $clublog_sent) {
+		if ($clublog_sent == 'N') {
 			$clublogsdate = null;
 		} elseif (!$qso->COL_CLUBLOG_QSO_UPLOAD_DATE || $qso->COL_CLUBLOG_QSO_UPLOAD_STATUS != $clublog_sent) {
 			$clublogsdate = date('Y-m-d H:i:s');
@@ -1933,7 +1933,7 @@ class Logbook_model extends CI_Model {
 			$clublogsdate = $qso->COL_CLUBLOG_QSO_UPLOAD_DATE;
 		}
 
-		if ($clublog_rcvd == 'N' && $qso->COL_CLUBLOG_QSO_DOWNLOAD_STATUS != $clublog_rcvd) {
+		if ($clublog_rcvd == 'N') {
 			$clublogrdate = null;
 		} elseif (!$qso->COL_CLUBLOG_QSO_DOWNLOAD_DATE || $qso->COL_CLUBLOG_QSO_DOWNLOAD_STATUS != $clublog_rcvd) {
 			$clublogrdate = date('Y-m-d H:i:s');
@@ -1941,7 +1941,7 @@ class Logbook_model extends CI_Model {
 			$clublogrdate = $qso->COL_CLUBLOG_QSO_DOWNLOAD_DATE;
 		}
 
-		if ($dcl_sent == 'N' && $qso->COL_DCL_QSL_SENT != $dcl_sent) {
+		if ($dcl_sent == 'N') {
 			$dclsdate = null;
 		} elseif (!$qso->COL_DCL_QSLSDATE || $qso->COL_DCL_QSL_SENT != $dcl_sent) {
 			$dclsdate = date('Y-m-d H:i:s');
@@ -1949,7 +1949,7 @@ class Logbook_model extends CI_Model {
 			$dclsdate = $qso->COL_DCL_QSLSDATE;
 		}
 
-		if ($dcl_rcvd == 'N' && $qso->COL_DCL_QSL_RCVD != $dcl_rcvd) {
+		if ($dcl_rcvd == 'N') {
 			$dclrdate = null;
 		} elseif (!$qso->COL_DCL_QSLRDATE || $qso->COL_DCL_QSL_RCVD != $dcl_rcvd) {
 			$dclrdate = date('Y-m-d H:i:s');
@@ -5828,6 +5828,7 @@ class Logbook_model extends CI_Model {
 			} else {
 				$input_qsl_rcvd = "N";
 			}
+			if (strtoupper($input_qsl_rcvd) === 'N') { $input_qslrdate = NULL; } // 'N' never carries a date, like the LoTW/eQSL gates below
 
 			if (isset($record['qsl_rcvd_via'])) {
 				$input_qsl_rcvd_via = mb_strimwidth($record['qsl_rcvd_via'], 0, 1);
@@ -5840,6 +5841,7 @@ class Logbook_model extends CI_Model {
 			} else {
 				$input_qsl_sent = "N";
 			}
+			if (strtoupper($input_qsl_sent) === 'N') { $input_qslsdate = NULL; }
 
 			if (isset($record['qsl_sent_via'])) {
 				$input_qsl_sent_via = mb_strimwidth($record['qsl_sent_via'], 0, 1);
@@ -5883,6 +5885,7 @@ class Logbook_model extends CI_Model {
 			} else {
 				$input_clublog_qslsdate = NULL;
 			}
+			if (strtoupper($input_clublog_qsl_sent ?? '') === 'N') { $input_clublog_qslsdate = NULL; }
 
 			/**
 			 * Validate LoTW Fields
@@ -5994,6 +5997,7 @@ class Logbook_model extends CI_Model {
 				$input_hrdlog_qso_upload_date = (!empty($record['hrdlog_qso_upload_date'])) ? $record['hrdlog_qso_upload_date'] : null;
 				$input_hrdlog_qso_upload_status = (!empty($record['hrdlog_qso_upload_status'])) ? $record['hrdlog_qso_upload_status'] : '';
 			}
+			if (strtoupper($input_hrdlog_qso_upload_status) === 'N') { $input_hrdlog_qso_upload_date = NULL; }
 
 			if ($markQrz != null) {
 				$input_qrzcom_qso_upload_status = 'Y';
@@ -6005,6 +6009,8 @@ class Logbook_model extends CI_Model {
 
 			$input_qrzcom_qso_download_date = (!empty($record['qrzcom_qso_download_date'])) ? $record['qrzcom_qso_download_date'] : null;
 			$input_qrzcom_qso_download_status = (!empty($record['qrzcom_qso_download_status'])) ? $record['qrzcom_qso_download_status'] : '';
+			if (strtoupper($input_qrzcom_qso_upload_status) === 'N') { $input_qrzcom_qso_upload_date = NULL; }
+			if (strtoupper($input_qrzcom_qso_download_status) === 'N') { $input_qrzcom_qso_download_date = NULL; }
 
 			if ($markDcl != null) {
 				$input_dcl_qso_upload_status = 'Y';
@@ -6013,6 +6019,7 @@ class Logbook_model extends CI_Model {
 				$input_dcl_qso_upload_date = (!empty($record['dcl_qslsdate'])) ? $record['dcl_qslsdate'] : null;
 				$input_dcl_qso_upload_status = (!empty($record['dcl_qsl_sent'])) ? $record['dcl_qsl_sent'] : '';
 			}
+			if (strtoupper($input_dcl_qso_upload_status) === 'N') { $input_dcl_qso_upload_date = NULL; }
 
 			$distance=null;
 			if ((!empty($record['distance'])) && (is_numeric($record['distance']))) {
@@ -6138,7 +6145,7 @@ class Logbook_model extends CI_Model {
 				'COL_QRZCOM_QSO_DOWNLOAD_STATUS' => $input_qrzcom_qso_download_status,
 				'COL_DCL_QSLSDATE' => $input_dcl_qso_upload_date,
 				'COL_DCL_QSL_SENT' => $input_dcl_qso_upload_status,
-				'COL_DCL_QSLRDATE' => (!empty($record['dcl_qslrdate'])) ? $record['dcl_qslrdate'] : null,
+				'COL_DCL_QSLRDATE' => (!empty($record['dcl_qslrdate']) && strtoupper($record['dcl_qsl_rcvd'] ?? '') !== 'N') ? $record['dcl_qslrdate'] : null,
 				'COL_DCL_QSL_RCVD' => (!empty($record['dcl_qsl_rcvd'])) ? (strtoupper($record['dcl_qsl_rcvd']) === 'V' ? 'Y' : $record['dcl_qsl_rcvd']) : null,
 				'COL_QSL_RCVD' => $input_qsl_rcvd,
 				'COL_QSL_RCVD_VIA' => $input_qsl_rcvd_via,
