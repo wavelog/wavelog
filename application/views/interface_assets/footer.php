@@ -960,6 +960,7 @@ function showActivatorsMap(call, count, grids, grid_color) {
 
             <?php printf("var dashboard_qso_count = '%d';", $this->session->userdata('dashboard_last_qso_count')) ?>
             <?php if (($this->session->userdata('user_dashboard_map') ?? 'Y') != 'N') { ?>
+                ctrlWheelZoom('map');
                 initmap(grid,'map',{'dataPost':{'nb_qso': dashboard_qso_count}});
             <?php } ?>
 
@@ -973,6 +974,7 @@ function showActivatorsMap(call, count, grids, grid_color) {
 
 
 <script type="text/javascript">
+  var lang_ctrl_wheel_zoom = '<?= __("Use Ctrl + scroll to zoom the map"); ?>';
   $(function () {
      $('[data-bs-toggle="tooltip"]').tooltip()
   });
@@ -1107,6 +1109,7 @@ $($('#callsign')).on('keypress',function(e) {
         <?php } else { ?>
               var grid = "No";
         <?php } ?>
+            ctrlWheelZoom('map');
             initmap(grid,'map',{'dataPost':{'nb_qso':'25','offset':'<?php echo $this->uri->segment(3); ?>'}});
 
     </script>
@@ -1150,6 +1153,7 @@ $($('#callsign')).on('keypress',function(e) {
   var maidenhead;
   var markers = L.layerGroup();
   var pos = [51.505, -0.09];
+  ctrlWheelZoom('qsomap');
   var mymap = L.map('qsomap', {
     fullscreenControl: true,
     fullscreenControlOptions: {

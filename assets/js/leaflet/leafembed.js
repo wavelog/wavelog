@@ -9,6 +9,19 @@ var redIconImg = L.icon({ iconUrl: icon_dot_url, iconSize: [10, 10] }); // old /
 
 var osmUrl = $('#leafembed').attr("tileUrl");
 
+function ctrlWheelZoom(id) {
+    let timer;
+    const hint = Object.assign(document.createElement('div'), { textContent: lang_ctrl_wheel_zoom });
+    Object.assign(hint.style, { position: 'absolute', top: '50%', left: '50%', transform: 'translate(-50%,-50%)', zIndex: 1000, padding: '6px 12px', borderRadius: '4px', pointerEvents: 'none', whiteSpace: 'nowrap', background: 'var(--bs-body-bg)', color: 'var(--bs-body-color)', border: '1px solid var(--bs-border-color)' });
+    document.getElementById(id)?.addEventListener('wheel', e => {
+        if (e.ctrlKey || e.metaKey) return;
+        e.stopImmediatePropagation();
+        e.currentTarget.append(hint);
+        clearTimeout(timer);
+        timer = setTimeout(() => hint.remove(), 2000);
+    }, { passive: true });
+}
+
 // function to initialise map (can called alone, without plot) //
 function initmap(ShowGrid='No', MapTag='map', options={}) {
     // set up the map
