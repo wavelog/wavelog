@@ -980,7 +980,9 @@ class Update_model extends CI_Model {
 		$mtime = $mtime[1] + $mtime[0];
 		$starttime = $mtime;
 
-		$this->update_norad_ids();
+		if ($this->update_norad_ids() === false) {
+			log_message('error', 'Error updating NORAD ids for satellites');
+		}
 
 		$url = 'https://www.amsat.org/tle/dailytle.txt';
 		$curl = curl_init($url);
@@ -1195,8 +1197,29 @@ class Update_model extends CI_Model {
 
 	function update_norad_ids() {
 		$csvfile = 'https://www.df2et.de/cqrlog/lotw_norad.csv';
-		$csvhandle = fopen($csvfile, "r");
-		while (false !== ($data = fgetcsv($csvhandle, 1000, ",", '"', '\\'))) {
+
+		$ch = curl_init();
+		curl_setopt($ch, CURLOPT_URL, $csvfile);
+		curl_setopt($ch, CURLOPT_HEADER, false);
+		curl_setopt($ch, CURLOPT_USERAGENT, 'Wavelog Updater');
+		curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+		curl_setopt($ch, CURLOPT_CONNECTTIMEOUT, 10);
+		curl_setopt($ch, CURLOPT_TIMEOUT, 20);
+		$csv = curl_exec($ch);
+		if ($csv === FALSE) {
+			log_message('error', 'Something went wrong with fetching the NORAD id file');
+			return false;
+		}
+
+		$stream = fopen('php://temp', 'r+');
+		if ($stream === FALSE) {
+			log_message('error', 'Could not open temp stream');
+			return false;
+		}
+		fwrite($stream, $csv);
+		rewind($stream);
+
+		while (($data = fgetcsv($stream, 1000, ",", '"', '\\')) !== FALSE) {
 			$this->db->set('norad_id', $data[1]);
 			$this->db->where('name', $data[0]);
 			$this->db->update('satellite');
