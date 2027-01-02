@@ -150,7 +150,8 @@ class AdifHelper {
 		}
 
 		foreach ($dateFields as $field) {
-			if ($qso->{'COL_' . $field}) {
+			$flag = $qso->{'COL_' . str_replace(['SDATE', 'RDATE', '_DATE'], ['_SENT', '_RCVD', '_STATUS'], $field)} ?? ''; // Paired status flag of this date field (SDATE->_SENT, RDATE->_RCVD, _DATE->_STATUS); '' if column absent
+			if ($qso->{'COL_' . $field} && strtoupper($flag) !== 'N') { // Skip date while QSL-service status is 'N' (case-insensitive); any other value exports as before (QSO_DATE/TIME_* emitted below, unaffected)
 				$date = strtotime($qso->{'COL_' . $field});
 				$date = date('Ymd', $date);
 				$line .= $this->getAdifFieldLine($field, $date);
