@@ -5607,50 +5607,62 @@ msgid "the qslsdate is invalid (YYYYMMDD)"
 msgstr "qslsdate が無効です (YYYYMMDD)"
 
 #: application/models/Logbook_model.php:5881
+#: application/models/Logbook_model.php:5883
 msgid "the clublog_qso_upload_date is invalid (YYYYMMDD)"
 msgstr "clublog_qso_upload_date が無効です (YYYYMMDD)"
 
 #: application/models/Logbook_model.php:6227
 #: application/views/simplefle/index.php:41
+#: application/models/Logbook_model.php:6234
 msgid "Duplicate for"
 msgstr "複製用"
 
 #: application/models/Logbook_model.php:6294
 #: application/models/Logbook_model.php:6394
+#: application/models/Logbook_model.php:6301
+#: application/models/Logbook_model.php:6401
 msgid "QSO could not be matched"
 msgstr "QSOが一致しませんでした"
 
 #: application/models/Logbook_model.php:6302
+#: application/models/Logbook_model.php:6309
 msgid "confirmed by LoTW/Clublog/eQSL/Contest"
 msgstr "LoTW/Clublog/eQSL/コンテストで確認済み"
 
 #: application/models/Logbook_model.php:6308
+#: application/models/Logbook_model.php:6315
 msgid "confirmed by award manager"
 msgstr "アワードの管理者によって確認された"
 
 #: application/models/Logbook_model.php:6312
+#: application/models/Logbook_model.php:6319
 msgid "confirmed by cross-check of DCL data"
 msgstr "DCLデータのクロスチェックによって確認された"
 
 #: application/models/Logbook_model.php:6316
+#: application/models/Logbook_model.php:6323
 msgid "confirmation pending"
 msgstr "確認中"
 
 #: application/models/Logbook_model.php:6319
+#: application/models/Logbook_model.php:6326
 msgid "unconfirmed"
 msgstr "未確認"
 
 #: application/models/Logbook_model.php:6322
 #: application/views/satellite/index.php:82
 #: application/views/satellite/satinfo.php:41
+#: application/models/Logbook_model.php:6329
 msgid "unknown"
 msgstr "不明"
 
 #: application/models/Logbook_model.php:6397
+#: application/models/Logbook_model.php:6404
 msgid "POTA reference already in log"
 msgstr "POTA 参照。既にログに存在します"
 
 #: application/models/Logbook_model.php:6400
+#: application/models/Logbook_model.php:6407
 msgid "QSO updated"
 msgstr "QSOが更新されました"
 
@@ -5668,10 +5680,12 @@ msgstr "QSOが更新されました"
 #: application/views/user/edit.php:338 application/views/user/edit.php:362
 #: application/views/user/edit.php:386 application/views/user/edit.php:412
 #: application/views/view_log/partial/log_ajax.php:22
+#: application/models/Logbook_model.php:6833
 msgid "Bearing"
 msgstr "方位"
 
 #: application/models/Logbookadvanced_model.php:1845
+#: application/models/Logbookadvanced_model.php:1847
 msgid ""
 "Invalid primary QSO ID, or you do not have permission to access one of the "
 "QSOs"
@@ -5679,14 +5693,17 @@ msgstr "プライマリQSOIDが無効、またはQSOへのアクセス権限が�
 
 #: application/models/Logbookadvanced_model.php:1855
 #: application/views/view_log/qso.php:878
+#: application/models/Logbookadvanced_model.php:1857
 msgid "QSO not found"
 msgstr "QSOが見つかりません"
 
 #: application/models/Logbookadvanced_model.php:1941
+#: application/models/Logbookadvanced_model.php:1943
 msgid "No fields selected for merge or no differences between QSOs"
 msgstr "統合用のフィールドが選択されていないか、QSO同士の違いもありません"
 
 #: application/models/Logbookadvanced_model.php:1958
+#: application/models/Logbookadvanced_model.php:1960
 msgid "QSOs merged successfully"
 msgstr "QSOの統合に成功しました"
 
