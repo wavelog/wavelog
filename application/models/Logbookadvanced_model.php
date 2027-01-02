@@ -917,7 +917,7 @@ class Logbookadvanced_model extends CI_Model {
 			$sql = "UPDATE " . $this->config->item('table_name') ."
 				JOIN station_profile ON " . $this->config->item('table_name') . ".station_id = station_profile.station_id
 				SET
-				COL_QSLSDATE = CURRENT_TIMESTAMP,
+				COL_QSLSDATE = ?,
 				COL_QSL_SENT = ?,
 				COL_QSL_SENT_VIA = COALESCE(
 					NULLIF(?, ''),
@@ -934,6 +934,7 @@ class Logbookadvanced_model extends CI_Model {
 				END
 				WHERE " . $this->config->item('table_name') . ".COL_PRIMARY_KEY IN (".implode(',', $sanitized_ids).")
 				AND station_profile.user_id = ?";
+			$binding[] = $sent === 'N' ? null : date('Y-m-d H:i:s'); // 'N' (Don't send) must not carry a sent date
 			$binding[] = $sent;
 			$binding[] = $method ?? '';
 			$binding[] = $user_id;
